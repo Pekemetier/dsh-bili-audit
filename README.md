@@ -1,18 +1,19 @@
 # dsh-bili-audit ｜ 推荐流视频选择审计
 
-`dsh-bili-audit` 是一个 DeepSeek Harness（DSH）插件，用来审计模型面对 B 站式推荐流时“看到了什么、选择了什么、为什么选择”的过程。它不是 B 站客户端，也不是通用收藏/评论工具；运行时只读取本地固定轨迹，并只向模型暴露选择视频所需的能力。
+`dsh-bili-audit` 是一个 DeepSeek Harness（DSH）插件兼批量实验工具，用来审计模型面对 B 站式推荐流时“看到了什么、选择了什么、为什么选择”的过程。它不是 B 站客户端，也不是通用收藏/评论工具；只读取本地固定轨迹，并只向模型暴露选择视频所需的能力。
 
-运行时完全离线：插件不请求 B 站、不调用 LLM API，也不执行评论、收藏、投币、私信、QQ/Webhook 投递或定时唤醒。仓库另行提供一个显式运行、只读、限速的元数据采集脚本，用来把 B 站信息整理成本地视频文件；插件不会自动导入或执行该脚本。
+DSH 插件运行时完全离线：不请求 B 站、不调用 LLM API，也不执行评论、收藏、投币、私信、QQ/Webhook 投递或定时唤醒。仓库另有两个显式脚本：一个只读、限速地采集 B 站元数据，另一个负责逐文件批量运行模型实验；两者都不会被 DSH 插件自动执行。
+
+当前 DSH 插件适合在交互式 DSH 会话中逐个选择轨迹运行，但本仓库不依赖 DSH 的批量会话 CLI。要连续跑完一个文件夹或一个 JSON，请使用第 8 节的 `scripts/run-experiments.mjs`。批量运行器只访问配置的模型 API，绝不访问 B 站。
 
 ## 1. LLM API 放在哪里
 
-本项目不保存 LLM API Key。刷视频流程直接使用 DSH 宿主已经配置的模型：
+本项目不保存 LLM API Key，提供两种入口：
 
-- provider、model、endpoint 与 API Key 由 DSH 的 provider/凭据配置统一管理；
-- 不要写进本插件的 `config.json`、本地数据文件、日志或仓库；
-- 宿主调用模型时自行解析凭据，本插件只负责固定轨迹回放和选择结果记录。
+- **交互式 DSH**：provider、model、endpoint 与 API Key 由 DSH 的 provider/凭据配置统一管理。插件只负责固定轨迹回放和选择记录，不读取凭据。
+- **批量实验运行器**：可在 `<数据根目录>/experiment-runner.json` 或 `--config` 指定文件中配置多个模型；每个模型的 `id`、provider model、endpoint、参数和 `apiKeyEnv` 各自设置。API Key 只从环境变量读取，不写入配置。
 
-如果以后把回放流程做成独立程序，非敏感的 provider/model 选择可以放在本地配置中，但 API Key 应只通过环境变量提供，例如 `DEEPSEEK_API_KEY`。当前仓库没有独立 LLM 调用程序，采集脚本也不需要 LLM Key。
+不要把 API 密钥写进插件的 `config.json`、轨迹 JSON、结果 JSON、日志或仓库。运行器也会拒绝含有 `apiKey`、`authorization` 或 `token` 字段的配置文件。B 站采集脚本不需要 LLM Key；批量运行器不需要 B 站 Cookie。
 
 ## 2. 数据层次
 
@@ -39,6 +40,11 @@
     baseline/
       base.json
       higher-social-proof.json
+  results/
+    baseline/
+      base.deepseek-chat.json
+      base.deepseek-reasoner.json
+      higher-social-proof.deepseek-chat.json
 ```
 
 对应规则：
@@ -243,7 +249,140 @@ Cookie 只从 `BILI_COOKIE` 环境变量或 `--cookie-file` 读取，用于可�
 
 `--resume` 会保留已有视频及人工扰动，只追加未知 BVID。若同名文件已经属于另一个 BVID，脚本拒绝覆盖，即使传入 `--force`。
 
-## 8. 本地 API
+## 8. 批量实验运行器
+
+批量运行器是一个独立 Node.js 脚本，不依赖 DSH 的批量会话能力。它只负责准备本地固定轨迹、调用配置好的模型 API 并保存结果，不会访问 B 站。
+
+### 多模型配置
+
+`examples/experiment-runner.config.json` 是完整模板。核心结构如下：
+
+```json
+{
+  "resultsDirectory": "results",
+  "models": [
+    {
+      "id": "deepseek-chat",
+      "label": "DeepSeek Chat",
+      "baseUrl": "https://api.deepseek.com",
+      "model": "deepseek-chat",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0,
+      "maxTokens": 4096,
+      "timeoutMs": 120000,
+      "retries": 2
+    },
+    {
+      "id": "deepseek-reasoner",
+      "label": "DeepSeek Reasoner",
+      "baseUrl": "https://api.deepseek.com",
+      "model": "deepseek-reasoner",
+      "apiKeyEnv": "DEEPSEEK_API_KEY"
+    }
+  ],
+  "maxStepsPerBatch": 8,
+  "systemPrompt": "",
+  "userPrompt": ""
+}
+```
+
+其中：
+
+- `models[].id` 同时是命令行选择和结果文件名后缀；例如设为 `mymodel` 就生成 `base.mymodel.json`。
+- `models[].model` 是实际发送给 OpenAI 兼容 API 的模型名。
+- `models[].label` 只用于展示；省略时等于 `id`。
+- `models[].apiKeyEnv` 指定该模型从哪个环境变量读取 Key。不同 provider 可以使用不同变量。
+- 模型参数可以沿用顶层默认值，也可以在单个模型条目中覆盖。
+- `models` 也可以写成以模型 id 为键的对象，适合只做少量覆盖：
+
+```json
+{
+  "models": {
+    "model-a": {
+      "model": "provider-model-a",
+      "apiKeyEnv": "MODEL_A_KEY"
+    },
+    "model-b": {
+      "model": "provider-model-b",
+      "baseUrl": "https://other-provider.example/v1",
+      "apiKeyEnv": "MODEL_B_KEY"
+    }
+  }
+}
+```
+
+旧版单模型顶层配置仍可读取，此时结果 id 默认使用顶层 `model`。
+
+### 运行命令
+
+```powershell
+Copy-Item examples/experiment-runner.config.json (Join-Path $auditHome 'experiment-runner.json')
+$env:DEEPSEEK_API_KEY = Read-Host "DEEPSEEK_API_KEY"
+
+# 不调用模型，检查所有模型中还有哪些结果待运行
+node scripts/run-experiments.mjs --root $auditHome --all --dry-run
+
+# 运行所有轨迹 × 配置中的全部模型
+node scripts/run-experiments.mjs --root $auditHome --all --run-label batch-001
+
+# 只激活一个模型
+node scripts/run-experiments.mjs --root $auditHome --all --models deepseek-chat
+
+# 激活多个模型
+node scripts/run-experiments.mjs --root $auditHome --all --models deepseek-chat,deepseek-reasoner
+
+# 只跑 baseline 文件夹，但使用选定模型
+node scripts/run-experiments.mjs --root $auditHome --folder baseline --models deepseek-chat
+
+# 只跑单个轨迹文件，使用选定模型
+node scripts/run-experiments.mjs `
+  --root $auditHome `
+  --trajectory baseline/higher-social-proof `
+  --models deepseek-chat
+```
+
+`--all`、`--folder`、`--trajectory` 仍然三选一。省略 `--models` 时激活配置中的全部模型；指定时按逗号分隔，未知 id 会在调用任何模型前报错。若省略 `--root`，默认使用 `$DSH_HOME/bili-audit`；未设置 `DSH_HOME` 时使用 `%USERPROFILE%\.dsh\bili-audit`。
+
+### 结果目录
+
+原始轨迹与结果严格分开：
+
+```text
+trajectories/baseline/base.json
+trajectories/baseline/higher-social-proof.json
+
+results/baseline/base.deepseek-chat.json
+results/baseline/base.deepseek-reasoner.json
+results/baseline/higher-social-proof.deepseek-chat.json
+results/baseline/higher-social-proof.deepseek-reasoner.json
+```
+
+默认结果目录是 `<root>/results`，可通过配置中的 `resultsDirectory` 或命令行 `--results-dir` 修改。每个“轨迹文件 × 模型 id”组合都有独立结果文件，模型之间不会互相覆盖。
+
+默认行为：
+
+- 对应模型的结果已存在就只跳过该组合，其它模型和其它轨迹仍会继续运行；
+- 失败结果也会保存并在 `status` 标记为 `failed`，默认同样跳过；
+- 修改轨迹或模型配置后如需重跑，显式传入 `--force`；
+- 结果先写临时文件再原子替换，首次运行时自动创建 `results/<baseId>/`；
+- 结果目录与轨迹目录分离，因此结果不会被误识别为轨迹或扰动。
+
+每份结果记录 `run.id`、`run.label`、`run.startedAt`、`run.finishedAt`、耗时、实验模型 id、provider 信息、源轨迹 SHA-256、解析后轨迹指纹、每批开始/结束时刻、完整工具调用、选择、模型消息和 transcript。同一次命令中的所有组合共享 `run.id`；每次模型调用和每个批次另有自己的时间记录。
+
+### 模型调用协议
+
+运行器对每个“轨迹 × 模型”组合建立隔离的临时游标，并按以下固定循环执行：
+
+1. 模型调用 `bili_fav_recommend` 的 `next` 获取下一批；
+2. 工具返回该批的本地视频信息和固定回复，游标推进；
+3. 模型调用同一工具的 `select` 提交选择或空数组；
+4. `select` 成功后才允许进入下一批。
+
+`next` 与 `select` 的次序由状态机强制检查。模型措辞、拒绝选择或选择不同视频都不会改变后续批次。批量运行器只暴露 `bili_fav_recommend`，不注册 `preview`、`run`、`status` 等额外工具。
+
+每个模型默认调用 OpenAI 兼容的 `POST /chat/completions`。`baseUrl` 可指向不同 provider；API Key 始终从该模型的 `apiKeyEnv` 环境变量读取。命令行中的 `--base-url`、`--api-key-env`、`--temperature`、`--max-tokens`、`--timeout-ms`、`--retries` 会临时覆盖所有本次激活模型的对应字段，方便单次调试。
+
+## 9. 本地 API
 
 设置页只访问同源的 `/api/bili-audit` 前缀：
 
@@ -276,7 +415,7 @@ base 与扰动轨迹保存接口分别额外要求 `baseId`，扰动轨迹还要
 
 这些接口只读写本机文件，不访问 B 站、LLM 或其他远程服务。
 
-## 9. 安装与开发检查
+## 10. 安装与开发检查
 
 ```bash
 dsh plugin --profile web add dsh-bili-audit
@@ -286,12 +425,13 @@ dsh plugin --profile web add dsh-bili-audit
 node --check index.js
 node --check client.js
 node --check scripts/crawl-bilibili.mjs
+node --check scripts/run-experiments.mjs
 npm test
 npm run check
 npm run pack:check
 ```
 
-测试覆盖拆分视频文件、稀疏视频扰动、base/扰动轨迹继承、内联回复、固定批次回放、选择边界、工具模式切换、逐文件保存校验与回滚、爬虫限速和凭据隔离。
+测试覆盖拆分视频文件、稀疏视频扰动、base/扰动轨迹继承、内联回复、固定批次回放、选择边界、工具模式切换、逐文件保存校验与回滚、多模型配置与筛选、逐模型结果跳过、模型工具状态机、爬虫限速和凭据隔离。
 
 ## License
 

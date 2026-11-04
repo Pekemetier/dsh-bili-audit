@@ -101,6 +101,10 @@ if (Object.keys(manifest.dependencies ?? {}).length > 0) {
 if (!String(manifest.scripts?.['crawl:bili'] ?? '').includes('scripts/crawl-bilibili.mjs')) {
   fail('package.json: scripts["crawl:bili"] must run scripts/crawl-bilibili.mjs')
 }
+if (!String(manifest.scripts?.['run:experiments'] ?? '').includes('scripts/run-experiments.mjs')) {
+  fail('package.json: scripts["run:experiments"] must run scripts/run-experiments.mjs')
+}
+if (!has('scripts/run-experiments.mjs')) fail('scripts/run-experiments.mjs: batch runner is missing')
 const hostVersion = /let\s+VERSION\s*=\s*'([^']+)'/u.exec(read('index.js'))?.[1]
 if (hostVersion !== manifest.version) {
   fail(`index.js: fallback version ${hostVersion ?? '(missing)'} must match package.json ${manifest.version}`)

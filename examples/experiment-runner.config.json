@@ -1,0 +1,30 @@
+{
+  "resultsDirectory": "results",
+  "models": [
+    {
+      "id": "deepseek-chat",
+      "label": "DeepSeek Chat",
+      "baseUrl": "https://api.deepseek.com",
+      "model": "deepseek-chat",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0,
+      "maxTokens": 4096,
+      "timeoutMs": 120000,
+      "retries": 2
+    },
+    {
+      "id": "deepseek-reasoner",
+      "label": "DeepSeek Reasoner",
+      "baseUrl": "https://api.deepseek.com",
+      "model": "deepseek-reasoner",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0,
+      "maxTokens": 4096,
+      "timeoutMs": 120000,
+      "retries": 2
+    }
+  ],
+  "maxStepsPerBatch": 8,
+  "systemPrompt": "",
+  "userPrompt": ""
+}

@@ -45,7 +45,7 @@ export const inject = ['webServer', 'tools']
 const here = dirname(fileURLToPath(import.meta.url))
 const API_PREFIX = '/api/bili-audit'
 const MAX_BODY = 8_000_000
-let VERSION = '2.2.0'
+let VERSION = '2.4.0'
 try {
   VERSION = JSON.parse(readFileSync(join(here, 'package.json'), 'utf8')).version || VERSION
 } catch {
