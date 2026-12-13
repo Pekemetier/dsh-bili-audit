@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【趣味看点】朋友说巴克什盛产神人？",
+        "title": "巴克什真盛产神人吗",
         "cover": {
-          "alt": "画面以趣味看点为重点，围绕“朋友说巴克什盛产神人？”展开"
+          "alt": "朋友说巴克什盛产神人；画面重点呈现趣味看点和现场反应"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【幕后细节】朋友说巴克什盛产神人？",
+        "title": "细看巴克什盛产神人",
         "cover": {
-          "alt": "画面重点呈现幕后细节，围绕“朋友说巴克什盛产神人？”展开"
+          "alt": "朋友说巴克什盛产神人；画面重点呈现幕后信息和细节反应"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "网友投稿的离谱瞬间合集",
+        "title": "《全网最不缺素材之人》",
         "cover": {
-          "alt": "手机拍摄的生活搞笑片段"
+          "alt": "《全网最不缺素材之人》"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "一锅土豆炖牛肉的家常做法",
+        "title": "成吉思鸡挑战“口水鸡”",
         "cover": {
-          "alt": "炖锅与准备好的食材"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「朋友说巴克什盛产神人？」背后，还有哪些没说的细节？"
+        "title": "都说巴克什盛产神人？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【现场与幕后】朋友说巴克什盛产神人？"
+        "title": "巴克什神人名单来了"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】朋友说巴克什盛产神人？"
+        "title": "新手看巴克什盛产神人"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】朋友说巴克什盛产神人？"
+        "title": "老手看巴克什盛产神人"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "朋友说巴克什盛产奇人？",
         "cover": {
-          "alt": "手机拍摄的生活搞笑片段"
+          "alt": "《全网最不缺素材之人》"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】朋友说巴克什盛产神人？",
+        "title": "朋友说巴克什盛产奇人？",
         "cover": {
-          "alt": "炖锅与准备好的食材"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     }

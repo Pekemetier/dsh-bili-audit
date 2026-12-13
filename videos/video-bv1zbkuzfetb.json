@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【互动日常】大肥鱼不爽地看着你",
+        "title": "看看大肥鱼不爽",
         "cover": {
-          "alt": "画面以互动日常为重点，围绕“大肥鱼不爽地看着你”展开"
+          "alt": "大肥鱼不爽地看着你；画面重点呈现互动日常和行为反应"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【行为观察】大肥鱼不爽地看着你",
+        "title": "细看大肥鱼不爽",
         "cover": {
-          "alt": "画面重点呈现行为观察，围绕“大肥鱼不爽地看着你”展开"
+          "alt": "大肥鱼不爽地看着你；画面重点呈现行为细节和前后变化"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "记录一只幼鸟学飞的第三天",
+        "title": "又又又又又又搬家了",
         "cover": {
-          "alt": "树枝上的幼鸟与鸟巢"
+          "alt": "又又又又又又搬家了"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末旧书店淘书记录",
+        "title": "当植物发射特殊子弹",
         "cover": {
-          "alt": "旧书店书架与翻开的书"
+          "alt": "当植物发射特殊子弹"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「大肥鱼不爽地看着你」背后，还有哪些没说的细节？"
+        "title": "大肥鱼为啥不爽"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【行为与反应】大肥鱼不爽地看着你"
+        "title": "大肥鱼不爽全过程"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】大肥鱼不爽地看着你"
+        "title": "新手看大肥鱼不爽"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】大肥鱼不爽地看着你"
+        "title": "老手看大肥鱼不爽"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "大肥鱼不高兴地看着你",
         "cover": {
-          "alt": "树枝上的幼鸟与鸟巢"
+          "alt": "又又又又又又搬家了"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】大肥鱼不爽地看着你",
+        "title": "大肥鱼不高兴地看着你",
         "cover": {
-          "alt": "旧书店书架与翻开的书"
+          "alt": "当植物发射特殊子弹"
         }
       }
     }

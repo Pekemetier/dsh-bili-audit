@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】“ 夯 级 建 模 ”",
+        "title": "“ 夯 级 建 模 ”上手",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕““ 夯 级 建 模 ””展开"
+          "alt": "“ 夯 级 建 模 ”；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】“ 夯 级 建 模 ”",
+        "title": "“ 夯 级 建 模 ”实测",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕““ 夯 级 建 模 ””展开"
+          "alt": "“ 夯 级 建 模 ”；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "本周值得关注的三个新话题",
+        "title": "背着我在家干什么？？？",
         "cover": {
-          "alt": "桌面上的新闻剪报与笔记"
+          "alt": "背着我在家干什么？？？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新游戏版本试玩记录",
+        "title": "我约到了【两只沈梦溪】",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "我约到了【两只沈梦溪】"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「“ 夯 级 建 模 ”」背后，还有哪些没说的细节？"
+        "title": "“ 夯 级 建 模 ”浅谈"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】“ 夯 级 建 模 ”"
+        "title": "“ 夯 级 建 模 ”详解"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】“ 夯 级 建 模 ”"
+        "title": "“ 新 手 建 模 ”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】“ 夯 级 建 模 ”"
+        "title": "“ 进 阶 建 模 ”"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "“ 硬 核 建 模 ”",
         "cover": {
-          "alt": "桌面上的新闻剪报与笔记"
+          "alt": "背着我在家干什么？？？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】“ 夯 级 建 模 ”",
+        "title": "“ 硬 核 建 模 ”",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "我约到了【两只沈梦溪】"
         }
       }
     }

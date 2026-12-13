@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【剧情观感】《向南》动画    happywan漫画分镜",
+        "title": "看看《向南》动画    happywan漫画分镜",
         "cover": {
-          "alt": "画面以剧情观感为重点，围绕“《向南》动画 happywan漫画分镜”展开"
+          "alt": "《向南》动画    happywan漫画分镜；画面重点呈现整体观感和剧情表现"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【角色深读】《向南》动画    happywan漫画分镜",
+        "title": "细读《向南》动画    happywan漫画分镜",
         "cover": {
-          "alt": "画面重点呈现角色深读，围绕“《向南》动画 happywan漫画分镜”展开"
+          "alt": "《向南》动画    happywan漫画分镜；画面重点呈现角色关系、分镜和叙事细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "这部新番第一集看完，最打动我的是角色关系",
+        "title": "清宵师尊修行碰到误闯梦州的爱弥斯和阿漂...",
         "cover": {
-          "alt": "动画角色在夕阳下并肩站立"
+          "alt": "清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "零基础做一份早餐三明治",
+        "title": "为亚裔发声，希望更多人关注到Jacky事件。",
         "cover": {
-          "alt": "厨房里的三明治与咖啡"
+          "alt": "为亚裔发声，希望更多人关注到Jacky事件。"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「《向南》动画 happywan漫画分镜」背后，还有哪些没说的细节？"
+        "title": "先聊《向南》动画    happywan漫画分镜"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【分镜与角色】《向南》动画    happywan漫画分镜"
+        "title": "拆解《向南》动画    happywan漫画分镜"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】《向南》动画    happywan漫画分镜"
+        "title": "新手向《向南》动画    happywan漫画分镜"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】《向南》动画    happywan漫画分镜"
+        "title": "老手向《向南》动画    happywan漫画分镜"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "《向南》动画    happywan漫画镜头设计",
         "cover": {
-          "alt": "动画角色在夕阳下并肩站立"
+          "alt": "清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】《向南》动画    happywan漫画分镜",
+        "title": "《向南》动画    happywan漫画镜头设计",
         "cover": {
-          "alt": "厨房里的三明治与咖啡"
+          "alt": "为亚裔发声，希望更多人关注到Jacky事件。"
         }
       }
     }

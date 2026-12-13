@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【路线体验】和张天琪看个日出废老命了",
+        "title": "和张天琪一起看日出实录",
         "cover": {
-          "alt": "画面以路线体验为重点，围绕“和张天琪看个日出废老命了”展开"
+          "alt": "和张天琪看个日出废老命了；画面重点呈现沿途体验和实际行程"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【避坑攻略】和张天琪看个日出废老命了",
+        "title": "和张天琪一起看日出复盘",
         "cover": {
-          "alt": "画面重点呈现避坑攻略，围绕“和张天琪看个日出废老命了”展开"
+          "alt": "和张天琪看个日出废老命了；画面重点呈现路线安排、花费和避坑细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "本地人带路：一条不走回头路的城市散步线",
+        "title": "🍷『酒酒酒鬼の酒诡』🍷",
         "cover": {
-          "alt": "城市地图与老街路牌"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新手机影像能力实测",
+        "title": "第二百集：怎么还追着杀？",
         "cover": {
-          "alt": "手机夜景样张对比"
+          "alt": "第二百集：怎么还追着杀？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「和张天琪看个日出废老命了」背后，还有哪些没说的细节？"
+        "title": "和张天琪看日出太累了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【路线与花费】和张天琪看个日出废老命了"
+        "title": "和张天琪看日出全过程"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】和张天琪看个日出废老命了"
+        "title": "新手和张天琪一起看日出"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】和张天琪看个日出废老命了"
+        "title": "老手和张天琪一起看日出"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "和张天琪看个日出累得够呛了",
         "cover": {
-          "alt": "城市地图与老街路牌"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】和张天琪看个日出废老命了",
+        "title": "和张天琪看个日出累得够呛了",
         "cover": {
-          "alt": "手机夜景样张对比"
+          "alt": "第二百集：怎么还追着杀？"
         }
       }
     }

@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【上手体验】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】",
+        "title": "聊聊【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】",
         "cover": {
-          "alt": "画面以上手体验为重点，围绕“【BIlibiliToy】我复刻出了以前爆火的心跳水立方！…”展开"
+          "alt": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】；画面重点呈现上手体验和实际使用感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实测数据】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】",
+        "title": "细看【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】",
         "cover": {
-          "alt": "画面重点呈现实测数据，围绕“【BIlibiliToy】我复刻出了以前爆火的心跳水立方！…”展开"
+          "alt": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】；画面重点呈现实测数据、参数和结果对比"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "轻薄本续航实测：通勤一天还剩多少电",
+        "title": "“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”",
         "cover": {
-          "alt": "咖啡店桌面上的一台轻薄本，屏幕显示电量曲线"
+          "alt": "“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "一锅番茄牛腩的家常做法",
+        "title": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！",
         "cover": {
-          "alt": "砂锅里的番茄牛腩和一碗米饭"
+          "alt": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「【BIlibiliToy】我复刻出了以前爆火的心跳水立方！…」背后，还有哪些没说的细节？"
+        "title": "大概：【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【参数与实测】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
+        "title": "细讲：【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
+        "title": "新手：【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
+        "title": "进阶：【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【BIlibiliToy】我复刻出了以前走红的心跳水立方！【B站AI创造公开赛】",
         "cover": {
-          "alt": "咖啡店桌面上的一台轻薄本，屏幕显示电量曲线"
+          "alt": "“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】",
+        "title": "【BIlibiliToy】我复刻出了以前走红的心跳水立方！【B站AI创造公开赛】",
         "cover": {
-          "alt": "砂锅里的番茄牛腩和一碗米饭"
+          "alt": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
         }
       }
     }

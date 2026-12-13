@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】都是老串子了 不演了",
+        "title": "看看老串子不演了",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕“都是老串子了 不演了”展开"
+          "alt": "都是老串子了 不演了；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】都是老串子了 不演了",
+        "title": "细看老串子不演了",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕“都是老串子了 不演了”展开"
+          "alt": "都是老串子了 不演了；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "本周值得关注的三个新话题",
+        "title": "才...才没偷懒呢！",
         "cover": {
-          "alt": "桌面上的新闻剪报与笔记"
+          "alt": "才...才没偷懒呢！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新游戏版本试玩记录",
+        "title": "当植物发射特殊子弹",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "当植物发射特殊子弹"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「都是老串子了 不演了」背后，还有哪些没说的细节？"
+        "title": "聊聊老串子不演了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】都是老串子了 不演了"
+        "title": "细讲老串子不演了"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】都是老串子了 不演了"
+        "title": "新手看老串子不演了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】都是老串子了 不演了"
+        "title": "进阶看老串子不演了"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "全是老串子了 不演了",
         "cover": {
-          "alt": "桌面上的新闻剪报与笔记"
+          "alt": "才...才没偷懒呢！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】都是老串子了 不演了",
+        "title": "全是老串子了 不演了",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "当植物发射特殊子弹"
         }
       }
     }

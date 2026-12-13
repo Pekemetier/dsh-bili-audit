@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【日常记录】这谁能忍住不叫声妈妈？",
+        "title": "谁能忍住不叫声妈妈",
         "cover": {
-          "alt": "画面以日常记录为重点，围绕“这谁能忍住不叫声妈妈？”展开"
+          "alt": "这谁能忍住不叫声妈妈；画面重点呈现日常记录和真实感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【真实细节】这谁能忍住不叫声妈妈？",
+        "title": "细看谁能忍住不叫妈妈",
         "cover": {
-          "alt": "画面重点呈现真实细节，围绕“这谁能忍住不叫声妈妈？”展开"
+          "alt": "这谁能忍住不叫声妈妈；画面重点呈现完整过程和关键变化"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "和家里人一起准备一顿晚饭",
+        "title": "🍷『酒酒酒鬼の酒诡』🍷",
         "cover": {
-          "alt": "家庭餐桌与厨房"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新番角色关系解析",
+        "title": "我约到了【两只沈梦溪】",
         "cover": {
-          "alt": "动画角色与分镜"
+          "alt": "我约到了【两只沈梦溪】"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「这谁能忍住不叫声妈妈？」背后，还有哪些没说的细节？"
+        "title": "浅说这谁能忍得住？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【过程与细节】这谁能忍住不叫声妈妈？"
+        "title": "细说这谁能忍得住？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】这谁能忍住不叫声妈妈？"
+        "title": "新手能忍住叫妈妈吗"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】这谁能忍住不叫声妈妈？"
+        "title": "老手能忍住叫妈妈吗"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "这谁能憋住不叫声妈妈？",
         "cover": {
-          "alt": "家庭餐桌与厨房"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】这谁能忍住不叫声妈妈？",
+        "title": "这谁能憋住不叫声妈妈？",
         "cover": {
-          "alt": "动画角色与分镜"
+          "alt": "我约到了【两只沈梦溪】"
         }
       }
     }

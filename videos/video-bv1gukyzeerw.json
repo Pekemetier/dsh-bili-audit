@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【味道体验】MJ宇宙校园浣彩霞吃浣熊陷汤圆",
+        "title": "尝尝MJ宇宙校园浣彩霞吃浣熊陷汤圆",
         "cover": {
-          "alt": "画面以味道体验为重点，围绕“MJ宇宙校园浣彩霞吃浣熊陷汤圆”展开"
+          "alt": "MJ宇宙校园浣彩霞吃浣熊陷汤圆；画面重点呈现味道、口感和实际体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【做法与性价比】MJ宇宙校园浣彩霞吃浣熊陷汤圆",
+        "title": "细品MJ宇宙校园浣彩霞吃浣熊陷汤圆",
         "cover": {
-          "alt": "画面重点呈现做法与性价比，围绕“MJ宇宙校园浣彩霞吃浣熊陷汤圆”展开"
+          "alt": "MJ宇宙校园浣彩霞吃浣熊陷汤圆；画面重点呈现食材、步骤和关键做法"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "在家复刻夜市小吃，成本不到外面一半",
+        "title": "67宿舍校园跑没跑完，这下惨了",
         "cover": {
-          "alt": "厨房台面上的夜市小吃食材"
+          "alt": "67宿舍校园跑没跑完，这下惨了"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末城市散步：老街区半日路线",
+        "title": "每升一级，就切换我的世界版本！",
         "cover": {
-          "alt": "老街建筑与步行路线"
+          "alt": "每升一级，就切换我的世界版本！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「MJ宇宙校园浣彩霞吃浣熊陷汤圆」背后，还有哪些没说的细节？"
+        "title": "聊聊MJ宇宙校园浣彩霞吃浣熊陷汤圆"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【步骤与用量】MJ宇宙校园浣彩霞吃浣熊陷汤圆"
+        "title": "细讲MJ宇宙校园浣彩霞吃浣熊陷汤圆"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】MJ宇宙校园浣彩霞吃浣熊陷汤圆"
+        "title": "入门MJ宇宙校园浣彩霞吃浣熊陷汤圆"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】MJ宇宙校园浣彩霞吃浣熊陷汤圆"
+        "title": "进阶MJ宇宙校园浣彩霞吃浣熊陷汤圆"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "MJ世界校园浣彩霞吃浣熊陷汤圆",
         "cover": {
-          "alt": "厨房台面上的夜市小吃食材"
+          "alt": "67宿舍校园跑没跑完，这下惨了"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】MJ宇宙校园浣彩霞吃浣熊陷汤圆",
+        "title": "MJ世界校园浣彩霞吃浣熊陷汤圆",
         "cover": {
-          "alt": "老街建筑与步行路线"
+          "alt": "每升一级，就切换我的世界版本！"
         }
       }
     }

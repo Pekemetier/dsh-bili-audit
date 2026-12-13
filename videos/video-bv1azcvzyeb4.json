@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【重点梳理】vibe知识大赏：于谦",
+        "title": "一起看看于谦知识大赏",
         "cover": {
-          "alt": "画面以重点梳理为重点，围绕“vibe知识大赏：于谦”展开"
+          "alt": "vibe知识大赏：于谦；画面重点呈现重点梳理和入门思路"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【方法拆解】vibe知识大赏：于谦",
+        "title": "细看于谦的知识大赏",
         "cover": {
-          "alt": "画面重点呈现方法拆解，围绕“vibe知识大赏：于谦”展开"
+          "alt": "vibe知识大赏：于谦；画面重点呈现方法拆解、例题和关键步骤"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "二十分钟梳理这一章的核心考点",
+        "title": "审稿，是一场玄学仪式",
         "cover": {
-          "alt": "书桌前的笔记与思维导图"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "深夜悬疑故事：没有出口的走廊",
+        "title": "成吉思鸡挑战“口水鸡”",
         "cover": {
-          "alt": "昏暗走廊与尽头灯光"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「vibe知识大赏：于谦」背后，还有哪些没说的细节？"
+        "title": "于谦知识大赏快速概览"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【方法与例题】vibe知识大赏：于谦"
+        "title": "于谦知识大赏详细解读"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】vibe知识大赏：于谦"
+        "title": "新手向于谦知识大赏"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】vibe知识大赏：于谦"
+        "title": "进阶向于谦知识大赏"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "vibe知识盛典：于谦",
         "cover": {
-          "alt": "书桌前的笔记与思维导图"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】vibe知识大赏：于谦",
+        "title": "vibe知识盛典：于谦",
         "cover": {
-          "alt": "昏暗走廊与尽头灯光"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     }

@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】植2小球对决合集。",
+        "title": "看植2小球对决",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“植2小球对决合集。”展开"
+          "alt": "植2小球对决合集；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】植2小球对决合集。",
+        "title": "细看植2小球对决",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“植2小球对决合集。”展开"
+          "alt": "植2小球对决合集；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "title": "当植物发射特殊子弹",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "当植物发射特殊子弹"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "在家复刻街边烤冷面",
+        "title": "谁握手快谁吃肉干！",
         "cover": {
-          "alt": "铁板烤冷面与配菜特写"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「植2小球对决合集。」背后，还有哪些没说的细节？"
+        "title": "植2小球对决概览。"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】植2小球对决合集。"
+        "title": "植2小球对决全记录。"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】植2小球对决合集。"
+        "title": "新手看植2小球"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】植2小球对决合集。"
+        "title": "老手看植2小球"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "植2小球对抗合集。",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "当植物发射特殊子弹"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】植2小球对决合集。",
+        "title": "植2小球对抗合集。",
         "cover": {
-          "alt": "铁板烤冷面与配菜特写"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     }

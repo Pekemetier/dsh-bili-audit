@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【氛围体验】如果丧尸病毒在中国爆发，会怎么样？",
+        "title": "试想丧尸病毒在中国爆发，会怎么样？",
         "cover": {
-          "alt": "画面以氛围体验为重点，围绕“如果丧尸病毒在中国爆发，会怎么样？”展开"
+          "alt": "如果丧尸病毒在中国爆发，会怎么样；画面重点呈现故事氛围和情节走向"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【悬念解析】如果丧尸病毒在中国爆发，会怎么样？",
+        "title": "推演丧尸病毒在中国爆发，会怎么样？",
         "cover": {
-          "alt": "画面重点呈现悬念解析，围绕“如果丧尸病毒在中国爆发，会怎么样？”展开"
+          "alt": "如果丧尸病毒在中国爆发，会怎么样；画面重点呈现线索、伏笔和关键设定"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "一条规则写错的生存指南，把所有人困住了",
+        "title": "地牢酒馆-37《遇袭的血族兄妹》",
         "cover": {
-          "alt": "手写规则纸与昏暗房间"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "一周通勤穿搭记录",
+        "title": "网传多年的高端矿泉水到底有多好喝？",
         "cover": {
-          "alt": "衣柜与通勤搭配"
+          "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「如果丧尸病毒在中国爆发，会怎么样？」背后，还有哪些没说的细节？"
+        "title": "粗聊如果丧尸病毒在中国爆发，会怎么样？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【线索与悬念】如果丧尸病毒在中国爆发，会怎么样？"
+        "title": "详聊如果丧尸病毒在中国爆发，会怎么样？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】如果丧尸病毒在中国爆发，会怎么样？"
+        "title": "初学向如果丧尸病毒在中国爆发，会怎么样？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】如果丧尸病毒在中国爆发，会怎么样？"
+        "title": "深入向如果丧尸病毒在中国爆发，会怎么样？"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "如果丧尸病毒在中国爆发，会怎样样？",
         "cover": {
-          "alt": "手写规则纸与昏暗房间"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】如果丧尸病毒在中国爆发，会怎么样？",
+        "title": "如果丧尸病毒在中国爆发，会怎样样？",
         "cover": {
-          "alt": "衣柜与通勤搭配"
+          "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
       }
     }

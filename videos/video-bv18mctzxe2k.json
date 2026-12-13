@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【重点梳理】审稿，是一场玄学仪式",
+        "title": "梳理审稿这场玄学",
         "cover": {
-          "alt": "画面以重点梳理为重点，围绕“审稿，是一场玄学仪式”展开"
+          "alt": "审稿，是一场玄学仪式；画面重点呈现重点梳理和入门思路"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【方法拆解】审稿，是一场玄学仪式",
+        "title": "拆解审稿这场玄学",
         "cover": {
-          "alt": "画面重点呈现方法拆解，围绕“审稿，是一场玄学仪式”展开"
+          "alt": "审稿，是一场玄学仪式；画面重点呈现方法拆解、例题和关键步骤"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "一道典型题的三种解法对比",
+        "title": "vibe知识大赏：于谦",
         "cover": {
-          "alt": "黑板上的题目与解题步骤"
+          "alt": "vibe知识大赏：于谦"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末自驾去海边看日落",
+        "title": "🍷『酒酒酒鬼の酒诡』🍷",
         "cover": {
-          "alt": "海边公路与落日"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「审稿，是一场玄学仪式」背后，还有哪些没说的细节？"
+        "title": "聊聊审稿这场玄学"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【方法与例题】审稿，是一场玄学仪式"
+        "title": "细说审稿为何玄学"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】审稿，是一场玄学仪式"
+        "title": "新手看审稿也玄学"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】审稿，是一场玄学仪式"
+        "title": "老手看审稿也玄学"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "审阅，是一场玄学仪式",
         "cover": {
-          "alt": "黑板上的题目与解题步骤"
+          "alt": "vibe知识大赏：于谦"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】审稿，是一场玄学仪式",
+        "title": "审阅，是一场玄学仪式",
         "cover": {
-          "alt": "海边公路与落日"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     }

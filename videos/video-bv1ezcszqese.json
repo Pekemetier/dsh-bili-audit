@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】【CS2】优雅 永不过时 #081",
+        "title": "试玩【CS2】优雅 永不过时 #081",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“【CS2】优雅 永不过时 #081”展开"
+          "alt": "【CS2】优雅 永不过时 #081；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】【CS2】优雅 永不过时 #081",
+        "title": "复盘【CS2】优雅 永不过时 #081",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“【CS2】优雅 永不过时 #081”展开"
+          "alt": "【CS2】优雅 永不过时 #081；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "版本更新后，这个角色的配队思路变了",
+        "title": "用决斗 给大家带来格调龙！【无余】",
         "cover": {
-          "alt": "游戏角色与队伍配置界面"
+          "alt": "用决斗 给大家带来格调龙！【无余】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "一周通勤穿搭记录",
+        "title": "网传多年的高端矿泉水到底有多好喝？",
         "cover": {
-          "alt": "衣柜前搭配好的通勤服装"
+          "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「【CS2】优雅 永不过时 #081」背后，还有哪些没说的细节？"
+        "title": "聊聊【CS2】优雅 永不过时 #081"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】【CS2】优雅 永不过时 #081"
+        "title": "细讲【CS2】优雅 永不过时 #081"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】【CS2】优雅 永不过时 #081"
+        "title": "入门向【CS2】优雅 永不过时 #081"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】【CS2】优雅 永不过时 #081"
+        "title": "进阶向【CS2】优雅 永不过时 #081"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【CS2】雅致 永不过时 #081",
         "cover": {
-          "alt": "游戏角色与队伍配置界面"
+          "alt": "用决斗 给大家带来格调龙！【无余】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】【CS2】优雅 永不过时 #081",
+        "title": "【CS2】雅致 永不过时 #081",
         "cover": {
-          "alt": "衣柜前搭配好的通勤服装"
+          "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
       }
     }

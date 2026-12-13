@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】穿着自己做的cos服去绝区零fes也能被当成官c？",
+        "title": "说说穿着自己做的cos服去绝区零fes也能被当成官c？",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“穿着自己做的cos服去绝区零fes也能被当成官c？”展开"
+          "alt": "穿着自己做的cos服去绝区零fes也能被当成官c；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】穿着自己做的cos服去绝区零fes也能被当成官c？",
+        "title": "细看穿着自己做的cos服去绝区零fes也能被当成官c？",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“穿着自己做的cos服去绝区零fes也能被当成官c？”展开"
+          "alt": "穿着自己做的cos服去绝区零fes也能被当成官c；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "title": "用我的世界进入世界盒子的世界而不是我的世界的世界？",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "用我的世界进入世界盒子的世界而不是我的世界的世界？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "一周通勤穿搭记录",
+        "title": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜",
         "cover": {
-          "alt": "衣柜前搭配好的通勤服装"
+          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「穿着自己做的cos服去绝区零fes也能被当成官c？」背后，还有哪些没说的细节？"
+        "title": "大概：穿着自己做的cos服去绝区零fes也能被当成官c？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】穿着自己做的cos服去绝区零fes也能被当成官c？"
+        "title": "细讲：穿着自己做的cos服去绝区零fes也能被当成官c？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】穿着自己做的cos服去绝区零fes也能被当成官c？"
+        "title": "新手：穿着自己做的cos服去绝区零fes也能被当成官c？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】穿着自己做的cos服去绝区零fes也能被当成官c？"
+        "title": "进阶：穿着自己做的cos服去绝区零fes也能被当成官c？"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "穿着自制cos服去绝区零fes也会被当成官c？",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "用我的世界进入世界盒子的世界而不是我的世界的世界？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】穿着自己做的cos服去绝区零fes也能被当成官c？",
+        "title": "穿着自制cos服去绝区零fes也会被当成官c？",
         "cover": {
-          "alt": "衣柜前搭配好的通勤服装"
+          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
         }
       }
     }

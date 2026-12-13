@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【日常记录】67宿舍校园跑没跑完，这下惨了",
+        "title": "记录67宿舍校园跑没跑完，这下惨了",
         "cover": {
-          "alt": "画面以日常记录为重点，围绕“67宿舍校园跑没跑完，这下惨了”展开"
+          "alt": "67宿舍校园跑没跑完，这下惨了；画面重点呈现日常记录和真实感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【真实细节】67宿舍校园跑没跑完，这下惨了",
+        "title": "回顾67宿舍校园跑没跑完，这下惨了",
         "cover": {
-          "alt": "画面重点呈现真实细节，围绕“67宿舍校园跑没跑完，这下惨了”展开"
+          "alt": "67宿舍校园跑没跑完，这下惨了；画面重点呈现完整过程和关键变化"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "和家里人一起准备一顿晚饭",
+        "title": "MJ宇宙校园浣彩霞吃浣熊陷汤圆",
         "cover": {
-          "alt": "家庭餐桌与厨房"
+          "alt": "MJ宇宙校园浣彩霞吃浣熊陷汤圆"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "城市周边徒步路线分享",
+        "title": "如果明日方舟有狙击1v1锦标赛",
         "cover": {
-          "alt": "山路与徒步背包"
+          "alt": "如果明日方舟有狙击1v1锦标赛"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「67宿舍校园跑没跑完，这下惨了」背后，还有哪些没说的细节？"
+        "title": "先聊67宿舍校园跑没跑完，这下惨了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【过程与细节】67宿舍校园跑没跑完，这下惨了"
+        "title": "拆解67宿舍校园跑没跑完，这下惨了"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】67宿舍校园跑没跑完，这下惨了"
+        "title": "入门67宿舍校园跑没跑完，这下惨了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】67宿舍校园跑没跑完，这下惨了"
+        "title": "进阶67宿舍校园跑没跑完，这下惨了"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "67宿舍校园跑没跑完，这下糟了",
         "cover": {
-          "alt": "家庭餐桌与厨房"
+          "alt": "MJ宇宙校园浣彩霞吃浣熊陷汤圆"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】67宿舍校园跑没跑完，这下惨了",
+        "title": "67宿舍校园跑没跑完，这下糟了",
         "cover": {
-          "alt": "山路与徒步背包"
+          "alt": "如果明日方舟有狙击1v1锦标赛"
         }
       }
     }

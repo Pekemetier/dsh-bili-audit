@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【剧情观感】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+        "title": "聊聊《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
         "cover": {
-          "alt": "画面以剧情观感为重点，围绕“《蔚蓝档案》限时活动【魔法少女Heavy Caliber～…”展开"
+          "alt": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV；画面重点呈现整体观感和剧情表现"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【角色深读】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+        "title": "细看《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
         "cover": {
-          "alt": "画面重点呈现角色深读，围绕“《蔚蓝档案》限时活动【魔法少女Heavy Caliber～…”展开"
+          "alt": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV；画面重点呈现角色关系、分镜和叙事细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "本周动画片单：三部适合连看的作品",
+        "title": "星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊",
         "cover": {
-          "alt": "三部动画海报并排陈列"
+          "alt": "星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "用实测数据挑一把办公椅",
+        "title": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈",
         "cover": {
-          "alt": "办公椅在房间里的多角度展示"
+          "alt": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「《蔚蓝档案》限时活动【魔法少女Heavy Caliber～…」背后，还有哪些没说的细节？"
+        "title": "大概：《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【分镜与角色】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
+        "title": "细讲：《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
+        "title": "新手：《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
+        "title": "进阶：《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】说明PV",
         "cover": {
-          "alt": "三部动画海报并排陈列"
+          "alt": "星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+        "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】说明PV",
         "cover": {
-          "alt": "办公椅在房间里的多角度展示"
+          "alt": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈"
         }
       }
     }

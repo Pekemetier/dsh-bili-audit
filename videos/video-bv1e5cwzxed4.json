@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】“天下万般兵刃 唯有过往伤人最深”",
+        "title": "看看“天下万般兵刃 唯有过往伤人最深”",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕““天下万般兵刃 唯有过往伤人最深””展开"
+          "alt": "“天下万般兵刃 唯有过往伤人最深”；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】“天下万般兵刃 唯有过往伤人最深”",
+        "title": "细看“天下万般兵刃 唯有过往伤人最深”",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕““天下万般兵刃 唯有过往伤人最深””展开"
+          "alt": "“天下万般兵刃 唯有过往伤人最深”；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "本周值得关注的三个新话题",
+        "title": "你 到 底 有 几 个 妈 妈？！",
         "cover": {
-          "alt": "桌面上的新闻剪报与笔记"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末短途旅行路线",
+        "title": "【CS2】优雅 永不过时 #081",
         "cover": {
-          "alt": "公路与旅行背包"
+          "alt": "【CS2】优雅 永不过时 #081"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「“天下万般兵刃 唯有过往伤人最深”」背后，还有哪些没说的细节？"
+        "title": "聊聊“天下万般兵刃 唯有过往伤人最深”"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】“天下万般兵刃 唯有过往伤人最深”"
+        "title": "细讲“天下万般兵刃 唯有过往伤人最深”"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】“天下万般兵刃 唯有过往伤人最深”"
+        "title": "新手向“天下万般兵刃 唯有过往伤人最深”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】“天下万般兵刃 唯有过往伤人最深”"
+        "title": "老手向“天下万般兵刃 唯有过往伤人最深”"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "“天下万般兵器 唯有过往伤人最深”",
         "cover": {
-          "alt": "桌面上的新闻剪报与笔记"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】“天下万般兵刃 唯有过往伤人最深”",
+        "title": "“天下万般兵器 唯有过往伤人最深”",
         "cover": {
-          "alt": "公路与旅行背包"
+          "alt": "【CS2】优雅 永不过时 #081"
         }
       }
     }

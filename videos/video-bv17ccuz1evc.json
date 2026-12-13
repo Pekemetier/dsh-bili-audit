@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "草坪上有一只芙宁娜【动画】"
+        "title": "草坪上有一只 芙宁娜【动画】"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【剧情观感】有一只 芙宁娜 在草坪上【动画】",
+        "title": "看看有一只 芙宁娜 在草坪上【动画】",
         "cover": {
-          "alt": "画面以剧情观感为重点，围绕“有一只 芙宁娜 在草坪上【动画】”展开"
+          "alt": "有一只 芙宁娜 在草坪上【动画】；画面重点呈现整体观感和剧情表现"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【角色深读】有一只 芙宁娜 在草坪上【动画】",
+        "title": "细读有一只 芙宁娜 在草坪上【动画】",
         "cover": {
-          "alt": "画面重点呈现角色深读，围绕“有一只 芙宁娜 在草坪上【动画】”展开"
+          "alt": "有一只 芙宁娜 在草坪上【动画】；画面重点呈现角色关系、分镜和叙事细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "手书短片的镜头语言拆解",
+        "title": "【绝区零/小动画】三等分的小挽昼",
         "cover": {
-          "alt": "手书分镜与动画线稿"
+          "alt": "【绝区零/小动画】三等分的小挽昼"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "川西自驾第一天：翻过垭口看见雪山",
+        "title": "迪拜软曲奇的风还是吹到了我这….",
         "cover": {
-          "alt": "越野车停在雪山垭口"
+          "alt": "迪拜软曲奇的风还是吹到了我这…."
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「有一只 芙宁娜 在草坪上【动画】」背后，还有哪些没说的细节？"
+        "title": "粗聊有一只 芙宁娜 在草坪上【动画】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【分镜与角色】有一只 芙宁娜 在草坪上【动画】"
+        "title": "详聊有一只 芙宁娜 在草坪上【动画】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】有一只 芙宁娜 在草坪上【动画】"
+        "title": "初看有一只 芙宁娜 在草坪上【动画】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】有一只 芙宁娜 在草坪上【动画】"
+        "title": "深入有一只 芙宁娜 在草坪上【动画】"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "草坪上有一只芙宁娜【动画】",
+        "title": "草坪上有一只 芙宁娜【动画】",
         "cover": {
-          "alt": "手书分镜与动画线稿"
+          "alt": "【绝区零/小动画】三等分的小挽昼"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】有一只 芙宁娜 在草坪上【动画】",
+        "title": "草坪上有一只 芙宁娜【动画】",
         "cover": {
-          "alt": "越野车停在雪山垭口"
+          "alt": "迪拜软曲奇的风还是吹到了我这…."
         }
       }
     }

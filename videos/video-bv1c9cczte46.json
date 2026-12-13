@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【听感体验】原地跑4.0现场版震撼首发",
+        "title": "原地跑4.0现场版直击",
         "cover": {
-          "alt": "画面以听感体验为重点，围绕“原地跑4.0现场版震撼首发”展开"
+          "alt": "原地跑4.0现场版震撼首发；画面重点呈现整体听感和情绪氛围"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【编曲细节】原地跑4.0现场版震撼首发",
+        "title": "原地跑4.0现场版复盘",
         "cover": {
-          "alt": "画面重点呈现编曲细节，围绕“原地跑4.0现场版震撼首发”展开"
+          "alt": "原地跑4.0现场版震撼首发；画面重点呈现编曲、演唱和声音细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "现场版和录音室版对比，差别到底在哪",
+        "title": "玲珑灭灯了，你现在开心了吧！",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "玲珑灭灯了，你现在开心了吧！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末城市徒步路线分享",
+        "title": "《鸣潮》4.0版本场景前瞻",
         "cover": {
-          "alt": "城市步道与方向路牌"
+          "alt": "《鸣潮》4.0版本场景前瞻"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「原地跑4.0现场版震撼首发」背后，还有哪些没说的细节？"
+        "title": "原地跑4.0现场版首发"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【编曲与现场】原地跑4.0现场版震撼首发"
+        "title": "原地跑4.0现场版完整记录"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】原地跑4.0现场版震撼首发"
+        "title": "新手看原地跑4.0现场"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】原地跑4.0现场版震撼首发"
+        "title": "进阶看原地跑4.0现场"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "原地跑步4.0现场版震撼首发",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "玲珑灭灯了，你现在开心了吧！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】原地跑4.0现场版震撼首发",
+        "title": "原地跑步4.0现场版震撼首发",
         "cover": {
-          "alt": "城市步道与方向路牌"
+          "alt": "《鸣潮》4.0版本场景前瞻"
         }
       }
     }

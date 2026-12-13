@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】打不过就叫人，却不小心喊来了局长",
+        "title": "看看打不过就叫人，却不小心喊来了局长",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕“打不过就叫人，却不小心喊来了局长”展开"
+          "alt": "打不过就叫人，却不小心喊来了局长；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】打不过就叫人，却不小心喊来了局长",
+        "title": "细看打不过就叫人，却不小心喊来了局长",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕“打不过就叫人，却不小心喊来了局长”展开"
+          "alt": "打不过就叫人，却不小心喊来了局长；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "一个普通周末的完整记录",
+        "title": "假小子烁：「週末切りに行くか 」",
         "cover": {
-          "alt": "日常生活片段拼贴"
+          "alt": "假小子烁：「週末切りに行くか 」"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新游戏版本试玩记录",
+        "title": "【绝区零/小动画】三等分的小挽昼",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "【绝区零/小动画】三等分的小挽昼"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「打不过就叫人，却不小心喊来了局长」背后，还有哪些没说的细节？"
+        "title": "先聊打不过就叫人，却不小心喊来了局长"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】打不过就叫人，却不小心喊来了局长"
+        "title": "拆解打不过就叫人，却不小心喊来了局长"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】打不过就叫人，却不小心喊来了局长"
+        "title": "初看打不过就叫人，却不小心喊来了局长"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】打不过就叫人，却不小心喊来了局长"
+        "title": "深入打不过就叫人，却不小心喊来了局长"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "赢不了就叫人，却不小心喊来了局长",
         "cover": {
-          "alt": "日常生活片段拼贴"
+          "alt": "假小子烁：「週末切りに行くか 」"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】打不过就叫人，却不小心喊来了局长",
+        "title": "赢不了就叫人，却不小心喊来了局长",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "【绝区零/小动画】三等分的小挽昼"
         }
       }
     }

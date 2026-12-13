@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【味道体验】第一次拍吃播",
+        "title": "第一次试拍吃播",
         "cover": {
-          "alt": "画面以味道体验为重点，围绕“第一次拍吃播”展开"
+          "alt": "第一次拍吃播；画面重点呈现味道、口感和实际体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【做法与性价比】第一次拍吃播",
+        "title": "第一次吃播复盘",
         "cover": {
-          "alt": "画面重点呈现做法与性价比，围绕“第一次拍吃播”展开"
+          "alt": "第一次拍吃播；画面重点呈现食材、步骤和关键做法"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "街边小店探店：一碗面里的汤底和浇头",
+        "title": "又上了妈妈的当",
         "cover": {
-          "alt": "面馆里的汤面与浇头特写"
+          "alt": "又上了妈妈的当"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "手机夜景拍照实测",
+        "title": "逆天瞬移秒杀！？",
         "cover": {
-          "alt": "手机与夜景样张对比"
+          "alt": "逆天瞬移秒杀！？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「第一次拍吃播」背后，还有哪些没说的细节？"
+        "title": "第一次吃播啥样"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【步骤与用量】第一次拍吃播"
+        "title": "第一次吃播全记录"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】第一次拍吃播"
+        "title": "新手拍吃播"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】第一次拍吃播"
+        "title": "进阶拍吃播"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "第一次做吃播",
         "cover": {
-          "alt": "面馆里的汤面与浇头特写"
+          "alt": "又上了妈妈的当"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】第一次拍吃播",
+        "title": "第一次做吃播",
         "cover": {
-          "alt": "手机与夜景样张对比"
+          "alt": "逆天瞬移秒杀！？"
         }
       }
     }

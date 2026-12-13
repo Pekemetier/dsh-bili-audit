@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】【绝区零/小动画】三等分的小挽昼",
+        "title": "试玩【绝区零/小动画】三等分的小挽昼",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“【绝区零/小动画】三等分的小挽昼”展开"
+          "alt": "【绝区零/小动画】三等分的小挽昼；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】【绝区零/小动画】三等分的小挽昼",
+        "title": "复盘【绝区零/小动画】三等分的小挽昼",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“【绝区零/小动画】三等分的小挽昼”展开"
+          "alt": "【绝区零/小动画】三等分的小挽昼；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "版本更新后，这个角色的配队思路变了",
+        "title": "有一只 芙宁娜 在草坪上【动画】",
         "cover": {
-          "alt": "游戏角色与队伍配置界面"
+          "alt": "有一只 芙宁娜 在草坪上【动画】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "凌晨四点的城市，谁还醒着",
+        "title": "迪拜软曲奇的风还是吹到了我这….",
         "cover": {
-          "alt": "凌晨空旷街道与便利店灯光"
+          "alt": "迪拜软曲奇的风还是吹到了我这…."
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「【绝区零/小动画】三等分的小挽昼」背后，还有哪些没说的细节？"
+        "title": "浅说【绝区零/小动画】三等分的小挽昼"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】【绝区零/小动画】三等分的小挽昼"
+        "title": "深说【绝区零/小动画】三等分的小挽昼"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】【绝区零/小动画】三等分的小挽昼"
+        "title": "新手【绝区零/小动画】三等分的小挽昼"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】【绝区零/小动画】三等分的小挽昼"
+        "title": "细看【绝区零/小动画】三等分的小挽昼"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【绝区零/短动画】三等分的小挽昼",
         "cover": {
-          "alt": "游戏角色与队伍配置界面"
+          "alt": "有一只 芙宁娜 在草坪上【动画】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】【绝区零/小动画】三等分的小挽昼",
+        "title": "【绝区零/短动画】三等分的小挽昼",
         "cover": {
-          "alt": "凌晨空旷街道与便利店灯光"
+          "alt": "迪拜软曲奇的风还是吹到了我这…."
         }
       }
     }

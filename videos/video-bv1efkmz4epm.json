@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】“神秘萝卜酸代言人回来了”第68集",
+        "title": "看看“神秘萝卜酸代言人回来了”第68集",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕““神秘萝卜酸代言人回来了”第68集”展开"
+          "alt": "“神秘萝卜酸代言人回来了”第68集；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】“神秘萝卜酸代言人回来了”第68集",
+        "title": "细看“神秘萝卜酸代言人回来了”第68集",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕““神秘萝卜酸代言人回来了”第68集”展开"
+          "alt": "“神秘萝卜酸代言人回来了”第68集；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "最近发现的三件好用小事",
+        "title": "你 到 底 有 几 个 妈 妈？！",
         "cover": {
-          "alt": "生活物品与使用场景"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新游戏版本试玩记录",
+        "title": "【CS2】优雅 永不过时 #081",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "【CS2】优雅 永不过时 #081"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「“神秘萝卜酸代言人回来了”第68集」背后，还有哪些没说的细节？"
+        "title": "粗聊“神秘萝卜酸代言人回来了”第68集"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】“神秘萝卜酸代言人回来了”第68集"
+        "title": "详聊“神秘萝卜酸代言人回来了”第68集"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】“神秘萝卜酸代言人回来了”第68集"
+        "title": "初学向“神秘萝卜酸代言人回来了”第68集"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】“神秘萝卜酸代言人回来了”第68集"
+        "title": "深入向“神秘萝卜酸代言人回来了”第68集"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "“神秘萝卜酸代言者回来了”第68集",
         "cover": {
-          "alt": "生活物品与使用场景"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】“神秘萝卜酸代言人回来了”第68集",
+        "title": "“神秘萝卜酸代言者回来了”第68集",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "【CS2】优雅 永不过时 #081"
         }
       }
     }

@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【日常记录】又又又又又又搬家了",
+        "title": "又双叒叕搬家啦",
         "cover": {
-          "alt": "画面以日常记录为重点，围绕“又又又又又又搬家了”展开"
+          "alt": "又又又又又又搬家了；画面重点呈现日常记录和真实感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【真实细节】又又又又又又搬家了",
+        "title": "又双叒叕搬家实录",
         "cover": {
-          "alt": "画面重点呈现真实细节，围绕“又又又又又又搬家了”展开"
+          "alt": "又又又又又又搬家了；画面重点呈现完整过程和关键变化"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "下班后的两小时，我都在做什么",
+        "title": "谁握手快谁吃肉干！",
         "cover": {
-          "alt": "傍晚厨房与书桌"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "开放世界游戏地图探索",
+        "title": "植2小球对决合集。",
         "cover": {
-          "alt": "游戏地图与角色"
+          "alt": "植2小球对决合集。"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「又又又又又又搬家了」背后，还有哪些没说的细节？"
+        "title": "又又又又搬家了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【过程与细节】又又又又又又搬家了"
+        "title": "又双叒叕搬家全记录"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】又又又又又又搬家了"
+        "title": "新手看又搬家了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】又又又又又又搬家了"
+        "title": "老手看又搬家了"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "又双叒叕搬家了",
         "cover": {
-          "alt": "傍晚厨房与书桌"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】又又又又又又搬家了",
+        "title": "又双叒叕搬家了",
         "cover": {
-          "alt": "游戏地图与角色"
+          "alt": "植2小球对决合集。"
         }
       }
     }

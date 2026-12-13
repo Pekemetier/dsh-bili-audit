@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】喵喵喵喵喵！",
+        "title": "看看猫在叫什么",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕“喵喵喵喵喵！”展开"
+          "alt": "喵喵喵喵喵；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】喵喵喵喵喵！",
+        "title": "细听猫在叫什么",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕“喵喵喵喵喵！”展开"
+          "alt": "喵喵喵喵喵；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "最近发现的三件好用小事",
+        "title": "“本该如此”",
         "cover": {
-          "alt": "生活物品与使用场景"
+          "alt": "“本该如此”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新游戏版本试玩记录",
+        "title": "第一次拍吃播",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "第一次拍吃播"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「喵喵喵喵喵！」背后，还有哪些没说的细节？"
+        "title": "猫到底在叫什么"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】喵喵喵喵喵！"
+        "title": "细听这串喵"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】喵喵喵喵喵！"
+        "title": "新手看猫叫"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】喵喵喵喵喵！"
+        "title": "老手听猫叫"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "喵喵喵喵喵呜！",
         "cover": {
-          "alt": "生活物品与使用场景"
+          "alt": "“本该如此”"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】喵喵喵喵喵！",
+        "title": "喵喵喵喵喵呜！",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "第一次拍吃播"
         }
       }
     }

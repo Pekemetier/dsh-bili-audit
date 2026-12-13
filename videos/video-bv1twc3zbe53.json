@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】当植物发射特殊子弹",
+        "title": "看植物发射特殊子弹",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“当植物发射特殊子弹”展开"
+          "alt": "当植物发射特殊子弹；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】当植物发射特殊子弹",
+        "title": "细看植物发射子弹",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“当植物发射特殊子弹”展开"
+          "alt": "当植物发射特殊子弹；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "title": "植2小球对决合集。",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "植2小球对决合集。"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "一周通勤穿搭记录",
+        "title": "谁握手快谁吃肉干！",
         "cover": {
-          "alt": "衣柜前搭配好的通勤服装"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「当植物发射特殊子弹」背后，还有哪些没说的细节？"
+        "title": "植物为何发射子弹"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】当植物发射特殊子弹"
+        "title": "植物发射特殊子弹实录"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】当植物发射特殊子弹"
+        "title": "新手看植物发弹"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】当植物发射特殊子弹"
+        "title": "老手看植物发弹"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "当植物射出特殊子弹",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "植2小球对决合集。"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】当植物发射特殊子弹",
+        "title": "当植物射出特殊子弹",
         "cover": {
-          "alt": "衣柜前搭配好的通勤服装"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     }

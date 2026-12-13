@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】逆天瞬移秒杀！？",
+        "title": "看逆天瞬移秒杀",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“逆天瞬移秒杀！？”展开"
+          "alt": "逆天瞬移秒杀；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】逆天瞬移秒杀！？",
+        "title": "细看瞬移秒杀",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“逆天瞬移秒杀！？”展开"
+          "alt": "逆天瞬移秒杀；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "title": "当植物发射特殊子弹",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "当植物发射特殊子弹"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "在家复刻街边烤冷面",
+        "title": "放假前最后的晚餐",
         "cover": {
-          "alt": "铁板烤冷面与配菜特写"
+          "alt": "放假前最后的晚餐"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「逆天瞬移秒杀！？」背后，还有哪些没说的细节？"
+        "title": "这瞬移秒杀离谱吗"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】逆天瞬移秒杀！？"
+        "title": "逆天瞬移秒杀实录"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】逆天瞬移秒杀！？"
+        "title": "新手看瞬移秒杀"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】逆天瞬移秒杀！？"
+        "title": "老手看瞬移秒杀"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "离谱瞬移秒杀！？",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "当植物发射特殊子弹"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】逆天瞬移秒杀！？",
+        "title": "离谱瞬移秒杀！？",
         "cover": {
-          "alt": "铁板烤冷面与配菜特写"
+          "alt": "放假前最后的晚餐"
         }
       }
     }

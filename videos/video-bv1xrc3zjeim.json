@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】为什么说黑铁的素材比片难找",
+        "title": "为什么黑铁素材这么难找",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“为什么说黑铁的素材比片难找”展开"
+          "alt": "为什么说黑铁的素材比片难找；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】为什么说黑铁的素材比片难找",
+        "title": "细说黑铁素材到底为何难找",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“为什么说黑铁的素材比片难找”展开"
+          "alt": "为什么说黑铁的素材比片难找；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "版本更新后，这个角色的配队思路变了",
+        "title": "《鸣潮》4.0版本场景前瞻",
         "cover": {
-          "alt": "游戏角色与队伍配置界面"
+          "alt": "《鸣潮》4.0版本场景前瞻"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "一周通勤穿搭记录",
+        "title": "教你如何做美食適合大家一起吃",
         "cover": {
-          "alt": "衣柜前搭配好的通勤服装"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「为什么说黑铁的素材比片难找」背后，还有哪些没说的细节？"
+        "title": "黑铁素材到底难找在哪里"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】为什么说黑铁的素材比片难找"
+        "title": "黑铁素材比片难找的原因"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】为什么说黑铁的素材比片难找"
+        "title": "新手该去哪里找黑铁素材"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】为什么说黑铁的素材比片难找"
+        "title": "老手该怎么收集黑铁素材"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "为何说黑铁的素材比片难找",
         "cover": {
-          "alt": "游戏角色与队伍配置界面"
+          "alt": "《鸣潮》4.0版本场景前瞻"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】为什么说黑铁的素材比片难找",
+        "title": "为何说黑铁的素材比片难找",
         "cover": {
-          "alt": "衣柜前搭配好的通勤服装"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     }

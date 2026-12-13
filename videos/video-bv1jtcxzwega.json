@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【听感体验】【洛天依原创曲】鸦",
+        "title": "【洛天依原创曲】听鸦",
         "cover": {
-          "alt": "画面以听感体验为重点，围绕“【洛天依原创曲】鸦”展开"
+          "alt": "【洛天依原创曲】鸦；画面重点呈现整体听感和情绪氛围"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【编曲细节】【洛天依原创曲】鸦",
+        "title": "【洛天依原创曲】细听鸦",
         "cover": {
-          "alt": "画面重点呈现编曲细节，围绕“【洛天依原创曲】鸦”展开"
+          "alt": "【洛天依原创曲】鸦；画面重点呈现编曲、演唱和声音细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "现场版和录音室版对比，差别到底在哪",
+        "title": "是谁要看的成女合集",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "是谁要看的成女合集"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末城市徒步路线分享",
+        "title": "谁握手快谁吃肉干！",
         "cover": {
-          "alt": "城市步道与方向路牌"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「【洛天依原创曲】鸦」背后，还有哪些没说的细节？"
+        "title": "【洛天依原创曲】那只鸦"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【编曲与现场】【洛天依原创曲】鸦"
+        "title": "【洛天依原创曲】鸦全曲"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】【洛天依原创曲】鸦"
+        "title": "【洛天依原创曲】新手听"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】【洛天依原创曲】鸦"
+        "title": "【洛天依原创曲】进阶听"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【洛天依原唱曲】鸦",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "是谁要看的成女合集"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】【洛天依原创曲】鸦",
+        "title": "【洛天依原唱曲】鸦",
         "cover": {
-          "alt": "城市步道与方向路牌"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     }

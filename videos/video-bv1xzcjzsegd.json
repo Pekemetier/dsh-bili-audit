@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【比赛亮点】篮球宿舍行大战校园行！",
+        "title": "看篮球宿舍行对校园行",
         "cover": {
-          "alt": "画面以比赛亮点为重点，围绕“篮球宿舍行大战校园行！”展开"
+          "alt": "篮球宿舍行大战校园行；画面重点呈现比赛过程和精彩回合"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【战术复盘】篮球宿舍行大战校园行！",
+        "title": "细看宿舍行大战校园行",
         "cover": {
-          "alt": "画面重点呈现战术复盘，围绕“篮球宿舍行大战校园行！”展开"
+          "alt": "篮球宿舍行大战校园行；画面重点呈现关键战术、数据和胜负原因"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "这场逆转是怎么发生的：关键回合逐球复盘",
+        "title": "我约到了【两只沈梦溪】",
         "cover": {
-          "alt": "球场关键回合与比分牌"
+          "alt": "我约到了【两只沈梦溪】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "城市夜景摄影入门",
+        "title": "成吉思鸡挑战“口水鸡”",
         "cover": {
-          "alt": "三脚架与城市夜景"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「篮球宿舍行大战校园行！」背后，还有哪些没说的细节？"
+        "title": "篮球宿舍行对校园行？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【数据与战术】篮球宿舍行大战校园行！"
+        "title": "篮球宿舍行大战校园行实录"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】篮球宿舍行大战校园行！"
+        "title": "新手看宿舍行对校园行"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】篮球宿舍行大战校园行！"
+        "title": "老手看宿舍行对校园行"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "篮球宿舍行对决校园行！",
         "cover": {
-          "alt": "球场关键回合与比分牌"
+          "alt": "我约到了【两只沈梦溪】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】篮球宿舍行大战校园行！",
+        "title": "篮球宿舍行对决校园行！",
         "cover": {
-          "alt": "三脚架与城市夜景"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     }

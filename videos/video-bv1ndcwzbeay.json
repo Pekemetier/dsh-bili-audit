@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【观感速评】《赛博朋克：Night City Stories》 | 官方预告",
+        "title": "聊聊《赛博朋克：Night City Stories》 | 官方预告",
         "cover": {
-          "alt": "画面以观感速评为重点，围绕“《赛博朋克：Night City Stories》 | 官…”展开"
+          "alt": "《赛博朋克：Night City Stories》 | 官方预告；画面重点呈现整体观感和观影体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【剧情深挖】《赛博朋克：Night City Stories》 | 官方预告",
+        "title": "细看《赛博朋克：Night City Stories》 | 官方预告",
         "cover": {
-          "alt": "画面重点呈现剧情深挖，围绕“《赛博朋克：Night City Stories》 | 官…”展开"
+          "alt": "《赛博朋克：Night City Stories》 | 官方预告；画面重点呈现剧情细节、表演和主题表达"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "年度悬疑片复盘：三个细节早就埋下答案",
+        "title": "挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！",
         "cover": {
-          "alt": "悬疑电影关键场景拼图"
+          "alt": "挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "羽毛球双打站位一次讲清",
+        "title": "到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱",
         "cover": {
-          "alt": "羽毛球双打球员站位示意"
+          "alt": "到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「《赛博朋克：Night City Stories》 | 官…」背后，还有哪些没说的细节？"
+        "title": "大概：《赛博朋克：Night City Stories》 | 官方预告"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【剧情与细节】《赛博朋克：Night City Stories》 | 官方预告"
+        "title": "细讲：《赛博朋克：Night City Stories》 | 官方预告"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】《赛博朋克：Night City Stories》 | 官方预告"
+        "title": "新手：《赛博朋克：Night City Stories》 | 官方预告"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】《赛博朋克：Night City Stories》 | 官方预告"
+        "title": "进阶：《赛博朋克：Night City Stories》 | 官方预告"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "《赛博朋克：Night City Stories》 | 官方预告片",
         "cover": {
-          "alt": "悬疑电影关键场景拼图"
+          "alt": "挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】《赛博朋克：Night City Stories》 | 官方预告",
+        "title": "《赛博朋克：Night City Stories》 | 官方预告片",
         "cover": {
-          "alt": "羽毛球双打球员站位示意"
+          "alt": "到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱"
         }
       }
     }

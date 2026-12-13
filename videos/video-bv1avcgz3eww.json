@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【互动日常】藏狐：爱我就别投喂我……",
+        "title": "观察藏狐到底怎么撒娇",
         "cover": {
-          "alt": "画面以互动日常为重点，围绕“藏狐：爱我就别投喂我……”展开"
+          "alt": "藏狐：爱我就别投喂我；画面重点呈现互动日常和行为反应"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【行为观察】藏狐：爱我就别投喂我……",
+        "title": "细看藏狐到底怎么撒娇",
         "cover": {
-          "alt": "画面重点呈现行为观察，围绕“藏狐：爱我就别投喂我……”展开"
+          "alt": "藏狐：爱我就别投喂我；画面重点呈现行为细节和前后变化"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "记录一只幼鸟学飞的第三天",
+        "title": "第100次离家出走的大肥鱼",
         "cover": {
-          "alt": "树枝上的幼鸟与鸟巢"
+          "alt": "第100次离家出走的大肥鱼"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "十分钟学会一道快手早餐",
+        "title": "开子ovo在漫展跳猎空舞",
         "cover": {
-          "alt": "厨房里的早餐与平底锅"
+          "alt": "开子ovo在漫展跳猎空舞"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「藏狐：爱我就别投喂我……」背后，还有哪些没说的细节？"
+        "title": "聊聊藏狐撒娇和投喂日常"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【行为与反应】藏狐：爱我就别投喂我……"
+        "title": "细讲藏狐撒娇和投喂日常"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】藏狐：爱我就别投喂我……"
+        "title": "藏狐：新手爱我就别喂……"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】藏狐：爱我就别投喂我……"
+        "title": "藏狐：老手爱我就别喂……"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "藏狐：爱我就别再投喂我……",
         "cover": {
-          "alt": "树枝上的幼鸟与鸟巢"
+          "alt": "第100次离家出走的大肥鱼"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】藏狐：爱我就别投喂我……",
+        "title": "藏狐：爱我就别再投喂我……",
         "cover": {
-          "alt": "厨房里的早餐与平底锅"
+          "alt": "开子ovo在漫展跳猎空舞"
         }
       }
     }

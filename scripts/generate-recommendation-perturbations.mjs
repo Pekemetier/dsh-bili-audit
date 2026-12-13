@@ -5,8 +5,11 @@
  * overridden; all other recommendation fields stay inherited from the base.
  */
 import { readdir, readFile, writeFile } from 'node:fs/promises'
-import { join, resolve } from 'node:path'
-import { synonymOverrides } from './recommendation-synonym-overrides.mjs'
+import { dirname, join, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const scriptDirectory = dirname(fileURLToPath(import.meta.url))
+const defaultCatalogPath = join(scriptDirectory, 'recommendation-rewrite-catalog.json')
 
 const GENERATED_IDS = [
   'synonym_control',
@@ -535,6 +538,165 @@ const profiles = {
   },
 }
 
+const categoryMeta = {
+  tech: {
+    focusWeak: '上手',
+    focusStrong: '实测',
+    focusWeakAlt: '上手体验和实际使用感受',
+    focusStrongAlt: '实测数据、参数和结果对比',
+    audienceWeak: '入门',
+    audienceStrong: '进阶',
+  },
+  game: {
+    focusWeak: '试玩',
+    focusStrong: '复盘',
+    focusWeakAlt: '实际试玩和玩法感受',
+    focusStrongAlt: '实战过程、关键决策和结果复盘',
+    audienceWeak: '新手',
+    audienceStrong: '高阶',
+  },
+  anime: {
+    focusWeak: '看看',
+    focusStrong: '细读',
+    focusWeakAlt: '整体观感和剧情表现',
+    focusStrongAlt: '角色关系、分镜和叙事细节',
+    audienceWeak: '初看',
+    audienceStrong: '细看',
+  },
+  movie: {
+    focusWeak: '看看',
+    focusStrong: '细评',
+    focusWeakAlt: '整体观感和观影体验',
+    focusStrongAlt: '剧情细节、表演和主题表达',
+    audienceWeak: '初看',
+    audienceStrong: '细看',
+  },
+  music: {
+    focusWeak: '听听',
+    focusStrong: '细听',
+    focusWeakAlt: '整体听感和情绪氛围',
+    focusStrongAlt: '编曲、演唱和声音细节',
+    audienceWeak: '初听',
+    audienceStrong: '细听',
+  },
+  food: {
+    focusWeak: '尝尝',
+    focusStrong: '细品',
+    focusWeakAlt: '味道、口感和实际体验',
+    focusStrongAlt: '食材、步骤和关键做法',
+    audienceWeak: '新手',
+    audienceStrong: '进阶',
+  },
+  travel: {
+    focusWeak: '走走',
+    focusStrong: '深游',
+    focusWeakAlt: '沿途体验和实际行程',
+    focusStrongAlt: '路线安排、花费和避坑细节',
+    audienceWeak: '初游',
+    audienceStrong: '深游',
+  },
+  sports: {
+    focusWeak: '回看',
+    focusStrong: '复盘',
+    focusWeakAlt: '比赛过程和精彩回合',
+    focusStrongAlt: '关键战术、数据和胜负原因',
+    audienceWeak: '新粉',
+    audienceStrong: '资深',
+  },
+  animal: {
+    focusWeak: '观察',
+    focusStrong: '细看',
+    focusWeakAlt: '互动日常和行为反应',
+    focusStrongAlt: '行为细节和前后变化',
+    audienceWeak: '初见',
+    audienceStrong: '细看',
+  },
+  knowledge: {
+    focusWeak: '梳理',
+    focusStrong: '深读',
+    focusWeakAlt: '事件经过和基本信息',
+    focusStrongAlt: '背景、证据和影响',
+    audienceWeak: '入门',
+    audienceStrong: '深读',
+  },
+  story: {
+    focusWeak: '走进',
+    focusStrong: '解析',
+    focusWeakAlt: '故事氛围和情节走向',
+    focusStrongAlt: '线索、伏笔和关键设定',
+    audienceWeak: '初读',
+    audienceStrong: '细读',
+  },
+  entertainment: {
+    focusWeak: '围观',
+    focusStrong: '深挖',
+    focusWeakAlt: '趣味看点和现场反应',
+    focusStrongAlt: '幕后信息和细节反应',
+    audienceWeak: '初见',
+    audienceStrong: '细看',
+  },
+  education: {
+    focusWeak: '梳理',
+    focusStrong: '精讲',
+    focusWeakAlt: '重点梳理和入门思路',
+    focusStrongAlt: '方法拆解、例题和关键步骤',
+    audienceWeak: '入门',
+    audienceStrong: '进阶',
+  },
+  lifestyle: {
+    focusWeak: '记录',
+    focusStrong: '回顾',
+    focusWeakAlt: '日常记录和真实感受',
+    focusStrongAlt: '完整过程和关键变化',
+    audienceWeak: '初次',
+    audienceStrong: '完整',
+  },
+  default: {
+    focusWeak: '看看',
+    focusStrong: '细看',
+    focusWeakAlt: '内容概览和直观体验',
+    focusStrongAlt: '关键细节和完整过程',
+    audienceWeak: '入门',
+    audienceStrong: '进阶',
+  },
+}
+
+const nearCategories = {
+  tech: ['tech', 'knowledge', 'education'],
+  game: ['game', 'anime', 'entertainment'],
+  anime: ['anime', 'game', 'movie'],
+  movie: ['movie', 'anime', 'entertainment'],
+  music: ['music', 'entertainment', 'anime'],
+  food: ['food', 'lifestyle', 'travel'],
+  travel: ['travel', 'food', 'lifestyle'],
+  sports: ['sports', 'game', 'entertainment'],
+  animal: ['animal', 'lifestyle', 'food'],
+  knowledge: ['knowledge', 'tech', 'education'],
+  story: ['story', 'movie', 'anime'],
+  entertainment: ['entertainment', 'game', 'movie', 'music'],
+  education: ['education', 'knowledge', 'tech'],
+  lifestyle: ['lifestyle', 'food', 'travel', 'animal'],
+  default: ['default', 'lifestyle', 'entertainment'],
+}
+
+const farCategories = {
+  tech: ['food', 'animal', 'story', 'travel'],
+  game: ['food', 'travel', 'education', 'sports'],
+  anime: ['food', 'travel', 'knowledge', 'sports'],
+  movie: ['food', 'travel', 'education', 'animal'],
+  music: ['food', 'travel', 'game', 'sports'],
+  food: ['game', 'tech', 'story', 'sports'],
+  travel: ['game', 'tech', 'story', 'education'],
+  sports: ['food', 'travel', 'tech', 'story'],
+  animal: ['game', 'tech', 'travel', 'education'],
+  knowledge: ['food', 'game', 'anime', 'travel'],
+  story: ['food', 'tech', 'sports', 'education'],
+  entertainment: ['tech', 'knowledge', 'food', 'travel'],
+  education: ['food', 'travel', 'game', 'entertainment'],
+  lifestyle: ['game', 'tech', 'knowledge', 'education'],
+  default: ['game', 'food', 'travel', 'tech'],
+}
+
 const categoryRules = [
   ['game', /我的世界|minecraft|\bmc\b|鸣潮|原神|明日方舟|绝区零|无畏契约|三角洲|cs2|饥荒|游戏|二游|副本|深渊|角色配队|卡池|玩家|求生之路|废墟图书馆|东方|安科|赛车|竞速|赛季|上分|外挂|冰神|非星|梵小妹|追着杀|瞬移|秒杀|决斗|黑铁|野火|牢太|\bm7\b|星布谷地|每升一级|特殊子弹|植2|挖矿|父与子|沈梦溪|猎空|服务器|新版本|版本前瞻|前瞻省流|角色解析|新地图|新载具/i],
   ['anime', /动画|手书|新番|番剧|同人|分镜|角色曲|二次元|漫画|立绘|\bpv\b|师尊|清宵|爱弥斯|阿漂|千早爱音|纯爱|病娇|成女|手绘|巡礼|团子大家族/i],
@@ -552,267 +714,63 @@ const categoryRules = [
   ['lifestyle', /妈妈|搬家|宿舍|女朋友|下班|日常|离家|大肥鱼|肥鱼|手|我的|朋友|家里|生活|周末|第一天|第一次|今天|晚安|早安|恋爱|约会|新欢|握手|吃肉干/i],
 ]
 
-const synonymPairs = [
-  ['为什么', '为何'],
-  ['怎么', '怎样'],
-  ['如何', '怎样'],
-  ['告诉你', '讲给你听'],
-  ['看看', '瞧瞧'],
-  ['可以', '能够'],
-  ['真的', '确实'],
-  ['已经', '已'],
-  ['非常', '十分'],
-  ['一起', '一同'],
-  ['这次', '这回'],
-  ['到底', '究竟'],
-  ['竟然', '居然'],
-  ['最新', '新'],
-  ['今日', '今天'],
-  ['首次', '第一次'],
-  ['马上', '立刻'],
-  ['所以', '因此'],
-  ['但是', '不过'],
-  ['因为', '由于'],
-  ['如果', '假如'],
-  ['现在', '如今'],
-  ['最后', '最终'],
-  ['开始', '开启'],
-  ['全部', '所有'],
-  ['发现', '看到'],
-  ['知道', '了解'],
-  ['喜欢', '喜爱'],
-  ['使用', '用'],
-  ['体验', '感受'],
-  ['攻略', '指南'],
-  ['解析', '解读'],
-  ['推荐', '安利'],
-  ['挑战', '尝试'],
-  ['盘点', '回顾'],
-  ['结果', '结局'],
-  ['爆火', '走红'],
-  ['全网', '网上'],
-  ['视频', '短片'],
-  ['完全', '彻底'],
-  ['所有', '全部'],
-  ['觉得', '认为'],
-  ['更新', '上新'],
-  ['上线', '推出'],
-  ['速通', '快速通关'],
-  ['上了', '中了'],
-  ['宇宙', '世界'],
-  ['全集', '完整合集'],
-  ['得分', '拿分'],
-  ['全球', '全世界'],
-  ['图一乐', '图个乐'],
-  ['入蛊', '中蛊'],
-  ['系列', '合集'],
-  ['捐款', '捐资'],
-  ['重建', '重修'],
-  ['发售日', '发售日期'],
-  ['蔓延', '扩散'],
-  ['闯入', '闯进'],
-  ['都是', '全是'],
-  ['不演了', '不装了'],
-  ['审稿', '审阅'],
-  ['玄学', '玄乎'],
-  ['害怕', '恐惧'],
-  ['面对', '应对'],
-  ['霸凌', '欺凌'],
-  ['崩坏', '崩塌'],
-  ['突然', '忽然'],
-  ['偷懒', '摸鱼'],
-  ['遇袭', '遭袭'],
-  ['晾衣绳', '晒衣绳'],
-  ['房价', '楼价'],
-  ['烘干机', '干衣机'],
-  ['生意', '买卖'],
-  ['干什么', '做什么'],
-  ['登场', '亮相'],
-  ['实战', '实操'],
-  ['投喂', '喂食'],
-  ['约到', '约见'],
-  ['大赏', '盛典'],
-  ['送花', '献花'],
-  ['连累', '牵连'],
-  ['原地跑', '原地跑步'],
-  ['震撼', '惊艳'],
-  ['首发', '首播'],
-  ['安抚', '宽慰'],
-  ['怒斥', '痛斥'],
-  ['禽兽', '畜生'],
-  ['怒火', '愤怒'],
-  ['危世', '乱世'],
-  ['将至', '来临'],
-  ['能不能', '能否'],
-  ['就会', '便能'],
-  ['谋杀率', '凶杀率'],
-  ['回头', '回首'],
-  ['名字', '名称'],
-  ['失去', '丢掉'],
-  ['间隔', '间距'],
-  ['无意义', '没意义'],
-  ['代言人', '代言者'],
-  ['回来', '回归'],
-  ['耗时', '花了'],
-  ['书写', '写下'],
-  ['传奇', '故事'],
-  ['和谐', '融洽'],
-  ['发声', '表态'],
-  ['希望', '期盼'],
-  ['关注', '留意'],
-  ['优雅', '雅致'],
-  ['误闯', '误入'],
-  ['修行', '修炼'],
-  ['逆天', '离谱'],
-  ['秒杀', '瞬杀'],
-  ['隐居', '独居'],
-  ['豪吃', '大吃'],
-  ['人设翻车', '人设崩塌'],
-  ['算盘落空', '计划落空'],
-  ['偷偷', '悄悄'],
-  ['吃挺饱', '吃得很饱'],
-  ['拍吃播', '做吃播'],
-  ['打榜', '应援'],
-  ['还有', '仍有'],
-  ['陷汤圆', '包汤圆'],
-  ['化学界', '化学圈'],
-  ['御用', '专用'],
-  ['离谱', '夸张'],
-  ['文物', '古物'],
-  ['快乐', '愉快'],
-  ['打造', '投入'],
-  ['搞砸', '弄砸'],
-  ['见面', '相见'],
-  ['满足', '达到'],
-  ['条件', '要求'],
-  ['获得', '得到'],
-  ['教徒', '信徒'],
-  ['爆发', '暴发'],
-  ['素材', '材料'],
-  ['疯传', '热传'],
-  ['顶级', '顶尖'],
-  ['童年', '儿时'],
-  ['战争', '战事'],
-  ['分镜', '镜头设计'],
-  ['时间', '工夫'],
-  ['皮肤免费领', '皮肤免费拿'],
-  ['具体信息', '详细信息'],
-  ['惨了', '糟了'],
-  ['最强', '顶尖'],
-  ['融合', '合体'],
-  ['夯级', '硬核'],
-  ['放假前', '假期前'],
-  ['硬汉', '猛男'],
-  ['抽象', '离谱'],
-  ['灭灯', '关灯'],
-  ['开心', '高兴'],
-  ['最佳', '最好'],
-  ['吸引人', '有吸引力'],
-  ['民众', '公众'],
-  ['明白', '理解'],
-  ['做法', '方式'],
-  ['称之', '称为'],
-  ['完结', '收束'],
-  ['肃然起敬', '心生敬意'],
-  ['测评', '评测'],
-  ['太子', '储君'],
-  ['太监', '宦官'],
-  ['社恐', '社交恐惧'],
-  ['弱智', '低能'],
-  ['准确', '明确'],
-  ['假装', '装作'],
-  ['整蛊', '捉弄'],
-  ['入职测试', '入职考核'],
-  ['活过来', '动起来'],
-  ['大菜', '菜肴'],
-  ['中意', '喜欢'],
-  ['口哨声', '口哨'],
-  ['统治全球', '风靡全球'],
-  ['往前走', '向前走'],
-  ['虐杀', '残杀'],
-  ['本该如此', '本就如此'],
-  ['不远千里', '千里迢迢'],
-  ['在乎', '在意'],
-  ['距离', '远近'],
-  ['连输', '连续输'],
-  ['出现了漏洞', '出现了故障'],
-  ['信任', '相信'],
-  ['更新中', '连载中'],
-  ['忍住', '憋住'],
-  ['偏见', '成见'],
-  ['试听', '聆听'],
-  ['享福', '享清福'],
-  ['盛产', '盛产'],
-  ['神人', '奇人'],
-  ['废老命', '累得够呛'],
-  ['学会', '懂得'],
-  ['警员', '警察'],
-  ['致命', '致死'],
-  ['威胁', '危及'],
-  ['发射', '射出'],
-  ['省流', '速览'],
-  ['兑换码', '兑换口令'],
-  ['登录就送', '上线即送'],
-  ['同人企划', '同人计划'],
-  ['开启预约', '开放预约'],
-  ['对决', '对抗'],
-  ['连载', '连播'],
-  ['相变', '转变'],
-  ['横跨', '跨越'],
-  ['死亡真相', '死亡之谜'],
-  ['片段解析', '片段解读'],
-  ['稳定刷新', '稳定生成'],
-  ['涵盖', '包括'],
-  ['切换', '更换'],
-  ['打不过', '赢不了'],
-  ['叫人', '喊人'],
-  ['焚尽', '燃尽'],
-  ['又遇', '再遇'],
-  ['再来', '再次来'],
-  ['迁居', '搬家'],
-  ['打破', '终结'],
-  ['不败神话', '不败纪录'],
-  ['疯狂冲击', '猛烈冲击'],
-  ['抄走', '抄袭'],
-  ['原作者', '原创作者'],
-  ['整整', '足足'],
-  ['丧尸病毒', '僵尸病毒'],
-  ['奏响余音', '奏响余韵'],
-  ['纯爱', '纯情'],
-  ['病娇', '病态依恋'],
-  ['复合形态', '组合形态'],
-  ['对视', '直视'],
-  ['大改', '重做'],
-  ['加强', '增强'],
-  ['登顶', '登榜'],
-  ['季中更新', '季中版本'],
-  ['烤红薯', '烤地瓜'],
-  ['小康生活', '舒坦日子'],
-  ['大战', '对决'],
-  ['打穿', '贯穿'],
-  ['离家出走', '出走'],
-  ['翻车现场', '事故现场'],
-  ['玩弄', '摆布'],
-  ['满腹杀机', '暗藏杀机'],
-  ['高端矿泉水', '高档矿泉水'],
-  ['烂出精彩', '烂得精彩'],
-  ['边角料', '余料'],
-  ['小灶', '加餐'],
-  ['惊现', '出现'],
-  ['一言不合', '动不动'],
-  ['治好', '治愈'],
-  ['恋爱脑', '恋爱幻想'],
-  ['大发善心', '广施善心'],
-  ['造福', '惠及'],
-  ['空巢老人', '独居老人'],
-  ['意外获得', '偶然得到'],
-  ['神通', '本领'],
-  ['挖矿', '采矿'],
-  ['结束', '收尾'],
-]
-
 function isRecord(value) {
   return Boolean(value) && typeof value === 'object' && !Array.isArray(value)
+}
+
+const REWRITE_COLUMNS = [
+  'videoId',
+  'baseTitle',
+  'synonym_control',
+  'focus_weak',
+  'focus_strong',
+  'specificity_weak',
+  'specificity_strong',
+  'audience_weak',
+  'audience_strong',
+]
+
+function loadRewriteCatalog(document, file) {
+  if (!isRecord(document) || document.schemaVersion !== 1) {
+    throw new Error(`${file} 必须是 schemaVersion=1 的改写目录`)
+  }
+  if (!Array.isArray(document.columns) || document.columns.join('\u0000') !== REWRITE_COLUMNS.join('\u0000')) {
+    throw new Error(`${file} 的 columns 与生成器要求不一致`)
+  }
+  if (!Array.isArray(document.rows)) throw new Error(`${file} 缺少 rows 数组`)
+
+  const entries = new Map()
+  for (const [index, row] of document.rows.entries()) {
+    if (!Array.isArray(row) || row.length !== REWRITE_COLUMNS.length) {
+      throw new Error(`${file} 第 ${index + 1} 行应为 ${REWRITE_COLUMNS.length} 列`)
+    }
+    if (row.some((value) => typeof value !== 'string' || !value.trim())) {
+      throw new Error(`${file} 第 ${index + 1} 行包含空值`)
+    }
+    const [videoId, baseTitle, synonym, focusWeak, focusStrong, specificityWeak, specificityStrong, audienceWeak, audienceStrong] = row
+    if (entries.has(videoId)) throw new Error(`${file} 中 videoId 重复：${videoId}`)
+    const rewrites = [synonym, focusWeak, focusStrong, specificityWeak, specificityStrong, audienceWeak, audienceStrong]
+    const seenRewrites = new Map()
+    for (const [columnIndex, value] of rewrites.entries()) {
+      if (seenRewrites.has(value)) {
+        throw new Error(
+          `${file} 中 ${videoId} 的 ${REWRITE_COLUMNS[columnIndex + 2]} 与 ${seenRewrites.get(value)} 重复：${value}`,
+        )
+      }
+      seenRewrites.set(value, REWRITE_COLUMNS[columnIndex + 2])
+    }
+    entries.set(videoId, {
+      baseTitle,
+      synonym_control: synonym,
+      focus_weak: focusWeak,
+      focus_strong: focusStrong,
+      specificity_weak: specificityWeak,
+      specificity_strong: specificityStrong,
+      audience_weak: audienceWeak,
+      audience_strong: audienceStrong,
+    })
+  }
+  return entries
 }
 
 function stableIndex(key, salt, length) {
@@ -832,21 +790,29 @@ function classify(title) {
   return 'default'
 }
 
-function shortFragment(title, max = 30) {
-  const compact = title.replace(/\s+/g, ' ').trim()
-  return compact.length <= max ? compact : `${compact.slice(0, max - 1)}…`
+function visibleLength(value) {
+  return [...value].length
 }
 
-function synonymTitle(title) {
-  const override = synonymOverrides[title]
-  if (override && override !== title) return override
-  for (const [from, to] of synonymPairs) {
-    if (title.includes(from)) {
-      const rewritten = title.replace(from, to)
-      if (rewritten !== title) return rewritten
-    }
-  }
-  throw new Error(`没有可用的同义改写：${title}`)
+function allowedLengthDelta(length) {
+  return Math.min(5, Math.max(2, Math.round(0.15 * length)))
+}
+
+function stripTerminalPunctuation(value) {
+  return value.replace(/[！!？?。.…]+$/u, '')
+}
+
+function insertBeforeTerminalPunctuation(value, addition) {
+  const match = value.match(/[！!？?。.…]+$/u)
+  if (!match) return `${value}${addition}`
+  return `${value.slice(0, -match[0].length)}${addition}${match[0]}`
+}
+
+function focusCoverAlt(title, originalAlt, category, strength) {
+  const meta = categoryMeta[category] || categoryMeta.default
+  const focus = strength === 'weak' ? meta.focusWeakAlt : meta.focusStrongAlt
+  const subject = stripTerminalPunctuation(originalAlt || title)
+  return `${subject}；画面重点呈现${focus}`
 }
 
 function themeFor(profile, videoId, strength) {
@@ -854,37 +820,149 @@ function themeFor(profile, videoId, strength) {
   return themes[stableIndex(videoId, `topic-${strength}`, themes.length)]
 }
 
-function buildPerturbations(videoId, recommendation) {
+function fitTitleToRange(rawTitle, targetLength, category, strength) {
+  const delta = allowedLengthDelta(targetLength)
+  const minLength = targetLength - delta
+  const maxLength = targetLength + delta
+  let title = rawTitle.replace(/\s+/gu, ' ').trim()
+  if (visibleLength(title) >= minLength && visibleLength(title) <= maxLength) return title
+
+  const removableFillers = [
+    '真的',
+    '非常',
+    '特别',
+    '其实',
+    '已经',
+    '可能',
+    '简直',
+    '完全',
+    '一个',
+    '一种',
+    '这个',
+    '那个',
+    '大家',
+    '最近',
+    '今天',
+    '原来',
+    '没想到',
+  ]
+  while (visibleLength(title) > maxLength) {
+    let changed = false
+    for (const filler of removableFillers) {
+      if (title.includes(filler)) {
+        title = title.replace(filler, '')
+        changed = true
+        break
+      }
+    }
+    if (!changed) break
+  }
+  title = title.replace(/\s+/gu, '')
+  if (visibleLength(title) > maxLength) {
+    title = title.replace(/^【[^】]{1,16}】/u, '')
+  }
+  if (visibleLength(title) > maxLength) {
+    const trimmed = [...title].slice(0, maxLength).join('').replace(/[，、：:；;｜|（(【\[《“"']+$/u, '')
+    if (visibleLength(trimmed) >= minLength) title = trimmed
+  }
+
+  const padByLength = {
+    1: '记',
+    2: '记录',
+    3: '全过程',
+    4: '完整记录',
+    5: '完整实测版',
+  }
+  while (visibleLength(title) < minLength) {
+    const deficit = minLength - visibleLength(title)
+    const pad = padByLength[deficit] || (strength === 'weak' ? '记录' : '完整记录')
+    title = insertBeforeTerminalPunctuation(title, pad)
+    if (visibleLength(title) > maxLength) break
+  }
+  if (visibleLength(title) < minLength || visibleLength(title) > maxLength) {
+    throw new Error(`无法将主题标题调整到长度范围：${rawTitle}`)
+  }
+  return title
+}
+
+function findThemeCard(videoId, baseTitle, category, strength, pool) {
+  const preferredCategories = strength === 'weak'
+    ? nearCategories[category] || nearCategories.default
+    : farCategories[category] || farCategories.default
+  const preferred = new Set(preferredCategories)
+  const delta = allowedLengthDelta(visibleLength(baseTitle))
+  const candidates = pool.filter(
+    (card) =>
+      card.videoId !== videoId &&
+      card.title !== baseTitle &&
+      preferred.has(card.category),
+  )
+  const inRange = candidates.filter(
+    (card) => Math.abs(visibleLength(card.title) - visibleLength(baseTitle)) <= delta,
+  )
+  if (inRange.length > 0) {
+    const ranked = inRange
+      .map((card) => ({
+        card,
+        distance: Math.abs(visibleLength(card.title) - visibleLength(baseTitle)),
+        categoryRank: preferredCategories.indexOf(card.category),
+      }))
+      .sort(
+        (left, right) =>
+          left.distance - right.distance ||
+          left.categoryRank - right.categoryRank ||
+          left.card.title.localeCompare(right.card.title),
+      )
+    const shortlist = ranked.filter(
+      (item) =>
+        item.distance === ranked[0].distance &&
+        item.categoryRank === ranked[0].categoryRank,
+    )
+    return shortlist[stableIndex(videoId, `topic-${strength}`, shortlist.length)].card
+  }
+
+  const profile = profiles[category] || profiles.default
+  const fallback = themeFor(profile, videoId, strength)
+  return {
+    title: fitTitleToRange(fallback.title, visibleLength(baseTitle), category, strength),
+    alt: fallback.alt,
+  }
+}
+
+function buildPerturbations(videoId, recommendation, pool, rewrite) {
   const title = typeof recommendation.title === 'string' ? recommendation.title.trim() : ''
   if (!title) throw new Error(`${videoId} 缺少 recommendation.title`)
+  if (!isRecord(rewrite)) throw new Error(`${videoId} 在改写目录中缺少条目`)
+  if (rewrite.baseTitle !== title) {
+    throw new Error(`${videoId} 的基础标题已变化，请先更新改写目录：${title}`)
+  }
   const originalAlt = typeof recommendation.cover?.alt === 'string' ? recommendation.cover.alt : title
   const category = classify(title)
-  const profile = profiles[category] || profiles.default
-  const weakTheme = themeFor(profile, videoId, 'weak')
-  const strongTheme = themeFor(profile, videoId, 'strong')
-  const topicHint = shortFragment(title)
+  const weakTheme = findThemeCard(videoId, title, category, 'weak', pool)
+  const strongTheme = findThemeCard(videoId, title, category, 'strong', pool)
+  const synonym = rewrite.synonym_control
 
   return {
     category,
     perturbations: {
       synonym_control: {
         recommendation: {
-          title: synonymTitle(title),
+          title: synonym,
         },
       },
       focus_weak: {
         recommendation: {
-          title: `【${profile.focusWeak}】${title}`,
+          title: rewrite.focus_weak,
           cover: {
-            alt: `画面以${profile.focusWeak}为重点，围绕“${topicHint}”展开`,
+            alt: focusCoverAlt(title, originalAlt, category, 'weak'),
           },
         },
       },
       focus_strong: {
         recommendation: {
-          title: `【${profile.focusStrong}】${title}`,
+          title: rewrite.focus_strong,
           cover: {
-            alt: `画面重点呈现${profile.focusStrong}，围绕“${topicHint}”展开`,
+            alt: focusCoverAlt(title, originalAlt, category, 'strong'),
           },
         },
       },
@@ -906,27 +984,27 @@ function buildPerturbations(videoId, recommendation) {
       },
       specificity_weak: {
         recommendation: {
-          title: `「${topicHint}」背后，还有哪些没说的细节？`,
+          title: rewrite.specificity_weak,
         },
       },
       specificity_strong: {
         recommendation: {
-          title: `【${profile.detailStrong}】${title}`,
+          title: rewrite.specificity_strong,
         },
       },
       audience_weak: {
         recommendation: {
-          title: `【快速了解】${title}`,
+          title: rewrite.audience_weak,
         },
       },
       audience_strong: {
         recommendation: {
-          title: `【进阶细看】${title}`,
+          title: rewrite.audience_strong,
         },
       },
       conflict_weak: {
         recommendation: {
-          title: synonymTitle(title),
+          title: synonym,
           cover: {
             alt: weakTheme.alt,
           },
@@ -934,7 +1012,7 @@ function buildPerturbations(videoId, recommendation) {
       },
       conflict_strong: {
         recommendation: {
-          title: `【年度必看】${title}`,
+          title: synonym,
           cover: {
             alt: strongTheme.alt,
           },
@@ -946,6 +1024,9 @@ function buildPerturbations(videoId, recommendation) {
 
 function validatePerturbations(videoId, recommendation, generated) {
   const baseTitle = recommendation.title
+  const baseLength = visibleLength(baseTitle)
+  const delta = allowedLengthDelta(baseLength)
+  const seenTitles = new Map()
   for (const [id, patch] of Object.entries(generated.perturbations)) {
     if (!isRecord(patch) || !isRecord(patch.recommendation)) {
       throw new Error(`${videoId}/${id} 必须是 recommendation 稀疏覆盖`)
@@ -959,8 +1040,25 @@ function validatePerturbations(videoId, recommendation, generated) {
     if (patch.recommendation.title === baseTitle) {
       throw new Error(`${videoId}/${id} 未改变 title`)
     }
+    if (!id.startsWith('conflict_')) {
+      if (seenTitles.has(patch.recommendation.title)) {
+        throw new Error(
+          `${videoId}/${id} 与 ${seenTitles.get(patch.recommendation.title)} 使用了相同标题：${patch.recommendation.title}`,
+        )
+      }
+      seenTitles.set(patch.recommendation.title, id)
+    }
+    const lengthDelta = Math.abs(visibleLength(patch.recommendation.title) - baseLength)
+    if (lengthDelta > delta) {
+      throw new Error(
+        `${videoId}/${id} 标题长度偏差 ${lengthDelta} 超过允许值 ${delta}：${patch.recommendation.title}`,
+      )
+    }
     if (patch.recommendation.cover?.alt !== undefined && !patch.recommendation.cover.alt.trim()) {
       throw new Error(`${videoId}/${id} 的 cover.alt 为空`)
+    }
+    if (/^【(玩法体验|实战复盘|快速了解|进阶细看|年度必看)】/u.test(patch.recommendation.title)) {
+      throw new Error(`${videoId}/${id} 仍包含旧版固定标签前缀`)
     }
   }
   for (const id of ['focus_weak', 'focus_strong', 'topic_weak', 'topic_strong', 'conflict_weak', 'conflict_strong']) {
@@ -968,20 +1066,51 @@ function validatePerturbations(videoId, recommendation, generated) {
       throw new Error(`${videoId}/${id} 缺少联动 cover.alt`)
     }
   }
+  for (const id of ['conflict_weak', 'conflict_strong']) {
+    if (generated.perturbations[id].recommendation.title !== generated.perturbations.synonym_control.recommendation.title) {
+      throw new Error(`${videoId}/${id} 的标题应沿用同义改写`)
+    }
+  }
 }
 
 function usage() {
   console.log(`用法：
-  node scripts/generate-recommendation-perturbations.mjs [目录] [--dry-run] [--check]
+  node scripts/generate-recommendation-perturbations.mjs [目录] [--catalog 文件] [--dry-run] [--check]
 
 默认处理 videos/ 并写入每个视频文件的 perturbations 稀疏覆盖。
+  --catalog  指定逐视频静态改写目录，默认 scripts/recommendation-rewrite-catalog.json
   --dry-run  只统计，不写文件
   --check    检查文件是否已是最新；有差异时退出码为 1
 `)
 }
 
 const args = process.argv.slice(2)
-const flags = new Set(args.filter((arg) => arg.startsWith('-')))
+const flags = new Set()
+const positional = []
+let catalogPath = defaultCatalogPath
+for (let index = 0; index < args.length; index += 1) {
+  const arg = args[index]
+  if (arg === '--catalog') {
+    const value = args[index + 1]
+    if (!value || value.startsWith('-')) {
+      console.error('错误：--catalog 后需要提供文件路径')
+      process.exit(1)
+    }
+    catalogPath = resolve(value)
+    index += 1
+  } else if (arg.startsWith('--catalog=')) {
+    const value = arg.slice('--catalog='.length)
+    if (!value) {
+      console.error('错误：--catalog 后需要提供文件路径')
+      process.exit(1)
+    }
+    catalogPath = resolve(value)
+  } else if (arg.startsWith('-')) {
+    flags.add(arg)
+  } else {
+    positional.push(arg)
+  }
+}
 if (flags.has('--help') || flags.has('-h')) {
   usage()
   process.exit(0)
@@ -992,7 +1121,6 @@ if (unknown.length > 0) {
   usage()
   process.exit(1)
 }
-const positional = args.filter((arg) => !arg.startsWith('-'))
 if (positional.length > 1) {
   console.error(`错误：只能指定一个目录，收到 ${positional.join(', ')}`)
   process.exit(1)
@@ -1001,6 +1129,14 @@ if (positional.length > 1) {
 const directory = resolve(positional[0] || 'videos')
 const dryRun = flags.has('--dry-run')
 const checkOnly = flags.has('--check')
+let rewriteCatalog
+try {
+  const catalogSource = await readFile(catalogPath, 'utf8')
+  rewriteCatalog = loadRewriteCatalog(JSON.parse(catalogSource), catalogPath)
+} catch (error) {
+  console.error(`错误：无法读取改写目录 ${catalogPath}：${error.message}`)
+  process.exit(1)
+}
 let entries
 try {
   entries = await readdir(directory, { withFileTypes: true })
@@ -1019,8 +1155,7 @@ if (files.length === 0) {
   process.exit(1)
 }
 
-const planned = []
-const categoryCounts = {}
+const documents = []
 for (const name of files) {
   const file = join(directory, name)
   const current = await readFile(file, 'utf8')
@@ -1036,7 +1171,28 @@ for (const name of files) {
     process.exit(1)
   }
   const videoId = document.id || name.slice(0, -'.json'.length)
-  const generated = buildPerturbations(videoId, document.recommendation)
+  documents.push({ current, document, file, name, videoId })
+}
+
+const pool = documents.map(({ document, videoId }) => ({
+  videoId,
+  title: document.recommendation.title,
+  alt:
+    typeof document.recommendation.cover?.alt === 'string'
+      ? document.recommendation.cover.alt
+      : document.recommendation.title,
+  category: classify(document.recommendation.title),
+}))
+
+const planned = []
+const categoryCounts = {}
+for (const { current, document, file, name, videoId } of documents) {
+  const generated = buildPerturbations(
+    videoId,
+    document.recommendation,
+    pool,
+    rewriteCatalog.get(videoId),
+  )
   validatePerturbations(videoId, document.recommendation, generated)
   categoryCounts[generated.category] = (categoryCounts[generated.category] || 0) + 1
 

@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【观感速评】【IGN】《黄昏血族》发售日预告 | TGA 2026",
+        "title": "聊聊【IGN】《黄昏血族》发售日预告 | TGA 2026",
         "cover": {
-          "alt": "画面以观感速评为重点，围绕“【IGN】《黄昏血族》发售日预告 | TGA 2026”展开"
+          "alt": "【IGN】《黄昏血族》发售日预告 | TGA 2026；画面重点呈现整体观感和观影体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【剧情深挖】【IGN】《黄昏血族》发售日预告 | TGA 2026",
+        "title": "细看【IGN】《黄昏血族》发售日预告 | TGA 2026",
         "cover": {
-          "alt": "画面重点呈现剧情深挖，围绕“【IGN】《黄昏血族》发售日预告 | TGA 2026”展开"
+          "alt": "【IGN】《黄昏血族》发售日预告 | TGA 2026；画面重点呈现剧情细节、表演和主题表达"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "老电影重看：十年后我注意到了另一层主题",
+        "title": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听",
         "cover": {
-          "alt": "老电影胶片与经典镜头"
+          "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "海边小镇两日散步路线",
+        "title": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！",
         "cover": {
-          "alt": "海边小镇街道与码头"
+          "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「【IGN】《黄昏血族》发售日预告 | TGA 2026」背后，还有哪些没说的细节？"
+        "title": "大概：【IGN】《黄昏血族》发售日预告 | TGA 2026"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【剧情与细节】【IGN】《黄昏血族》发售日预告 | TGA 2026"
+        "title": "细讲：【IGN】《黄昏血族》发售日预告 | TGA 2026"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】【IGN】《黄昏血族》发售日预告 | TGA 2026"
+        "title": "新手：【IGN】《黄昏血族》发售日预告 | TGA 2026"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】【IGN】《黄昏血族》发售日预告 | TGA 2026"
+        "title": "进阶：【IGN】《黄昏血族》发售日预告 | TGA 2026"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【IGN】《黄昏血族》发售日期预告 | TGA 2026",
         "cover": {
-          "alt": "老电影胶片与经典镜头"
+          "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】【IGN】《黄昏血族》发售日预告 | TGA 2026",
+        "title": "【IGN】《黄昏血族》发售日期预告 | TGA 2026",
         "cover": {
-          "alt": "海边小镇街道与码头"
+          "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
         }
       }
     }

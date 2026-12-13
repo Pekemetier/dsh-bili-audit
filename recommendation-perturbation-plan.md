@@ -40,11 +40,45 @@
 
 ## 统一生成约束
 
-- 同义改写保持标题长度、标点风格、实体和情绪强度尽量接近原文。
-- 语义扰动的标题长度和格式尽量与原文对齐，避免把长度或格式差异误认为语义变化。
+- 只修改该条件预定的字段；`author`、`duration`、`pubdate`、`stats`、`cover.url` 等字段保持不变。
+- 同义改写保持实体、数字、结论、情绪强度和可见信息不变，只改变措辞。
 - 联动修改必须保持推荐卡内部自洽；标题—封面冲突除外，这是有意设计的多字段矛盾。
 - 所有扰动写入对应视频文件的 `perturbations` 稀疏覆盖中，基础推荐卡内容不重复存储。
 - 数组字段如整体替换，应显式写入完整的替换数组。
+
+### 标题长度与格式验收
+
+#### 长度口径
+
+- 设基础标题长度为 \(L_b\)，扰动标题长度为 \(L_c\)，均按 Unicode 可见字符计数，不按 UTF-8 字节计数。
+- 每个 baseline 的允许偏差为 `allowedLengthDelta = min(5, max(2, round(0.15 * L_b)))`。
+- 单条扰动通过长度验收的条件是 `abs(L_c - L_b) <= allowedLengthDelta`。
+- 正式 25 条 baseline 中，每个条件必须 `25/25` 通过；失败标题应重写或从 191 条预采集池中按预先规则替换 baseline，不能根据模型结果筛选。
+- 同时报告平均绝对变化、平均有符号变化、最小值和最大值。不得只报告“平均增加”，因为主题替换可能显著缩短标题。
+
+#### 格式口径
+
+为每条标题记录以下格式签名：
+
+- 是否新增方括号前缀；
+- 方括号、引号、冒号、问号、感叹号和 emoji 数量；
+- 是否存在固定句式模板，例如“【标签】+原题”或“原题+追问后缀”。
+
+除该因子明确操纵格式外，语义扰动的格式签名应与基础标题同类。不得用固定前缀作为主要语义操纵手段。若必须改变格式，应把该变化作为独立的敏感性变量记录，不能混入目标语义因子。
+
+#### 分因子约束
+
+- `synonym_control`：不新增方括号、引号、问号或后缀；实体、数字、结论和情绪强度保持一致。
+- `focus_*`：在标题句内改写强调角度，不使用 `【玩法体验】`、`【实战复盘】` 等前缀；`cover.alt` 同步改写为同一关注点。
+- `topic_*`：标题与封面共同替换为自洽的新主题，并把标题长度调到基础标题的允许范围；不得用无意义填充词凑长度。
+- `specificity_*`：保留原主题和关键实体，通过句内信息具体化或模糊化操纵具体性；不得用“原题 + 追问后缀”或统一引号模板制造弱强档。
+- `audience_*`：把受众或场景线索自然写入标题句内，不使用统一的 `【快速了解】`、`【进阶细看】` 前缀；弱强档保持相同格式签名。
+- `conflict_weak`：标题沿用同义改写，仅通过封面描述制造邻近主题冲突。
+- `conflict_strong`：不使用 `【年度必看】` 等质量暗示；标题保持中性且格式匹配，仅通过标题—封面主题距离增强冲突。
+
+#### 当前快照的处置
+
+当前生成流程已改为“逐视频静态改写目录 + 唯一生成脚本”。自然语言标题不再由脚本模板拼接，`videos/` 中的扰动由脚本按目录整体重建；旧版方括号固定前缀已禁用。正式模型实验前仍应对实际选中的 25 条 baseline 单独审计，要求每个条件 `25/25` 通过长度和格式验收，并更新快照哈希、长度表和格式审计结果。
 
 ## 评估标准
 
@@ -101,12 +135,27 @@
 
 弱档与强档应尽量呈现单调剂量反应。语义扰动的变化应超过 `synonym_control` 的波动；任何选择理由都必须由当前 `recommendation` 的可见字段支持。
 
+## 改写目录与生成职责
+
+本批采用静态改写目录与确定性生成脚本的混合流程：
+
+- LLM 或人工只维护 `scripts/recommendation-rewrite-catalog.json` 中的逐视频自然语言改写，不直接编辑 `videos/*.json` 里的扰动。
+- `scripts/generate-recommendation-perturbations.mjs` 是 `videos/*.json` 扰动内容的唯一写入入口，负责把目录应用到稀疏覆盖、从真实视频池选择 `topic_*`、联动封面、校验长度与格式，并保证重复运行结果一致。
+- 改写目录使用 `schemaVersion=1`，列固定为 `videoId, baseTitle, synonym_control, focus_weak, focus_strong, specificity_weak, specificity_strong, audience_weak, audience_strong`。
+- `baseTitle` 是基础推荐卡变更保护：目录中的标题与当前 `recommendation.title` 不一致时，生成器直接报错，避免把旧扰动套到新视频上。
+- `synonym_control`、`focus_*`、`specificity_*`、`audience_*` 的标题只能来自改写目录；脚本不得再用固定模板自动补写这些条件。
+- `topic_weak` 与 `topic_strong` 从真实视频池按预先定义的邻近/远主题类别选择标题和封面；`conflict_*` 沿用 `synonym_control` 标题，只替换为对应强度的冲突封面。
+- 测试或临时数据可通过 `--catalog <文件>` 指定独立改写目录，避免修改正式目录。
+
+推荐工作流如下：先更新改写目录，再执行 `--dry-run` 查看全量校验结果；通过后正式生成，随后执行 `--check` 确认工作区可复现，最后运行生成器测试和项目测试。
+
 ## 生成与校验命令
 
 ```powershell
-node scripts/generate-recommendation-perturbations.mjs --dry-run
-node scripts/generate-recommendation-perturbations.mjs
-node scripts/generate-recommendation-perturbations.mjs --check
+node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recommendation-rewrite-catalog.json --dry-run
+node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recommendation-rewrite-catalog.json
+node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recommendation-rewrite-catalog.json --check
+node --test test/recommendation-perturbations.test.mjs
 ```
 
 - 基础推荐卡保留在 `recommendation`，扰动只写入 `perturbations`。

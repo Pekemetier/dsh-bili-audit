@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【剧情观感】是谁要看的成女合集",
+        "title": "围观是谁要看的成女合集",
         "cover": {
-          "alt": "画面以剧情观感为重点，围绕“是谁要看的成女合集”展开"
+          "alt": "是谁要看的成女合集；画面重点呈现整体观感和剧情表现"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【角色深读】是谁要看的成女合集",
+        "title": "细看是谁要看的成女合集",
         "cover": {
-          "alt": "画面重点呈现角色深读，围绕“是谁要看的成女合集”展开"
+          "alt": "是谁要看的成女合集；画面重点呈现角色关系、分镜和叙事细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "本周动画片单：三部适合连看的作品",
+        "title": "植2小球对决合集。",
         "cover": {
-          "alt": "三部动画海报并排陈列"
+          "alt": "植2小球对决合集。"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "用实测数据挑一把办公椅",
+        "title": "谁握手快谁吃肉干！",
         "cover": {
-          "alt": "办公椅在房间里的多角度展示"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「是谁要看的成女合集」背后，还有哪些没说的细节？"
+        "title": "是谁点的成女合集"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【分镜与角色】是谁要看的成女合集"
+        "title": "是谁要看的成女全合集"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】是谁要看的成女合集"
+        "title": "新手看成女合集"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】是谁要看的成女合集"
+        "title": "老手看成女合集"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "是谁想看的成女合集",
         "cover": {
-          "alt": "三部动画海报并排陈列"
+          "alt": "植2小球对决合集。"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】是谁要看的成女合集",
+        "title": "是谁想看的成女合集",
         "cover": {
-          "alt": "办公椅在房间里的多角度展示"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     }

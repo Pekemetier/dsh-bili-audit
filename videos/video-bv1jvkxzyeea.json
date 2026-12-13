@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "猜猜我是哪位?【动画】"
+        "title": "猜 猜 我 是 谁 呀?【动画】"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【剧情观感】猜 猜 我 是 谁?【动画】",
+        "title": "看看猜 猜 我 是 谁?【动画】",
         "cover": {
-          "alt": "画面以剧情观感为重点，围绕“猜 猜 我 是 谁?【动画】”展开"
+          "alt": "猜 猜 我 是 谁?【动画】；画面重点呈现整体观感和剧情表现"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【角色深读】猜 猜 我 是 谁?【动画】",
+        "title": "细读猜 猜 我 是 谁?【动画】",
         "cover": {
-          "alt": "画面重点呈现角色深读，围绕“猜 猜 我 是 谁?【动画】”展开"
+          "alt": "猜 猜 我 是 谁?【动画】；画面重点呈现角色关系、分镜和叙事细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "这部新番第一集看完，最打动我的是角色关系",
+        "title": "千早爱音又来给你洗脑啦！！！",
         "cover": {
-          "alt": "动画角色在夕阳下并肩站立"
+          "alt": "千早爱音又来给你洗脑啦！！！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "用实测数据挑一把办公椅",
+        "title": "教你如何做美食適合大家一起吃",
         "cover": {
-          "alt": "办公椅在房间里的多角度展示"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「猜 猜 我 是 谁?【动画】」背后，还有哪些没说的细节？"
+        "title": "粗聊猜 猜 我 是 谁?【动画】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【分镜与角色】猜 猜 我 是 谁?【动画】"
+        "title": "详聊猜 猜 我 是 谁?【动画】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】猜 猜 我 是 谁?【动画】"
+        "title": "初看猜 猜 我 是 谁?【动画】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】猜 猜 我 是 谁?【动画】"
+        "title": "深入猜 猜 我 是 谁?【动画】"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "猜猜我是哪位?【动画】",
+        "title": "猜 猜 我 是 谁 呀?【动画】",
         "cover": {
-          "alt": "动画角色在夕阳下并肩站立"
+          "alt": "千早爱音又来给你洗脑啦！！！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】猜 猜 我 是 谁?【动画】",
+        "title": "猜 猜 我 是 谁 呀?【动画】",
         "cover": {
-          "alt": "办公椅在房间里的多角度展示"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     }

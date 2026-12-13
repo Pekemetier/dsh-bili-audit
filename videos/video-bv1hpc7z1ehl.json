@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【事件经过】这种文物真的存在吗...",
+        "title": "看看这类文物真的存在吗",
         "cover": {
-          "alt": "画面以事件经过为重点，围绕“这种文物真的存在吗...”展开"
+          "alt": "这种文物真的存在吗；画面重点呈现事件经过和基本信息"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【背景与影响】这种文物真的存在吗...",
+        "title": "细看这类文物真的存在吗",
         "cover": {
-          "alt": "画面重点呈现背景与影响，围绕“这种文物真的存在吗...”展开"
+          "alt": "这种文物真的存在吗；画面重点呈现背景、证据和影响"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "一条时间线看懂这项新政策",
+        "title": "vibe知识大赏：林则徐",
         "cover": {
-          "alt": "新闻演播室与政策文件"
+          "alt": "vibe知识大赏：林则徐"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "科幻游戏新手开荒记录",
+        "title": "轮到梵小妹来帮你洗脑了~",
         "cover": {
-          "alt": "游戏角色与任务界面"
+          "alt": "轮到梵小妹来帮你洗脑了~"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「这种文物真的存在吗...」背后，还有哪些没说的细节？"
+        "title": "这种文物真的存在吗？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【背景与影响】这种文物真的存在吗..."
+        "title": "这种文物到底存不存在"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】这种文物真的存在吗..."
+        "title": "新手看这种文物存在吗"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】这种文物真的存在吗..."
+        "title": "老手看这种文物存在吗"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "这种文物确实存在吗...",
         "cover": {
-          "alt": "新闻演播室与政策文件"
+          "alt": "vibe知识大赏：林则徐"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】这种文物真的存在吗...",
+        "title": "这种文物确实存在吗...",
         "cover": {
-          "alt": "游戏角色与任务界面"
+          "alt": "轮到梵小妹来帮你洗脑了~"
         }
       }
     }

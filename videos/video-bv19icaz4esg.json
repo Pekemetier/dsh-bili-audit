@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【氛围体验】地牢酒馆-37《遇袭的血族兄妹》",
+        "title": "走进地牢酒馆-37《遇袭的血族兄妹》",
         "cover": {
-          "alt": "画面以氛围体验为重点，围绕“地牢酒馆-37《遇袭的血族兄妹》”展开"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》；画面重点呈现故事氛围和情节走向"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【悬念解析】地牢酒馆-37《遇袭的血族兄妹》",
+        "title": "解析地牢酒馆-37《遇袭的血族兄妹》",
         "cover": {
-          "alt": "画面重点呈现悬念解析，围绕“地牢酒馆-37《遇袭的血族兄妹》”展开"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》；画面重点呈现线索、伏笔和关键设定"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "午夜电台收到一段没有来源的录音",
+        "title": "有一只 芙宁娜 在草坪上【动画】",
         "cover": {
-          "alt": "深夜电台与闪烁的录音设备"
+          "alt": "有一只 芙宁娜 在草坪上【动画】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新款笔记本续航实测",
+        "title": "迪拜软曲奇的风还是吹到了我这….",
         "cover": {
-          "alt": "笔记本与续航测试界面"
+          "alt": "迪拜软曲奇的风还是吹到了我这…."
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「地牢酒馆-37《遇袭的血族兄妹》」背后，还有哪些没说的细节？"
+        "title": "粗聊地牢酒馆-37《遇袭的血族兄妹》"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【线索与悬念】地牢酒馆-37《遇袭的血族兄妹》"
+        "title": "详聊地牢酒馆-37《遇袭的血族兄妹》"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】地牢酒馆-37《遇袭的血族兄妹》"
+        "title": "新手地牢酒馆-37《遇袭的血族兄妹》"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】地牢酒馆-37《遇袭的血族兄妹》"
+        "title": "细看地牢酒馆-37《遇袭的血族兄妹》"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "地牢酒馆-37《遭袭的血族兄妹》",
         "cover": {
-          "alt": "深夜电台与闪烁的录音设备"
+          "alt": "有一只 芙宁娜 在草坪上【动画】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】地牢酒馆-37《遇袭的血族兄妹》",
+        "title": "地牢酒馆-37《遭袭的血族兄妹》",
         "cover": {
-          "alt": "笔记本与续航测试界面"
+          "alt": "迪拜软曲奇的风还是吹到了我这…."
         }
       }
     }

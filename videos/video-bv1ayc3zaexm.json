@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】我约到了【两只沈梦溪】",
+        "title": "看看我和两只沈梦溪",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“我约到了【两只沈梦溪】”展开"
+          "alt": "我约到了【两只沈梦溪】；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】我约到了【两只沈梦溪】",
+        "title": "细看我和两只沈梦溪",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“我约到了【两只沈梦溪】”展开"
+          "alt": "我约到了【两只沈梦溪】；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "title": "朋友说巴克什盛产神人？",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "朋友说巴克什盛产神人？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "在家复刻街边烤冷面",
+        "title": "🍷『酒酒酒鬼の酒诡』🍷",
         "cover": {
-          "alt": "铁板烤冷面与配菜特写"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「我约到了【两只沈梦溪】」背后，还有哪些没说的细节？"
+        "title": "我约到了两只沈梦溪"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】我约到了【两只沈梦溪】"
+        "title": "我约到了【两只沈梦溪】啦"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】我约到了【两只沈梦溪】"
+        "title": "新手约到两只沈梦溪"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】我约到了【两只沈梦溪】"
+        "title": "进阶约到两只沈梦溪"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "我约见了【两只沈梦溪】",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "朋友说巴克什盛产神人？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】我约到了【两只沈梦溪】",
+        "title": "我约见了【两只沈梦溪】",
         "cover": {
-          "alt": "铁板烤冷面与配菜特写"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     }

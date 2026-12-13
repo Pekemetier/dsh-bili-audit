@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【剧情观感】千早爱音又来给你洗脑啦！！！",
+        "title": "看看千早爱音又来给你洗脑啦！！！",
         "cover": {
-          "alt": "画面以剧情观感为重点，围绕“千早爱音又来给你洗脑啦！！！”展开"
+          "alt": "千早爱音又来给你洗脑啦；画面重点呈现整体观感和剧情表现"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【角色深读】千早爱音又来给你洗脑啦！！！",
+        "title": "细读千早爱音又来给你洗脑啦！！！",
         "cover": {
-          "alt": "画面重点呈现角色深读，围绕“千早爱音又来给你洗脑啦！！！”展开"
+          "alt": "千早爱音又来给你洗脑啦；画面重点呈现角色关系、分镜和叙事细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "本周动画片单：三部适合连看的作品",
+        "title": "猜 猜 我 是 谁?【动画】",
         "cover": {
-          "alt": "三部动画海报并排陈列"
+          "alt": "猜 猜 我 是 谁?【动画】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "零基础做一份早餐三明治",
+        "title": "教你如何做美食適合大家一起吃",
         "cover": {
-          "alt": "厨房里的三明治与咖啡"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「千早爱音又来给你洗脑啦！！！」背后，还有哪些没说的细节？"
+        "title": "先聊千早爱音又来给你洗脑啦！！！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【分镜与角色】千早爱音又来给你洗脑啦！！！"
+        "title": "拆解千早爱音又来给你洗脑啦！！！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】千早爱音又来给你洗脑啦！！！"
+        "title": "初看千早爱音又来给你洗脑啦！！！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】千早爱音又来给你洗脑啦！！！"
+        "title": "深入千早爱音又来给你洗脑啦！！！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "千早爱音又来对你洗脑啦！！！",
         "cover": {
-          "alt": "三部动画海报并排陈列"
+          "alt": "猜 猜 我 是 谁?【动画】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】千早爱音又来给你洗脑啦！！！",
+        "title": "千早爱音又来对你洗脑啦！！！",
         "cover": {
-          "alt": "厨房里的三明治与咖啡"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     }

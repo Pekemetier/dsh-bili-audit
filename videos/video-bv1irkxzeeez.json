@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【听感体验】Super idol 又见面了🤣🫂",
+        "title": "听听Super idol 又见面了🤣🫂",
         "cover": {
-          "alt": "画面以听感体验为重点，围绕“Super idol 又见面了🤣🫂”展开"
+          "alt": "Super idol 又见面了🤣🫂；画面重点呈现整体听感和情绪氛围"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【编曲细节】Super idol 又见面了🤣🫂",
+        "title": "细听Super idol 又见面了🤣🫂",
         "cover": {
-          "alt": "画面重点呈现编曲细节，围绕“Super idol 又见面了🤣🫂”展开"
+          "alt": "Super idol 又见面了🤣🫂；画面重点呈现编曲、演唱和声音细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "现场版和录音室版对比，差别到底在哪",
+        "title": "【卫戍金曲】“拥抱部署，创造突袭”",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新手第一次做红烧肉",
+        "title": "网传多年的高端矿泉水到底有多好喝？",
         "cover": {
-          "alt": "锅里正在上色的红烧肉"
+          "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「Super idol 又见面了🤣🫂」背后，还有哪些没说的细节？"
+        "title": "粗聊Super idol 又见面了🤣🫂"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【编曲与现场】Super idol 又见面了🤣🫂"
+        "title": "详聊Super idol 又见面了🤣🫂"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】Super idol 又见面了🤣🫂"
+        "title": "入门向Super idol 又见面了🤣🫂"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】Super idol 又见面了🤣🫂"
+        "title": "进阶向Super idol 又见面了🤣🫂"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "Super idol 又相见了🤣🫂",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】Super idol 又见面了🤣🫂",
+        "title": "Super idol 又相见了🤣🫂",
         "cover": {
-          "alt": "锅里正在上色的红烧肉"
+          "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
       }
     }

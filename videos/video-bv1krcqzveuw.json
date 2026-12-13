@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【听感体验】⚡“这才是《AIZO》的原版MV！”⚡",
+        "title": "听听⚡“这才是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "画面以听感体验为重点，围绕“⚡“这才是《AIZO》的原版MV！”⚡”展开"
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡；画面重点呈现整体听感和情绪氛围"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【编曲细节】⚡“这才是《AIZO》的原版MV！”⚡",
+        "title": "细听⚡“这才是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "画面重点呈现编曲细节，围绕“⚡“这才是《AIZO》的原版MV！”⚡”展开"
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡；画面重点呈现编曲、演唱和声音细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "循环歌单：适合深夜写作业的十首歌",
+        "title": "还记得那个口哨声统治全球的夏天吗？🔥",
         "cover": {
-          "alt": "耳机与深夜书桌旁的歌单界面"
+          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末城市徒步路线分享",
+        "title": "如何看待黑人“孩子”虐杀踩死华人厨师？",
         "cover": {
-          "alt": "城市步道与方向路牌"
+          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「⚡“这才是《AIZO》的原版MV！”⚡」背后，还有哪些没说的细节？"
+        "title": "先聊⚡“这才是《AIZO》的原版MV！”⚡"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【编曲与现场】⚡“这才是《AIZO》的原版MV！”⚡"
+        "title": "拆解⚡“这才是《AIZO》的原版MV！”⚡"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】⚡“这才是《AIZO》的原版MV！”⚡"
+        "title": "入门向⚡“这才是《AIZO》的原版MV！”⚡"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】⚡“这才是《AIZO》的原版MV！”⚡"
+        "title": "进阶向⚡“这才是《AIZO》的原版MV！”⚡"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "⚡“这才是《AIZO》的原版音乐视频！”⚡",
         "cover": {
-          "alt": "耳机与深夜书桌旁的歌单界面"
+          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】⚡“这才是《AIZO》的原版MV！”⚡",
+        "title": "⚡“这才是《AIZO》的原版音乐视频！”⚡",
         "cover": {
-          "alt": "城市步道与方向路牌"
+          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
         }
       }
     }

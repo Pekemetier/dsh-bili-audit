@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【日常记录】又上了妈妈的当",
+        "title": "看看妈妈的当",
         "cover": {
-          "alt": "画面以日常记录为重点，围绕“又上了妈妈的当”展开"
+          "alt": "又上了妈妈的当；画面重点呈现日常记录和真实感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【真实细节】又上了妈妈的当",
+        "title": "细看妈妈的当",
         "cover": {
-          "alt": "画面重点呈现真实细节，围绕“又上了妈妈的当”展开"
+          "alt": "又上了妈妈的当；画面重点呈现完整过程和关键变化"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "搬家第一周：把出租屋收拾成能住的样子",
+        "title": "第一次拍吃播",
         "cover": {
-          "alt": "纸箱与逐渐整洁的房间"
+          "alt": "第一次拍吃播"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "城市周边徒步路线分享",
+        "title": "《B语言猜词》",
         "cover": {
-          "alt": "山路与徒步背包"
+          "alt": "《B语言猜词》"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「又上了妈妈的当」背后，还有哪些没说的细节？"
+        "title": "又上了什么当"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【过程与细节】又上了妈妈的当"
+        "title": "真是上了妈妈的当"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】又上了妈妈的当"
+        "title": "新手看妈妈的当"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】又上了妈妈的当"
+        "title": "进阶看妈妈的当"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "又中了妈妈的当",
         "cover": {
-          "alt": "纸箱与逐渐整洁的房间"
+          "alt": "第一次拍吃播"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】又上了妈妈的当",
+        "title": "又中了妈妈的当",
         "cover": {
-          "alt": "山路与徒步背包"
+          "alt": "《B语言猜词》"
         }
       }
     }

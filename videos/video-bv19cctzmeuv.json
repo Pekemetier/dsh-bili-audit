@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】才...才没偷懒呢！",
+        "title": "看看：才没偷懒呢",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕“才...才没偷懒呢！”展开"
+          "alt": "才...才没偷懒呢；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】才...才没偷懒呢！",
+        "title": "细看：才没偷懒呢",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕“才...才没偷懒呢！”展开"
+          "alt": "才...才没偷懒呢；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "最近发现的三件好用小事",
+        "title": "都是老串子了 不演了",
         "cover": {
-          "alt": "生活物品与使用场景"
+          "alt": "都是老串子了 不演了"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新游戏版本试玩记录",
+        "title": "当植物发射特殊子弹",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "当植物发射特殊子弹"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「才...才没偷懒呢！」背后，还有哪些没说的细节？"
+        "title": "大概：才没偷懒呢"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】才...才没偷懒呢！"
+        "title": "细讲：才没偷懒呢"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】才...才没偷懒呢！"
+        "title": "新手看：才没偷懒呢"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】才...才没偷懒呢！"
+        "title": "进阶看：才没偷懒呢"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "才...才没摸鱼呢！",
         "cover": {
-          "alt": "生活物品与使用场景"
+          "alt": "都是老串子了 不演了"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】才...才没偷懒呢！",
+        "title": "才...才没摸鱼呢！",
         "cover": {
-          "alt": "游戏界面与角色"
+          "alt": "当植物发射特殊子弹"
         }
       }
     }

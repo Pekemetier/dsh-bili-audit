@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【听感体验】还记得那个口哨声统治全球的夏天吗？🔥",
+        "title": "听听还记得那个口哨声统治全球的夏天吗？🔥",
         "cover": {
-          "alt": "画面以听感体验为重点，围绕“还记得那个口哨声统治全球的夏天吗？🔥”展开"
+          "alt": "还记得那个口哨声统治全球的夏天吗？🔥；画面重点呈现整体听感和情绪氛围"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【编曲细节】还记得那个口哨声统治全球的夏天吗？🔥",
+        "title": "细听还记得那个口哨声统治全球的夏天吗？🔥",
         "cover": {
-          "alt": "画面重点呈现编曲细节，围绕“还记得那个口哨声统治全球的夏天吗？🔥”展开"
+          "alt": "还记得那个口哨声统治全球的夏天吗？🔥；画面重点呈现编曲、演唱和声音细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "现场版和录音室版对比，差别到底在哪",
+        "title": "⚡“这才是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新手第一次做红烧肉",
+        "title": "东京，可能是全球最图一乐的城市...",
         "cover": {
-          "alt": "锅里正在上色的红烧肉"
+          "alt": "东京，可能是全球最图一乐的城市..."
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「还记得那个口哨声统治全球的夏天吗？🔥」背后，还有哪些没说的细节？"
+        "title": "浅说还记得那个口哨声统治全球的夏天吗？🔥"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【编曲与现场】还记得那个口哨声统治全球的夏天吗？🔥"
+        "title": "深说还记得那个口哨声统治全球的夏天吗？🔥"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】还记得那个口哨声统治全球的夏天吗？🔥"
+        "title": "新手向还记得那个口哨声统治全球的夏天吗？🔥"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】还记得那个口哨声统治全球的夏天吗？🔥"
+        "title": "老手向还记得那个口哨声统治全球的夏天吗？🔥"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "还记得那个口哨声统治全世界的夏天吗？🔥",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】还记得那个口哨声统治全球的夏天吗？🔥",
+        "title": "还记得那个口哨声统治全世界的夏天吗？🔥",
         "cover": {
-          "alt": "锅里正在上色的红烧肉"
+          "alt": "东京，可能是全球最图一乐的城市..."
         }
       }
     }

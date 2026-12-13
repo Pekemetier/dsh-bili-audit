@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】轮到梵小妹来帮你洗脑了~",
+        "title": "看看梵小妹到底怎么洗脑",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“轮到梵小妹来帮你洗脑了~”展开"
+          "alt": "轮到梵小妹来帮你洗脑了~；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】轮到梵小妹来帮你洗脑了~",
+        "title": "细看梵小妹到底怎么洗脑",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“轮到梵小妹来帮你洗脑了~”展开"
+          "alt": "轮到梵小妹来帮你洗脑了~；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "高难副本实战：一套阵容从翻车到通关",
+        "title": "第二百集：怎么还追着杀？",
         "cover": {
-          "alt": "游戏副本战斗与通关结算画面"
+          "alt": "第二百集：怎么还追着杀？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "在家复刻街边烤冷面",
+        "title": "和张天琪看个日出废老命了",
         "cover": {
-          "alt": "铁板烤冷面与配菜特写"
+          "alt": "和张天琪看个日出废老命了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「轮到梵小妹来帮你洗脑了~」背后，还有哪些没说的细节？"
+        "title": "浅说梵小妹来洗脑了~"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】轮到梵小妹来帮你洗脑了~"
+        "title": "细说梵小妹来洗脑了~"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】轮到梵小妹来帮你洗脑了~"
+        "title": "新手看梵小妹洗脑了~"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】轮到梵小妹来帮你洗脑了~"
+        "title": "进阶看梵小妹洗脑了~"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "轮到梵小妹替你洗脑了~",
         "cover": {
-          "alt": "游戏副本战斗与通关结算画面"
+          "alt": "第二百集：怎么还追着杀？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】轮到梵小妹来帮你洗脑了~",
+        "title": "轮到梵小妹替你洗脑了~",
         "cover": {
-          "alt": "铁板烤冷面与配菜特写"
+          "alt": "和张天琪看个日出废老命了"
         }
       }
     }

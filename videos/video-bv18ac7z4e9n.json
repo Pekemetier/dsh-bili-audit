@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】游乐王子，但是霍格沃茨交换生",
+        "title": "看看游乐王子，但是霍格沃茨交换生",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕“游乐王子，但是霍格沃茨交换生”展开"
+          "alt": "游乐王子，但是霍格沃茨交换生；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】游乐王子，但是霍格沃茨交换生",
+        "title": "细看游乐王子，但是霍格沃茨交换生",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕“游乐王子，但是霍格沃茨交换生”展开"
+          "alt": "游乐王子，但是霍格沃茨交换生；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "一个普通周末的完整记录",
+        "title": "玲珑灭灯了，你现在开心了吧！",
         "cover": {
-          "alt": "日常生活片段拼贴"
+          "alt": "玲珑灭灯了，你现在开心了吧！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "在家做一顿丰盛晚餐",
+        "title": "挖矿回来发现兄弟已经建好冢了",
         "cover": {
-          "alt": "餐桌与多道菜肴"
+          "alt": "挖矿回来发现兄弟已经建好冢了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「游乐王子，但是霍格沃茨交换生」背后，还有哪些没说的细节？"
+        "title": "聊聊游乐王子，但是霍格沃茨交换生"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】游乐王子，但是霍格沃茨交换生"
+        "title": "细讲游乐王子，但是霍格沃茨交换生"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】游乐王子，但是霍格沃茨交换生"
+        "title": "新手游乐王子，但是霍格沃茨交换生"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】游乐王子，但是霍格沃茨交换生"
+        "title": "进阶看游乐王子，霍格沃茨交换生"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "游乐王子，不过霍格沃茨交换生",
         "cover": {
-          "alt": "日常生活片段拼贴"
+          "alt": "玲珑灭灯了，你现在开心了吧！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】游乐王子，但是霍格沃茨交换生",
+        "title": "游乐王子，不过霍格沃茨交换生",
         "cover": {
-          "alt": "餐桌与多道菜肴"
+          "alt": "挖矿回来发现兄弟已经建好冢了"
         }
       }
     }

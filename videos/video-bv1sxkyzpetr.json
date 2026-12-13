@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【重点梳理】vibe知识大赏：林则徐",
+        "title": "一起看看林则徐知识大赏",
         "cover": {
-          "alt": "画面以重点梳理为重点，围绕“vibe知识大赏：林则徐”展开"
+          "alt": "vibe知识大赏：林则徐；画面重点呈现重点梳理和入门思路"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【方法拆解】vibe知识大赏：林则徐",
+        "title": "细看林则徐的知识大赏",
         "cover": {
-          "alt": "画面重点呈现方法拆解，围绕“vibe知识大赏：林则徐”展开"
+          "alt": "vibe知识大赏：林则徐；画面重点呈现方法拆解、例题和关键步骤"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "一道典型题的三种解法对比",
+        "title": "这种文物真的存在吗...",
         "cover": {
-          "alt": "黑板上的题目与解题步骤"
+          "alt": "这种文物真的存在吗..."
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末自驾去海边看日落",
+        "title": "和张天琪看个日出废老命了",
         "cover": {
-          "alt": "海边公路与落日"
+          "alt": "和张天琪看个日出废老命了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「vibe知识大赏：林则徐」背后，还有哪些没说的细节？"
+        "title": "林则徐知识大赏快速概览"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【方法与例题】vibe知识大赏：林则徐"
+        "title": "林则徐知识大赏详细解读"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】vibe知识大赏：林则徐"
+        "title": "新手向林则徐知识大赏"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】vibe知识大赏：林则徐"
+        "title": "进阶向林则徐知识大赏"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "vibe知识盛典：林则徐",
         "cover": {
-          "alt": "黑板上的题目与解题步骤"
+          "alt": "这种文物真的存在吗..."
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】vibe知识大赏：林则徐",
+        "title": "vibe知识盛典：林则徐",
         "cover": {
-          "alt": "海边公路与落日"
+          "alt": "和张天琪看个日出废老命了"
         }
       }
     }

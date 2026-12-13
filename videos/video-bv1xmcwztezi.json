@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】用决斗 给大家带来格调龙！【无余】",
+        "title": "试玩用决斗 给大家带来格调龙！【无余】",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“用决斗 给大家带来格调龙！【无余】”展开"
+          "alt": "用决斗 给大家带来格调龙！【无余】；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】用决斗 给大家带来格调龙！【无余】",
+        "title": "复盘用决斗 给大家带来格调龙！【无余】",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“用决斗 给大家带来格调龙！【无余】”展开"
+          "alt": "用决斗 给大家带来格调龙！【无余】；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "高难副本实战：一套阵容从翻车到通关",
+        "title": "【CS2】优雅 永不过时 #081",
         "cover": {
-          "alt": "游戏副本战斗与通关结算画面"
+          "alt": "【CS2】优雅 永不过时 #081"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "凌晨四点的城市，谁还醒着",
+        "title": "网传多年的高端矿泉水到底有多好喝？",
         "cover": {
-          "alt": "凌晨空旷街道与便利店灯光"
+          "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「用决斗 给大家带来格调龙！【无余】」背后，还有哪些没说的细节？"
+        "title": "粗聊用决斗 给大家带来格调龙！【无余】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】用决斗 给大家带来格调龙！【无余】"
+        "title": "详聊用决斗 给大家带来格调龙！【无余】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】用决斗 给大家带来格调龙！【无余】"
+        "title": "初学向用决斗 给大家带来格调龙！【无余】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】用决斗 给大家带来格调龙！【无余】"
+        "title": "深入向用决斗 给大家带来格调龙！【无余】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "用决斗给大家送上格调龙!【无余】",
         "cover": {
-          "alt": "游戏副本战斗与通关结算画面"
+          "alt": "【CS2】优雅 永不过时 #081"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】用决斗 给大家带来格调龙！【无余】",
+        "title": "用决斗给大家送上格调龙!【无余】",
         "cover": {
-          "alt": "凌晨空旷街道与便利店灯光"
+          "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
       }
     }

@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】背着我在家干什么？？？",
+        "title": "看看背着我在家干啥",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕“背着我在家干什么？？？”展开"
+          "alt": "背着我在家干什么；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】背着我在家干什么？？？",
+        "title": "细看背着我在家干啥",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕“背着我在家干什么？？？”展开"
+          "alt": "背着我在家干什么；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "本周值得关注的三个新话题",
+        "title": "“ 夯 级 建 模 ”",
         "cover": {
-          "alt": "桌面上的新闻剪报与笔记"
+          "alt": "“ 夯 级 建 模 ”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "在家做一顿丰盛晚餐",
+        "title": "我约到了【两只沈梦溪】",
         "cover": {
-          "alt": "餐桌与多道菜肴"
+          "alt": "我约到了【两只沈梦溪】"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「背着我在家干什么？？？」背后，还有哪些没说的细节？"
+        "title": "背着我到底在干啥呢？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】背着我在家干什么？？？"
+        "title": "背着我在家忙什么呢？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】背着我在家干什么？？？"
+        "title": "新手问背着我在家干啥"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】背着我在家干什么？？？"
+        "title": "进阶看背着我在家干啥"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "背着我在家做什么？？？",
         "cover": {
-          "alt": "桌面上的新闻剪报与笔记"
+          "alt": "“ 夯 级 建 模 ”"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】背着我在家干什么？？？",
+        "title": "背着我在家做什么？？？",
         "cover": {
-          "alt": "餐桌与多道菜肴"
+          "alt": "我约到了【两只沈梦溪】"
         }
       }
     }

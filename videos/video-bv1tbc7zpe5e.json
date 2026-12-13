@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "smelling like a teenager"
+        "title": "smells like a teen"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】smelling like a teen",
+        "title": "看看smelling like a teen",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕“smelling like a teen”展开"
+          "alt": "smelling like a teen；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】smelling like a teen",
+        "title": "细看smelling like a teen",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕“smelling like a teen”展开"
+          "alt": "smelling like a teen；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "最近发现的三件好用小事",
+        "title": "我因24岁时给祖堂重建捐款上了功德碑（喜）",
         "cover": {
-          "alt": "生活物品与使用场景"
+          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末短途旅行路线",
+        "title": "【无畏契约】《夜临行动》 // 官方预告片",
         "cover": {
-          "alt": "公路与旅行背包"
+          "alt": "【无畏契约】《夜临行动》 // 官方预告片"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「smelling like a teen」背后，还有哪些没说的细节？"
+        "title": "粗聊smelling like a teen"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】smelling like a teen"
+        "title": "详聊smelling like a teen"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】smelling like a teen"
+        "title": "入门向smelling like a teen"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】smelling like a teen"
+        "title": "进阶向smelling like a teen"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "smelling like a teenager",
+        "title": "smells like a teen",
         "cover": {
-          "alt": "生活物品与使用场景"
+          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】smelling like a teen",
+        "title": "smells like a teen",
         "cover": {
-          "alt": "公路与旅行背包"
+          "alt": "【无畏契约】《夜临行动》 // 官方预告片"
         }
       }
     }

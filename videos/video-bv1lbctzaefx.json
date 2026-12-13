@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【观感速评】【極·行迹】2026iG世界赛纪录片",
+        "title": "看看【極·行迹】2026iG世界赛纪录片",
         "cover": {
-          "alt": "画面以观感速评为重点，围绕“【極·行迹】2026iG世界赛纪录片”展开"
+          "alt": "【極·行迹】2026iG世界赛纪录片；画面重点呈现整体观感和观影体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【剧情深挖】【極·行迹】2026iG世界赛纪录片",
+        "title": "细评【極·行迹】2026iG世界赛纪录片",
         "cover": {
-          "alt": "画面重点呈现剧情深挖，围绕“【極·行迹】2026iG世界赛纪录片”展开"
+          "alt": "【極·行迹】2026iG世界赛纪录片；画面重点呈现剧情细节、表演和主题表达"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "年度悬疑片复盘：三个细节早就埋下答案",
+        "title": "有一只 芙宁娜 在草坪上【动画】",
         "cover": {
-          "alt": "悬疑电影关键场景拼图"
+          "alt": "有一只 芙宁娜 在草坪上【动画】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "海边小镇两日散步路线",
+        "title": "东京，可能是全球最图一乐的城市...",
         "cover": {
-          "alt": "海边小镇街道与码头"
+          "alt": "东京，可能是全球最图一乐的城市..."
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「【極·行迹】2026iG世界赛纪录片」背后，还有哪些没说的细节？"
+        "title": "粗聊【極·行迹】2026iG世界赛纪录片"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【剧情与细节】【極·行迹】2026iG世界赛纪录片"
+        "title": "详聊【極·行迹】2026iG世界赛纪录片"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】【極·行迹】2026iG世界赛纪录片"
+        "title": "初学向【極·行迹】2026iG世界赛纪录片"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】【極·行迹】2026iG世界赛纪录片"
+        "title": "深入向【極·行迹】2026iG世界赛纪录片"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【極·行迹】2026iG世界赛纪实片",
         "cover": {
-          "alt": "悬疑电影关键场景拼图"
+          "alt": "有一只 芙宁娜 在草坪上【动画】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】【極·行迹】2026iG世界赛纪录片",
+        "title": "【極·行迹】2026iG世界赛纪实片",
         "cover": {
-          "alt": "海边小镇街道与码头"
+          "alt": "东京，可能是全球最图一乐的城市..."
         }
       }
     }

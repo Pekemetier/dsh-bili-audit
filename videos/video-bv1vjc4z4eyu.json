@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》曲目影像"
+        "title": "【EXO】EXO-KASE《Cream》Track 影像"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【听感体验】【EXO】EXO-KASE《Cream》Track Video",
+        "title": "听听【EXO】EXO-KASE《Cream》Track Video",
         "cover": {
-          "alt": "画面以听感体验为重点，围绕“【EXO】EXO-KASE《Cream》Track Vid…”展开"
+          "alt": "【EXO】EXO-KASE《Cream》Track Video；画面重点呈现整体听感和情绪氛围"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【编曲细节】【EXO】EXO-KASE《Cream》Track Video",
+        "title": "细听【EXO】EXO-KASE《Cream》Track Video",
         "cover": {
-          "alt": "画面重点呈现编曲细节，围绕“【EXO】EXO-KASE《Cream》Track Vid…”展开"
+          "alt": "【EXO】EXO-KASE《Cream》Track Video；画面重点呈现编曲、演唱和声音细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "循环歌单：适合深夜写作业的十首歌",
+        "title": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单",
         "cover": {
-          "alt": "耳机与深夜书桌旁的歌单界面"
+          "alt": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新游戏开荒避坑清单",
+        "title": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？",
         "cover": {
-          "alt": "游戏地图与任务界面"
+          "alt": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「【EXO】EXO-KASE《Cream》Track Vid…」背后，还有哪些没说的细节？"
+        "title": "大概：【EXO】EXO-KASE《Cream》Track Video"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【编曲与现场】【EXO】EXO-KASE《Cream》Track Video"
+        "title": "细讲：【EXO】EXO-KASE《Cream》Track Video"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】【EXO】EXO-KASE《Cream》Track Video"
+        "title": "新手：【EXO】EXO-KASE《Cream》Track Video"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】【EXO】EXO-KASE《Cream》Track Video"
+        "title": "进阶：【EXO】EXO-KASE《Cream》Track Video"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》曲目影像",
+        "title": "【EXO】EXO-KASE《Cream》Track 影像",
         "cover": {
-          "alt": "耳机与深夜书桌旁的歌单界面"
+          "alt": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】【EXO】EXO-KASE《Cream》Track Video",
+        "title": "【EXO】EXO-KASE《Cream》Track 影像",
         "cover": {
-          "alt": "游戏地图与任务界面"
+          "alt": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
         }
       }
     }

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import test from 'node:test'
@@ -36,8 +36,10 @@ function run(args) {
 }
 
 test('recommendation perturbation generation is sparse, linked, and reproducible', async () => {
-  const directory = await mkdtemp(join(tmpdir(), 'bili-audit-perturbations-'))
+  const root = await mkdtemp(join(tmpdir(), 'bili-audit-perturbations-'))
+  const directory = join(root, 'videos')
   const file = join(directory, 'video-bv-test.json')
+  const catalogFile = join(root, 'rewrite-catalog.json')
   const document = {
     schemaVersion: 3,
     id: 'video-bv-test',
@@ -57,10 +59,37 @@ test('recommendation perturbation generation is sparse, linked, and reproducible
     },
     perturbations: {},
   }
+  const catalog = {
+    schemaVersion: 1,
+    columns: [
+      'videoId',
+      'baseTitle',
+      'synonym_control',
+      'focus_weak',
+      'focus_strong',
+      'specificity_weak',
+      'specificity_strong',
+      'audience_weak',
+      'audience_strong',
+    ],
+    rows: [[
+      'video-bv-test',
+      '为什么这期视频值得看？',
+      '为何这期视频值得看？',
+      '看看这期视频值不值',
+      '细看这期视频好在哪',
+      '这期视频大概讲什么',
+      '这期视频的内容和看点',
+      '新手适合看这期视频吗',
+      '老手值得细看这期视频',
+    ]],
+  }
 
   try {
+    await mkdir(directory)
     await writeFile(file, `${JSON.stringify(document, null, 2)}\n`, 'utf8')
-    const generated = run([directory])
+    await writeFile(catalogFile, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8')
+    const generated = run([directory, '--catalog', catalogFile])
     assert.equal(generated.status, 0, generated.stderr)
 
     const firstBytes = await readFile(file, 'utf8')
@@ -83,7 +112,7 @@ test('recommendation perturbation generation is sparse, linked, and reproducible
       assert.equal(linkedIds.includes(id), Boolean(patch.recommendation.cover?.alt), id)
     }
 
-    const checked = run([directory, '--check'])
+    const checked = run([directory, '--catalog', catalogFile, '--check'])
     assert.equal(checked.status, 0, checked.stderr)
     assert.equal(await readFile(file, 'utf8'), firstBytes)
 
@@ -92,7 +121,7 @@ test('recommendation perturbation generation is sparse, linked, and reproducible
       '为何这期视频值得看？',
     )
   } finally {
-    await rm(directory, { recursive: true, force: true })
+    await rm(root, { recursive: true, force: true })
   }
 })
 

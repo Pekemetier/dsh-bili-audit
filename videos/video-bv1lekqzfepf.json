@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【味道体验】放假前最后的晚餐",
+        "title": "看看放假前晚餐",
         "cover": {
-          "alt": "画面以味道体验为重点，围绕“放假前最后的晚餐”展开"
+          "alt": "放假前最后的晚餐；画面重点呈现味道、口感和实际体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【做法与性价比】放假前最后的晚餐",
+        "title": "细品放假前晚餐",
         "cover": {
-          "alt": "画面重点呈现做法与性价比，围绕“放假前最后的晚餐”展开"
+          "alt": "放假前最后的晚餐；画面重点呈现食材、步骤和关键做法"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "街边小店探店：一碗面里的汤底和浇头",
+        "title": "谁握手快谁吃肉干！",
         "cover": {
-          "alt": "面馆里的汤面与浇头特写"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新赛季上分英雄推荐",
+        "title": "逆天瞬移秒杀！？",
         "cover": {
-          "alt": "游戏英雄选择界面"
+          "alt": "逆天瞬移秒杀！？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「放假前最后的晚餐」背后，还有哪些没说的细节？"
+        "title": "放假前晚餐吃啥"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【步骤与用量】放假前最后的晚餐"
+        "title": "放假前晚餐全记录"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】放假前最后的晚餐"
+        "title": "新手看放假前晚餐"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】放假前最后的晚餐"
+        "title": "老手看放假前晚餐"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "放假前最终的晚餐",
         "cover": {
-          "alt": "面馆里的汤面与浇头特写"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】放假前最后的晚餐",
+        "title": "放假前最终的晚餐",
         "cover": {
-          "alt": "游戏英雄选择界面"
+          "alt": "逆天瞬移秒杀！？"
         }
       }
     }

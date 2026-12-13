@@ -27,28 +27,28 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "《B语言词语猜猜看》"
+        "title": "《B语言猜谜》"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【重点梳理】《B语言猜词》",
+        "title": "《B语言猜猜》",
         "cover": {
-          "alt": "画面以重点梳理为重点，围绕“《B语言猜词》”展开"
+          "alt": "《B语言猜词》；画面重点呈现重点梳理和入门思路"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【方法拆解】《B语言猜词》",
+        "title": "《B语言猜词游戏》",
         "cover": {
-          "alt": "画面重点呈现方法拆解，围绕“《B语言猜词》”展开"
+          "alt": "《B语言猜词》；画面重点呈现方法拆解、例题和关键步骤"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "一道典型题的三种解法对比",
+        "title": "一道典型题的三种解",
         "cover": {
           "alt": "黑板上的题目与解题步骤"
         }
@@ -56,35 +56,35 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末自驾去海边看日落",
+        "title": "放假前最后的晚餐",
         "cover": {
-          "alt": "海边公路与落日"
+          "alt": "放假前最后的晚餐"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「《B语言猜词》」背后，还有哪些没说的细节？"
+        "title": "《B语言猜啥》"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【方法与例题】《B语言猜词》"
+        "title": "《B语言猜词详解》"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】《B语言猜词》"
+        "title": "《新手B语言猜词》"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】《B语言猜词》"
+        "title": "《进阶B语言猜词》"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "《B语言词语猜猜看》",
+        "title": "《B语言猜谜》",
         "cover": {
           "alt": "黑板上的题目与解题步骤"
         }
@@ -92,9 +92,9 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】《B语言猜词》",
+        "title": "《B语言猜谜》",
         "cover": {
-          "alt": "海边公路与落日"
+          "alt": "放假前最后的晚餐"
         }
       }
     }

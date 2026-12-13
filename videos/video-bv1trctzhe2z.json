@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】喝完享福去了",
+        "title": "看看喝完享福",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕“喝完享福去了”展开"
+          "alt": "喝完享福去了；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】喝完享福去了",
+        "title": "细品喝完享福",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕“喝完享福去了”展开"
+          "alt": "喝完享福去了；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "最近发现的三件好用小事",
+        "title": "“本该如此”",
         "cover": {
-          "alt": "生活物品与使用场景"
+          "alt": "“本该如此”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末短途旅行路线",
+        "title": "第一次拍吃播",
         "cover": {
-          "alt": "公路与旅行背包"
+          "alt": "第一次拍吃播"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「喝完享福去了」背后，还有哪些没说的细节？"
+        "title": "喝完到底享啥福"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】喝完享福去了"
+        "title": "喝完享福全过程"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】喝完享福去了"
+        "title": "新手也想享福"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】喝完享福去了"
+        "title": "老手也想享福"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "喝完享清福去了",
         "cover": {
-          "alt": "生活物品与使用场景"
+          "alt": "“本该如此”"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】喝完享福去了",
+        "title": "喝完享清福去了",
         "cover": {
-          "alt": "公路与旅行背包"
+          "alt": "第一次拍吃播"
         }
       }
     }

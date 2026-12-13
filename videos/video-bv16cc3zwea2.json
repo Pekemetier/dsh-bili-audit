@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】开子ovo在漫展跳猎空舞",
+        "title": "看开子在漫展跳猎空舞",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“开子ovo在漫展跳猎空舞”展开"
+          "alt": "开子ovo在漫展跳猎空舞；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】开子ovo在漫展跳猎空舞",
+        "title": "细看开子在漫展跳猎空舞",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“开子ovo在漫展跳猎空舞”展开"
+          "alt": "开子ovo在漫展跳猎空舞；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "title": "第二百集：怎么还追着杀？",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "第二百集：怎么还追着杀？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "凌晨四点的城市，谁还醒着",
+        "title": "和张天琪看个日出废老命了",
         "cover": {
-          "alt": "凌晨空旷街道与便利店灯光"
+          "alt": "和张天琪看个日出废老命了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「开子ovo在漫展跳猎空舞」背后，还有哪些没说的细节？"
+        "title": "浅说开子ovo在漫展跳猎空舞"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】开子ovo在漫展跳猎空舞"
+        "title": "深说开子ovo在漫展跳猎空舞"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】开子ovo在漫展跳猎空舞"
+        "title": "新手看开子漫展跳猎空舞"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】开子ovo在漫展跳猎空舞"
+        "title": "进阶看开子漫展跳猎空舞"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "开子ovo在展会跳猎空舞",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "第二百集：怎么还追着杀？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】开子ovo在漫展跳猎空舞",
+        "title": "开子ovo在展会跳猎空舞",
         "cover": {
-          "alt": "凌晨空旷街道与便利店灯光"
+          "alt": "和张天琪看个日出废老命了"
         }
       }
     }

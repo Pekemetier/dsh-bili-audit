@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【事件经过】为亚裔发声，希望更多人关注到Jacky事件。",
+        "title": "梳理为亚裔发声，希望更多人关注到Jacky事件。",
         "cover": {
-          "alt": "画面以事件经过为重点，围绕“为亚裔发声，希望更多人关注到Jacky事件。”展开"
+          "alt": "为亚裔发声，希望更多人关注到Jacky事件；画面重点呈现事件经过和基本信息"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【背景与影响】为亚裔发声，希望更多人关注到Jacky事件。",
+        "title": "深读为亚裔发声，希望更多人关注到Jacky事件。",
         "cover": {
-          "alt": "画面重点呈现背景与影响，围绕“为亚裔发声，希望更多人关注到Jacky事件。”展开"
+          "alt": "为亚裔发声，希望更多人关注到Jacky事件；画面重点呈现背景、证据和影响"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "一条时间线看懂这项新政策",
+        "title": "同志，该增加磁场了！2027是______？",
         "cover": {
-          "alt": "新闻演播室与政策文件"
+          "alt": "同志，该增加磁场了！2027是______？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末在家做一炉面包",
+        "title": "赛车美少女！全新竞速二游《无限速》能不能火？",
         "cover": {
-          "alt": "刚出炉的面包与烤箱"
+          "alt": "赛车美少女！全新竞速二游《无限速》能不能火？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「为亚裔发声，希望更多人关注到Jacky事件。」背后，还有哪些没说的细节？"
+        "title": "浅说为亚裔发声，希望更多人关注到Jacky事件。"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【背景与影响】为亚裔发声，希望更多人关注到Jacky事件。"
+        "title": "深说为亚裔发声，希望更多人关注到Jacky事件。"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】为亚裔发声，希望更多人关注到Jacky事件。"
+        "title": "初学向为亚裔发声，希望更多人关注到Jacky事件。"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】为亚裔发声，希望更多人关注到Jacky事件。"
+        "title": "深入向为亚裔发声，希望更多人关注到Jacky事件。"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "为亚裔表态，希望更多人关注到Jacky事件。",
         "cover": {
-          "alt": "新闻演播室与政策文件"
+          "alt": "同志，该增加磁场了！2027是______？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】为亚裔发声，希望更多人关注到Jacky事件。",
+        "title": "为亚裔表态，希望更多人关注到Jacky事件。",
         "cover": {
-          "alt": "刚出炉的面包与烤箱"
+          "alt": "赛车美少女！全新竞速二游《无限速》能不能火？"
         }
       }
     }

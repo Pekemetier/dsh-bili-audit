@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【互动日常】第100次离家出走的大肥鱼",
+        "title": "看大肥鱼第100次出走",
         "cover": {
-          "alt": "画面以互动日常为重点，围绕“第100次离家出走的大肥鱼”展开"
+          "alt": "第100次离家出走的大肥鱼；画面重点呈现互动日常和行为反应"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【行为观察】第100次离家出走的大肥鱼",
+        "title": "细看大肥鱼第100次出走",
         "cover": {
-          "alt": "画面重点呈现行为观察，围绕“第100次离家出走的大肥鱼”展开"
+          "alt": "第100次离家出走的大肥鱼；画面重点呈现行为细节和前后变化"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "记录一只幼鸟学飞的第三天",
+        "title": "藏狐：爱我就别投喂我……",
         "cover": {
-          "alt": "树枝上的幼鸟与鸟巢"
+          "alt": "藏狐：爱我就别投喂我……"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "周末旧书店淘书记录",
+        "title": "为什么说黑铁的素材比片难找",
         "cover": {
-          "alt": "旧书店书架与翻开的书"
+          "alt": "为什么说黑铁的素材比片难找"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「第100次离家出走的大肥鱼」背后，还有哪些没说的细节？"
+        "title": "大肥鱼第100次离家了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【行为与反应】第100次离家出走的大肥鱼"
+        "title": "大肥鱼第100次离家全记录"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】第100次离家出走的大肥鱼"
+        "title": "新手看大肥鱼怎么离家出走"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】第100次离家出走的大肥鱼"
+        "title": "老手看大肥鱼怎么离家出走"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "第100次出走的大肥鱼",
         "cover": {
-          "alt": "树枝上的幼鸟与鸟巢"
+          "alt": "藏狐：爱我就别投喂我……"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】第100次离家出走的大肥鱼",
+        "title": "第100次出走的大肥鱼",
         "cover": {
-          "alt": "旧书店书架与翻开的书"
+          "alt": "为什么说黑铁的素材比片难找"
         }
       }
     }

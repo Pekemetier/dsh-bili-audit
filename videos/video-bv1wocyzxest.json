@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【玩法体验】如果明日方舟有狙击1v1锦标赛",
+        "title": "试想明日方舟有狙击1v1锦标赛",
         "cover": {
-          "alt": "画面以玩法体验为重点，围绕“如果明日方舟有狙击1v1锦标赛”展开"
+          "alt": "如果明日方舟有狙击1v1锦标赛；画面重点呈现实际试玩和玩法感受"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【实战复盘】如果明日方舟有狙击1v1锦标赛",
+        "title": "推演明日方舟有狙击1v1锦标赛",
         "cover": {
-          "alt": "画面重点呈现实战复盘，围绕“如果明日方舟有狙击1v1锦标赛”展开"
+          "alt": "如果明日方舟有狙击1v1锦标赛；画面重点呈现实战过程、关键决策和结果复盘"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "title": "每升一级，就切换我的世界版本！",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "每升一级，就切换我的世界版本！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "在家复刻街边烤冷面",
+        "title": "MJ宇宙校园浣彩霞吃浣熊陷汤圆",
         "cover": {
-          "alt": "铁板烤冷面与配菜特写"
+          "alt": "MJ宇宙校园浣彩霞吃浣熊陷汤圆"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「如果明日方舟有狙击1v1锦标赛」背后，还有哪些没说的细节？"
+        "title": "先聊如果明日方舟有狙击1v1锦标赛"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【机制与实战】如果明日方舟有狙击1v1锦标赛"
+        "title": "拆解如果明日方舟有狙击1v1锦标赛"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】如果明日方舟有狙击1v1锦标赛"
+        "title": "初看如果明日方舟有狙击1v1锦标赛"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】如果明日方舟有狙击1v1锦标赛"
+        "title": "深入如果明日方舟有狙击1v1锦标赛"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "假如明日方舟有狙击1v1锦标赛",
         "cover": {
-          "alt": "游戏角色站在开放世界地图的资源点旁"
+          "alt": "每升一级，就切换我的世界版本！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】如果明日方舟有狙击1v1锦标赛",
+        "title": "假如明日方舟有狙击1v1锦标赛",
         "cover": {
-          "alt": "铁板烤冷面与配菜特写"
+          "alt": "MJ宇宙校园浣彩霞吃浣熊陷汤圆"
         }
       }
     }

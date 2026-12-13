@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【听感体验】晚安，麻枝准",
+        "title": "聊聊晚安麻枝准",
         "cover": {
-          "alt": "画面以听感体验为重点，围绕“晚安，麻枝准”展开"
+          "alt": "晚安，麻枝准；画面重点呈现整体听感和情绪氛围"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【编曲细节】晚安，麻枝准",
+        "title": "细说晚安麻枝准",
         "cover": {
-          "alt": "画面重点呈现编曲细节，围绕“晚安，麻枝准”展开"
+          "alt": "晚安，麻枝准；画面重点呈现编曲、演唱和声音细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "现场版和录音室版对比，差别到底在哪",
+        "title": "又遇新欢！",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "又遇新欢！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新手第一次做红烧肉",
+        "title": "第一次拍吃播",
         "cover": {
-          "alt": "锅里正在上色的红烧肉"
+          "alt": "第一次拍吃播"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「晚安，麻枝准」背后，还有哪些没说的细节？"
+        "title": "晚安，说说麻枝准"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【编曲与现场】晚安，麻枝准"
+        "title": "晚安，细说麻枝准"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】晚安，麻枝准"
+        "title": "晚安，新手麻枝准"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】晚安，麻枝准"
+        "title": "晚安，进阶麻枝准"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "晚安，致麻枝准",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "又遇新欢！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】晚安，麻枝准",
+        "title": "晚安，致麻枝准",
         "cover": {
-          "alt": "锅里正在上色的红烧肉"
+          "alt": "第一次拍吃播"
         }
       }
     }

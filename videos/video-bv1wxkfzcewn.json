@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【氛围体验】【假如丧尸病毒爆发】",
+        "title": "【假如丧尸围城】",
         "cover": {
-          "alt": "画面以氛围体验为重点，围绕“【假如丧尸病毒爆发】”展开"
+          "alt": "【假如丧尸病毒爆发】；画面重点呈现故事氛围和情节走向"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【悬念解析】【假如丧尸病毒爆发】",
+        "title": "【细看丧尸病毒爆发】",
         "cover": {
-          "alt": "画面重点呈现悬念解析，围绕“【假如丧尸病毒爆发】”展开"
+          "alt": "【假如丧尸病毒爆发】；画面重点呈现线索、伏笔和关键设定"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "一条规则写错的生存指南，把所有人困住了",
+        "title": "是谁要看的成女合集",
         "cover": {
-          "alt": "手写规则纸与昏暗房间"
+          "alt": "是谁要看的成女合集"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新款笔记本续航实测",
+        "title": "审稿，是一场玄学仪式",
         "cover": {
-          "alt": "笔记本与续航测试界面"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「【假如丧尸病毒爆发】」背后，还有哪些没说的细节？"
+        "title": "【丧尸病毒要是爆发】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【线索与悬念】【假如丧尸病毒爆发】"
+        "title": "【丧尸病毒爆发推演】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】【假如丧尸病毒爆发】"
+        "title": "【新手看丧尸爆发】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】【假如丧尸病毒爆发】"
+        "title": "【老手看丧尸爆发】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【假如丧尸病毒暴发】",
         "cover": {
-          "alt": "手写规则纸与昏暗房间"
+          "alt": "是谁要看的成女合集"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】【假如丧尸病毒爆发】",
+        "title": "【假如丧尸病毒暴发】",
         "cover": {
-          "alt": "笔记本与续航测试界面"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     }

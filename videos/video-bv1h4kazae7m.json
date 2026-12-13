@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【观感速评】《灭霸：黄金宝藏》2026.【AI全民制作人】",
+        "title": "看看《灭霸：黄金宝藏》2026.【AI全民制作人】",
         "cover": {
-          "alt": "画面以观感速评为重点，围绕“《灭霸：黄金宝藏》2026.【AI全民制作人】”展开"
+          "alt": "《灭霸：黄金宝藏》2026.【AI全民制作人】；画面重点呈现整体观感和观影体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【剧情深挖】《灭霸：黄金宝藏》2026.【AI全民制作人】",
+        "title": "细评《灭霸：黄金宝藏》2026.【AI全民制作人】",
         "cover": {
-          "alt": "画面重点呈现剧情深挖，围绕“《灭霸：黄金宝藏》2026.【AI全民制作人】”展开"
+          "alt": "《灭霸：黄金宝藏》2026.【AI全民制作人】；画面重点呈现剧情细节、表演和主题表达"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "新片无剧透测评：节奏和表演值不值得进影院",
+        "title": "《向南》动画    happywan漫画分镜",
         "cover": {
-          "alt": "电影院银幕与观众背影"
+          "alt": "《向南》动画    happywan漫画分镜"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "厨房收纳改造：把台面彻底清空",
+        "title": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！",
         "cover": {
-          "alt": "整洁厨房与分层收纳盒"
+          "alt": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「《灭霸：黄金宝藏》2026.【AI全民制作人】」背后，还有哪些没说的细节？"
+        "title": "先聊《灭霸：黄金宝藏》2026.【AI全民制作人】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【剧情与细节】《灭霸：黄金宝藏》2026.【AI全民制作人】"
+        "title": "拆解《灭霸：黄金宝藏》2026.【AI全民制作人】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】《灭霸：黄金宝藏》2026.【AI全民制作人】"
+        "title": "入门向《灭霸：黄金宝藏》2026.【AI全民制作人】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】《灭霸：黄金宝藏》2026.【AI全民制作人】"
+        "title": "进阶向《灭霸：黄金宝藏》2026.【AI全民制作人】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "《灭霸：黄金宝藏》2026，【AI全民制作人】",
         "cover": {
-          "alt": "电影院银幕与观众背影"
+          "alt": "《向南》动画    happywan漫画分镜"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】《灭霸：黄金宝藏》2026.【AI全民制作人】",
+        "title": "《灭霸：黄金宝藏》2026，【AI全民制作人】",
         "cover": {
-          "alt": "整洁厨房与分层收纳盒"
+          "alt": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
         }
       }
     }

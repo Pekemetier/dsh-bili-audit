@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【听感体验】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
+        "title": "听听循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
         "cover": {
-          "alt": "画面以听感体验为重点，围绕“循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd f…”展开"
+          "alt": "循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】；画面重点呈现整体听感和情绪氛围"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【编曲细节】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
+        "title": "细听循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
         "cover": {
-          "alt": "画面重点呈现编曲细节，围绕“循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd f…”展开"
+          "alt": "循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】；画面重点呈现编曲、演唱和声音细节"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "现场版和录音室版对比，差别到底在哪",
+        "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "新手第一次做红烧肉",
+        "title": "星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊",
         "cover": {
-          "alt": "锅里正在上色的红烧肉"
+          "alt": "星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd f…」背后，还有哪些没说的细节？"
+        "title": "大概：循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【编曲与现场】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+        "title": "细讲：循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+        "title": "新手：循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+        "title": "进阶：循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "循环歌单|“恍恍惚惚又一年”【最终一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
         "cover": {
-          "alt": "舞台现场与录音棚控制台对比"
+          "alt": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
+        "title": "循环歌单|“恍恍惚惚又一年”【最终一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
         "cover": {
-          "alt": "锅里正在上色的红烧肉"
+          "alt": "星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊"
         }
       }
     }

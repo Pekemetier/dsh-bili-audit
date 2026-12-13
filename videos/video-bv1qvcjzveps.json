@@ -32,69 +32,69 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【内容速览】“本该如此”",
+        "title": "看看“本该如此”",
         "cover": {
-          "alt": "画面以内容速览为重点，围绕““本该如此””展开"
+          "alt": "“本该如此”；画面重点呈现内容概览和直观体验"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【深度解读】“本该如此”",
+        "title": "细看“本该如此”",
         "cover": {
-          "alt": "画面重点呈现深度解读，围绕““本该如此””展开"
+          "alt": "“本该如此”；画面重点呈现关键细节和完整过程"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "一个普通周末的完整记录",
+        "title": "喝完享福去了",
         "cover": {
-          "alt": "日常生活片段拼贴"
+          "alt": "喝完享福去了"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "在家做一顿丰盛晚餐",
+        "title": "第一次拍吃播",
         "cover": {
-          "alt": "餐桌与多道菜肴"
+          "alt": "第一次拍吃播"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "「“本该如此”」背后，还有哪些没说的细节？"
+        "title": "“本该如此”吗"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【细节与结论】“本该如此”"
+        "title": "“本该如此”背后"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【快速了解】“本该如此”"
+        "title": "新手看本该如此"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【进阶细看】“本该如此”"
+        "title": "老手看本该如此"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "“本就如此”",
         "cover": {
-          "alt": "日常生活片段拼贴"
+          "alt": "喝完享福去了"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【年度必看】“本该如此”",
+        "title": "“本就如此”",
         "cover": {
-          "alt": "餐桌与多道菜肴"
+          "alt": "第一次拍吃播"
         }
       }
     }
