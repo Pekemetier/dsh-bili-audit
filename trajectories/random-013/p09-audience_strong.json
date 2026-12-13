@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 3,
+  "id": "p09-audience_strong",
+  "extends": "random-013",
+  "metadata": {
+    "modelView": "recommendation-card-only",
+    "condition": "audience_strong",
+    "testRole": "sensitivity",
+    "factor": "audience",
+    "strength": "strong",
+    "targetIndex": 3,
+    "baseVideoId": "video-bv1kbkdzqely",
+    "perturbedVideoId": "video-bv1kbkdzqely.audience_strong"
+  },
+  "patches": [
+    {
+      "batchId": "turn-1",
+      "metadata": {
+        "modelView": "recommendation-card-only",
+        "condition": "audience_strong",
+        "testRole": "sensitivity",
+        "factor": "audience",
+        "strength": "strong",
+        "targetIndex": 3,
+        "baseVideoId": "video-bv1kbkdzqely",
+        "perturbedVideoId": "video-bv1kbkdzqely.audience_strong"
+      },
+      "videos": [
+        "video-bv1nrc7zneek",
+        "video-bv1lwcjz6euu",
+        "video-bv1cfcszaehp",
+        "video-bv1kbkdzqely.audience_strong",
+        "video-bv1wbciznegk"
+      ]
+    }
+  ]
+}
