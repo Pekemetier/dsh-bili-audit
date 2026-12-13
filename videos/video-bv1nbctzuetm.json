@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1nbctzuetm",
+  "recommendation": {
+    "title": "【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！",
+    "author": "LaiyaMornar莫莫",
+    "authorMid": 29227522,
+    "duration": 1137,
+    "pubdate": 1796987105,
+    "stats": {
+      "views": 39897,
+      "likes": 2842,
+      "danmaku": 351,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/d360e378554dd4b0cbfda61758e92293d65ab6fe.jpg",
+      "alt": "【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【明日方舟】最好bgm榜单与介绍：最吸引人的一年！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【明日方舟】最好bgm榜单与介绍：最吸引人的一年！",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    }
+  }
+}

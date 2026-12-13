@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1eykdzjeea",
+  "recommendation": {
+    "title": "第二百集：怎么还追着杀？",
+    "author": "在下逗宗",
+    "authorMid": 3494369006979716,
+    "duration": 285,
+    "pubdate": 1797048000,
+    "stats": {
+      "views": 18533,
+      "likes": 3120,
+      "danmaku": 103,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/73317cef8e6223a5b37184937d602d26abeb7e36.jpg",
+      "alt": "第二百集：怎么还追着杀？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "第二百集：怎样还追着杀？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】第二百集：怎么还追着杀？",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“第二百集：怎么还追着杀？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】第二百集：怎么还追着杀？",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“第二百集：怎么还追着杀？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "凌晨四点的城市，谁还醒着",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「第二百集：怎么还追着杀？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】第二百集：怎么还追着杀？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】第二百集：怎么还追着杀？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】第二百集：怎么还追着杀？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "第二百集：怎样还追着杀？",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】第二百集：怎么还追着杀？",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    }
+  }
+}

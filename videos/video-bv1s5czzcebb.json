@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1s5czzcebb",
+  "recommendation": {
+    "title": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】",
+    "author": "匿名Tian",
+    "authorMid": 494650589,
+    "duration": 828,
+    "pubdate": 1797057000,
+    "stats": {
+      "views": 38530,
+      "likes": 5936,
+      "danmaku": 450,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/0fc87507cb97a65d3e482a2f8d8ac1006499a8e9.jpg",
+      "alt": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "你的游戏出现了故障！不要相信这里的实体！【A Breach Happened[4]】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“你的游戏出现了漏洞！不要相信这里的实体！【A Breach…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“你的游戏出现了漏洞！不要相信这里的实体！【A Breach…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「你的游戏出现了漏洞！不要相信这里的实体！【A Breach…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "你的游戏出现了故障！不要相信这里的实体！【A Breach Happened[4]】",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    }
+  }
+}

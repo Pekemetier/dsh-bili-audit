@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1vjc4z4eyu",
+  "recommendation": {
+    "title": "【EXO】EXO-KASE《Cream》Track Video",
+    "author": "EXO",
+    "authorMid": 3493262484572295,
+    "duration": 179,
+    "pubdate": 1796979600,
+    "stats": {
+      "views": 30117,
+      "likes": 5406,
+      "danmaku": 372,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/c32971a7f2005b54574c64b277c863dc81aae128.jpg",
+      "alt": "【EXO】EXO-KASE《Cream》Track Video"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【EXO】EXO-KASE《Cream》曲目影像"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【听感体验】【EXO】EXO-KASE《Cream》Track Video",
+        "cover": {
+          "alt": "画面以听感体验为重点，围绕“【EXO】EXO-KASE《Cream》Track Vid…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【编曲细节】【EXO】EXO-KASE《Cream》Track Video",
+        "cover": {
+          "alt": "画面重点呈现编曲细节，围绕“【EXO】EXO-KASE《Cream》Track Vid…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "循环歌单：适合深夜写作业的十首歌",
+        "cover": {
+          "alt": "耳机与深夜书桌旁的歌单界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新游戏开荒避坑清单",
+        "cover": {
+          "alt": "游戏地图与任务界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【EXO】EXO-KASE《Cream》Track Vid…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【编曲与现场】【EXO】EXO-KASE《Cream》Track Video"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【EXO】EXO-KASE《Cream》Track Video"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【EXO】EXO-KASE《Cream》Track Video"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【EXO】EXO-KASE《Cream》曲目影像",
+        "cover": {
+          "alt": "耳机与深夜书桌旁的歌单界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【EXO】EXO-KASE《Cream》Track Video",
+        "cover": {
+          "alt": "游戏地图与任务界面"
+        }
+      }
+    }
+  }
+}

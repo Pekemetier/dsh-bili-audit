@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1htc7zceec",
+  "recommendation": {
+    "title": "三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸的？",
+    "author": "缪尚咖啡馆",
+    "authorMid": 1288996695,
+    "duration": 1305,
+    "pubdate": 1796894468,
+    "stats": {
+      "views": 356843,
+      "likes": 16923,
+      "danmaku": 2503,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/3a85d45911d69abf7685e1fda03c22d0308d4421.jpg",
+      "alt": "三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸的？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "三亿美元打造闻屁大作！《漫威金刚狼》是怎样被一步步彻底搞砸的？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【观感速评】三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸的？",
+        "cover": {
+          "alt": "画面以观感速评为重点，围绕“三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【剧情深挖】三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸的？",
+        "cover": {
+          "alt": "画面重点呈现剧情深挖，围绕“三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "老电影重看：十年后我注意到了另一层主题",
+        "cover": {
+          "alt": "老电影胶片与经典镜头"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "羽毛球双打站位一次讲清",
+        "cover": {
+          "alt": "羽毛球双打球员站位示意"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【剧情与细节】三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸的？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸的？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸的？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "三亿美元打造闻屁大作！《漫威金刚狼》是怎样被一步步彻底搞砸的？",
+        "cover": {
+          "alt": "老电影胶片与经典镜头"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸的？",
+        "cover": {
+          "alt": "羽毛球双打球员站位示意"
+        }
+      }
+    }
+  }
+}

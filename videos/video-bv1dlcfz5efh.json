@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1dlcfz5efh",
+  "recommendation": {
+    "title": "自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事",
+    "author": "TK张世臻自驾环球中",
+    "authorMid": 696806207,
+    "duration": 786,
+    "pubdate": 1796732033,
+    "stats": {
+      "views": 450322,
+      "likes": 38461,
+      "danmaku": 722,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/06032aeed5ddbba9b50f10567bdfb65408d1cbd4.jpg",
+      "alt": "自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "自驾环球，穿越世界上凶杀率最高的国家之一，路上发生了太多意向不到的事"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【路线体验】自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事",
+        "cover": {
+          "alt": "画面以路线体验为重点，围绕“自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【避坑攻略】自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事",
+        "cover": {
+          "alt": "画面重点呈现避坑攻略，围绕“自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "三天两夜小城慢游：路线、住宿和花费",
+        "cover": {
+          "alt": "小城街巷与旅行行李"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家做一锅咖喱饭",
+        "cover": {
+          "alt": "咖喱饭与厨房台面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【路线与花费】自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "自驾环球，穿越世界上凶杀率最高的国家之一，路上发生了太多意向不到的事",
+        "cover": {
+          "alt": "小城街巷与旅行行李"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事",
+        "cover": {
+          "alt": "咖喱饭与厨房台面"
+        }
+      }
+    }
+  }
+}

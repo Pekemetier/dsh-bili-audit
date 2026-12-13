@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1n4c3ziemk",
+  "recommendation": {
+    "title": "循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
+    "author": "无忧_Carefree",
+    "authorMid": 632449531,
+    "duration": 2597,
+    "pubdate": 1796558825,
+    "stats": {
+      "views": 68331,
+      "likes": 10516,
+      "danmaku": 3046,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/37b54ee62844a88beafbe9da5c5c8cc225c2b620.jpg",
+      "alt": "循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "循环歌单|“恍恍惚惚又一年”【最终一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【听感体验】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
+        "cover": {
+          "alt": "画面以听感体验为重点，围绕“循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd f…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【编曲细节】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
+        "cover": {
+          "alt": "画面重点呈现编曲细节，围绕“循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd f…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "现场版和录音室版对比，差别到底在哪",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新手第一次做红烧肉",
+        "cover": {
+          "alt": "锅里正在上色的红烧肉"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd f…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【编曲与现场】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "循环歌单|“恍恍惚惚又一年”【最终一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
+        "cover": {
+          "alt": "锅里正在上色的红烧肉"
+        }
+      }
+    }
+  }
+}

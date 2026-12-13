@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1knckzlert",
+  "recommendation": {
+    "title": "67宿舍校园跑没跑完，这下惨了",
+    "author": "小猪P_",
+    "authorMid": 2283296,
+    "duration": 237,
+    "pubdate": 1796526000,
+    "stats": {
+      "views": 3137379,
+      "likes": 174240,
+      "danmaku": 1237,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/22994d7f6f4132aeb3f80d9ee8b5b4597e0fbec7.jpg",
+      "alt": "67宿舍校园跑没跑完，这下惨了"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "67宿舍校园跑没跑完，这下糟了"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【日常记录】67宿舍校园跑没跑完，这下惨了",
+        "cover": {
+          "alt": "画面以日常记录为重点，围绕“67宿舍校园跑没跑完，这下惨了”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【真实细节】67宿舍校园跑没跑完，这下惨了",
+        "cover": {
+          "alt": "画面重点呈现真实细节，围绕“67宿舍校园跑没跑完，这下惨了”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "和家里人一起准备一顿晚饭",
+        "cover": {
+          "alt": "家庭餐桌与厨房"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "城市周边徒步路线分享",
+        "cover": {
+          "alt": "山路与徒步背包"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「67宿舍校园跑没跑完，这下惨了」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【过程与细节】67宿舍校园跑没跑完，这下惨了"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】67宿舍校园跑没跑完，这下惨了"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】67宿舍校园跑没跑完，这下惨了"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "67宿舍校园跑没跑完，这下糟了",
+        "cover": {
+          "alt": "家庭餐桌与厨房"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】67宿舍校园跑没跑完，这下惨了",
+        "cover": {
+          "alt": "山路与徒步背包"
+        }
+      }
+    }
+  }
+}

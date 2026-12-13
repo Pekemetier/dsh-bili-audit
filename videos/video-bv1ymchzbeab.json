@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1ymchzbeab",
+  "recommendation": {
+    "title": "网传多年的高端矿泉水到底有多好喝？",
+    "author": "搞事明天吃什么",
+    "authorMid": 1151638210,
+    "duration": 495,
+    "pubdate": 1796915614,
+    "stats": {
+      "views": 188766,
+      "likes": 13752,
+      "danmaku": 666,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/3ba64ed2afc41ed1a77eaaa0d6499fbfa044f274.jpg",
+      "alt": "网传多年的高端矿泉水到底有多好喝？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "网传多年的高端矿泉水究竟有多好喝？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【味道体验】网传多年的高端矿泉水到底有多好喝？",
+        "cover": {
+          "alt": "画面以味道体验为重点，围绕“网传多年的高端矿泉水到底有多好喝？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【做法与性价比】网传多年的高端矿泉水到底有多好喝？",
+        "cover": {
+          "alt": "画面重点呈现做法与性价比，围绕“网传多年的高端矿泉水到底有多好喝？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "街边小店探店：一碗面里的汤底和浇头",
+        "cover": {
+          "alt": "面馆里的汤面与浇头特写"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新赛季上分英雄推荐",
+        "cover": {
+          "alt": "游戏英雄选择界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「网传多年的高端矿泉水到底有多好喝？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【步骤与用量】网传多年的高端矿泉水到底有多好喝？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】网传多年的高端矿泉水到底有多好喝？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】网传多年的高端矿泉水到底有多好喝？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "网传多年的高端矿泉水究竟有多好喝？",
+        "cover": {
+          "alt": "面馆里的汤面与浇头特写"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】网传多年的高端矿泉水到底有多好喝？",
+        "cover": {
+          "alt": "游戏英雄选择界面"
+        }
+      }
+    }
+  }
+}

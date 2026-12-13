@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1wecxzmehc",
+  "recommendation": {
+    "title": "打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛",
+    "author": "ご光影的故事ご",
+    "authorMid": 226120153,
+    "duration": 580,
+    "pubdate": 1796975979,
+    "stats": {
+      "views": 167834,
+      "likes": 8541,
+      "danmaku": 546,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/84d5ac269b7e66740f7ecb0b9668008cd295459e.jpg",
+      "alt": "打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "终结安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【比赛亮点】打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛",
+        "cover": {
+          "alt": "画面以比赛亮点为重点，围绕“打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【战术复盘】打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛",
+        "cover": {
+          "alt": "画面重点呈现战术复盘，围绕“打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "这场逆转是怎么发生的：关键回合逐球复盘",
+        "cover": {
+          "alt": "球场关键回合与比分牌"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周早餐不重样",
+        "cover": {
+          "alt": "早餐桌与多份餐点"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【数据与战术】打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "终结安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛",
+        "cover": {
+          "alt": "球场关键回合与比分牌"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛",
+        "cover": {
+          "alt": "早餐桌与多份餐点"
+        }
+      }
+    }
+  }
+}

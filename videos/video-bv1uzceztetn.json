@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1uzceztetn",
+  "recommendation": {
+    "title": "每升一级，就切换我的世界版本！",
+    "author": "小橙子姐姐",
+    "authorMid": 35734399,
+    "duration": 849,
+    "pubdate": 1797033900,
+    "stats": {
+      "views": 167105,
+      "likes": 11780,
+      "danmaku": 1743,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/60f33d1965a640bd8d48a7dc5b87b85df8c2e6aa.jpg",
+      "alt": "每升一级，就切换我的世界版本！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "每升一级，就更换我的世界版本！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】每升一级，就切换我的世界版本！",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“每升一级，就切换我的世界版本！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】每升一级，就切换我的世界版本！",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“每升一级，就切换我的世界版本！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "高难副本实战：一套阵容从翻车到通关",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "凌晨四点的城市，谁还醒着",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「每升一级，就切换我的世界版本！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】每升一级，就切换我的世界版本！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】每升一级，就切换我的世界版本！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】每升一级，就切换我的世界版本！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "每升一级，就更换我的世界版本！",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】每升一级，就切换我的世界版本！",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv12rcjzqe4p",
+  "recommendation": {
+    "title": "【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！",
+    "author": "晓艳英语四级",
+    "authorMid": 1987051821,
+    "duration": 1428,
+    "pubdate": 1796892062,
+    "stats": {
+      "views": 154770,
+      "likes": 14923,
+      "danmaku": 148,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/ebb58a269fd4a585ad9910d4d8e38a850ee88e99.jpg",
+      "alt": "【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【20分钟快速通关四六级】四大题型的得分技巧、听读写译抢分焚决！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【重点梳理】【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！",
+        "cover": {
+          "alt": "画面以重点梳理为重点，围绕“【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【方法拆解】【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！",
+        "cover": {
+          "alt": "画面重点呈现方法拆解，围绕“【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "背不下来时，试试这套分块复习法",
+        "cover": {
+          "alt": "复习计划表与计时器"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末自驾去海边看日落",
+        "cover": {
+          "alt": "海边公路与落日"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【方法与例题】【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【20分钟快速通关四六级】四大题型的得分技巧、听读写译抢分焚决！",
+        "cover": {
+          "alt": "复习计划表与计时器"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！",
+        "cover": {
+          "alt": "海边公路与落日"
+        }
+      }
+    }
+  }
+}

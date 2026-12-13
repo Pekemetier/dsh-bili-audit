@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1qbcvzlejf",
+  "recommendation": {
+    "title": "是谁要看的成女合集",
+    "author": "寝子ovo",
+    "authorMid": 33069726,
+    "duration": 31,
+    "pubdate": 1796813121,
+    "stats": {
+      "views": 203993,
+      "likes": 56949,
+      "danmaku": 69,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/7832a83fab80191a20616ccec157f1cdd59db663.jpg",
+      "alt": "是谁要看的成女合集"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "是谁想看的成女合集"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【剧情观感】是谁要看的成女合集",
+        "cover": {
+          "alt": "画面以剧情观感为重点，围绕“是谁要看的成女合集”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【角色深读】是谁要看的成女合集",
+        "cover": {
+          "alt": "画面重点呈现角色深读，围绕“是谁要看的成女合集”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本周动画片单：三部适合连看的作品",
+        "cover": {
+          "alt": "三部动画海报并排陈列"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "用实测数据挑一把办公椅",
+        "cover": {
+          "alt": "办公椅在房间里的多角度展示"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「是谁要看的成女合集」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【分镜与角色】是谁要看的成女合集"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】是谁要看的成女合集"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】是谁要看的成女合集"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "是谁想看的成女合集",
+        "cover": {
+          "alt": "三部动画海报并排陈列"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】是谁要看的成女合集",
+        "cover": {
+          "alt": "办公椅在房间里的多角度展示"
+        }
+      }
+    }
+  }
+}

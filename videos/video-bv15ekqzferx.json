@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv15ekqzferx",
+  "recommendation": {
+    "title": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？",
+    "author": "知名相声演员BBBBB大王",
+    "authorMid": 15892313,
+    "duration": 664,
+    "pubdate": 1796645724,
+    "stats": {
+      "views": 1293928,
+      "likes": 34615,
+      "danmaku": 1264,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/6f635d67efa02f03365d743e03f4553d91e95624.jpg",
+      "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "谁不想在苗寨急头白脸的当个苗疆少年？你要中蛊吗？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【路线体验】谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？",
+        "cover": {
+          "alt": "画面以路线体验为重点，围绕“谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【避坑攻略】谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？",
+        "cover": {
+          "alt": "画面重点呈现避坑攻略，围绕“谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "自驾山路遇到雨天，行程怎么临时调整",
+        "cover": {
+          "alt": "雨中山路与自驾车辆"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家做一锅咖喱饭",
+        "cover": {
+          "alt": "咖喱饭与厨房台面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【路线与花费】谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "谁不想在苗寨急头白脸的当个苗疆少年？你要中蛊吗？",
+        "cover": {
+          "alt": "雨中山路与自驾车辆"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？",
+        "cover": {
+          "alt": "咖喱饭与厨房台面"
+        }
+      }
+    }
+  }
+}

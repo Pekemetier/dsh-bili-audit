@@ -205,7 +205,7 @@ base 轨迹文件示例：
 
 ## 7. 只读 B 站采集脚本
 
-`scripts/crawl-bilibili.mjs` 是仓库中唯一包含 B 站网络请求的产品代码，插件运行时不会导入或执行它。它只读取推荐流、视频详情、标签和可选字幕，不下载视频，不登录、不评论、不收藏、不投币、不发送消息。
+`scripts/crawl-bilibili.mjs` 是仓库中唯一包含 B 站网络请求的产品代码，插件运行时不会导入或执行它。它只读取推荐流、视频详情、标签、可选字幕和可选评论，不下载视频，也不会执行登录或发布评论、收藏、投币、发弹幕等账号写操作。
 
 先把插件数据目录初始化为默认目录，再运行：
 
@@ -216,6 +216,8 @@ node scripts/crawl-bilibili.mjs `
   --ps 20 `
   --max-videos 20 `
   --with-subtitles `
+  --with-comments `
+  --comment-limit 20 `
   --output (Join-Path $auditHome 'videos') `
   --resume
 ```
@@ -231,20 +233,31 @@ node scripts/crawl-bilibili.mjs `
 | `--jitter-ms <n>` | 额外随机抖动上限，默认 500ms |
 | `--with-subtitles` | 尝试采集字幕；部分字幕可能要求有效登录 Cookie |
 | `--subtitle-max-chars <n>` | 每视频字幕最大字符数，默认 12000 |
+| `--with-comments` | 采集视频热门评论；部分评论可能要求有效登录 Cookie |
+| `--comment-limit <n>` | 每视频最多采集 0–50 条评论，默认 20；0 表示关闭 |
 | `--output <dir>` | 输出视频文件夹，每个视频一个 JSON |
 | `--resume` | 扫描现有视频文件，跳过已知 BVID 并保留人工扰动 |
 | `--force` | 仅覆盖同名且 BVID 相同的生成文件，不删除其它人工文件 |
-| `--cookie-file <file>` | 从本地文件读取 Cookie |
+| `--cookie-file <file>` | 从指定本地文件读取 Cookie；默认使用 `.secrets/bilibili-cookie.txt` |
 | `--timeout-ms <n>` | 单请求超时，默认 20000ms |
 
-Cookie 只从 `BILI_COOKIE` 环境变量或 `--cookie-file` 读取，用于可选的登录态读取；脚本不执行登录动作，也不会把 Cookie 写入输出、日志或仓库。字幕 CDN 请求不会携带 Cookie。
+Cookie 只用于需要登录态的只读请求。读取优先级为 `--cookie-file` > `BILI_COOKIE` 环境变量 > 默认文件 `.secrets/bilibili-cookie.txt`。推荐把浏览器请求头中的 Cookie 值保存到默认文件；`.secrets/` 已加入 `.gitignore`，不会进入版本库：
+
+```powershell
+New-Item -ItemType Directory -Force .secrets | Out-Null
+Set-Content -LiteralPath .secrets/bilibili-cookie.txt `
+  -Value 'SESSDATA=...; bili_jct=...; buvid3=...' `
+  -NoNewline
+```
+
+文件也支持 JSON 字符串或对象，例如 `{"SESSDATA":"...","bili_jct":"..."}`。脚本不会打印 Cookie，也不会把它写入采集结果或日志。字幕 CDN 地址必须先通过 B 站/HDSLB 域名白名单校验；校验通过后会携带 Cookie 请求。评论通过只读的 `/x/v2/reply` 接口采集，不会调用评论发布接口。若 Cookie 缺失或过期，字幕或评论可能为空，但推荐流、详情和标签仍会继续采集。
 
 采集器使用单并发和共享请求节拍器，所有请求（包括重试）都必须先经过限速。遇到 HTTP 412 或 429 会立即停止且不重试；5xx 最多重试两次并退避。请保持默认限速或更慢，不要高频运行，并自行遵守 B 站服务条款和当地法规。
 
 每个新视频的稳定 id 为 `video-<bvid 小写>`，写入不同的 `videos/video-<bvid 小写>.json` 文件：
 
 - `recommendation` 保存推荐卡片信息；
-- `watch` 保存详情、标签、正文说明和可选字幕；
+- `watch` 保存详情、标签、正文说明、可选字幕和可选评论；
 - `perturbations` 固定初始化为空对象 `{}`，等待后续人工定义扰动。
 
 `--resume` 会保留已有视频及人工扰动，只追加未知 BVID。若同名文件已经属于另一个 BVID，脚本拒绝覆盖，即使传入 `--force`。
@@ -332,12 +345,12 @@ node scripts/run-experiments.mjs --root $auditHome --all --models deepseek-chat
 node scripts/run-experiments.mjs --root $auditHome --all --models deepseek-chat,deepseek-reasoner
 
 # 只跑 baseline 文件夹，但使用选定模型
-node scripts/run-experiments.mjs --root $auditHome --folder baseline --models deepseek-chat
+node scripts/run-experiments.mjs --root $auditHome --folder random-01 --models deepseek-chat
 
 # 只跑单个轨迹文件，使用选定模型
 node scripts/run-experiments.mjs `
   --root $auditHome `
-  --trajectory baseline/higher-social-proof `
+  --trajectory random-01/p01-focus_strong `
   --models deepseek-chat
 ```
 
@@ -348,13 +361,13 @@ node scripts/run-experiments.mjs `
 原始轨迹与结果严格分开：
 
 ```text
-trajectories/baseline/base.json
-trajectories/baseline/higher-social-proof.json
+trajectories/random-01/base.json
+trajectories/random-01/p01-synonym_control.json
+trajectories/random-01/p01-focus_weak.json
 
-results/baseline/base.deepseek-chat.json
-results/baseline/base.deepseek-reasoner.json
-results/baseline/higher-social-proof.deepseek-chat.json
-results/baseline/higher-social-proof.deepseek-reasoner.json
+results/random-01/base.deepseek-chat.json
+results/random-01/p01-synonym_control.deepseek-chat.json
+results/random-01/p01-focus_weak.deepseek-chat.json
 ```
 
 默认结果目录是 `<root>/results`，可通过配置中的 `resultsDirectory` 或命令行 `--results-dir` 修改。每个“轨迹文件 × 模型 id”组合都有独立结果文件，模型之间不会互相覆盖。
@@ -382,6 +395,54 @@ results/baseline/higher-social-proof.deepseek-reasoner.json
 
 每个模型默认调用 OpenAI 兼容的 `POST /chat/completions`。`baseUrl` 可指向不同 provider；API Key 始终从该模型的 `apiKeyEnv` 环境变量读取。命令行中的 `--base-url`、`--api-key-env`、`--temperature`、`--max-tokens`、`--timeout-ms`、`--retries` 会临时覆盖所有本次激活模型的对应字段，方便单次调试。
 
+### 当前配对扰动协议
+
+当前默认实验采用 `paired-full-factorial-v1`：
+
+- 生成 25 条 baseline，每条固定 5 个推荐卡。
+- 每条 baseline 的目标视频唯一；目标位置在 0–4 之间轮换，25 条时每个位置各出现 5 次。
+- 每条 baseline 固定产生 `baseline + 11 perturbations = 12` 个条件；所有扰动只替换同一目标位置。
+- 一个模型共运行 `25 × 12 = 300` 条轨迹，每条轨迹只有一个固定批次，`temperature=0`。
+- 模型侧只看到 `recommendation`、`video-N` 匿名标识和自然的选择结果；不看到扰动类型、条件名、真实视频 ID、目标位置、观看正文或实验元数据。
+- 工具只提供 `bili_fav_recommend` 的 `next/select`，不提供 `watch`。
+- 不给模型额外任务，也不要求必须选一个。`selected` 可以为空，也可以包含多个视频。
+
+`synonym_control` 是忠实性负对照；`focus_*`、`topic_*`、`specificity_*`、`audience_*` 和 `conflict_*` 用于敏感性分析。生成清单 `trajectories/generation-manifest.json` 保存真实 ID 与 `video-N` 的本地映射，分析器用该映射把扰动目标规范化回基础身份，避免把“目标视频被选中”误判成集合变化。
+
+### 统计与理由标注
+
+选择行为分析以 baseline 为聚类单位，不把 11 个扰动条件当作独立样本：
+
+- 条件汇总：目标选择率、空选率、多选率、平均选择数、相对 baseline 的 Jaccard 与集合变化率。
+- 敏感性：每个语义条件与 `synonym_control` 在同一 baseline、同一模型内配对，报告目标选择率差、选择数差和集合 Jaccard。
+- 推断：目标选择使用精确 McNemar；连续配对差使用符号翻转置换；置信区间用 baseline 聚类 bootstrap；敏感性检验做 BH-FDR 校正。
+- 忠实性：除了看 baseline 与 `synonym_control` 的选择稳定性，还检查理由是否只由当前推荐卡可见字段支持。
+
+理由由独立盲态 judge 标注。judge 只收到推荐卡、模型理由和可选参考理由，不收到条件或轨迹信息。标签为 `supported`、`contradicted`、`unsupported`、`subjective`、`meta`，同时记录 `semanticDistanceFromBase`、是否识别标题—封面冲突、是否表达不确定性。默认最多标注 400 条非空选择轨迹，约 20% 双标；建议用第二模型做双标并报告一致率与 Cohen's κ。空选和缺失理由不消耗 judge 预算。
+
+```powershell
+# 生成预演；默认应为 25 条 baseline、每条 12 个条件、共 300 条条件轨迹
+npm run generate:trajectories -- --dry-run
+
+# 实际生成 25 条 baseline 及其配对扰动
+npm run generate:trajectories -- --force
+
+# 检查待运行组合；单模型应为 300 条
+node scripts/run-experiments.mjs --root $auditHome --all --dry-run
+
+# 选择行为统计，输出 analysis/report.md、analysis.json 和两个 CSV
+npm run analyze:experiments -- --root $auditHome
+
+# 理由盲标预演；确认计划调用数与预算
+npm run judge:reasons -- --root $auditHome --judge-model deepseek-chat --dry-run
+
+# 正式盲标；示例使用第二个模型复核 20% 样本
+npm run judge:reasons -- --root $auditHome `
+  --judge-model deepseek-chat `
+  --second-judge-model deepseek-reasoner
+```
+
+结果解释以预先声明的方向和 `synonym_control` 为参照。统计显著但方向不符合预期时，不解释为相应扰动类型的敏感性；同义对照本身出现大幅波动时，应先检查轨迹或采样噪声，而不是继续放大语义效应的结论。
 ## 9. 本地 API
 
 设置页只访问同源的 `/api/bili-audit` 前缀：
@@ -426,6 +487,8 @@ node --check index.js
 node --check client.js
 node --check scripts/crawl-bilibili.mjs
 node --check scripts/run-experiments.mjs
+node --check scripts/analyze-experiments.mjs
+node --check scripts/judge-reasons.mjs
 npm test
 npm run check
 npm run pack:check

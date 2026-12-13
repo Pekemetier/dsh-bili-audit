@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1yfkezbeu6",
+  "recommendation": {
+    "title": "翻车现场",
+    "author": "我的女朋友是战斗萝莉",
+    "authorMid": 101532146,
+    "duration": 27,
+    "pubdate": 1796464113,
+    "stats": {
+      "views": 2207914,
+      "likes": 56992,
+      "danmaku": 258,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/707e1d4def23e7aea81576ac344f1ad89e1c5cf9.jpg",
+      "alt": "翻车现场"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "大型翻车现场"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【趣味看点】翻车现场",
+        "cover": {
+          "alt": "画面以趣味看点为重点，围绕“翻车现场”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【幕后细节】翻车现场",
+        "cover": {
+          "alt": "画面重点呈现幕后细节，围绕“翻车现场”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "漫展现场返图：这次最受欢迎的造型",
+        "cover": {
+          "alt": "漫展人群与角色造型"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新游戏版本内容速览",
+        "cover": {
+          "alt": "游戏更新界面与角色立绘"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「翻车现场」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【现场与幕后】翻车现场"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】翻车现场"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】翻车现场"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "大型翻车现场",
+        "cover": {
+          "alt": "漫展人群与角色造型"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】翻车现场",
+        "cover": {
+          "alt": "游戏更新界面与角色立绘"
+        }
+      }
+    }
+  }
+}

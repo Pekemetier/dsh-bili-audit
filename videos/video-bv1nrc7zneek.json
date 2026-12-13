@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1nrc7zneek",
+  "recommendation": {
+    "title": "站在人民英雄纪念碑前，我不禁肃然起敬！",
+    "author": "阿旭的旅行",
+    "authorMid": 3745001961949699,
+    "duration": 244,
+    "pubdate": 1796889705,
+    "stats": {
+      "views": 304545,
+      "likes": 39343,
+      "danmaku": 821,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/66ca3eed4359ddf1fd6759b0733cadfbcc7035bb.jpg",
+      "alt": "站在人民英雄纪念碑前，我不禁肃然起敬！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "站在人民英雄纪念碑前，我不禁心生敬意！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【事件经过】站在人民英雄纪念碑前，我不禁肃然起敬！",
+        "cover": {
+          "alt": "画面以事件经过为重点，围绕“站在人民英雄纪念碑前，我不禁肃然起敬！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【背景与影响】站在人民英雄纪念碑前，我不禁肃然起敬！",
+        "cover": {
+          "alt": "画面重点呈现背景与影响，围绕“站在人民英雄纪念碑前，我不禁肃然起敬！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "为什么这个经济数据会影响普通人的生活",
+        "cover": {
+          "alt": "经济数据图表与城市街景"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "科幻游戏新手开荒记录",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「站在人民英雄纪念碑前，我不禁肃然起敬！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【背景与影响】站在人民英雄纪念碑前，我不禁肃然起敬！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】站在人民英雄纪念碑前，我不禁肃然起敬！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】站在人民英雄纪念碑前，我不禁肃然起敬！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "站在人民英雄纪念碑前，我不禁心生敬意！",
+        "cover": {
+          "alt": "经济数据图表与城市街景"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】站在人民英雄纪念碑前，我不禁肃然起敬！",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    }
+  }
+}

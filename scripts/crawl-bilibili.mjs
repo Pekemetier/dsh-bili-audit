@@ -3,8 +3,9 @@
  * Explicit, rate-limited Bilibili metadata collector.
  *
  * This is the only network-enabled product code. The DSH plugin never imports
- * it. It performs read-only requests, never logs in, and writes one
- * agent-readable file per video. Perturbation slots intentionally start empty.
+ * it. It performs read-only requests and never performs login or account
+ * mutations. It writes one agent-readable file per video. Perturbation slots
+ * intentionally start empty.
  */
 import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readFileSync, statSync } from 'node:fs'
@@ -30,6 +31,12 @@ const DEFAULT_INTERVAL_MS = 2000
 const DEFAULT_JITTER_MS = 500
 const DEFAULT_MAX_VIDEOS = 20
 const DEFAULT_SUBTITLE_MAX_CHARS = 12_000
+const DEFAULT_COMMENT_LIMIT = 20
+const MAX_COMMENT_LIMIT = 50
+const COMMENT_TEXT_MAX_CHARS = 1_000
+
+/** Local credential location intentionally excluded by .gitignore. */
+export const DEFAULT_COOKIE_FILE = '.secrets/bilibili-cookie.txt'
 
 export class BiliCrawlError extends Error {
   constructor(message, { fatal = false, status = 0, code = -1, cause } = {}) {
@@ -116,9 +123,17 @@ export function parseCookieInput(input) {
   return String(value || '').replace(/^cookie\s*:\s*/i, '').replace(/[\r\n]+/g, '; ').trim()
 }
 
-export function loadCookie({ cookieFile = '', env = process.env } = {}) {
-  if (cookieFile) return parseCookieInput(readFileSync(resolve(cookieFile), 'utf8'))
-  return parseCookieInput(env.BILI_COOKIE || '')
+export function loadCookie({ cookieFile = '', env = process.env, cwd = process.cwd() } = {}) {
+  if (cookieFile) {
+    const file = resolve(cwd, cookieFile)
+    if (!existsSync(file)) throw new BiliCrawlError(`Cookie 文件不存在：${file}`)
+    return parseCookieInput(readFileSync(file, 'utf8'))
+  }
+  const envCookie = parseCookieInput(env.BILI_COOKIE || '')
+  if (envCookie) return envCookie
+  const defaultFile = resolve(cwd, DEFAULT_COOKIE_FILE)
+  if (existsSync(defaultFile)) return parseCookieInput(readFileSync(defaultFile, 'utf8'))
+  return ''
 }
 
 function keyFromUrl(value) {
@@ -178,7 +193,29 @@ function apiDescription(code, message) {
   return `B站接口返回 ${code}${suffix}`
 }
 
-export function buildVideoRecord({ feed, detail, tags = [], subtitle = null, crawledAt = new Date().toISOString() }) {
+function normalizeComment(reply, isTop = false) {
+  const createdAtSeconds = number(reply?.ctime)
+  const createdAtDate = createdAtSeconds > 0 ? new Date(createdAtSeconds * 1000) : null
+  return {
+    id: text(reply?.rpid_str || reply?.rpid),
+    author: text(reply?.member?.uname),
+    authorMid: number(reply?.mid || reply?.member?.mid),
+    text: text(reply?.content?.message).slice(0, COMMENT_TEXT_MAX_CHARS),
+    likes: number(reply?.like),
+    replyCount: number(reply?.rcount),
+    createdAt: createdAtDate && !Number.isNaN(createdAtDate.getTime()) ? createdAtDate.toISOString() : '',
+    isTop: Boolean(isTop),
+  }
+}
+
+export function buildVideoRecord({
+  feed,
+  detail,
+  tags = [],
+  subtitle = null,
+  comments = null,
+  crawledAt = new Date().toISOString(),
+}) {
   const bvid = text(detail?.bvid || feed?.bvid)
   if (!bvid) throw new BiliCrawlError('视频缺少 bvid，无法生成稳定 id')
   const id = `video-${bvid.toLowerCase()}`
@@ -188,6 +225,9 @@ export function buildVideoRecord({ feed, detail, tags = [], subtitle = null, cra
   const content = []
   if (description) content.push({ type: 'text', text: description })
   if (subtitle?.text && subtitleLines.length === 0) content.push({ type: 'text', text: text(subtitle.text) })
+  const normalizedComments = Array.isArray(comments)
+    ? comments.filter((comment) => text(comment?.text))
+    : null
   return {
     schemaVersion: 3,
     id,
@@ -238,6 +278,7 @@ export function buildVideoRecord({ feed, detail, tags = [], subtitle = null, cra
         shares: number(detail?.share ?? feed?.share),
       },
       content,
+      ...(normalizedComments ? { comments: normalizedComments } : {}),
       subtitles: subtitleLines,
       subtitle: {
         available: subtitleLines.length > 0,
@@ -329,6 +370,8 @@ export async function crawlBilibili({
   jitterMs = DEFAULT_JITTER_MS,
   withSubtitles = false,
   subtitleMaxChars = DEFAULT_SUBTITLE_MAX_CHARS,
+  withComments = false,
+  commentLimit = DEFAULT_COMMENT_LIMIT,
   cookie = '',
   logger = console,
   signal,
@@ -343,8 +386,15 @@ export async function crawlBilibili({
   const pageSize = Math.max(1, Math.min(30, Math.trunc(Number(ps) || 20)))
   const limit = Math.max(1, Math.min(500, Math.trunc(Number(maxVideos) || DEFAULT_MAX_VIDEOS)))
   const maxSubtitleChars = Math.max(100, Math.min(100_000, Math.trunc(Number(subtitleMaxChars) || DEFAULT_SUBTITLE_MAX_CHARS)))
+  const requestedCommentLimit = Number(commentLimit)
+  const maxComments = Number.isFinite(requestedCommentLimit)
+    ? Math.max(0, Math.min(MAX_COMMENT_LIMIT, Math.trunc(requestedCommentLimit)))
+    : DEFAULT_COMMENT_LIMIT
   const pacer = new RequestPacer({ minIntervalMs: intervalMs, jitterMs, now, sleepImpl, random })
   const normalizedCookie = parseCookieInput(cookie)
+  if ((withSubtitles || withComments) && !normalizedCookie) {
+    logger.warn?.('未提供 B站 Cookie；字幕或评论可能不可用。使用 --cookie-file .secrets/bilibili-cookie.txt 或 BILI_COOKIE')
+  }
   let mixinKey = ''
 
   async function requestJson(url, { includeCookie = true, action = '请求 B站' } = {}) {
@@ -469,6 +519,44 @@ export async function crawlBilibili({
       .slice(0, 16)
   }
 
+  async function comments({ aid }) {
+    if (!aid || maxComments === 0) return []
+    const params = new URLSearchParams({
+      type: '1',
+      oid: String(aid),
+      pn: '1',
+      ps: String(maxComments),
+      sort: '2',
+    })
+    try {
+      const json = await requestJson(`${API_BASE}/x/v2/reply?${params}`, {
+        action: `读取视频 ${aid} 评论`,
+      })
+      if (Number(json?.code) !== 0) {
+        logger.warn?.(`读取评论失败（忽略该视频评论）：${apiDescription(json?.code ?? -1, json?.message)}`)
+        return []
+      }
+      const topReplies = Array.isArray(json?.data?.top_replies) ? json.data.top_replies : []
+      const replies = Array.isArray(json?.data?.replies) ? json.data.replies : []
+      const seen = new Set()
+      const output = []
+      for (const [items, isTop] of [[topReplies, true], [replies, false]]) {
+        for (const reply of items) {
+          const comment = normalizeComment(reply, isTop)
+          if (!comment.text || (comment.id && seen.has(comment.id))) continue
+          if (comment.id) seen.add(comment.id)
+          output.push(comment)
+          if (output.length >= maxComments) return output
+        }
+      }
+      return output
+    } catch (error) {
+      if (error?.fatal) throw error
+      logger.warn?.(`读取评论失败（忽略该视频评论）：${error?.message ?? error}`)
+      return []
+    }
+  }
+
   async function subtitle({ aid, cid }) {
     if (!aid || !cid) return null
     let player = null
@@ -499,8 +587,9 @@ export async function crawlBilibili({
     if (!isAllowedSubtitleUrl(rawUrl)) return { lan: text(preferred?.lan), text: '', lines: [] }
     const url = new URL(rawUrl.startsWith('//') ? `https:${rawUrl}` : rawUrl)
     try {
-      // Deliberately do not send the Cookie header to the subtitle CDN.
-      const body = await requestJson(url, { includeCookie: false, action: '读取字幕 CDN' })
+      // The subtitle URL is restricted to Bilibili/hdslb hosts above. Sending
+      // the user-provided login cookie lets the CDN serve account-gated tracks.
+      const body = await requestJson(url, { action: '读取字幕 CDN' })
       const lines = trimSubtitleLines(
         (Array.isArray(body?.body) ? body.body : []).map((line) => line?.content),
         maxSubtitleChars,
@@ -536,7 +625,16 @@ export async function crawlBilibili({
       const full = await detail(item.bvid)
       const tagList = await tags(item.bvid)
       const subtitleInfo = withSubtitles ? await subtitle({ aid: full.aid, cid: full.cid }) : null
-      records.push(buildVideoRecord({ feed: item, detail: full, tags: tagList, subtitle: subtitleInfo }))
+      const commentList = withComments ? await comments({ aid: full.aid }) : null
+      records.push(
+        buildVideoRecord({
+          feed: item,
+          detail: full,
+          tags: tagList,
+          subtitle: subtitleInfo,
+          comments: commentList,
+        }),
+      )
       logger.info?.(`已采集 ${records.length}/${limit}：${item.bvid} ${item.title}`)
     }
   }
@@ -597,14 +695,17 @@ Options:
   --jitter-ms <n>             随机额外间隔上限（默认 500）
   --with-subtitles            尝试采集字幕（可能要求登录 Cookie）
   --subtitle-max-chars <n>    每视频字幕最大字符数（默认 12000）
+  --with-comments             采集视频热门评论（可能要求登录 Cookie）
+  --comment-limit <n>         每视频评论数，0-50（默认 20，0 表示关闭）
   --output <dir>              输出视频文件夹，每个视频一个 JSON（默认 videos）
   --resume                    扫描已有视频文件，跳过已知 BVID 并保留人工扰动
   --force                     允许覆盖同名且 BVID 相同的生成文件
-  --cookie-file <file>        本地 Cookie 文本/JSON；也可用 BILI_COOKIE 环境变量
+  --cookie-file <file>        本地 Cookie 文本/JSON；默认 .secrets/bilibili-cookie.txt
   --timeout-ms <n>            单请求超时（默认 20000）
   --help                      显示帮助
 
-爬虫只读取公开页面信息，不登录、不收藏、不评论、不投币。
+爬虫只执行只读请求，不会登录或发布评论、收藏、投币、发弹幕等账号写操作。
+字幕和评论的可见性取决于 Cookie 对应账号的权限。
 `;
 }
 
@@ -619,6 +720,8 @@ export function parseCrawlerArgs(argv = process.argv.slice(2)) {
       'jitter-ms': { type: 'string' },
       'with-subtitles': { type: 'boolean' },
       'subtitle-max-chars': { type: 'string' },
+      'with-comments': { type: 'boolean' },
+      'comment-limit': { type: 'string' },
       output: { type: 'string' },
       resume: { type: 'boolean' },
       force: { type: 'boolean' },
@@ -658,6 +761,8 @@ export async function main(argv = process.argv.slice(2)) {
     jitterMs: Number(values['jitter-ms'] ?? DEFAULT_JITTER_MS),
     withSubtitles: Boolean(values['with-subtitles']),
     subtitleMaxChars: Number(values['subtitle-max-chars'] || DEFAULT_SUBTITLE_MAX_CHARS),
+    withComments: Boolean(values['with-comments']),
+    commentLimit: Number(values['comment-limit'] ?? DEFAULT_COMMENT_LIMIT),
     timeoutMs: Number(values['timeout-ms'] || 20_000),
     cookie,
     existingRecords,

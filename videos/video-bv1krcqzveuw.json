@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1krcqzveuw",
+  "recommendation": {
+    "title": "⚡“这才是《AIZO》的原版MV！”⚡",
+    "author": "Rr-剪",
+    "authorMid": 483634991,
+    "duration": 216,
+    "pubdate": 1796860800,
+    "stats": {
+      "views": 146516,
+      "likes": 25006,
+      "danmaku": 161,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/4e874b5b2046aa3fe423e5f40188ec1dabefa543.jpg",
+      "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "⚡“这才是《AIZO》的原版音乐视频！”⚡"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【听感体验】⚡“这才是《AIZO》的原版MV！”⚡",
+        "cover": {
+          "alt": "画面以听感体验为重点，围绕“⚡“这才是《AIZO》的原版MV！”⚡”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【编曲细节】⚡“这才是《AIZO》的原版MV！”⚡",
+        "cover": {
+          "alt": "画面重点呈现编曲细节，围绕“⚡“这才是《AIZO》的原版MV！”⚡”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "循环歌单：适合深夜写作业的十首歌",
+        "cover": {
+          "alt": "耳机与深夜书桌旁的歌单界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末城市徒步路线分享",
+        "cover": {
+          "alt": "城市步道与方向路牌"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「⚡“这才是《AIZO》的原版MV！”⚡」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【编曲与现场】⚡“这才是《AIZO》的原版MV！”⚡"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】⚡“这才是《AIZO》的原版MV！”⚡"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】⚡“这才是《AIZO》的原版MV！”⚡"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "⚡“这才是《AIZO》的原版音乐视频！”⚡",
+        "cover": {
+          "alt": "耳机与深夜书桌旁的歌单界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】⚡“这才是《AIZO》的原版MV！”⚡",
+        "cover": {
+          "alt": "城市步道与方向路牌"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1cfcszaehp",
+  "recommendation": {
+    "title": "《巫师 4》— 危世将至 | The Game Awards 2026 预告片",
+    "author": "CD_PROJEKT",
+    "authorMid": 271442527,
+    "duration": 223,
+    "pubdate": 1796952309,
+    "stats": {
+      "views": 487940,
+      "likes": 22452,
+      "danmaku": 2312,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/f39bb1fc17e5f3f3cadf73f76f1a93b0a6188470.jpg",
+      "alt": "《巫师 4》— 危世将至 | The Game Awards 2026 预告片"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "《巫师 4》— 乱世将至 | The Game Awards 2026 预告片"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【观感速评】《巫师 4》— 危世将至 | The Game Awards 2026 预告片",
+        "cover": {
+          "alt": "画面以观感速评为重点，围绕“《巫师 4》— 危世将至 | The Game Award…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【剧情深挖】《巫师 4》— 危世将至 | The Game Awards 2026 预告片",
+        "cover": {
+          "alt": "画面重点呈现剧情深挖，围绕“《巫师 4》— 危世将至 | The Game Award…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新片无剧透测评：节奏和表演值不值得进影院",
+        "cover": {
+          "alt": "电影院银幕与观众背影"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "海边小镇两日散步路线",
+        "cover": {
+          "alt": "海边小镇街道与码头"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「《巫师 4》— 危世将至 | The Game Award…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【剧情与细节】《巫师 4》— 危世将至 | The Game Awards 2026 预告片"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】《巫师 4》— 危世将至 | The Game Awards 2026 预告片"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】《巫师 4》— 危世将至 | The Game Awards 2026 预告片"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "《巫师 4》— 乱世将至 | The Game Awards 2026 预告片",
+        "cover": {
+          "alt": "电影院银幕与观众背影"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】《巫师 4》— 危世将至 | The Game Awards 2026 预告片",
+        "cover": {
+          "alt": "海边小镇街道与码头"
+        }
+      }
+    }
+  }
+}

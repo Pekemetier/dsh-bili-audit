@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1rlkxzcex3",
+  "recommendation": {
+    "title": "《B语言猜词》",
+    "author": "ouo和kimi",
+    "authorMid": 519601156,
+    "duration": 342,
+    "pubdate": 1796638661,
+    "stats": {
+      "views": 380310,
+      "likes": 26909,
+      "danmaku": 460,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/097106e5d9a6ddfc80af352baa71fcb3ab16a179.jpg",
+      "alt": "《B语言猜词》"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "《B语言词语猜猜看》"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【重点梳理】《B语言猜词》",
+        "cover": {
+          "alt": "画面以重点梳理为重点，围绕“《B语言猜词》”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【方法拆解】《B语言猜词》",
+        "cover": {
+          "alt": "画面重点呈现方法拆解，围绕“《B语言猜词》”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一道典型题的三种解法对比",
+        "cover": {
+          "alt": "黑板上的题目与解题步骤"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末自驾去海边看日落",
+        "cover": {
+          "alt": "海边公路与落日"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「《B语言猜词》」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【方法与例题】《B语言猜词》"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】《B语言猜词》"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】《B语言猜词》"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "《B语言词语猜猜看》",
+        "cover": {
+          "alt": "黑板上的题目与解题步骤"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】《B语言猜词》",
+        "cover": {
+          "alt": "海边公路与落日"
+        }
+      }
+    }
+  }
+}

@@ -104,7 +104,15 @@ if (!String(manifest.scripts?.['crawl:bili'] ?? '').includes('scripts/crawl-bili
 if (!String(manifest.scripts?.['run:experiments'] ?? '').includes('scripts/run-experiments.mjs')) {
   fail('package.json: scripts["run:experiments"] must run scripts/run-experiments.mjs')
 }
+if (!String(manifest.scripts?.['analyze:experiments'] ?? '').includes('scripts/analyze-experiments.mjs')) {
+  fail('package.json: scripts["analyze:experiments"] must run scripts/analyze-experiments.mjs')
+}
+if (!String(manifest.scripts?.['judge:reasons'] ?? '').includes('scripts/judge-reasons.mjs')) {
+  fail('package.json: scripts["judge:reasons"] must run scripts/judge-reasons.mjs')
+}
 if (!has('scripts/run-experiments.mjs')) fail('scripts/run-experiments.mjs: batch runner is missing')
+if (!has('scripts/analyze-experiments.mjs')) fail('scripts/analyze-experiments.mjs: analyzer is missing')
+if (!has('scripts/judge-reasons.mjs')) fail('scripts/judge-reasons.mjs: reason judge is missing')
 const hostVersion = /let\s+VERSION\s*=\s*'([^']+)'/u.exec(read('index.js'))?.[1]
 if (hostVersion !== manifest.version) {
   fail(`index.js: fallback version ${hostVersion ?? '(missing)'} must match package.json ${manifest.version}`)
@@ -447,8 +455,17 @@ if (!crawler.includes('await pacer.wait(signal)')) {
 if (!crawler.includes("redirect: 'error'")) {
   fail('scripts/crawl-bilibili.mjs: redirects must be rejected')
 }
-if (!crawler.includes('includeCookie: false')) {
-  fail('scripts/crawl-bilibili.mjs: subtitle CDN requests must explicitly omit cookies')
+if (crawler.includes('includeCookie: false')) {
+  fail('scripts/crawl-bilibili.mjs: allowlisted subtitle CDN requests must not suppress login cookies')
+}
+if (!crawler.includes('isAllowedSubtitleUrl(rawUrl)')) {
+  fail('scripts/crawl-bilibili.mjs: subtitle CDN URL must be allowlisted before sending cookies')
+}
+if (!crawler.includes('/x/v2/reply?')) {
+  fail('scripts/crawl-bilibili.mjs: missing read-only comment endpoint')
+}
+if (!crawler.includes('withComments') || !crawler.includes('commentLimit')) {
+  fail('scripts/crawl-bilibili.mjs: comment collection must be optional and bounded')
 }
 if (!/status\s*===\s*412/u.test(crawler) || !/status\s*===\s*429/u.test(crawler)) {
   fail('scripts/crawl-bilibili.mjs: 412 and 429 must be handled as fatal rate-limit responses')
@@ -458,6 +475,9 @@ if (!/perturbations:\s*\{\s*\}/u.test(crawler)) {
 }
 if (!crawler.includes('BILI_COOKIE')) {
   fail('scripts/crawl-bilibili.mjs: optional cookie must come from BILI_COOKIE or --cookie-file')
+}
+if (!crawler.includes("export const DEFAULT_COOKIE_FILE = '.secrets/bilibili-cookie.txt'")) {
+  fail('scripts/crawl-bilibili.mjs: default cookie file must live under .secrets/')
 }
 if (!crawler.includes('export function readExistingVideos')) {
   fail('scripts/crawl-bilibili.mjs: missing directory resume reader')
@@ -493,6 +513,8 @@ for (const required of [
   'bili_fav_preview',
   'crawl-bilibili.mjs',
   'BILI_COOKIE',
+  '.secrets/bilibili-cookie.txt',
+  '--with-comments',
   '1000',
 ]) {
   if (!readme.includes(required)) fail(`README.md: must document ${required}`)
@@ -541,6 +563,10 @@ if (has('icon.svg')) {
 // #endregion
 
 // #region credential hygiene
+const gitignore = read('.gitignore')
+if (!/^\.secrets\/?$/mu.test(gitignore)) {
+  fail('.gitignore: .secrets/ must be ignored')
+}
 const LEAK_PATTERNS = [
   [/\b_authToken\b/u, 'npm auth token field'],
   [/\bnpm_[A-Za-z0-9]{30,}\b/u, 'npm access token'],

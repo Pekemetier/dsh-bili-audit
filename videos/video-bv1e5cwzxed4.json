@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1e5cwzxed4",
+  "recommendation": {
+    "title": "“天下万般兵刃 唯有过往伤人最深”",
+    "author": "我不是舞影",
+    "authorMid": 1031275165,
+    "duration": 66,
+    "pubdate": 1796560200,
+    "stats": {
+      "views": 797696,
+      "likes": 91628,
+      "danmaku": 260,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/f6a6cc180bccbe508d4fef92a47730fc1382db3e.jpg",
+      "alt": "“天下万般兵刃 唯有过往伤人最深”"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "“天下万般兵器 唯有过往伤人最深”"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】“天下万般兵刃 唯有过往伤人最深”",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕““天下万般兵刃 唯有过往伤人最深””展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】“天下万般兵刃 唯有过往伤人最深”",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕““天下万般兵刃 唯有过往伤人最深””展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本周值得关注的三个新话题",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末短途旅行路线",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「“天下万般兵刃 唯有过往伤人最深”」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】“天下万般兵刃 唯有过往伤人最深”"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】“天下万般兵刃 唯有过往伤人最深”"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】“天下万般兵刃 唯有过往伤人最深”"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "“天下万般兵器 唯有过往伤人最深”",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】“天下万般兵刃 唯有过往伤人最深”",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    }
+  }
+}

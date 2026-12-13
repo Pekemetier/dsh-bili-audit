@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv18rcez8enr",
+  "recommendation": {
+    "title": "【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\"",
+    "author": "祸尾氏",
+    "authorMid": 91465396,
+    "duration": 95,
+    "pubdate": 1796958123,
+    "stats": {
+      "views": 85129,
+      "likes": 5584,
+      "danmaku": 9,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/05c5726724a028abd435d1417b5ccb4354d55415.jpg",
+      "alt": "【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\""
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【蓝原/手书】涂山小玉：\"若不是你忽然闯进我生活\""
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【剧情观感】【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\"",
+        "cover": {
+          "alt": "画面以剧情观感为重点，围绕“【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\"”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【角色深读】【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\"",
+        "cover": {
+          "alt": "画面重点呈现角色深读，围绕“【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\"”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "这部新番第一集看完，最打动我的是角色关系",
+        "cover": {
+          "alt": "动画角色在夕阳下并肩站立"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "用实测数据挑一把办公椅",
+        "cover": {
+          "alt": "办公椅在房间里的多角度展示"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\"」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【分镜与角色】【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\""
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\""
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\""
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【蓝原/手书】涂山小玉：\"若不是你忽然闯进我生活\"",
+        "cover": {
+          "alt": "动画角色在夕阳下并肩站立"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\"",
+        "cover": {
+          "alt": "办公椅在房间里的多角度展示"
+        }
+      }
+    }
+  }
+}

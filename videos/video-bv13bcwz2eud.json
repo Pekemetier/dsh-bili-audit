@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv13bcwz2eud",
+  "recommendation": {
+    "title": "第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓",
+    "author": "地图史记",
+    "authorMid": 3747581307916011,
+    "duration": 1471,
+    "pubdate": 1796957006,
+    "stats": {
+      "views": 164159,
+      "likes": 5069,
+      "danmaku": 1055,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/91d4655045c83638a10ab10e56ee01eb0fecbf43.jpg",
+      "alt": "第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "第6期 为何汉、唐、清都抢着要西域，明朝却看不上❓"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【事件经过】第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓",
+        "cover": {
+          "alt": "画面以事件经过为重点，围绕“第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【背景与影响】第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓",
+        "cover": {
+          "alt": "画面重点呈现背景与影响，围绕“第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一条时间线看懂这项新政策",
+        "cover": {
+          "alt": "新闻演播室与政策文件"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末在家做一炉面包",
+        "cover": {
+          "alt": "刚出炉的面包与烤箱"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【背景与影响】第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "第6期 为何汉、唐、清都抢着要西域，明朝却看不上❓",
+        "cover": {
+          "alt": "新闻演播室与政策文件"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓",
+        "cover": {
+          "alt": "刚出炉的面包与烤箱"
+        }
+      }
+    }
+  }
+}

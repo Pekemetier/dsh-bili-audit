@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1trctzhe2z",
+  "recommendation": {
+    "title": "喝完享福去了",
+    "author": "智勇双全富贵君",
+    "authorMid": 226231535,
+    "duration": 205,
+    "pubdate": 1796988840,
+    "stats": {
+      "views": 240920,
+      "likes": 19492,
+      "danmaku": 795,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/276a5145f9ad9343c96f761439386fe46717a1c5.jpg",
+      "alt": "喝完享福去了"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "喝完享清福去了"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】喝完享福去了",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“喝完享福去了”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】喝完享福去了",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“喝完享福去了”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "最近发现的三件好用小事",
+        "cover": {
+          "alt": "生活物品与使用场景"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末短途旅行路线",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「喝完享福去了」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】喝完享福去了"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】喝完享福去了"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】喝完享福去了"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "喝完享清福去了",
+        "cover": {
+          "alt": "生活物品与使用场景"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】喝完享福去了",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    }
+  }
+}

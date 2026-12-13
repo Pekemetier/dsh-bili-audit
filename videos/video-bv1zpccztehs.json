@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1zpccztehs",
+  "recommendation": {
+    "title": "尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》",
+    "author": "默默无闻吃瓜傻儿",
+    "authorMid": 3707039748459202,
+    "duration": 2523,
+    "pubdate": 1796720263,
+    "stats": {
+      "views": 619478,
+      "likes": 7789,
+      "danmaku": 2027,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/32494cf398fd2db57fef04cc76667aa600c6944b.jpg",
+      "alt": "尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "尺码大到不敢外放！网上封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【观感速评】尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》",
+        "cover": {
+          "alt": "画面以观感速评为重点，围绕“尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【剧情深挖】尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》",
+        "cover": {
+          "alt": "画面重点呈现剧情深挖，围绕“尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "年度悬疑片复盘：三个细节早就埋下答案",
+        "cover": {
+          "alt": "悬疑电影关键场景拼图"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "羽毛球双打站位一次讲清",
+        "cover": {
+          "alt": "羽毛球双打球员站位示意"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【剧情与细节】尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "尺码大到不敢外放！网上封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》",
+        "cover": {
+          "alt": "悬疑电影关键场景拼图"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》",
+        "cover": {
+          "alt": "羽毛球双打球员站位示意"
+        }
+      }
+    }
+  }
+}

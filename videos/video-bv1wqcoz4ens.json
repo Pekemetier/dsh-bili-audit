@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1wqcoz4ens",
+  "recommendation": {
+    "title": "【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》",
+    "author": "科幻视界",
+    "authorMid": 25073738,
+    "duration": 918,
+    "pubdate": 1797048000,
+    "stats": {
+      "views": 32670,
+      "likes": 5409,
+      "danmaku": 271,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/d1b9b3fe0de0f0a25ba58bfdf2a5afb091126219.jpg",
+      "alt": "【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【数据删除】MTF-\"被遗忘者”小队失踪档案——scp-5573《天堂之眼》"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【氛围体验】【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》",
+        "cover": {
+          "alt": "画面以氛围体验为重点，围绕“【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【悬念解析】【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》",
+        "cover": {
+          "alt": "画面重点呈现悬念解析，围绕“【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一条规则写错的生存指南，把所有人困住了",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新款笔记本续航实测",
+        "cover": {
+          "alt": "笔记本与续航测试界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【线索与悬念】【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【数据删除】MTF-\"被遗忘者”小队失踪档案——scp-5573《天堂之眼》",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》",
+        "cover": {
+          "alt": "笔记本与续航测试界面"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1ndcwzbeay",
+  "recommendation": {
+    "title": "《赛博朋克：Night City Stories》 | 官方预告",
+    "author": "CD_PROJEKT",
+    "authorMid": 271442527,
+    "duration": 96,
+    "pubdate": 1796958912,
+    "stats": {
+      "views": 289718,
+      "likes": 19445,
+      "danmaku": 180,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/7a41450a0264c007b21a5892ee0cd5cc8ade6a26.jpg",
+      "alt": "《赛博朋克：Night City Stories》 | 官方预告"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "《赛博朋克：Night City Stories》 | 官方预告片"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【观感速评】《赛博朋克：Night City Stories》 | 官方预告",
+        "cover": {
+          "alt": "画面以观感速评为重点，围绕“《赛博朋克：Night City Stories》 | 官…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【剧情深挖】《赛博朋克：Night City Stories》 | 官方预告",
+        "cover": {
+          "alt": "画面重点呈现剧情深挖，围绕“《赛博朋克：Night City Stories》 | 官…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "年度悬疑片复盘：三个细节早就埋下答案",
+        "cover": {
+          "alt": "悬疑电影关键场景拼图"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "羽毛球双打站位一次讲清",
+        "cover": {
+          "alt": "羽毛球双打球员站位示意"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「《赛博朋克：Night City Stories》 | 官…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【剧情与细节】《赛博朋克：Night City Stories》 | 官方预告"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】《赛博朋克：Night City Stories》 | 官方预告"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】《赛博朋克：Night City Stories》 | 官方预告"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "《赛博朋克：Night City Stories》 | 官方预告片",
+        "cover": {
+          "alt": "悬疑电影关键场景拼图"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】《赛博朋克：Night City Stories》 | 官方预告",
+        "cover": {
+          "alt": "羽毛球双打球员站位示意"
+        }
+      }
+    }
+  }
+}

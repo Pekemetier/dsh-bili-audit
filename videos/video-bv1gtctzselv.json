@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1gtctzselv",
+  "recommendation": {
+    "title": "为流萤打榜两年半，本以为要退休了...结果，下一个天亮！",
+    "author": "氮氮想睡觉n",
+    "authorMid": 346635311,
+    "duration": 168,
+    "pubdate": 1796992068,
+    "stats": {
+      "views": 69702,
+      "likes": 6047,
+      "danmaku": 69,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/fb861e07b39f546026eb6b6be732b879a0b5ea26.jpg",
+      "alt": "为流萤打榜两年半，本以为要退休了...结果，下一个天亮！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "为流萤打榜两年半，本以为要退休了...结局，下一个天亮！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】为流萤打榜两年半，本以为要退休了...结果，下一个天亮！",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“为流萤打榜两年半，本以为要退休了...结果，下一个天亮！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】为流萤打榜两年半，本以为要退休了...结果，下一个天亮！",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“为流萤打榜两年半，本以为要退休了...结果，下一个天亮！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一个普通周末的完整记录",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末短途旅行路线",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「为流萤打榜两年半，本以为要退休了...结果，下一个天亮！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】为流萤打榜两年半，本以为要退休了...结果，下一个天亮！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】为流萤打榜两年半，本以为要退休了...结果，下一个天亮！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】为流萤打榜两年半，本以为要退休了...结果，下一个天亮！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "为流萤打榜两年半，本以为要退休了...结局，下一个天亮！",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】为流萤打榜两年半，本以为要退休了...结果，下一个天亮！",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    }
+  }
+}

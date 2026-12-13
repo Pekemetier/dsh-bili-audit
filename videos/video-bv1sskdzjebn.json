@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1sskdzjebn",
+  "recommendation": {
+    "title": "这谁能忍住不叫声妈妈？",
+    "author": "浪神教主",
+    "authorMid": 420446871,
+    "duration": 18,
+    "pubdate": 1796628290,
+    "stats": {
+      "views": 479112,
+      "likes": 78065,
+      "danmaku": 258,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/088a5aa7009e4c263ba70df67bf99bf5acf78d94.jpg",
+      "alt": "这谁能忍住不叫声妈妈？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "这谁能憋住不叫声妈妈？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【日常记录】这谁能忍住不叫声妈妈？",
+        "cover": {
+          "alt": "画面以日常记录为重点，围绕“这谁能忍住不叫声妈妈？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【真实细节】这谁能忍住不叫声妈妈？",
+        "cover": {
+          "alt": "画面重点呈现真实细节，围绕“这谁能忍住不叫声妈妈？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "和家里人一起准备一顿晚饭",
+        "cover": {
+          "alt": "家庭餐桌与厨房"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新番角色关系解析",
+        "cover": {
+          "alt": "动画角色与分镜"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「这谁能忍住不叫声妈妈？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【过程与细节】这谁能忍住不叫声妈妈？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】这谁能忍住不叫声妈妈？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】这谁能忍住不叫声妈妈？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "这谁能憋住不叫声妈妈？",
+        "cover": {
+          "alt": "家庭餐桌与厨房"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】这谁能忍住不叫声妈妈？",
+        "cover": {
+          "alt": "动画角色与分镜"
+        }
+      }
+    }
+  }
+}

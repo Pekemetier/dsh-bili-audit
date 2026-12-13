@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1pvcfzhep5",
+  "recommendation": {
+    "title": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】",
+    "author": "诸葛青人不错",
+    "authorMid": 388830097,
+    "duration": 147,
+    "pubdate": 1796727968,
+    "stats": {
+      "views": 186719,
+      "likes": 19420,
+      "danmaku": 190,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/092bec06d688ad0f37e870310240b1ebb402adca.jpg",
+      "alt": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "画一条鱼，它就能在B站动起来！我做了一个游戏【B站AI创造公开赛】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家复刻街边烤冷面",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "画一条鱼，它就能在B站动起来！我做了一个游戏【B站AI创造公开赛】",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    }
+  }
+}

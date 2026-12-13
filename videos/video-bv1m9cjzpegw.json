@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1m9cjzpegw",
+  "recommendation": {
+    "title": "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
+    "author": "文西与阿漆",
+    "authorMid": 94281836,
+    "duration": 1075,
+    "pubdate": 1796898436,
+    "stats": {
+      "views": 311135,
+      "likes": 17488,
+      "danmaku": 2365,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/69e0e63cda6bc77c4dcf59d2496e71e40f8e1872.jpg",
+      "alt": "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "全印度最终的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【观感速评】全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
+        "cover": {
+          "alt": "画面以观感速评为重点，围绕“全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【剧情深挖】全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
+        "cover": {
+          "alt": "画面重点呈现剧情深挖，围绕“全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "老电影重看：十年后我注意到了另一层主题",
+        "cover": {
+          "alt": "老电影胶片与经典镜头"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "海边小镇两日散步路线",
+        "cover": {
+          "alt": "海边小镇街道与码头"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【剧情与细节】全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "全印度最终的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
+        "cover": {
+          "alt": "老电影胶片与经典镜头"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
+        "cover": {
+          "alt": "海边小镇街道与码头"
+        }
+      }
+    }
+  }
+}

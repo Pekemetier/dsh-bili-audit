@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1zvkyz1esu",
+  "recommendation": {
+    "title": "挖矿回来发现兄弟已经建好冢了",
+    "author": "丶冫是清",
+    "authorMid": 3546393530599656,
+    "duration": 225,
+    "pubdate": 1796468242,
+    "stats": {
+      "views": 878152,
+      "likes": 42259,
+      "danmaku": 460,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/ac52818d02e790dd4f73088e5b0012f4e2c492ae.jpg",
+      "alt": "挖矿回来发现兄弟已经建好冢了"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "挖矿回来发现兄弟已建好冢了"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】挖矿回来发现兄弟已经建好冢了",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“挖矿回来发现兄弟已经建好冢了”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】挖矿回来发现兄弟已经建好冢了",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“挖矿回来发现兄弟已经建好冢了”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "高难副本实战：一套阵容从翻车到通关",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "凌晨四点的城市，谁还醒着",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「挖矿回来发现兄弟已经建好冢了」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】挖矿回来发现兄弟已经建好冢了"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】挖矿回来发现兄弟已经建好冢了"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】挖矿回来发现兄弟已经建好冢了"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "挖矿回来发现兄弟已建好冢了",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】挖矿回来发现兄弟已经建好冢了",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    }
+  }
+}

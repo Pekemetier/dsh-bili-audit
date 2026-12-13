@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1pzcxzreaf",
+  "recommendation": {
+    "title": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜",
+    "author": "特厨魏味-",
+    "authorMid": 1781681364,
+    "duration": 257,
+    "pubdate": 1796979600,
+    "stats": {
+      "views": 103708,
+      "likes": 7296,
+      "danmaku": 226,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/8723712b3224a7b8d571b2f61c20a382e3bd5e39.jpg",
+      "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "吃了多少南北菜肴，还是中意这口大锅菜——魏县大锅菜"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【味道体验】吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜",
+        "cover": {
+          "alt": "画面以味道体验为重点，围绕“吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【做法与性价比】吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜",
+        "cover": {
+          "alt": "画面重点呈现做法与性价比，围绕“吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一周家常菜备餐：下班二十分钟能吃什么",
+        "cover": {
+          "alt": "分装好的家常菜与便当盒"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末城市散步：老街区半日路线",
+        "cover": {
+          "alt": "老街建筑与步行路线"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【步骤与用量】吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "吃了多少南北菜肴，还是中意这口大锅菜——魏县大锅菜",
+        "cover": {
+          "alt": "分装好的家常菜与便当盒"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜",
+        "cover": {
+          "alt": "老街建筑与步行路线"
+        }
+      }
+    }
+  }
+}

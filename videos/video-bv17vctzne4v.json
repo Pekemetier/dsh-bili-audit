@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv17vctzne4v",
+  "recommendation": {
+    "title": "穿着自己做的cos服去绝区零fes也能被当成官c？",
+    "author": "听霜_",
+    "authorMid": 100201761,
+    "duration": 81,
+    "pubdate": 1796981849,
+    "stats": {
+      "views": 70608,
+      "likes": 14129,
+      "danmaku": 46,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/46fbd76b01ce4f59edd129244871037c1f1170b6.jpg",
+      "alt": "穿着自己做的cos服去绝区零fes也能被当成官c？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "穿着自制cos服去绝区零fes也会被当成官c？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】穿着自己做的cos服去绝区零fes也能被当成官c？",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“穿着自己做的cos服去绝区零fes也能被当成官c？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】穿着自己做的cos服去绝区零fes也能被当成官c？",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“穿着自己做的cos服去绝区零fes也能被当成官c？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「穿着自己做的cos服去绝区零fes也能被当成官c？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】穿着自己做的cos服去绝区零fes也能被当成官c？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】穿着自己做的cos服去绝区零fes也能被当成官c？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】穿着自己做的cos服去绝区零fes也能被当成官c？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "穿着自制cos服去绝区零fes也会被当成官c？",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】穿着自己做的cos服去绝区零fes也能被当成官c？",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    }
+  }
+}

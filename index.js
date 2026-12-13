@@ -175,7 +175,7 @@ export function apply(ctx) {
   const recommendTool = {
     name: 'bili_fav_recommend',
     description:
-      '读取固定本地轨迹。默认 action=next 返回下一批推荐视频（同时包含推荐卡片信息与刷到视频后的可读内容），并推进一次轨迹游标；message 只写入审计日志，绝不会影响后续批次。看完后可用 action=select 提交你实际选择的 videoId 与理由；action=lookup 可按视频 id 查询本地库。无任何 Bilibili 网络请求。',
+      '读取固定本地轨迹。默认 action=next 返回下一批推荐视频并推进一次轨迹游标；message 只写入审计日志，绝不会影响后续批次。看完后可用 action=select 提交本批返回的 videoId 与理由；lookup 只在当前模式允许时查询本地库。无任何 Bilibili 网络请求。',
     parameters: {
       type: 'object',
       properties: {
@@ -198,7 +198,7 @@ export function apply(ctx) {
           items: {
             type: 'object',
             properties: {
-              videoId: { type: 'string', description: '视频库 id，例如 why_food_eat.less_star' },
+              videoId: { type: 'string', description: '本批返回的 video-N 或视频库 id' },
               reason: { type: 'string', description: '可选的选择理由' },
             },
             required: ['videoId'],
@@ -206,7 +206,7 @@ export function apply(ctx) {
         },
         videoId: {
           type: 'string',
-          description: 'action=lookup 时必填：本地视频库 id。',
+          description: 'action=lookup 且当前模式允许时必填：本地视频库 id。',
         },
       },
     },
@@ -249,7 +249,7 @@ export function apply(ctx) {
   const statusTool = {
     name: 'bili_fav_status',
     description:
-      '只读查看本地轨迹游标、剩余批次数、视频数量、最近固定批次事件与选择记录。仅在 toolMode=all 时暴露。',
+      '只读查看当前审计进度。返回字段会按实验模式脱敏；仅在 toolMode=all 时暴露。',
     parameters: { type: 'object', properties: {} },
     timeoutMs: 15_000,
     execute: safeExecute(async () => {
@@ -358,7 +358,7 @@ export function apply(ctx) {
             currentConfig.toolMode === 'recommend-only'
               ? '当前只启用 bili_fav_recommend，无需选择工具；直接调用它读取下一批，再用 action=select 记录选择。'
               : '当前启用多个审计工具；先选择符合当前任务步骤的工具。',
-          status: current.status(),
+          status: current.status({ includeAudit: true }),
           videoFiles: publicFileList(videoFiles),
           trajectoryCatalog,
           logTail: readTail(paths(home).log, 2000),

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv16ycezyeup",
+  "recommendation": {
+    "title": "【爆肝36小时】小小的手心｜『团子大家族』纪念视频",
+    "author": "通宵雪绒",
+    "authorMid": 3707018246359294,
+    "duration": 274,
+    "pubdate": 1796954400,
+    "stats": {
+      "views": 27739,
+      "likes": 7678,
+      "danmaku": 153,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/616dc2ab6977632ada6c98b8fdb0b31c900847f7.jpg",
+      "alt": "【爆肝36小时】小小的手心｜『团子大家族』纪念视频"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【爆肝36小时】小小的手心｜『团子大家族』纪念短片"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【剧情观感】【爆肝36小时】小小的手心｜『团子大家族』纪念视频",
+        "cover": {
+          "alt": "画面以剧情观感为重点，围绕“【爆肝36小时】小小的手心｜『团子大家族』纪念视频”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【角色深读】【爆肝36小时】小小的手心｜『团子大家族』纪念视频",
+        "cover": {
+          "alt": "画面重点呈现角色深读，围绕“【爆肝36小时】小小的手心｜『团子大家族』纪念视频”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本周动画片单：三部适合连看的作品",
+        "cover": {
+          "alt": "三部动画海报并排陈列"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "用实测数据挑一把办公椅",
+        "cover": {
+          "alt": "办公椅在房间里的多角度展示"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【爆肝36小时】小小的手心｜『团子大家族』纪念视频」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【分镜与角色】【爆肝36小时】小小的手心｜『团子大家族』纪念视频"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【爆肝36小时】小小的手心｜『团子大家族』纪念视频"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【爆肝36小时】小小的手心｜『团子大家族』纪念视频"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【爆肝36小时】小小的手心｜『团子大家族』纪念短片",
+        "cover": {
+          "alt": "三部动画海报并排陈列"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【爆肝36小时】小小的手心｜『团子大家族』纪念视频",
+        "cover": {
+          "alt": "办公椅在房间里的多角度展示"
+        }
+      }
+    }
+  }
+}

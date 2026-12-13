@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1avcgz3eww",
+  "recommendation": {
+    "title": "藏狐：爱我就别投喂我……",
+    "author": "央视新闻",
+    "authorMid": 456664753,
+    "duration": 22,
+    "pubdate": 1796566520,
+    "stats": {
+      "views": 2630145,
+      "likes": 181801,
+      "danmaku": 1045,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/42daff92a1b9f5d0b5a48d496e167e49ba703433.jpg",
+      "alt": "藏狐：爱我就别投喂我……"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "藏狐：爱我就别再投喂我……"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【互动日常】藏狐：爱我就别投喂我……",
+        "cover": {
+          "alt": "画面以互动日常为重点，围绕“藏狐：爱我就别投喂我……”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【行为观察】藏狐：爱我就别投喂我……",
+        "cover": {
+          "alt": "画面重点呈现行为观察，围绕“藏狐：爱我就别投喂我……”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "记录一只幼鸟学飞的第三天",
+        "cover": {
+          "alt": "树枝上的幼鸟与鸟巢"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "十分钟学会一道快手早餐",
+        "cover": {
+          "alt": "厨房里的早餐与平底锅"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「藏狐：爱我就别投喂我……」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【行为与反应】藏狐：爱我就别投喂我……"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】藏狐：爱我就别投喂我……"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】藏狐：爱我就别投喂我……"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "藏狐：爱我就别再投喂我……",
+        "cover": {
+          "alt": "树枝上的幼鸟与鸟巢"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】藏狐：爱我就别投喂我……",
+        "cover": {
+          "alt": "厨房里的早餐与平底锅"
+        }
+      }
+    }
+  }
+}

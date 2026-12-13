@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1sxcuzbep2",
+  "recommendation": {
+    "title": "偏见还是现实？从《何以当归2》聊聊台湾年轻这一代",
+    "author": "食贫道",
+    "authorMid": 39627524,
+    "duration": 2731,
+    "pubdate": 1796547600,
+    "stats": {
+      "views": 1272680,
+      "likes": 69661,
+      "danmaku": 3297,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/9e2fe76045e5d3292aee6d6fc9d96cb95a73f492.jpg",
+      "alt": "偏见还是现实？从《何以当归2》聊聊台湾年轻这一代"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "成见还是现实？从《何以当归2》聊聊台湾年轻这一代"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【事件经过】偏见还是现实？从《何以当归2》聊聊台湾年轻这一代",
+        "cover": {
+          "alt": "画面以事件经过为重点，围绕“偏见还是现实？从《何以当归2》聊聊台湾年轻这一代”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【背景与影响】偏见还是现实？从《何以当归2》聊聊台湾年轻这一代",
+        "cover": {
+          "alt": "画面重点呈现背景与影响，围绕“偏见还是现实？从《何以当归2》聊聊台湾年轻这一代”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "为什么这个经济数据会影响普通人的生活",
+        "cover": {
+          "alt": "经济数据图表与城市街景"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "科幻游戏新手开荒记录",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「偏见还是现实？从《何以当归2》聊聊台湾年轻这一代」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【背景与影响】偏见还是现实？从《何以当归2》聊聊台湾年轻这一代"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】偏见还是现实？从《何以当归2》聊聊台湾年轻这一代"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】偏见还是现实？从《何以当归2》聊聊台湾年轻这一代"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "成见还是现实？从《何以当归2》聊聊台湾年轻这一代",
+        "cover": {
+          "alt": "经济数据图表与城市街景"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】偏见还是现实？从《何以当归2》聊聊台湾年轻这一代",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    }
+  }
+}

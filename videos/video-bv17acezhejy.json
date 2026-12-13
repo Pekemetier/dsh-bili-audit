@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv17acezhejy",
+  "recommendation": {
+    "title": "我因24岁时给祖堂重建捐款上了功德碑（喜）",
+    "author": "第七翼刀",
+    "authorMid": 641217,
+    "duration": 91,
+    "pubdate": 1796815537,
+    "stats": {
+      "views": 1015544,
+      "likes": 89442,
+      "danmaku": 630,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/d09ea8627d7f97b2aeba27410ad13034f6366741.jpg",
+      "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "我因24岁时给祖堂重建捐款中了功德碑（喜）"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】我因24岁时给祖堂重建捐款上了功德碑（喜）",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“我因24岁时给祖堂重建捐款上了功德碑（喜）”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】我因24岁时给祖堂重建捐款上了功德碑（喜）",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“我因24岁时给祖堂重建捐款上了功德碑（喜）”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一个普通周末的完整记录",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新游戏版本试玩记录",
+        "cover": {
+          "alt": "游戏界面与角色"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「我因24岁时给祖堂重建捐款上了功德碑（喜）」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】我因24岁时给祖堂重建捐款上了功德碑（喜）"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】我因24岁时给祖堂重建捐款上了功德碑（喜）"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】我因24岁时给祖堂重建捐款上了功德碑（喜）"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "我因24岁时给祖堂重建捐款中了功德碑（喜）",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】我因24岁时给祖堂重建捐款上了功德碑（喜）",
+        "cover": {
+          "alt": "游戏界面与角色"
+        }
+      }
+    }
+  }
+}

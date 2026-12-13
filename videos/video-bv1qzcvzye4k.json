@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1qzcvzye4k",
+  "recommendation": {
+    "title": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）",
+    "author": "梦幻不限量",
+    "authorMid": 2036270180,
+    "duration": 197,
+    "pubdate": 1796813930,
+    "stats": {
+      "views": 78376,
+      "likes": 13683,
+      "danmaku": 49,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/4ef03a21730fb7c18e85c637bd31706f473f9919.jpg",
+      "alt": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "因此说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【氛围体验】所以说...“妄想”“感伤”“代偿”“联盟”（完整版）",
+        "cover": {
+          "alt": "画面以氛围体验为重点，围绕“所以说...“妄想”“感伤”“代偿”“联盟”（完整版）”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【悬念解析】所以说...“妄想”“感伤”“代偿”“联盟”（完整版）",
+        "cover": {
+          "alt": "画面重点呈现悬念解析，围绕“所以说...“妄想”“感伤”“代偿”“联盟”（完整版）”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一条规则写错的生存指南，把所有人困住了",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜与通勤搭配"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「所以说...“妄想”“感伤”“代偿”“联盟”（完整版）」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【线索与悬念】所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "因此说...“妄想”“感伤”“代偿”“联盟”（完整版）",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】所以说...“妄想”“感伤”“代偿”“联盟”（完整版）",
+        "cover": {
+          "alt": "衣柜与通勤搭配"
+        }
+      }
+    }
+  }
+}

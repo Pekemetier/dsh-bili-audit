@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1fhkyzjevy",
+  "recommendation": {
+    "title": "逆天瞬移秒杀！？",
+    "author": "特别中二的q3君",
+    "authorMid": 8937568,
+    "duration": 128,
+    "pubdate": 1796536906,
+    "stats": {
+      "views": 508062,
+      "likes": 29951,
+      "danmaku": 701,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/900520bbb32d1c6110a6a08f3744a30a403abec2.jpg",
+      "alt": "逆天瞬移秒杀！？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "离谱瞬移秒杀！？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】逆天瞬移秒杀！？",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“逆天瞬移秒杀！？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】逆天瞬移秒杀！？",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“逆天瞬移秒杀！？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家复刻街边烤冷面",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「逆天瞬移秒杀！？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】逆天瞬移秒杀！？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】逆天瞬移秒杀！？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】逆天瞬移秒杀！？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "离谱瞬移秒杀！？",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】逆天瞬移秒杀！？",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    }
+  }
+}

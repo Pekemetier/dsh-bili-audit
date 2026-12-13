@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv15ekqzfehn",
+  "recommendation": {
+    "title": "东京，可能是全球最图一乐的城市...",
+    "author": "-LKs-",
+    "authorMid": 125526,
+    "duration": 1365,
+    "pubdate": 1796702400,
+    "stats": {
+      "views": 1308523,
+      "likes": 50793,
+      "danmaku": 5395,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/09fa375091b9a7d6fa8bfd937fcda587ca250614.jpg",
+      "alt": "东京，可能是全球最图一乐的城市..."
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "东京，可能是全世界最图一乐的城市..."
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【路线体验】东京，可能是全球最图一乐的城市...",
+        "cover": {
+          "alt": "画面以路线体验为重点，围绕“东京，可能是全球最图一乐的城市...”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【避坑攻略】东京，可能是全球最图一乐的城市...",
+        "cover": {
+          "alt": "画面重点呈现避坑攻略，围绕“东京，可能是全球最图一乐的城市...”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本地人带路：一条不走回头路的城市散步线",
+        "cover": {
+          "alt": "城市地图与老街路牌"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新手机影像能力实测",
+        "cover": {
+          "alt": "手机夜景样张对比"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「东京，可能是全球最图一乐的城市...」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【路线与花费】东京，可能是全球最图一乐的城市..."
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】东京，可能是全球最图一乐的城市..."
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】东京，可能是全球最图一乐的城市..."
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "东京，可能是全世界最图一乐的城市...",
+        "cover": {
+          "alt": "城市地图与老街路牌"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】东京，可能是全球最图一乐的城市...",
+        "cover": {
+          "alt": "手机夜景样张对比"
+        }
+      }
+    }
+  }
+}

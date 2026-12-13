@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1cuc7z1ep9",
+  "recommendation": {
+    "title": "大牙|| 27肖四史纲分析题精讲带背，一听你就会！",
+    "author": "大牙考研",
+    "authorMid": 404761607,
+    "duration": 2703,
+    "pubdate": 1796884713,
+    "stats": {
+      "views": 596617,
+      "likes": 19467,
+      "danmaku": 3992,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/2568ee8ccde1b2917b5118e4818b71debacda032.jpg",
+      "alt": "大牙|| 27肖四史纲分析题精讲带背，一听你就会！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "大牙|| 27肖四史纲分析题精讲带背，一听你便能！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【重点梳理】大牙|| 27肖四史纲分析题精讲带背，一听你就会！",
+        "cover": {
+          "alt": "画面以重点梳理为重点，围绕“大牙|| 27肖四史纲分析题精讲带背，一听你就会！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【方法拆解】大牙|| 27肖四史纲分析题精讲带背，一听你就会！",
+        "cover": {
+          "alt": "画面重点呈现方法拆解，围绕“大牙|| 27肖四史纲分析题精讲带背，一听你就会！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一道典型题的三种解法对比",
+        "cover": {
+          "alt": "黑板上的题目与解题步骤"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末自驾去海边看日落",
+        "cover": {
+          "alt": "海边公路与落日"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「大牙|| 27肖四史纲分析题精讲带背，一听你就会！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【方法与例题】大牙|| 27肖四史纲分析题精讲带背，一听你就会！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】大牙|| 27肖四史纲分析题精讲带背，一听你就会！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】大牙|| 27肖四史纲分析题精讲带背，一听你就会！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "大牙|| 27肖四史纲分析题精讲带背，一听你便能！",
+        "cover": {
+          "alt": "黑板上的题目与解题步骤"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】大牙|| 27肖四史纲分析题精讲带背，一听你就会！",
+        "cover": {
+          "alt": "海边公路与落日"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv18ccvzre7s",
+  "recommendation": {
+    "title": "都是老串子了 不演了",
+    "author": "益生菌洗手液",
+    "authorMid": 3546597187127601,
+    "duration": 1265,
+    "pubdate": 1796790535,
+    "stats": {
+      "views": 551735,
+      "likes": 39638,
+      "danmaku": 1344,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/1e41b7cae06dcc1565d4a346fb77511f61c6b9b1.jpg",
+      "alt": "都是老串子了 不演了"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "全是老串子了 不演了"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】都是老串子了 不演了",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“都是老串子了 不演了”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】都是老串子了 不演了",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“都是老串子了 不演了”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本周值得关注的三个新话题",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新游戏版本试玩记录",
+        "cover": {
+          "alt": "游戏界面与角色"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「都是老串子了 不演了」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】都是老串子了 不演了"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】都是老串子了 不演了"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】都是老串子了 不演了"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "全是老串子了 不演了",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】都是老串子了 不演了",
+        "cover": {
+          "alt": "游戏界面与角色"
+        }
+      }
+    }
+  }
+}

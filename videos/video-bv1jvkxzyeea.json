@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1jvkxzyeea",
+  "recommendation": {
+    "title": "猜 猜 我 是 谁?【动画】",
+    "author": "青默ya",
+    "authorMid": 168094862,
+    "duration": 125,
+    "pubdate": 1796638123,
+    "stats": {
+      "views": 1350019,
+      "likes": 56472,
+      "danmaku": 309,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/ef6fa8650488c6e8214f09182ea8293359fe361b.jpg",
+      "alt": "猜 猜 我 是 谁?【动画】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "猜猜我是哪位?【动画】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【剧情观感】猜 猜 我 是 谁?【动画】",
+        "cover": {
+          "alt": "画面以剧情观感为重点，围绕“猜 猜 我 是 谁?【动画】”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【角色深读】猜 猜 我 是 谁?【动画】",
+        "cover": {
+          "alt": "画面重点呈现角色深读，围绕“猜 猜 我 是 谁?【动画】”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "这部新番第一集看完，最打动我的是角色关系",
+        "cover": {
+          "alt": "动画角色在夕阳下并肩站立"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "用实测数据挑一把办公椅",
+        "cover": {
+          "alt": "办公椅在房间里的多角度展示"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「猜 猜 我 是 谁?【动画】」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【分镜与角色】猜 猜 我 是 谁?【动画】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】猜 猜 我 是 谁?【动画】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】猜 猜 我 是 谁?【动画】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "猜猜我是哪位?【动画】",
+        "cover": {
+          "alt": "动画角色在夕阳下并肩站立"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】猜 猜 我 是 谁?【动画】",
+        "cover": {
+          "alt": "办公椅在房间里的多角度展示"
+        }
+      }
+    }
+  }
+}

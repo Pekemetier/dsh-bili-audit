@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv18mctzxe2k",
+  "recommendation": {
+    "title": "审稿，是一场玄学仪式",
+    "author": "Zhan丨",
+    "authorMid": 173469252,
+    "duration": 525,
+    "pubdate": 1796988180,
+    "stats": {
+      "views": 98234,
+      "likes": 7881,
+      "danmaku": 121,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/107a3ff35a400b12b9a64938b15c201615ca1746.jpg",
+      "alt": "审稿，是一场玄学仪式"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "审阅，是一场玄学仪式"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【重点梳理】审稿，是一场玄学仪式",
+        "cover": {
+          "alt": "画面以重点梳理为重点，围绕“审稿，是一场玄学仪式”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【方法拆解】审稿，是一场玄学仪式",
+        "cover": {
+          "alt": "画面重点呈现方法拆解，围绕“审稿，是一场玄学仪式”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一道典型题的三种解法对比",
+        "cover": {
+          "alt": "黑板上的题目与解题步骤"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末自驾去海边看日落",
+        "cover": {
+          "alt": "海边公路与落日"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「审稿，是一场玄学仪式」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【方法与例题】审稿，是一场玄学仪式"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】审稿，是一场玄学仪式"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】审稿，是一场玄学仪式"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "审阅，是一场玄学仪式",
+        "cover": {
+          "alt": "黑板上的题目与解题步骤"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】审稿，是一场玄学仪式",
+        "cover": {
+          "alt": "海边公路与落日"
+        }
+      }
+    }
+  }
+}

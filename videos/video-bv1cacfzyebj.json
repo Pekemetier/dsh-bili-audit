@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1cacfzyebj",
+  "recommendation": {
+    "title": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃",
+    "author": "波士顿圆脸",
+    "authorMid": 346563107,
+    "duration": 1061,
+    "pubdate": 1796733624,
+    "stats": {
+      "views": 1879317,
+      "likes": 87790,
+      "danmaku": 14081,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/508935ab87de28f8f5e7e4749f461f33e935a1c0.jpg",
+      "alt": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "法官法庭宽慰凶手 总统怒斥禽兽  亚裔怒火终点燃"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【氛围体验】法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃",
+        "cover": {
+          "alt": "画面以氛围体验为重点，围绕“法官法庭安抚凶手 总统怒斥禽兽 亚裔怒火终点燃”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【悬念解析】法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃",
+        "cover": {
+          "alt": "画面重点呈现悬念解析，围绕“法官法庭安抚凶手 总统怒斥禽兽 亚裔怒火终点燃”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一条规则写错的生存指南，把所有人困住了",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新款笔记本续航实测",
+        "cover": {
+          "alt": "笔记本与续航测试界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「法官法庭安抚凶手 总统怒斥禽兽 亚裔怒火终点燃」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【线索与悬念】法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "法官法庭宽慰凶手 总统怒斥禽兽  亚裔怒火终点燃",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃",
+        "cover": {
+          "alt": "笔记本与续航测试界面"
+        }
+      }
+    }
+  }
+}

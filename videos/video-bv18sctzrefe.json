@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv18sctzrefe",
+  "recommendation": {
+    "title": "【绝区零/小动画】三等分的小挽昼",
+    "author": "纸欣Dream",
+    "authorMid": 1992514,
+    "duration": 56,
+    "pubdate": 1796984608,
+    "stats": {
+      "views": 214316,
+      "likes": 43873,
+      "danmaku": 176,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/090182ba1840e2e568ea676e3ade7317ef38248d.jpg",
+      "alt": "【绝区零/小动画】三等分的小挽昼"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【绝区零/短动画】三等分的小挽昼"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】【绝区零/小动画】三等分的小挽昼",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“【绝区零/小动画】三等分的小挽昼”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】【绝区零/小动画】三等分的小挽昼",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“【绝区零/小动画】三等分的小挽昼”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "凌晨四点的城市，谁还醒着",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【绝区零/小动画】三等分的小挽昼」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】【绝区零/小动画】三等分的小挽昼"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【绝区零/小动画】三等分的小挽昼"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【绝区零/小动画】三等分的小挽昼"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【绝区零/短动画】三等分的小挽昼",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【绝区零/小动画】三等分的小挽昼",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    }
+  }
+}

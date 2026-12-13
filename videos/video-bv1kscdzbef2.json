@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1kscdzbef2",
+  "recommendation": {
+    "title": "【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？",
+    "author": "半机械疫医",
+    "authorMid": 13322950,
+    "duration": 1879,
+    "pubdate": 1797045000,
+    "stats": {
+      "views": 23333,
+      "likes": 2029,
+      "danmaku": 336,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/5751bcc886e5295112462aa48084109026874adc.jpg",
+      "alt": "【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【全网最深】全方位深度解读《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【观感速评】【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？",
+        "cover": {
+          "alt": "画面以观感速评为重点，围绕“【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【剧情深挖】【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？",
+        "cover": {
+          "alt": "画面重点呈现剧情深挖，围绕“【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "年度悬疑片复盘：三个细节早就埋下答案",
+        "cover": {
+          "alt": "悬疑电影关键场景拼图"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "海边小镇两日散步路线",
+        "cover": {
+          "alt": "海边小镇街道与码头"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【剧情与细节】【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【全网最深】全方位深度解读《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？",
+        "cover": {
+          "alt": "悬疑电影关键场景拼图"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？",
+        "cover": {
+          "alt": "海边小镇街道与码头"
+        }
+      }
+    }
+  }
+}

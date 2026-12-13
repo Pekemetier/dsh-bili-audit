@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv155cizqe98",
+  "recommendation": {
+    "title": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】",
+    "author": "魔魔园",
+    "authorMid": 1800675198,
+    "duration": 65,
+    "pubdate": 1796810861,
+    "stats": {
+      "views": 147064,
+      "likes": 19286,
+      "danmaku": 32,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/a9f26b4a8d0beb3e5f79eec42cb1c95c98649513.jpg",
+      "alt": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【BIlibiliToy】我复刻出了以前走红的心跳水立方！【B站AI创造公开赛】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【上手体验】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】",
+        "cover": {
+          "alt": "画面以上手体验为重点，围绕“【BIlibiliToy】我复刻出了以前爆火的心跳水立方！…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实测数据】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】",
+        "cover": {
+          "alt": "画面重点呈现实测数据，围绕“【BIlibiliToy】我复刻出了以前爆火的心跳水立方！…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "轻薄本续航实测：通勤一天还剩多少电",
+        "cover": {
+          "alt": "咖啡店桌面上的一台轻薄本，屏幕显示电量曲线"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一锅番茄牛腩的家常做法",
+        "cover": {
+          "alt": "砂锅里的番茄牛腩和一碗米饭"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【BIlibiliToy】我复刻出了以前爆火的心跳水立方！…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【参数与实测】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【BIlibiliToy】我复刻出了以前走红的心跳水立方！【B站AI创造公开赛】",
+        "cover": {
+          "alt": "咖啡店桌面上的一台轻薄本，屏幕显示电量曲线"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】",
+        "cover": {
+          "alt": "砂锅里的番茄牛腩和一碗米饭"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1qvcjzveps",
+  "recommendation": {
+    "title": "“本该如此”",
+    "author": "冰淇淋儿Joestar",
+    "authorMid": 401540464,
+    "duration": 92,
+    "pubdate": 1796965200,
+    "stats": {
+      "views": 49761,
+      "likes": 13325,
+      "danmaku": 138,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/019b9609ada7d1d22c23d86ce04f7da909a2f7d5.jpg",
+      "alt": "“本该如此”"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "“本就如此”"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】“本该如此”",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕““本该如此””展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】“本该如此”",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕““本该如此””展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一个普通周末的完整记录",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家做一顿丰盛晚餐",
+        "cover": {
+          "alt": "餐桌与多道菜肴"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「“本该如此”」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】“本该如此”"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】“本该如此”"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】“本该如此”"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "“本就如此”",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】“本该如此”",
+        "cover": {
+          "alt": "餐桌与多道菜肴"
+        }
+      }
+    }
+  }
+}

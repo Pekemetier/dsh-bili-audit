@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1xgkqz1ego",
+  "recommendation": {
+    "title": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？",
+    "author": "风痕梦寂",
+    "authorMid": 230201039,
+    "duration": 339,
+    "pubdate": 1796684400,
+    "stats": {
+      "views": 745841,
+      "likes": 36170,
+      "danmaku": 587,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/4a3f8178cebaedfdfd84224c2b4762300160f7bb.jpg",
+      "alt": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "这是三角洲最强四级步枪M7大人的组合形态，你敢与他对视3秒吗？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家复刻街边烤冷面",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "这是三角洲最强四级步枪M7大人的组合形态，你敢与他对视3秒吗？",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    }
+  }
+}

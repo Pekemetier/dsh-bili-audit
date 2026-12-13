@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1hpc7z1ehl",
+  "recommendation": {
+    "title": "这种文物真的存在吗...",
+    "author": "人类观察所",
+    "authorMid": 3707050653649140,
+    "duration": 103,
+    "pubdate": 1796893200,
+    "stats": {
+      "views": 3036294,
+      "likes": 34627,
+      "danmaku": 338,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/1dd4f548839ef87e17baa5b42325bc362da24995.jpg",
+      "alt": "这种文物真的存在吗..."
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "这种文物确实存在吗..."
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【事件经过】这种文物真的存在吗...",
+        "cover": {
+          "alt": "画面以事件经过为重点，围绕“这种文物真的存在吗...”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【背景与影响】这种文物真的存在吗...",
+        "cover": {
+          "alt": "画面重点呈现背景与影响，围绕“这种文物真的存在吗...”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一条时间线看懂这项新政策",
+        "cover": {
+          "alt": "新闻演播室与政策文件"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "科幻游戏新手开荒记录",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「这种文物真的存在吗...」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【背景与影响】这种文物真的存在吗..."
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】这种文物真的存在吗..."
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】这种文物真的存在吗..."
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "这种文物确实存在吗...",
+        "cover": {
+          "alt": "新闻演播室与政策文件"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】这种文物真的存在吗...",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    }
+  }
+}

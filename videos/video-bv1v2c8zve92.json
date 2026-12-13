@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1v2c8zve92",
+  "recommendation": {
+    "title": "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】",
+    "author": "辞月赴尘",
+    "authorMid": 333553457,
+    "duration": 1515,
+    "pubdate": 1796895900,
+    "stats": {
+      "views": 470288,
+      "likes": 8973,
+      "danmaku": 200,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/2a8eaf64dd38814a9cd5789dc0d935bb8bf8eba1.jpg",
+      "alt": "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "光引路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【上手体验】光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】",
+        "cover": {
+          "alt": "画面以上手体验为重点，围绕“光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实测数据】光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】",
+        "cover": {
+          "alt": "画面重点呈现实测数据，围绕“光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "手机摄影对比：白天与夜景样张一次看全",
+        "cover": {
+          "alt": "多部手机并排展示白天与夜景照片"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一锅番茄牛腩的家常做法",
+        "cover": {
+          "alt": "砂锅里的番茄牛腩和一碗米饭"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【参数与实测】光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "光引路，分子落笔：用塑料长出芯片线路的图案【定向自组装】",
+        "cover": {
+          "alt": "多部手机并排展示白天与夜景照片"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】",
+        "cover": {
+          "alt": "砂锅里的番茄牛腩和一碗米饭"
+        }
+      }
+    }
+  }
+}

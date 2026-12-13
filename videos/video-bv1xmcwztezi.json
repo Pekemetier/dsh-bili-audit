@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1xmcwztezi",
+  "recommendation": {
+    "title": "用决斗 给大家带来格调龙！【无余】",
+    "author": "无小余",
+    "authorMid": 385731447,
+    "duration": 741,
+    "pubdate": 1796979600,
+    "stats": {
+      "views": 79545,
+      "likes": 6920,
+      "danmaku": 303,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/f852fc98f1e4032437dfdc48199268cb701d6936.jpg",
+      "alt": "用决斗 给大家带来格调龙！【无余】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "用决斗给大家送上格调龙!【无余】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】用决斗 给大家带来格调龙！【无余】",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“用决斗 给大家带来格调龙！【无余】”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】用决斗 给大家带来格调龙！【无余】",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“用决斗 给大家带来格调龙！【无余】”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "高难副本实战：一套阵容从翻车到通关",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "凌晨四点的城市，谁还醒着",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「用决斗 给大家带来格调龙！【无余】」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】用决斗 给大家带来格调龙！【无余】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】用决斗 给大家带来格调龙！【无余】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】用决斗 给大家带来格调龙！【无余】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "用决斗给大家送上格调龙!【无余】",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】用决斗 给大家带来格调龙！【无余】",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    }
+  }
+}

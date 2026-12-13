@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1pkc7zse9w",
+  "recommendation": {
+    "title": "🐕莫菲丝的入职测试？🥺",
+    "author": "黍妈妈Mama",
+    "authorMid": 3690975757077095,
+    "duration": 105,
+    "pubdate": 1796889193,
+    "stats": {
+      "views": 211073,
+      "likes": 21548,
+      "danmaku": 274,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/80e2a4486b794a55424c0979de620b838b86ab36.jpg",
+      "alt": "🐕莫菲丝的入职测试？🥺"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "🐕莫菲丝的入职考核？🥺"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】🐕莫菲丝的入职测试？🥺",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“🐕莫菲丝的入职测试？🥺”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】🐕莫菲丝的入职测试？🥺",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“🐕莫菲丝的入职测试？🥺”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "最近发现的三件好用小事",
+        "cover": {
+          "alt": "生活物品与使用场景"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末短途旅行路线",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「🐕莫菲丝的入职测试？🥺」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】🐕莫菲丝的入职测试？🥺"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】🐕莫菲丝的入职测试？🥺"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】🐕莫菲丝的入职测试？🥺"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "🐕莫菲丝的入职考核？🥺",
+        "cover": {
+          "alt": "生活物品与使用场景"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】🐕莫菲丝的入职测试？🥺",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    }
+  }
+}

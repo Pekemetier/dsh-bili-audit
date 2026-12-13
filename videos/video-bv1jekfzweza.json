@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1jekfzweza",
+  "recommendation": {
+    "title": "如果丧尸病毒在中国爆发，会怎么样？",
+    "author": "ovo的推演",
+    "authorMid": 519028461,
+    "duration": 166,
+    "pubdate": 1796713264,
+    "stats": {
+      "views": 1065912,
+      "likes": 61663,
+      "danmaku": 3281,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/89571ff4d7c349fa586679442dcec409b8f0125c.jpg",
+      "alt": "如果丧尸病毒在中国爆发，会怎么样？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "如果丧尸病毒在中国爆发，会怎样样？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【氛围体验】如果丧尸病毒在中国爆发，会怎么样？",
+        "cover": {
+          "alt": "画面以氛围体验为重点，围绕“如果丧尸病毒在中国爆发，会怎么样？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【悬念解析】如果丧尸病毒在中国爆发，会怎么样？",
+        "cover": {
+          "alt": "画面重点呈现悬念解析，围绕“如果丧尸病毒在中国爆发，会怎么样？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一条规则写错的生存指南，把所有人困住了",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜与通勤搭配"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「如果丧尸病毒在中国爆发，会怎么样？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【线索与悬念】如果丧尸病毒在中国爆发，会怎么样？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】如果丧尸病毒在中国爆发，会怎么样？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】如果丧尸病毒在中国爆发，会怎么样？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "如果丧尸病毒在中国爆发，会怎样样？",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】如果丧尸病毒在中国爆发，会怎么样？",
+        "cover": {
+          "alt": "衣柜与通勤搭配"
+        }
+      }
+    }
+  }
+}

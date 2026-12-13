@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1gnkyzteja",
+  "recommendation": {
+    "title": "第一次拍吃播",
+    "author": "老张吃饱了_",
+    "authorMid": 1635729548,
+    "duration": 157,
+    "pubdate": 1796469546,
+    "stats": {
+      "views": 551181,
+      "likes": 63887,
+      "danmaku": 212,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/c45092a0289ae4d568f20202ac3411f5e4c8a187.jpg",
+      "alt": "第一次拍吃播"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "第一次做吃播"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【味道体验】第一次拍吃播",
+        "cover": {
+          "alt": "画面以味道体验为重点，围绕“第一次拍吃播”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【做法与性价比】第一次拍吃播",
+        "cover": {
+          "alt": "画面重点呈现做法与性价比，围绕“第一次拍吃播”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "街边小店探店：一碗面里的汤底和浇头",
+        "cover": {
+          "alt": "面馆里的汤面与浇头特写"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "手机夜景拍照实测",
+        "cover": {
+          "alt": "手机与夜景样张对比"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「第一次拍吃播」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【步骤与用量】第一次拍吃播"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】第一次拍吃播"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】第一次拍吃播"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "第一次做吃播",
+        "cover": {
+          "alt": "面馆里的汤面与浇头特写"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】第一次拍吃播",
+        "cover": {
+          "alt": "手机与夜景样张对比"
+        }
+      }
+    }
+  }
+}

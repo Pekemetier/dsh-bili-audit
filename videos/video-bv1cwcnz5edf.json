@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1cwcnz5edf",
+  "recommendation": {
+    "title": "你 到 底 有 几 个 妈 妈？！",
+    "author": "Syoyo-",
+    "authorMid": 630711100,
+    "duration": 150,
+    "pubdate": 1796526000,
+    "stats": {
+      "views": 2291214,
+      "likes": 156133,
+      "danmaku": 1324,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/f7b16911d120db6679adcaa076b5acbb5cc22fed.jpg",
+      "alt": "你 到 底 有 几 个 妈 妈？！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "你究竟有几个妈妈？！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】你 到 底 有 几 个 妈 妈？！",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“你 到 底 有 几 个 妈 妈？！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】你 到 底 有 几 个 妈 妈？！",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“你 到 底 有 几 个 妈 妈？！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本周值得关注的三个新话题",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新游戏版本试玩记录",
+        "cover": {
+          "alt": "游戏界面与角色"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「你 到 底 有 几 个 妈 妈？！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】你 到 底 有 几 个 妈 妈？！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】你 到 底 有 几 个 妈 妈？！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】你 到 底 有 几 个 妈 妈？！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "你究竟有几个妈妈？！",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】你 到 底 有 几 个 妈 妈？！",
+        "cover": {
+          "alt": "游戏界面与角色"
+        }
+      }
+    }
+  }
+}

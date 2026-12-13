@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1irkxzeeez",
+  "recommendation": {
+    "title": "Super idol 又见面了🤣🫂",
+    "author": "ishowspeedsui",
+    "authorMid": 3537121358908282,
+    "duration": 15,
+    "pubdate": 1796688000,
+    "stats": {
+      "views": 3830774,
+      "likes": 518860,
+      "danmaku": 3184,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/d72695c9465acea1ba9c74a41147c87574a63962.jpg",
+      "alt": "Super idol 又见面了🤣🫂"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "Super idol 又相见了🤣🫂"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【听感体验】Super idol 又见面了🤣🫂",
+        "cover": {
+          "alt": "画面以听感体验为重点，围绕“Super idol 又见面了🤣🫂”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【编曲细节】Super idol 又见面了🤣🫂",
+        "cover": {
+          "alt": "画面重点呈现编曲细节，围绕“Super idol 又见面了🤣🫂”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "现场版和录音室版对比，差别到底在哪",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新手第一次做红烧肉",
+        "cover": {
+          "alt": "锅里正在上色的红烧肉"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「Super idol 又见面了🤣🫂」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【编曲与现场】Super idol 又见面了🤣🫂"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】Super idol 又见面了🤣🫂"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】Super idol 又见面了🤣🫂"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "Super idol 又相见了🤣🫂",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】Super idol 又见面了🤣🫂",
+        "cover": {
+          "alt": "锅里正在上色的红烧肉"
+        }
+      }
+    }
+  }
+}

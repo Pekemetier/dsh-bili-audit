@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1xwcjzre78",
+  "recommendation": {
+    "title": "冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活",
+    "author": "徐云流浪中国",
+    "authorMid": 697166795,
+    "duration": 1409,
+    "pubdate": 1796905513,
+    "stats": {
+      "views": 188572,
+      "likes": 10751,
+      "danmaku": 1953,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/c9ed70c0e1ca7d2697729b1e71604b60322b0249.jpg",
+      "alt": "冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "冬天骑行东北，大桥底下露营，烤地瓜煎牛排在户外过上小康生活"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【味道体验】冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活",
+        "cover": {
+          "alt": "画面以味道体验为重点，围绕“冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【做法与性价比】冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活",
+        "cover": {
+          "alt": "画面重点呈现做法与性价比，围绕“冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "在家复刻夜市小吃，成本不到外面一半",
+        "cover": {
+          "alt": "厨房台面上的夜市小吃食材"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末城市散步：老街区半日路线",
+        "cover": {
+          "alt": "老街建筑与步行路线"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【步骤与用量】冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "冬天骑行东北，大桥底下露营，烤地瓜煎牛排在户外过上小康生活",
+        "cover": {
+          "alt": "厨房台面上的夜市小吃食材"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活",
+        "cover": {
+          "alt": "老街建筑与步行路线"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1wxkfzcewn",
+  "recommendation": {
+    "title": "【假如丧尸病毒爆发】",
+    "author": "第三人称ca",
+    "authorMid": 3493091975628929,
+    "duration": 135,
+    "pubdate": 1796702280,
+    "stats": {
+      "views": 1761113,
+      "likes": 15506,
+      "danmaku": 181,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/5bb925d25ea578fc92a16d217be1f3c3dfc603c4.jpg",
+      "alt": "【假如丧尸病毒爆发】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【假如丧尸病毒暴发】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【氛围体验】【假如丧尸病毒爆发】",
+        "cover": {
+          "alt": "画面以氛围体验为重点，围绕“【假如丧尸病毒爆发】”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【悬念解析】【假如丧尸病毒爆发】",
+        "cover": {
+          "alt": "画面重点呈现悬念解析，围绕“【假如丧尸病毒爆发】”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一条规则写错的生存指南，把所有人困住了",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新款笔记本续航实测",
+        "cover": {
+          "alt": "笔记本与续航测试界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【假如丧尸病毒爆发】」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【线索与悬念】【假如丧尸病毒爆发】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【假如丧尸病毒爆发】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【假如丧尸病毒爆发】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【假如丧尸病毒暴发】",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【假如丧尸病毒爆发】",
+        "cover": {
+          "alt": "笔记本与续航测试界面"
+        }
+      }
+    }
+  }
+}

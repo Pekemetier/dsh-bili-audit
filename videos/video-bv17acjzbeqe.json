@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv17acjzbeqe",
+  "recommendation": {
+    "title": "万税爷开始为家族谋出路？准备做点“老钱”生意了",
+    "author": "麻薯波比呀",
+    "authorMid": 703186600,
+    "duration": 1027,
+    "pubdate": 1796896226,
+    "stats": {
+      "views": 1165691,
+      "likes": 61581,
+      "danmaku": 1640,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/951b22aedf872d5a6f98e6bc39bcc80ca2008c61.jpg",
+      "alt": "万税爷开始为家族谋出路？准备做点“老钱”生意了"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "万税爷着手为家族谋出路？准备做点“老钱”生意了"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】万税爷开始为家族谋出路？准备做点“老钱”生意了",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“万税爷开始为家族谋出路？准备做点“老钱”生意了”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】万税爷开始为家族谋出路？准备做点“老钱”生意了",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“万税爷开始为家族谋出路？准备做点“老钱”生意了”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一个普通周末的完整记录",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新游戏版本试玩记录",
+        "cover": {
+          "alt": "游戏界面与角色"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「万税爷开始为家族谋出路？准备做点“老钱”生意了」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】万税爷开始为家族谋出路？准备做点“老钱”生意了"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】万税爷开始为家族谋出路？准备做点“老钱”生意了"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】万税爷开始为家族谋出路？准备做点“老钱”生意了"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "万税爷着手为家族谋出路？准备做点“老钱”生意了",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】万税爷开始为家族谋出路？准备做点“老钱”生意了",
+        "cover": {
+          "alt": "游戏界面与角色"
+        }
+      }
+    }
+  }
+}

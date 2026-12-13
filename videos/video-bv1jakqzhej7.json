@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1jakqzhej7",
+  "recommendation": {
+    "title": "（邪神必修课）如何获得你的第一位教徒？",
+    "author": "雾宣宣",
+    "authorMid": 408769143,
+    "duration": 187,
+    "pubdate": 1796645914,
+    "stats": {
+      "views": 158709,
+      "likes": 27279,
+      "danmaku": 177,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/09c9db1de3a18161d5711d56bfe2a24036f7bc56.jpg",
+      "alt": "（邪神必修课）如何获得你的第一位教徒？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "（邪神必修课）怎样获得你的第一位教徒？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【氛围体验】（邪神必修课）如何获得你的第一位教徒？",
+        "cover": {
+          "alt": "画面以氛围体验为重点，围绕“（邪神必修课）如何获得你的第一位教徒？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【悬念解析】（邪神必修课）如何获得你的第一位教徒？",
+        "cover": {
+          "alt": "画面重点呈现悬念解析，围绕“（邪神必修课）如何获得你的第一位教徒？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "午夜电台收到一段没有来源的录音",
+        "cover": {
+          "alt": "深夜电台与闪烁的录音设备"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "家常酸菜鱼完整做法",
+        "cover": {
+          "alt": "酸菜鱼与厨房灶台"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「（邪神必修课）如何获得你的第一位教徒？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【线索与悬念】（邪神必修课）如何获得你的第一位教徒？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】（邪神必修课）如何获得你的第一位教徒？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】（邪神必修课）如何获得你的第一位教徒？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "（邪神必修课）怎样获得你的第一位教徒？",
+        "cover": {
+          "alt": "深夜电台与闪烁的录音设备"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】（邪神必修课）如何获得你的第一位教徒？",
+        "cover": {
+          "alt": "酸菜鱼与厨房灶台"
+        }
+      }
+    }
+  }
+}

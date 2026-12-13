@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv17ccuz1evc",
+  "recommendation": {
+    "title": "有一只 芙宁娜 在草坪上【动画】",
+    "author": "青默ya",
+    "authorMid": 168094862,
+    "duration": 97,
+    "pubdate": 1796550347,
+    "stats": {
+      "views": 554180,
+      "likes": 34981,
+      "danmaku": 155,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/74d9c41714ece7b433ed1eb1fd43233354069f38.jpg",
+      "alt": "有一只 芙宁娜 在草坪上【动画】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "草坪上有一只芙宁娜【动画】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【剧情观感】有一只 芙宁娜 在草坪上【动画】",
+        "cover": {
+          "alt": "画面以剧情观感为重点，围绕“有一只 芙宁娜 在草坪上【动画】”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【角色深读】有一只 芙宁娜 在草坪上【动画】",
+        "cover": {
+          "alt": "画面重点呈现角色深读，围绕“有一只 芙宁娜 在草坪上【动画】”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "手书短片的镜头语言拆解",
+        "cover": {
+          "alt": "手书分镜与动画线稿"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "川西自驾第一天：翻过垭口看见雪山",
+        "cover": {
+          "alt": "越野车停在雪山垭口"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「有一只 芙宁娜 在草坪上【动画】」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【分镜与角色】有一只 芙宁娜 在草坪上【动画】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】有一只 芙宁娜 在草坪上【动画】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】有一只 芙宁娜 在草坪上【动画】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "草坪上有一只芙宁娜【动画】",
+        "cover": {
+          "alt": "手书分镜与动画线稿"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】有一只 芙宁娜 在草坪上【动画】",
+        "cover": {
+          "alt": "越野车停在雪山垭口"
+        }
+      }
+    }
+  }
+}

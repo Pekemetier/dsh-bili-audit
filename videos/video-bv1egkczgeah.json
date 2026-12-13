@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1egkczgeah",
+  "recommendation": {
+    "title": "“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】",
+    "author": "R6--",
+    "authorMid": 3493108580878675,
+    "duration": 1607,
+    "pubdate": 1796551800,
+    "stats": {
+      "views": 163757,
+      "likes": 29123,
+      "danmaku": 532,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/76e992e48a2924c8b0d35016ad65c1cb908da2aa.jpg",
+      "alt": "“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "“花了两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【剧情观感】“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】",
+        "cover": {
+          "alt": "画面以剧情观感为重点，围绕““耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【角色深读】“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】",
+        "cover": {
+          "alt": "画面重点呈现角色深读，围绕““耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "这部新番第一集看完，最打动我的是角色关系",
+        "cover": {
+          "alt": "动画角色在夕阳下并肩站立"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "川西自驾第一天：翻过垭口看见雪山",
+        "cover": {
+          "alt": "越野车停在雪山垭口"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【分镜与角色】“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "“花了两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】",
+        "cover": {
+          "alt": "动画角色在夕阳下并肩站立"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】",
+        "cover": {
+          "alt": "越野车停在雪山垭口"
+        }
+      }
+    }
+  }
+}

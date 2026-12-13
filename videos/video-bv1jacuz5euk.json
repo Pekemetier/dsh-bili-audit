@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1jacuz5euk",
+  "recommendation": {
+    "title": "💓这样能满足你恋爱的条件吗💓",
+    "author": "一条小糖糖",
+    "authorMid": 3493273152784750,
+    "duration": 97,
+    "pubdate": 1796551500,
+    "stats": {
+      "views": 834189,
+      "likes": 40238,
+      "danmaku": 266,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/244c8ac885b35426a47936d0760741c82cbc33e7.jpg",
+      "alt": "💓这样能满足你恋爱的条件吗💓"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "💓这样能达到你恋爱的条件吗💓"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【趣味看点】💓这样能满足你恋爱的条件吗💓",
+        "cover": {
+          "alt": "画面以趣味看点为重点，围绕“💓这样能满足你恋爱的条件吗💓”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【幕后细节】💓这样能满足你恋爱的条件吗💓",
+        "cover": {
+          "alt": "画面重点呈现幕后细节，围绕“💓这样能满足你恋爱的条件吗💓”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "网友投稿的离谱瞬间合集",
+        "cover": {
+          "alt": "手机拍摄的生活搞笑片段"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一锅土豆炖牛肉的家常做法",
+        "cover": {
+          "alt": "炖锅与准备好的食材"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「💓这样能满足你恋爱的条件吗💓」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【现场与幕后】💓这样能满足你恋爱的条件吗💓"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】💓这样能满足你恋爱的条件吗💓"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】💓这样能满足你恋爱的条件吗💓"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "💓这样能达到你恋爱的条件吗💓",
+        "cover": {
+          "alt": "手机拍摄的生活搞笑片段"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】💓这样能满足你恋爱的条件吗💓",
+        "cover": {
+          "alt": "炖锅与准备好的食材"
+        }
+      }
+    }
+  }
+}

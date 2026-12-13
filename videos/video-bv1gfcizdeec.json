@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1gfcizdeec",
+  "recommendation": {
+    "title": "到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱",
+    "author": "君在西安",
+    "authorMid": 1202350411,
+    "duration": 616,
+    "pubdate": 1796806800,
+    "stats": {
+      "views": 335224,
+      "likes": 13623,
+      "danmaku": 464,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/b092fe854c8973201079884ffb8034b455f4a4e1.jpg",
+      "alt": "到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃得很饱"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【味道体验】到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱",
+        "cover": {
+          "alt": "画面以味道体验为重点，围绕“到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【做法与性价比】到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱",
+        "cover": {
+          "alt": "画面重点呈现做法与性价比，围绕“到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一周家常菜备餐：下班二十分钟能吃什么",
+        "cover": {
+          "alt": "分装好的家常菜与便当盒"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新赛季上分英雄推荐",
+        "cover": {
+          "alt": "游戏英雄选择界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【步骤与用量】到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃得很饱",
+        "cover": {
+          "alt": "分装好的家常菜与便当盒"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱",
+        "cover": {
+          "alt": "游戏英雄选择界面"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1tukqzseyb",
+  "recommendation": {
+    "title": "高中三年是我的社会化启蒙，学会相处学会沟通",
+    "author": "清完库存买保时捷",
+    "authorMid": 3546941535292363,
+    "duration": 872,
+    "pubdate": 1796641945,
+    "stats": {
+      "views": 265473,
+      "likes": 27961,
+      "danmaku": 953,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/c050b16821ddafef6268eac7e119f3104078fd02.jpg",
+      "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "高中三年是我的社会化启蒙，懂得相处学会沟通"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【重点梳理】高中三年是我的社会化启蒙，学会相处学会沟通",
+        "cover": {
+          "alt": "画面以重点梳理为重点，围绕“高中三年是我的社会化启蒙，学会相处学会沟通”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【方法拆解】高中三年是我的社会化启蒙，学会相处学会沟通",
+        "cover": {
+          "alt": "画面重点呈现方法拆解，围绕“高中三年是我的社会化启蒙，学会相处学会沟通”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一道典型题的三种解法对比",
+        "cover": {
+          "alt": "黑板上的题目与解题步骤"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新款游戏本上手体验",
+        "cover": {
+          "alt": "游戏本与桌面外设"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「高中三年是我的社会化启蒙，学会相处学会沟通」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【方法与例题】高中三年是我的社会化启蒙，学会相处学会沟通"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】高中三年是我的社会化启蒙，学会相处学会沟通"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】高中三年是我的社会化启蒙，学会相处学会沟通"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "高中三年是我的社会化启蒙，懂得相处学会沟通",
+        "cover": {
+          "alt": "黑板上的题目与解题步骤"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】高中三年是我的社会化启蒙，学会相处学会沟通",
+        "cover": {
+          "alt": "游戏本与桌面外设"
+        }
+      }
+    }
+  }
+}

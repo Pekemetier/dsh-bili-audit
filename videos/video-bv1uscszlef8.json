@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1uscszlef8",
+  "recommendation": {
+    "title": "星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊",
+    "author": "笨蛋沐白",
+    "authorMid": 1919910107,
+    "duration": 362,
+    "pubdate": 1796948220,
+    "stats": {
+      "views": 221144,
+      "likes": 5481,
+      "danmaku": 59,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/efa00d1b25613856d6c24a2f300051caae67544b.jpg",
+      "alt": "星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "星布谷地沐白的单人钓鱼场制作演示流程，稳定生成20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家复刻街边烤冷面",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "星布谷地沐白的单人钓鱼场制作演示流程，稳定生成20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    }
+  }
+}

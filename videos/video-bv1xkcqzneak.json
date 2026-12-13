@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1xkcqzneak",
+  "recommendation": {
+    "title": "野火大改！牢太加强！5听头登顶！季中更新终于来啦！",
+    "author": "Key725",
+    "authorMid": 11332884,
+    "duration": 655,
+    "pubdate": 1796826179,
+    "stats": {
+      "views": 1131332,
+      "likes": 36862,
+      "danmaku": 2023,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/404ba38396ea26e9036df7c7ea973c0125af310f.jpg",
+      "alt": "野火大改！牢太加强！5听头登顶！季中更新终于来啦！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "野火大改！牢太加强！5听头登顶！季中上新终于来啦！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】野火大改！牢太加强！5听头登顶！季中更新终于来啦！",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“野火大改！牢太加强！5听头登顶！季中更新终于来啦！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】野火大改！牢太加强！5听头登顶！季中更新终于来啦！",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“野火大改！牢太加强！5听头登顶！季中更新终于来啦！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「野火大改！牢太加强！5听头登顶！季中更新终于来啦！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】野火大改！牢太加强！5听头登顶！季中更新终于来啦！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】野火大改！牢太加强！5听头登顶！季中更新终于来啦！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】野火大改！牢太加强！5听头登顶！季中更新终于来啦！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "野火大改！牢太加强！5听头登顶！季中上新终于来啦！",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】野火大改！牢太加强！5听头登顶！季中更新终于来啦！",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    }
+  }
+}

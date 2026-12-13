@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1evc7zze2g",
+  "recommendation": {
+    "title": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！",
+    "author": "MK的鹦鹉",
+    "authorMid": 373448384,
+    "duration": 804,
+    "pubdate": 1796894189,
+    "stats": {
+      "views": 209046,
+      "likes": 10373,
+      "danmaku": 547,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/7d81c19a0bcb1d153de4e8650366be5cb9e595a7.jpg",
+      "alt": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "狐獴和这窝小狗还挺融洽，平时见到狗都冲过去咬！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【互动日常】狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！",
+        "cover": {
+          "alt": "画面以互动日常为重点，围绕“狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【行为观察】狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！",
+        "cover": {
+          "alt": "画面重点呈现行为观察，围绕“狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "记录一只幼鸟学飞的第三天",
+        "cover": {
+          "alt": "树枝上的幼鸟与鸟巢"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末旧书店淘书记录",
+        "cover": {
+          "alt": "旧书店书架与翻开的书"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【行为与反应】狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "狐獴和这窝小狗还挺融洽，平时见到狗都冲过去咬！",
+        "cover": {
+          "alt": "树枝上的幼鸟与鸟巢"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！",
+        "cover": {
+          "alt": "旧书店书架与翻开的书"
+        }
+      }
+    }
+  }
+}

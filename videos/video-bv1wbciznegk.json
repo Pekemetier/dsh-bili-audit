@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1wbciznegk",
+  "recommendation": {
+    "title": "又又又又又又搬家了",
+    "author": "杜海皇",
+    "authorMid": 178029850,
+    "duration": 1680,
+    "pubdate": 1796808652,
+    "stats": {
+      "views": 1362428,
+      "likes": 97515,
+      "danmaku": 9690,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/90542cc3b4c2b54221fd027680ecb8d58bc75022.jpg",
+      "alt": "又又又又又又搬家了"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "又双叒叕搬家了"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【日常记录】又又又又又又搬家了",
+        "cover": {
+          "alt": "画面以日常记录为重点，围绕“又又又又又又搬家了”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【真实细节】又又又又又又搬家了",
+        "cover": {
+          "alt": "画面重点呈现真实细节，围绕“又又又又又又搬家了”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "下班后的两小时，我都在做什么",
+        "cover": {
+          "alt": "傍晚厨房与书桌"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "开放世界游戏地图探索",
+        "cover": {
+          "alt": "游戏地图与角色"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「又又又又又又搬家了」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【过程与细节】又又又又又又搬家了"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】又又又又又又搬家了"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】又又又又又又搬家了"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "又双叒叕搬家了",
+        "cover": {
+          "alt": "傍晚厨房与书桌"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】又又又又又又搬家了",
+        "cover": {
+          "alt": "游戏地图与角色"
+        }
+      }
+    }
+  }
+}

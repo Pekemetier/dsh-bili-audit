@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1nkcizae5h",
+  "recommendation": {
+    "title": "当你以为一起都结束时.....",
+    "author": "水诺蓝蓝",
+    "authorMid": 397673928,
+    "duration": 69,
+    "pubdate": 1796807300,
+    "stats": {
+      "views": 1397670,
+      "likes": 50358,
+      "danmaku": 89,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/97466a973da23883298bb963989c5cde49a88c3c.jpg",
+      "alt": "当你以为一起都结束时....."
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "当你以为一同都结束时....."
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】当你以为一起都结束时.....",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“当你以为一起都结束时.....”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】当你以为一起都结束时.....",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“当你以为一起都结束时.....”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "最近发现的三件好用小事",
+        "cover": {
+          "alt": "生活物品与使用场景"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末短途旅行路线",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「当你以为一起都结束时.....」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】当你以为一起都结束时....."
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】当你以为一起都结束时....."
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】当你以为一起都结束时....."
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "当你以为一同都结束时.....",
+        "cover": {
+          "alt": "生活物品与使用场景"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】当你以为一起都结束时.....",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    }
+  }
+}

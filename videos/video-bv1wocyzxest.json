@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1wocyzxest",
+  "recommendation": {
+    "title": "如果明日方舟有狙击1v1锦标赛",
+    "author": "fantaisie一",
+    "authorMid": 3747562836200630,
+    "duration": 1330,
+    "pubdate": 1796798044,
+    "stats": {
+      "views": 227920,
+      "likes": 13734,
+      "danmaku": 1835,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/107c108b808c113581717e90f35e5f810f29d2f2.jpg",
+      "alt": "如果明日方舟有狙击1v1锦标赛"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "假如明日方舟有狙击1v1锦标赛"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】如果明日方舟有狙击1v1锦标赛",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“如果明日方舟有狙击1v1锦标赛”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】如果明日方舟有狙击1v1锦标赛",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“如果明日方舟有狙击1v1锦标赛”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家复刻街边烤冷面",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「如果明日方舟有狙击1v1锦标赛」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】如果明日方舟有狙击1v1锦标赛"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】如果明日方舟有狙击1v1锦标赛"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】如果明日方舟有狙击1v1锦标赛"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "假如明日方舟有狙击1v1锦标赛",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】如果明日方舟有狙击1v1锦标赛",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    }
+  }
+}

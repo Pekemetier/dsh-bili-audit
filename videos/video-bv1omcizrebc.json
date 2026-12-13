@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1omcizrebc",
+  "recommendation": {
+    "title": "近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案",
+    "author": "话很多的小姐姐们",
+    "authorMid": 6739643,
+    "duration": 1062,
+    "pubdate": 1796871600,
+    "stats": {
+      "views": 316414,
+      "likes": 12499,
+      "danmaku": 4256,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/c1f524299ef60999962948dfe80977cfcc10606f.jpg",
+      "alt": "近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "近期新剧评测：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【观感速评】近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案",
+        "cover": {
+          "alt": "画面以观感速评为重点，围绕“近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【剧情深挖】近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案",
+        "cover": {
+          "alt": "画面重点呈现剧情深挖，围绕“近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新片无剧透测评：节奏和表演值不值得进影院",
+        "cover": {
+          "alt": "电影院银幕与观众背影"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "羽毛球双打站位一次讲清",
+        "cover": {
+          "alt": "羽毛球双打球员站位示意"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【剧情与细节】近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "近期新剧评测：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案",
+        "cover": {
+          "alt": "电影院银幕与观众背影"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案",
+        "cover": {
+          "alt": "羽毛球双打球员站位示意"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1acctzferr",
+  "recommendation": {
+    "title": "背着我在家干什么？？？",
+    "author": "路飞仙贝呀",
+    "authorMid": 40262014,
+    "duration": 57,
+    "pubdate": 1796981672,
+    "stats": {
+      "views": 166070,
+      "likes": 14600,
+      "danmaku": 104,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/a80cc56c43e0e4ce69f5d76465896efd8b6a606c.jpg",
+      "alt": "背着我在家干什么？？？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "背着我在家做什么？？？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】背着我在家干什么？？？",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“背着我在家干什么？？？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】背着我在家干什么？？？",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“背着我在家干什么？？？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本周值得关注的三个新话题",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家做一顿丰盛晚餐",
+        "cover": {
+          "alt": "餐桌与多道菜肴"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「背着我在家干什么？？？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】背着我在家干什么？？？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】背着我在家干什么？？？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】背着我在家干什么？？？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "背着我在家做什么？？？",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】背着我在家干什么？？？",
+        "cover": {
+          "alt": "餐桌与多道菜肴"
+        }
+      }
+    }
+  }
+}

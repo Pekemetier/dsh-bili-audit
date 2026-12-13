@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1gacjzne9g",
+  "recommendation": {
+    "title": "一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪",
+    "author": "关东大海哥",
+    "authorMid": 435769810,
+    "duration": 340,
+    "pubdate": 1796899767,
+    "stats": {
+      "views": 95934,
+      "likes": 7205,
+      "danmaku": 393,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/29b44dca4a65f7bd3e57eca9b553bbdeac6d2cf5.jpg",
+      "alt": "一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "一山有四季，十里不同天，独居长白山原始森林，豪吃炭烤乳猪"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【味道体验】一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪",
+        "cover": {
+          "alt": "画面以味道体验为重点，围绕“一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【做法与性价比】一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪",
+        "cover": {
+          "alt": "画面重点呈现做法与性价比，围绕“一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "街边小店探店：一碗面里的汤底和浇头",
+        "cover": {
+          "alt": "面馆里的汤面与浇头特写"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "手机夜景拍照实测",
+        "cover": {
+          "alt": "手机与夜景样张对比"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【步骤与用量】一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "一山有四季，十里不同天，独居长白山原始森林，豪吃炭烤乳猪",
+        "cover": {
+          "alt": "面馆里的汤面与浇头特写"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪",
+        "cover": {
+          "alt": "手机与夜景样张对比"
+        }
+      }
+    }
+  }
+}

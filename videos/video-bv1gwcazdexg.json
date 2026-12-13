@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1gwcazdexg",
+  "recommendation": {
+    "title": "“化学界只能有我 一个拉挖稀一个神”",
+    "author": "拉挖稀",
+    "authorMid": 3546756077848946,
+    "duration": 28,
+    "pubdate": 1796474051,
+    "stats": {
+      "views": 1409261,
+      "likes": 171283,
+      "danmaku": 494,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/4552ba81ea296ee439b46e58a3baf347c9ec4a51.jpg",
+      "alt": "“化学界只能有我 一个拉挖稀一个神”"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "“化学圈只能有我 一个拉挖稀一个神”"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【上手体验】“化学界只能有我 一个拉挖稀一个神”",
+        "cover": {
+          "alt": "画面以上手体验为重点，围绕““化学界只能有我 一个拉挖稀一个神””展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实测数据】“化学界只能有我 一个拉挖稀一个神”",
+        "cover": {
+          "alt": "画面重点呈现实测数据，围绕““化学界只能有我 一个拉挖稀一个神””展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "手机摄影对比：白天与夜景样张一次看全",
+        "cover": {
+          "alt": "多部手机并排展示白天与夜景照片"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一锅番茄牛腩的家常做法",
+        "cover": {
+          "alt": "砂锅里的番茄牛腩和一碗米饭"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「“化学界只能有我 一个拉挖稀一个神”」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【参数与实测】“化学界只能有我 一个拉挖稀一个神”"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】“化学界只能有我 一个拉挖稀一个神”"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】“化学界只能有我 一个拉挖稀一个神”"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "“化学圈只能有我 一个拉挖稀一个神”",
+        "cover": {
+          "alt": "多部手机并排展示白天与夜景照片"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】“化学界只能有我 一个拉挖稀一个神”",
+        "cover": {
+          "alt": "砂锅里的番茄牛腩和一碗米饭"
+        }
+      }
+    }
+  }
+}

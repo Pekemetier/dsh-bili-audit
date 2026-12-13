@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1w1c7zme7x",
+  "recommendation": {
+    "title": "【【社 会 你 珑 姐】】",
+    "author": "酸奶煎个蛋",
+    "authorMid": 50391034,
+    "duration": 112,
+    "pubdate": 1796883664,
+    "stats": {
+      "views": 241543,
+      "likes": 9627,
+      "danmaku": 313,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/7dd853181278d507fc9df175dacce7f872525152.jpg",
+      "alt": "【【社 会 你 珑 姐】】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【【社 会 上 的 你 珑 姐】】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】【【社 会 你 珑 姐】】",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“【【社 会 你 珑 姐】】”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】【【社 会 你 珑 姐】】",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“【【社 会 你 珑 姐】】”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一个普通周末的完整记录",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家做一顿丰盛晚餐",
+        "cover": {
+          "alt": "餐桌与多道菜肴"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【【社 会 你 珑 姐】】」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】【【社 会 你 珑 姐】】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【【社 会 你 珑 姐】】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【【社 会 你 珑 姐】】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【【社 会 上 的 你 珑 姐】】",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【【社 会 你 珑 姐】】",
+        "cover": {
+          "alt": "餐桌与多道菜肴"
+        }
+      }
+    }
+  }
+}

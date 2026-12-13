@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1mccwzve91",
+  "recommendation": {
+    "title": "玲珑灭灯了，你现在开心了吧！",
+    "author": "快乐阿依",
+    "authorMid": 429765143,
+    "duration": 114,
+    "pubdate": 1796960483,
+    "stats": {
+      "views": 141141,
+      "likes": 11640,
+      "danmaku": 215,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/381c80ce8b3688ca5ef107245696545eccb34ea9.jpg",
+      "alt": "玲珑灭灯了，你现在开心了吧！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "玲珑灭灯了，你如今开心了吧！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【趣味看点】玲珑灭灯了，你现在开心了吧！",
+        "cover": {
+          "alt": "画面以趣味看点为重点，围绕“玲珑灭灯了，你现在开心了吧！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【幕后细节】玲珑灭灯了，你现在开心了吧！",
+        "cover": {
+          "alt": "画面重点呈现幕后细节，围绕“玲珑灭灯了，你现在开心了吧！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "漫展现场返图：这次最受欢迎的造型",
+        "cover": {
+          "alt": "漫展人群与角色造型"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新游戏版本内容速览",
+        "cover": {
+          "alt": "游戏更新界面与角色立绘"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「玲珑灭灯了，你现在开心了吧！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【现场与幕后】玲珑灭灯了，你现在开心了吧！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】玲珑灭灯了，你现在开心了吧！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】玲珑灭灯了，你现在开心了吧！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "玲珑灭灯了，你如今开心了吧！",
+        "cover": {
+          "alt": "漫展人群与角色造型"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】玲珑灭灯了，你现在开心了吧！",
+        "cover": {
+          "alt": "游戏更新界面与角色立绘"
+        }
+      }
+    }
+  }
+}

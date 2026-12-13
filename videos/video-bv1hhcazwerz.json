@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1hhcazwerz",
+  "recommendation": {
+    "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+    "author": "蔚蓝档案",
+    "authorMid": 3493265644980448,
+    "duration": 148,
+    "pubdate": 1796958000,
+    "stats": {
+      "views": 78619,
+      "likes": 8314,
+      "danmaku": 100,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/caaeda2a72c5b125dd1906e3bb508cc3ca7129b1.jpg",
+      "alt": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】说明PV"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【剧情观感】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+        "cover": {
+          "alt": "画面以剧情观感为重点，围绕“《蔚蓝档案》限时活动【魔法少女Heavy Caliber～…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【角色深读】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+        "cover": {
+          "alt": "画面重点呈现角色深读，围绕“《蔚蓝档案》限时活动【魔法少女Heavy Caliber～…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本周动画片单：三部适合连看的作品",
+        "cover": {
+          "alt": "三部动画海报并排陈列"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "用实测数据挑一把办公椅",
+        "cover": {
+          "alt": "办公椅在房间里的多角度展示"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「《蔚蓝档案》限时活动【魔法少女Heavy Caliber～…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【分镜与角色】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】说明PV",
+        "cover": {
+          "alt": "三部动画海报并排陈列"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+        "cover": {
+          "alt": "办公椅在房间里的多角度展示"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1c9cczte46",
+  "recommendation": {
+    "title": "原地跑4.0现场版震撼首发",
+    "author": "呆头书生_",
+    "authorMid": 1530299336,
+    "duration": 93,
+    "pubdate": 1796485609,
+    "stats": {
+      "views": 1366002,
+      "likes": 96566,
+      "danmaku": 552,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/532a8a03446aa70c99385895978d7ed8251be8ea.jpg",
+      "alt": "原地跑4.0现场版震撼首发"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "原地跑步4.0现场版震撼首发"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【听感体验】原地跑4.0现场版震撼首发",
+        "cover": {
+          "alt": "画面以听感体验为重点，围绕“原地跑4.0现场版震撼首发”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【编曲细节】原地跑4.0现场版震撼首发",
+        "cover": {
+          "alt": "画面重点呈现编曲细节，围绕“原地跑4.0现场版震撼首发”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "现场版和录音室版对比，差别到底在哪",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末城市徒步路线分享",
+        "cover": {
+          "alt": "城市步道与方向路牌"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「原地跑4.0现场版震撼首发」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【编曲与现场】原地跑4.0现场版震撼首发"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】原地跑4.0现场版震撼首发"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】原地跑4.0现场版震撼首发"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "原地跑步4.0现场版震撼首发",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】原地跑4.0现场版震撼首发",
+        "cover": {
+          "alt": "城市步道与方向路牌"
+        }
+      }
+    }
+  }
+}

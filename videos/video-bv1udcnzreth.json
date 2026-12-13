@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1udcnzreth",
+  "recommendation": {
+    "title": "植2小球对决合集。",
+    "author": "爱刺猹的渊海三叉",
+    "authorMid": 3747586424965502,
+    "duration": 138,
+    "pubdate": 1796516399,
+    "stats": {
+      "views": 724295,
+      "likes": 14153,
+      "danmaku": 166,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/26c6f315ccee26c167fa165efff928cf02fd95de.jpg",
+      "alt": "植2小球对决合集。"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "植2小球对抗合集。"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】植2小球对决合集。",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“植2小球对决合集。”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】植2小球对决合集。",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“植2小球对决合集。”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家复刻街边烤冷面",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「植2小球对决合集。」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】植2小球对决合集。"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】植2小球对决合集。"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】植2小球对决合集。"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "植2小球对抗合集。",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】植2小球对决合集。",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    }
+  }
+}

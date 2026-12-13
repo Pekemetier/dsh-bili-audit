@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1umcxzeeae",
+  "recommendation": {
+    "title": "萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】",
+    "author": "泫九AI",
+    "authorMid": 21384754,
+    "duration": 566,
+    "pubdate": 1796972930,
+    "stats": {
+      "views": 64998,
+      "likes": 4537,
+      "danmaku": 429,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/06696f9b806c6eeec47b7bfce3963e8ff6719c6a.jpg",
+      "alt": "萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "萌新原创末日故事系列《归墟》第二十五集-相变【AI全民制作人】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【氛围体验】萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】",
+        "cover": {
+          "alt": "画面以氛围体验为重点，围绕“萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【悬念解析】萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】",
+        "cover": {
+          "alt": "画面重点呈现悬念解析，围绕“萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一条规则写错的生存指南，把所有人困住了",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "家常酸菜鱼完整做法",
+        "cover": {
+          "alt": "酸菜鱼与厨房灶台"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【线索与悬念】萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "萌新原创末日故事系列《归墟》第二十五集-相变【AI全民制作人】",
+        "cover": {
+          "alt": "手写规则纸与昏暗房间"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】",
+        "cover": {
+          "alt": "酸菜鱼与厨房灶台"
+        }
+      }
+    }
+  }
+}

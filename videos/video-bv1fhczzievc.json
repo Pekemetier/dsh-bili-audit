@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1fhczzievc",
+  "recommendation": {
+    "title": "【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录",
+    "author": "魔法Zc目录",
+    "authorMid": 13164144,
+    "duration": 1027,
+    "pubdate": 1796875200,
+    "stats": {
+      "views": 199284,
+      "likes": 12219,
+      "danmaku": 236,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/54d68ea4560807c3bd2409b928755b7c914c88bc.jpg",
+      "alt": "【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【明日方舟】“星星不愿入睡”DS-EX1~8平民低配指南！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "高难副本实战：一套阵容从翻车到通关",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "凌晨四点的城市，谁还醒着",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【明日方舟】“星星不愿入睡”DS-EX1~8平民低配指南！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    }
+  }
+}

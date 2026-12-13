@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv16mc6z3edt",
+  "recommendation": {
+    "title": "轮到梵小妹来帮你洗脑了~",
+    "author": "戒不了魂",
+    "authorMid": 263224441,
+    "duration": 61,
+    "pubdate": 1796833312,
+    "stats": {
+      "views": 206365,
+      "likes": 21951,
+      "danmaku": 31,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/d9bd4c1293864ce85a84f4e3c81f15633c5da0de.jpg",
+      "alt": "轮到梵小妹来帮你洗脑了~"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "轮到梵小妹替你洗脑了~"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】轮到梵小妹来帮你洗脑了~",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“轮到梵小妹来帮你洗脑了~”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】轮到梵小妹来帮你洗脑了~",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“轮到梵小妹来帮你洗脑了~”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "高难副本实战：一套阵容从翻车到通关",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家复刻街边烤冷面",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「轮到梵小妹来帮你洗脑了~」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】轮到梵小妹来帮你洗脑了~"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】轮到梵小妹来帮你洗脑了~"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】轮到梵小妹来帮你洗脑了~"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "轮到梵小妹替你洗脑了~",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】轮到梵小妹来帮你洗脑了~",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    }
+  }
+}

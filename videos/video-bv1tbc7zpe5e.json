@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1tbc7zpe5e",
+  "recommendation": {
+    "title": "smelling like a teen",
+    "author": "CORTIS_BIGHIT",
+    "authorMid": 3546908043774464,
+    "duration": 1341,
+    "pubdate": 1796990400,
+    "stats": {
+      "views": 150408,
+      "likes": 19917,
+      "danmaku": 16576,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/7b224388bc12a61f43cf0db366f3faafce953f8f.jpg",
+      "alt": "smelling like a teen"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "smelling like a teenager"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】smelling like a teen",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“smelling like a teen”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】smelling like a teen",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“smelling like a teen”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "最近发现的三件好用小事",
+        "cover": {
+          "alt": "生活物品与使用场景"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末短途旅行路线",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「smelling like a teen」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】smelling like a teen"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】smelling like a teen"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】smelling like a teen"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "smelling like a teenager",
+        "cover": {
+          "alt": "生活物品与使用场景"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】smelling like a teen",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    }
+  }
+}

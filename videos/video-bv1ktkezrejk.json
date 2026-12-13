@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1ktkezrejk",
+  "recommendation": {
+    "title": "强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）",
+    "author": "手作年龄",
+    "authorMid": 694741944,
+    "duration": 66,
+    "pubdate": 1796462768,
+    "stats": {
+      "views": 97939,
+      "likes": 14453,
+      "danmaku": 70,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/c83c0e7288576173132bff7b2ed57ff517493645.jpg",
+      "alt": "强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "强壮贝鸟!雷德王与贝鸟的合体（怪兽创新计划第16期）"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【互动日常】强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）",
+        "cover": {
+          "alt": "画面以互动日常为重点，围绕“强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【行为观察】强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）",
+        "cover": {
+          "alt": "画面重点呈现行为观察，围绕“强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "第一次给流浪猫做体检，它全程都很配合",
+        "cover": {
+          "alt": "动物医院里等待体检的猫"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新版本开放世界地图探索",
+        "cover": {
+          "alt": "游戏角色站在大地图边缘"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【行为与反应】强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "强壮贝鸟!雷德王与贝鸟的合体（怪兽创新计划第16期）",
+        "cover": {
+          "alt": "动物医院里等待体检的猫"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）",
+        "cover": {
+          "alt": "游戏角色站在大地图边缘"
+        }
+      }
+    }
+  }
+}

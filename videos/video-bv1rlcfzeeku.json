@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1rlcfzeeku",
+  "recommendation": {
+    "title": "史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！",
+    "author": "药儿哟",
+    "authorMid": 34456580,
+    "duration": 842,
+    "pubdate": 1797040800,
+    "stats": {
+      "views": 50609,
+      "likes": 5785,
+      "danmaku": 382,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/cb7793ae9635f398f6dc6808edee63a8ff48792e.jpg",
+      "alt": "史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "史上最难赢的游戏，连续输200局！骑马加雷锤游龙击败外挂！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "凌晨四点的城市，谁还醒着",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "史上最难赢的游戏，连续输200局！骑马加雷锤游龙击败外挂！",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    }
+  }
+}

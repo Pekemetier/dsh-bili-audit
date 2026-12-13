@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv16uknzeeha",
+  "recommendation": {
+    "title": "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】",
+    "author": "邓亚萍",
+    "authorMid": 2017078865,
+    "duration": 4969,
+    "pubdate": 1796875200,
+    "stats": {
+      "views": 753866,
+      "likes": 25656,
+      "danmaku": 2202,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/5a7aecfc651791ca390bbf8d9c54ebfc7e6e9ae2.jpg",
+      "alt": "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【短片播客】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【比赛亮点】邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】",
+        "cover": {
+          "alt": "画面以比赛亮点为重点，围绕“邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【战术复盘】邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】",
+        "cover": {
+          "alt": "画面重点呈现战术复盘，围绕“邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "赛后采访：赢球之后他们最在意的细节",
+        "cover": {
+          "alt": "运动员赛后采访画面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "城市夜景摄影入门",
+        "cover": {
+          "alt": "三脚架与城市夜景"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【数据与战术】邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【短片播客】",
+        "cover": {
+          "alt": "运动员赛后采访画面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】",
+        "cover": {
+          "alt": "三脚架与城市夜景"
+        }
+      }
+    }
+  }
+}

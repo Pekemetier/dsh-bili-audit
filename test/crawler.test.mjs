@@ -1,13 +1,15 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { existsSync, mkdtempSync, rmSync } from 'node:fs'
+import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
 import {
   BiliCrawlError,
+  DEFAULT_COOKIE_FILE,
   RequestPacer,
   crawlBilibili,
+  loadCookie,
   readExistingVideos,
   writeCrawledVideos,
 } from '../scripts/crawl-bilibili.mjs'
@@ -96,7 +98,34 @@ test('request pacer enforces the 1000ms hard floor and spaces requests', async (
   assert.deepEqual(sleeps, [1000, 1000])
 })
 
-test('crawler returns sparse per-video records and never sends cookies to the subtitle CDN', async () => {
+test('loadCookie prefers an explicit file, then the environment, then the ignored default file', () => {
+  const directory = mkdtempSync(join(tmpdir(), 'bili-audit-cookie-'))
+  try {
+    const defaultFile = join(directory, DEFAULT_COOKIE_FILE)
+    mkdirSync(join(directory, '.secrets'), { recursive: true })
+    writeFileSync(defaultFile, JSON.stringify({ SESSDATA: 'default-session', bili_jct: 'default-csrf' }))
+    const explicitFile = join(directory, 'explicit-cookie.txt')
+    writeFileSync(explicitFile, 'Cookie: SESSDATA=explicit-session\n')
+
+    assert.equal(loadCookie({ cwd: directory, env: {} }), 'SESSDATA=default-session; bili_jct=default-csrf')
+    assert.equal(
+      loadCookie({ cwd: directory, env: { BILI_COOKIE: 'SESSDATA=env-session' } }),
+      'SESSDATA=env-session',
+    )
+    assert.equal(
+      loadCookie({ cwd: directory, cookieFile: explicitFile, env: { BILI_COOKIE: 'SESSDATA=env-session' } }),
+      'SESSDATA=explicit-session',
+    )
+    assert.throws(
+      () => loadCookie({ cwd: directory, cookieFile: 'missing-cookie.txt', env: {} }),
+      /Cookie 文件不存在/,
+    )
+  } finally {
+    rmSync(directory, { recursive: true, force: true })
+  }
+})
+
+test('crawler returns sparse records and uses cookies for allowlisted subtitle and comment requests', async () => {
   const calls = []
   const item = feedItem({ bvid: 'BV1xx411c7mD', aid: 100, cid: 200, title: '测试视频' })
   const detail = detailFor(item)
@@ -128,6 +157,42 @@ test('crawler returns sparse per-video records and never sends cookies to the su
     if (url.includes('aisubtitle.hdslb.com')) {
       return jsonResponse({ body: [{ content: '第一行字幕' }, { content: '第二行字幕' }] })
     }
+    if (url.includes('/x/v2/reply?')) {
+      return jsonResponse({
+        code: 0,
+        data: {
+          top_replies: [
+            {
+              rpid_str: '1',
+              mid: 77,
+              ctime: 1_700_000_100,
+              like: 99,
+              rcount: 1,
+              member: { uname: '置顶用户' },
+              content: { message: '置顶评论' },
+            },
+          ],
+          replies: [
+            {
+              rpid: 1,
+              mid: 77,
+              ctime: 1_700_000_100,
+              member: { uname: '置顶用户' },
+              content: { message: '置顶评论' },
+            },
+            {
+              rpid: 2,
+              mid: 78,
+              ctime: 1_700_000_200,
+              like: 8,
+              rcount: 0,
+              member: { uname: '普通用户' },
+              content: { message: '普通评论' },
+            },
+          ],
+        },
+      })
+    }
     throw new Error(`unexpected mock URL: ${url}`)
   }
 
@@ -139,6 +204,8 @@ test('crawler returns sparse per-video records and never sends cookies to the su
     intervalMs: 1000,
     jitterMs: 0,
     withSubtitles: true,
+    withComments: true,
+    commentLimit: 3,
     cookie: 'SESSDATA=secret-cookie',
     now: () => 0,
     sleepImpl: async () => {},
@@ -157,16 +224,17 @@ test('crawler returns sparse per-video records and never sends cookies to the su
   assert.deepEqual(record.watch.tags, ['标签一', '标签二'])
   assert.deepEqual(record.watch.subtitles, ['第一行字幕', '第二行字幕'])
   assert.equal(record.watch.subtitle.available, true)
+  assert.deepEqual(record.watch.comments.map((comment) => comment.text), ['置顶评论', '普通评论'])
+  assert.equal(record.watch.comments[0].isTop, true)
+  assert.equal(record.watch.comments[0].author, '置顶用户')
   assert.ok(calls.every((call) => call.options.redirect === 'error'))
 
   const subtitleCall = calls.find((call) => call.url.includes('aisubtitle.hdslb.com'))
+  const commentCall = calls.find((call) => call.url.includes('/x/v2/reply?'))
   assert.ok(subtitleCall)
-  assert.equal(subtitleCall.options.headers.Cookie, undefined)
-  assert.ok(
-    calls
-      .filter((call) => call.url !== subtitleCall.url)
-      .every((call) => call.options.headers.Cookie === 'SESSDATA=secret-cookie'),
-  )
+  assert.ok(commentCall)
+  assert.match(commentCall.url, /[?&]oid=100(?:&|$)/u)
+  assert.ok(calls.every((call) => call.options.headers.Cookie === 'SESSDATA=secret-cookie'))
 })
 
 test('412 and 429 stop immediately without retrying', async () => {

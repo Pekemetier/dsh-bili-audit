@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv18ac7z4e9n",
+  "recommendation": {
+    "title": "游乐王子，但是霍格沃茨交换生",
+    "author": "新世纪咖啡战士v",
+    "authorMid": 276224973,
+    "duration": 334,
+    "pubdate": 1796895000,
+    "stats": {
+      "views": 393026,
+      "likes": 26441,
+      "danmaku": 1522,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/228c35022bd375eedb62fabbb9452d8af3241aa0.jpg",
+      "alt": "游乐王子，但是霍格沃茨交换生"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "游乐王子，不过霍格沃茨交换生"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】游乐王子，但是霍格沃茨交换生",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“游乐王子，但是霍格沃茨交换生”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】游乐王子，但是霍格沃茨交换生",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“游乐王子，但是霍格沃茨交换生”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一个普通周末的完整记录",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家做一顿丰盛晚餐",
+        "cover": {
+          "alt": "餐桌与多道菜肴"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「游乐王子，但是霍格沃茨交换生」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】游乐王子，但是霍格沃茨交换生"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】游乐王子，但是霍格沃茨交换生"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】游乐王子，但是霍格沃茨交换生"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "游乐王子，不过霍格沃茨交换生",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】游乐王子，但是霍格沃茨交换生",
+        "cover": {
+          "alt": "餐桌与多道菜肴"
+        }
+      }
+    }
+  }
+}

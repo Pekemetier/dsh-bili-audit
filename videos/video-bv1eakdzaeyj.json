@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1eakdzaeyj",
+  "recommendation": {
+    "title": "人类的名字失去间隔，像肉块无意义地堆在一起",
+    "author": "开开的抽屉",
+    "authorMid": 3747587366586417,
+    "duration": 432,
+    "pubdate": 1796631328,
+    "stats": {
+      "views": 868527,
+      "likes": 35983,
+      "danmaku": 80,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/cde62c34dc427a228c903d82bb468b55a11eede5.jpg",
+      "alt": "人类的名字失去间隔，像肉块无意义地堆在一起"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "人类的名字失去间隔，像肉块无意义地堆在一同"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】人类的名字失去间隔，像肉块无意义地堆在一起",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“人类的名字失去间隔，像肉块无意义地堆在一起”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】人类的名字失去间隔，像肉块无意义地堆在一起",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“人类的名字失去间隔，像肉块无意义地堆在一起”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本周值得关注的三个新话题",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家做一顿丰盛晚餐",
+        "cover": {
+          "alt": "餐桌与多道菜肴"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「人类的名字失去间隔，像肉块无意义地堆在一起」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】人类的名字失去间隔，像肉块无意义地堆在一起"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】人类的名字失去间隔，像肉块无意义地堆在一起"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】人类的名字失去间隔，像肉块无意义地堆在一起"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "人类的名字失去间隔，像肉块无意义地堆在一同",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】人类的名字失去间隔，像肉块无意义地堆在一起",
+        "cover": {
+          "alt": "餐桌与多道菜肴"
+        }
+      }
+    }
+  }
+}

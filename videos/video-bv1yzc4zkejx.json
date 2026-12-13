@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1yzc4zkejx",
+  "recommendation": {
+    "title": "【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠",
+    "author": "叫我棉被",
+    "authorMid": 6014992,
+    "duration": 404,
+    "pubdate": 1796995636,
+    "stats": {
+      "views": 147576,
+      "likes": 10320,
+      "danmaku": 489,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/e5df5cce6d26d24ead88e18b2aff9dee32c3c09a.jpg",
+      "alt": "【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解读 神秘角色曝光  新地图布法罗山脉 新载具隧铠"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家复刻街边烤冷面",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解读 神秘角色曝光  新地图布法罗山脉 新载具隧铠",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    }
+  }
+}

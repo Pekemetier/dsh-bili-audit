@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1zbkuzfetb",
+  "recommendation": {
+    "title": "大肥鱼不爽地看着你",
+    "author": "织-梦-机",
+    "authorMid": 325822449,
+    "duration": 65,
+    "pubdate": 1796608338,
+    "stats": {
+      "views": 1097421,
+      "likes": 106486,
+      "danmaku": 298,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/1e33abafef5351ba837904bfc4452e6a516133c3.jpg",
+      "alt": "大肥鱼不爽地看着你"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "大肥鱼不高兴地看着你"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【互动日常】大肥鱼不爽地看着你",
+        "cover": {
+          "alt": "画面以互动日常为重点，围绕“大肥鱼不爽地看着你”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【行为观察】大肥鱼不爽地看着你",
+        "cover": {
+          "alt": "画面重点呈现行为观察，围绕“大肥鱼不爽地看着你”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "记录一只幼鸟学飞的第三天",
+        "cover": {
+          "alt": "树枝上的幼鸟与鸟巢"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末旧书店淘书记录",
+        "cover": {
+          "alt": "旧书店书架与翻开的书"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「大肥鱼不爽地看着你」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【行为与反应】大肥鱼不爽地看着你"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】大肥鱼不爽地看着你"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】大肥鱼不爽地看着你"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "大肥鱼不高兴地看着你",
+        "cover": {
+          "alt": "树枝上的幼鸟与鸟巢"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】大肥鱼不爽地看着你",
+        "cover": {
+          "alt": "旧书店书架与翻开的书"
+        }
+      }
+    }
+  }
+}

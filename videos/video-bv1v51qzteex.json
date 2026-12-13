@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1v51qzteex",
+  "recommendation": {
+    "title": "《白银之城》1.0版本PV | 焚尽灰姑娘",
+    "author": "白银之城",
+    "authorMid": 3546879304403742,
+    "duration": 709,
+    "pubdate": 1796470200,
+    "stats": {
+      "views": 614841,
+      "likes": 17829,
+      "danmaku": 940,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/6edd8d3d4406cc42fab1a152cddee81015d003ea.jpg",
+      "alt": "《白银之城》1.0版本PV | 焚尽灰姑娘"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "《白银之城》1.0版本PV | 燃尽灰姑娘"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【剧情观感】《白银之城》1.0版本PV | 焚尽灰姑娘",
+        "cover": {
+          "alt": "画面以剧情观感为重点，围绕“《白银之城》1.0版本PV | 焚尽灰姑娘”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【角色深读】《白银之城》1.0版本PV | 焚尽灰姑娘",
+        "cover": {
+          "alt": "画面重点呈现角色深读，围绕“《白银之城》1.0版本PV | 焚尽灰姑娘”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本周动画片单：三部适合连看的作品",
+        "cover": {
+          "alt": "三部动画海报并排陈列"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "零基础做一份早餐三明治",
+        "cover": {
+          "alt": "厨房里的三明治与咖啡"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「《白银之城》1.0版本PV | 焚尽灰姑娘」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【分镜与角色】《白银之城》1.0版本PV | 焚尽灰姑娘"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】《白银之城》1.0版本PV | 焚尽灰姑娘"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】《白银之城》1.0版本PV | 焚尽灰姑娘"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "《白银之城》1.0版本PV | 燃尽灰姑娘",
+        "cover": {
+          "alt": "三部动画海报并排陈列"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】《白银之城》1.0版本PV | 焚尽灰姑娘",
+        "cover": {
+          "alt": "厨房里的三明治与咖啡"
+        }
+      }
+    }
+  }
+}

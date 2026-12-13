@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1fzc3z4eqt",
+  "recommendation": {
+    "title": "假小子烁：「週末切りに行くか 」",
+    "author": "禾视动画",
+    "authorMid": 3706939330529347,
+    "duration": 81,
+    "pubdate": 1796637600,
+    "stats": {
+      "views": 562564,
+      "likes": 71466,
+      "danmaku": 122,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/258b8ec0e4452bfb06b096c33fed78884337e707.jpg",
+      "alt": "假小子烁：「週末切りに行くか 」"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "假小子烁：「周末出门吗 」"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】假小子烁：「週末切りに行くか 」",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“假小子烁：「週末切りに行くか 」”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】假小子烁：「週末切りに行くか 」",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“假小子烁：「週末切りに行くか 」”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本周值得关注的三个新话题",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末短途旅行路线",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「假小子烁：「週末切りに行くか 」」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】假小子烁：「週末切りに行くか 」"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】假小子烁：「週末切りに行くか 」"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】假小子烁：「週末切りに行くか 」"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "假小子烁：「周末出门吗 」",
+        "cover": {
+          "alt": "桌面上的新闻剪报与笔记"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】假小子烁：「週末切りに行くか 」",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    }
+  }
+}

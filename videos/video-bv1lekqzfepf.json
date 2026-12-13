@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1lekqzfepf",
+  "recommendation": {
+    "title": "放假前最后的晚餐",
+    "author": "蚊小九er",
+    "authorMid": 431863666,
+    "duration": 332,
+    "pubdate": 1796645719,
+    "stats": {
+      "views": 1584934,
+      "likes": 39803,
+      "danmaku": 730,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/eb003ea788a7d5afbfa94dca4dc4c33ba33e62b4.jpg",
+      "alt": "放假前最后的晚餐"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "放假前最终的晚餐"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【味道体验】放假前最后的晚餐",
+        "cover": {
+          "alt": "画面以味道体验为重点，围绕“放假前最后的晚餐”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【做法与性价比】放假前最后的晚餐",
+        "cover": {
+          "alt": "画面重点呈现做法与性价比，围绕“放假前最后的晚餐”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "街边小店探店：一碗面里的汤底和浇头",
+        "cover": {
+          "alt": "面馆里的汤面与浇头特写"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新赛季上分英雄推荐",
+        "cover": {
+          "alt": "游戏英雄选择界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「放假前最后的晚餐」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【步骤与用量】放假前最后的晚餐"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】放假前最后的晚餐"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】放假前最后的晚餐"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "放假前最终的晚餐",
+        "cover": {
+          "alt": "面馆里的汤面与浇头特写"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】放假前最后的晚餐",
+        "cover": {
+          "alt": "游戏英雄选择界面"
+        }
+      }
+    }
+  }
+}

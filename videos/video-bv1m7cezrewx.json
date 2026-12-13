@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1m7cezrewx",
+  "recommendation": {
+    "title": "🍷『酒酒酒鬼の酒诡』🍷",
+    "author": "一个没有理想的理科生",
+    "authorMid": 352022199,
+    "duration": 70,
+    "pubdate": 1796961600,
+    "stats": {
+      "views": 160965,
+      "likes": 18844,
+      "danmaku": 411,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/b05f908361c444d90db453af18e2895730a65cc1.jpg",
+      "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "🍷『酒酒酒鬼的酒诡』🍷"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【味道体验】🍷『酒酒酒鬼の酒诡』🍷",
+        "cover": {
+          "alt": "画面以味道体验为重点，围绕“🍷『酒酒酒鬼の酒诡』🍷”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【做法与性价比】🍷『酒酒酒鬼の酒诡』🍷",
+        "cover": {
+          "alt": "画面重点呈现做法与性价比，围绕“🍷『酒酒酒鬼の酒诡』🍷”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "街边小店探店：一碗面里的汤底和浇头",
+        "cover": {
+          "alt": "面馆里的汤面与浇头特写"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末城市散步：老街区半日路线",
+        "cover": {
+          "alt": "老街建筑与步行路线"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「🍷『酒酒酒鬼の酒诡』🍷」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【步骤与用量】🍷『酒酒酒鬼の酒诡』🍷"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】🍷『酒酒酒鬼の酒诡』🍷"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】🍷『酒酒酒鬼の酒诡』🍷"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "🍷『酒酒酒鬼的酒诡』🍷",
+        "cover": {
+          "alt": "面馆里的汤面与浇头特写"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】🍷『酒酒酒鬼の酒诡』🍷",
+        "cover": {
+          "alt": "老街建筑与步行路线"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1pucyztexd",
+  "recommendation": {
+    "title": "所以说...『车祸』『瘫痪』『咽癌』『死后世界』",
+    "author": "西柚XiYo-",
+    "authorMid": 287083865,
+    "duration": 65,
+    "pubdate": 1796772225,
+    "stats": {
+      "views": 300163,
+      "likes": 49032,
+      "danmaku": 101,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/732291c5fec2270a3ea7fa9b4cc9bfce93be27d1.jpg",
+      "alt": "所以说...『车祸』『瘫痪』『咽癌』『死后世界』"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "因此说...『车祸』『瘫痪』『咽癌』『死后世界』"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【氛围体验】所以说...『车祸』『瘫痪』『咽癌』『死后世界』",
+        "cover": {
+          "alt": "画面以氛围体验为重点，围绕“所以说...『车祸』『瘫痪』『咽癌』『死后世界』”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【悬念解析】所以说...『车祸』『瘫痪』『咽癌』『死后世界』",
+        "cover": {
+          "alt": "画面重点呈现悬念解析，围绕“所以说...『车祸』『瘫痪』『咽癌』『死后世界』”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "废弃医院最后一间病房里留下了什么",
+        "cover": {
+          "alt": "废弃走廊与走廊尽头的门"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新款笔记本续航实测",
+        "cover": {
+          "alt": "笔记本与续航测试界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「所以说...『车祸』『瘫痪』『咽癌』『死后世界』」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【线索与悬念】所以说...『车祸』『瘫痪』『咽癌』『死后世界』"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】所以说...『车祸』『瘫痪』『咽癌』『死后世界』"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】所以说...『车祸』『瘫痪』『咽癌』『死后世界』"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "因此说...『车祸』『瘫痪』『咽癌』『死后世界』",
+        "cover": {
+          "alt": "废弃走廊与走廊尽头的门"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】所以说...『车祸』『瘫痪』『咽癌』『死后世界』",
+        "cover": {
+          "alt": "笔记本与续航测试界面"
+        }
+      }
+    }
+  }
+}

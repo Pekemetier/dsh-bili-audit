@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1mvc7zsekz",
+  "recommendation": {
+    "title": "【卫戍金曲】“拥抱部署，创造突袭”",
+    "author": "卖奶しゃま",
+    "authorMid": 3493077322827973,
+    "duration": 93,
+    "pubdate": 1796890495,
+    "stats": {
+      "views": 100272,
+      "likes": 12713,
+      "danmaku": 50,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/28113e8f847163a0e3d32a6dd74d078889968a10.jpg",
+      "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【卫戍金曲】“拥抱部署，发动突袭”"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【听感体验】【卫戍金曲】“拥抱部署，创造突袭”",
+        "cover": {
+          "alt": "画面以听感体验为重点，围绕“【卫戍金曲】“拥抱部署，创造突袭””展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【编曲细节】【卫戍金曲】“拥抱部署，创造突袭”",
+        "cover": {
+          "alt": "画面重点呈现编曲细节，围绕“【卫戍金曲】“拥抱部署，创造突袭””展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "循环歌单：适合深夜写作业的十首歌",
+        "cover": {
+          "alt": "耳机与深夜书桌旁的歌单界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新手第一次做红烧肉",
+        "cover": {
+          "alt": "锅里正在上色的红烧肉"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【卫戍金曲】“拥抱部署，创造突袭”」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【编曲与现场】【卫戍金曲】“拥抱部署，创造突袭”"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【卫戍金曲】“拥抱部署，创造突袭”"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【卫戍金曲】“拥抱部署，创造突袭”"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【卫戍金曲】“拥抱部署，发动突袭”",
+        "cover": {
+          "alt": "耳机与深夜书桌旁的歌单界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【卫戍金曲】“拥抱部署，创造突袭”",
+        "cover": {
+          "alt": "锅里正在上色的红烧肉"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1njkfzretf",
+  "recommendation": {
+    "title": "“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”",
+    "author": "联合讲史",
+    "authorMid": 3707017120189017,
+    "duration": 117,
+    "pubdate": 1796713263,
+    "stats": {
+      "views": 1084619,
+      "likes": 134943,
+      "danmaku": 1325,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/8ca504807ef9c362601cb3abad0779ab90d132ef.jpg",
+      "alt": "“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "“直到如今越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【事件经过】“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”",
+        "cover": {
+          "alt": "画面以事件经过为重点，围绕““直到现在越来越多民众才明白了他当时的做法，这个男人为何被…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【背景与影响】“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”",
+        "cover": {
+          "alt": "画面重点呈现背景与影响，围绕““直到现在越来越多民众才明白了他当时的做法，这个男人为何被…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "为什么这个经济数据会影响普通人的生活",
+        "cover": {
+          "alt": "经济数据图表与城市街景"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新手羽毛球发球练习",
+        "cover": {
+          "alt": "羽毛球场地与球拍"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「“直到现在越来越多民众才明白了他当时的做法，这个男人为何被…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【背景与影响】“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "“直到如今越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”",
+        "cover": {
+          "alt": "经济数据图表与城市街景"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”",
+        "cover": {
+          "alt": "羽毛球场地与球拍"
+        }
+      }
+    }
+  }
+}

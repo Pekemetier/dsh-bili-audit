@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1v1cnz5ejt",
+  "recommendation": {
+    "title": "打不过就叫人，却不小心喊来了局长",
+    "author": "争取最后的自由",
+    "authorMid": 1745143606,
+    "duration": 532,
+    "pubdate": 1796951400,
+    "stats": {
+      "views": 149389,
+      "likes": 11007,
+      "danmaku": 948,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/b1de72767c01b09c11882943e23e7d32afb8efbc.jpg",
+      "alt": "打不过就叫人，却不小心喊来了局长"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "赢不了就叫人，却不小心喊来了局长"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】打不过就叫人，却不小心喊来了局长",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“打不过就叫人，却不小心喊来了局长”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】打不过就叫人，却不小心喊来了局长",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“打不过就叫人，却不小心喊来了局长”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一个普通周末的完整记录",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新游戏版本试玩记录",
+        "cover": {
+          "alt": "游戏界面与角色"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「打不过就叫人，却不小心喊来了局长」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】打不过就叫人，却不小心喊来了局长"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】打不过就叫人，却不小心喊来了局长"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】打不过就叫人，却不小心喊来了局长"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "赢不了就叫人，却不小心喊来了局长",
+        "cover": {
+          "alt": "日常生活片段拼贴"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】打不过就叫人，却不小心喊来了局长",
+        "cover": {
+          "alt": "游戏界面与角色"
+        }
+      }
+    }
+  }
+}

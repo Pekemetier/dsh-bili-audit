@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv168cez2evk",
+  "recommendation": {
+    "title": "二游赛道的开年大作无限大，真有机会爆火吗？",
+    "author": "清酒好可怜",
+    "authorMid": 327403407,
+    "duration": 242,
+    "pubdate": 1796958000,
+    "stats": {
+      "views": 190102,
+      "likes": 15491,
+      "danmaku": 404,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/3f2492b154d86d7e132bb662a41d637360ff71ab.jpg",
+      "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "二游赛道的开年大作无限大，真有机会走红吗？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】二游赛道的开年大作无限大，真有机会爆火吗？",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“二游赛道的开年大作无限大，真有机会爆火吗？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】二游赛道的开年大作无限大，真有机会爆火吗？",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“二游赛道的开年大作无限大，真有机会爆火吗？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "在家复刻街边烤冷面",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「二游赛道的开年大作无限大，真有机会爆火吗？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】二游赛道的开年大作无限大，真有机会爆火吗？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】二游赛道的开年大作无限大，真有机会爆火吗？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】二游赛道的开年大作无限大，真有机会爆火吗？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "二游赛道的开年大作无限大，真有机会走红吗？",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】二游赛道的开年大作无限大，真有机会爆火吗？",
+        "cover": {
+          "alt": "铁板烤冷面与配菜特写"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1jpcwzoert",
+  "recommendation": {
+    "title": "童年课桌战争来袭！《桌面前线》首支游戏PV展示",
+    "author": "薯片咔嚓咔嚓POCT",
+    "authorMid": 34324557,
+    "duration": 182,
+    "pubdate": 1796962383,
+    "stats": {
+      "views": 55936,
+      "likes": 11493,
+      "danmaku": 39,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/35cd175f1b633a4542ae951e69f86af37170fbcb.jpg",
+      "alt": "童年课桌战争来袭！《桌面前线》首支游戏PV展示"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "儿时课桌战争来袭！《桌面前线》首支游戏PV展示"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】童年课桌战争来袭！《桌面前线》首支游戏PV展示",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“童年课桌战争来袭！《桌面前线》首支游戏PV展示”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】童年课桌战争来袭！《桌面前线》首支游戏PV展示",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“童年课桌战争来袭！《桌面前线》首支游戏PV展示”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "高难副本实战：一套阵容从翻车到通关",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「童年课桌战争来袭！《桌面前线》首支游戏PV展示」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】童年课桌战争来袭！《桌面前线》首支游戏PV展示"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】童年课桌战争来袭！《桌面前线》首支游戏PV展示"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】童年课桌战争来袭！《桌面前线》首支游戏PV展示"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "儿时课桌战争来袭！《桌面前线》首支游戏PV展示",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】童年课桌战争来袭！《桌面前线》首支游戏PV展示",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    }
+  }
+}

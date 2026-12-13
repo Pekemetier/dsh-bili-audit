@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1ytcazxeon",
+  "recommendation": {
+    "title": "谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！",
+    "author": "三代鹿人",
+    "authorMid": 5870268,
+    "duration": 1309,
+    "pubdate": 1796783509,
+    "stats": {
+      "views": 3164993,
+      "likes": 76681,
+      "danmaku": 10127,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/b12e4ea4184fc5d3a44aab50712aad5ec071017e.jpg",
+      "alt": "谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "谁是2026年最烂的电影？爆笑回顾年度十大烂片！烂出精彩烂出水平！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【观感速评】谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！",
+        "cover": {
+          "alt": "画面以观感速评为重点，围绕“谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【剧情深挖】谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！",
+        "cover": {
+          "alt": "画面重点呈现剧情深挖，围绕“谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新片无剧透测评：节奏和表演值不值得进影院",
+        "cover": {
+          "alt": "电影院银幕与观众背影"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "厨房收纳改造：把台面彻底清空",
+        "cover": {
+          "alt": "整洁厨房与分层收纳盒"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【剧情与细节】谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "谁是2026年最烂的电影？爆笑回顾年度十大烂片！烂出精彩烂出水平！",
+        "cover": {
+          "alt": "电影院银幕与观众背影"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！",
+        "cover": {
+          "alt": "整洁厨房与分层收纳盒"
+        }
+      }
+    }
+  }
+}

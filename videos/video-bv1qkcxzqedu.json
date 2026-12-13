@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1qkcxzqedu",
+  "recommendation": {
+    "title": "还记得那个口哨声统治全球的夏天吗？🔥",
+    "author": "陈可尔Keer",
+    "authorMid": 1484213792,
+    "duration": 68,
+    "pubdate": 1796979600,
+    "stats": {
+      "views": 112705,
+      "likes": 9759,
+      "danmaku": 65,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/0343ca1b91930916a758ebb1aaec6f860bc88993.jpg",
+      "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "还记得那个口哨声统治全世界的夏天吗？🔥"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【听感体验】还记得那个口哨声统治全球的夏天吗？🔥",
+        "cover": {
+          "alt": "画面以听感体验为重点，围绕“还记得那个口哨声统治全球的夏天吗？🔥”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【编曲细节】还记得那个口哨声统治全球的夏天吗？🔥",
+        "cover": {
+          "alt": "画面重点呈现编曲细节，围绕“还记得那个口哨声统治全球的夏天吗？🔥”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "现场版和录音室版对比，差别到底在哪",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新手第一次做红烧肉",
+        "cover": {
+          "alt": "锅里正在上色的红烧肉"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「还记得那个口哨声统治全球的夏天吗？🔥」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【编曲与现场】还记得那个口哨声统治全球的夏天吗？🔥"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】还记得那个口哨声统治全球的夏天吗？🔥"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】还记得那个口哨声统治全球的夏天吗？🔥"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "还记得那个口哨声统治全世界的夏天吗？🔥",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】还记得那个口哨声统治全球的夏天吗？🔥",
+        "cover": {
+          "alt": "锅里正在上色的红烧肉"
+        }
+      }
+    }
+  }
+}

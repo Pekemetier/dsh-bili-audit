@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1ubcjzcea3",
+  "recommendation": {
+    "title": "同志，该增加磁场了！2027是______？",
+    "author": "人民网",
+    "authorMid": 33775467,
+    "duration": 41,
+    "pubdate": 1796902722,
+    "stats": {
+      "views": 267611,
+      "likes": 94837,
+      "danmaku": 3290,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/ce47b99e024768dc720434603e4dbbf003b068b6.jpg",
+      "alt": "同志，该增加磁场了！2027是______？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "同志，该添加磁场了！2027是______？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【事件经过】同志，该增加磁场了！2027是______？",
+        "cover": {
+          "alt": "画面以事件经过为重点，围绕“同志，该增加磁场了！2027是______？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【背景与影响】同志，该增加磁场了！2027是______？",
+        "cover": {
+          "alt": "画面重点呈现背景与影响，围绕“同志，该增加磁场了！2027是______？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一条时间线看懂这项新政策",
+        "cover": {
+          "alt": "新闻演播室与政策文件"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "科幻游戏新手开荒记录",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「同志，该增加磁场了！2027是______？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【背景与影响】同志，该增加磁场了！2027是______？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】同志，该增加磁场了！2027是______？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】同志，该增加磁场了！2027是______？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "同志，该添加磁场了！2027是______？",
+        "cover": {
+          "alt": "新闻演播室与政策文件"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】同志，该增加磁场了！2027是______？",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    }
+  }
+}

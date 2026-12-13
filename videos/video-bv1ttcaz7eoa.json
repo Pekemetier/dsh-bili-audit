@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1ttcaz7eoa",
+  "recommendation": {
+    "title": "朋友说巴克什盛产神人？",
+    "author": "Ricky捏",
+    "authorMid": 1791215630,
+    "duration": 304,
+    "pubdate": 1796473259,
+    "stats": {
+      "views": 314066,
+      "likes": 46164,
+      "danmaku": 396,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/3e686501c48433457cae88c919eb572d3e1ac7e3.jpg",
+      "alt": "朋友说巴克什盛产神人？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "朋友说巴克什盛产奇人？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【趣味看点】朋友说巴克什盛产神人？",
+        "cover": {
+          "alt": "画面以趣味看点为重点，围绕“朋友说巴克什盛产神人？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【幕后细节】朋友说巴克什盛产神人？",
+        "cover": {
+          "alt": "画面重点呈现幕后细节，围绕“朋友说巴克什盛产神人？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "网友投稿的离谱瞬间合集",
+        "cover": {
+          "alt": "手机拍摄的生活搞笑片段"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一锅土豆炖牛肉的家常做法",
+        "cover": {
+          "alt": "炖锅与准备好的食材"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「朋友说巴克什盛产神人？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【现场与幕后】朋友说巴克什盛产神人？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】朋友说巴克什盛产神人？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】朋友说巴克什盛产神人？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "朋友说巴克什盛产奇人？",
+        "cover": {
+          "alt": "手机拍摄的生活搞笑片段"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】朋友说巴克什盛产神人？",
+        "cover": {
+          "alt": "炖锅与准备好的食材"
+        }
+      }
+    }
+  }
+}

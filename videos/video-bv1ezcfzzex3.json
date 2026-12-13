@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1ezcfzzex3",
+  "recommendation": {
+    "title": "为亚裔发声，希望更多人关注到Jacky事件。",
+    "author": "致91岁的双胞胎",
+    "authorMid": 673886002,
+    "duration": 121,
+    "pubdate": 1796727411,
+    "stats": {
+      "views": 65184,
+      "likes": 19415,
+      "danmaku": 45,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/da455e1280158de8e26594cbbf80bd396845ffbd.jpg",
+      "alt": "为亚裔发声，希望更多人关注到Jacky事件。"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "为亚裔表态，希望更多人关注到Jacky事件。"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【事件经过】为亚裔发声，希望更多人关注到Jacky事件。",
+        "cover": {
+          "alt": "画面以事件经过为重点，围绕“为亚裔发声，希望更多人关注到Jacky事件。”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【背景与影响】为亚裔发声，希望更多人关注到Jacky事件。",
+        "cover": {
+          "alt": "画面重点呈现背景与影响，围绕“为亚裔发声，希望更多人关注到Jacky事件。”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一条时间线看懂这项新政策",
+        "cover": {
+          "alt": "新闻演播室与政策文件"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末在家做一炉面包",
+        "cover": {
+          "alt": "刚出炉的面包与烤箱"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「为亚裔发声，希望更多人关注到Jacky事件。」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【背景与影响】为亚裔发声，希望更多人关注到Jacky事件。"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】为亚裔发声，希望更多人关注到Jacky事件。"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】为亚裔发声，希望更多人关注到Jacky事件。"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "为亚裔表态，希望更多人关注到Jacky事件。",
+        "cover": {
+          "alt": "新闻演播室与政策文件"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】为亚裔发声，希望更多人关注到Jacky事件。",
+        "cover": {
+          "alt": "刚出炉的面包与烤箱"
+        }
+      }
+    }
+  }
+}

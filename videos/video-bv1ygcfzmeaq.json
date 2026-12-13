@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1ygcfzmeaq",
+  "recommendation": {
+    "title": "玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】",
+    "author": "随風说",
+    "authorMid": 339736687,
+    "duration": 3205,
+    "pubdate": 1796732861,
+    "stats": {
+      "views": 780631,
+      "likes": 30855,
+      "danmaku": 4498,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/62c0ef8547b3c80083d80481cd2c7aba0d3b9dae.jpg",
+      "alt": "玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "操控普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【事件经过】玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】",
+        "cover": {
+          "alt": "画面以事件经过为重点，围绕“玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【背景与影响】玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】",
+        "cover": {
+          "alt": "画面重点呈现背景与影响，围绕“玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一条时间线看懂这项新政策",
+        "cover": {
+          "alt": "新闻演播室与政策文件"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "科幻游戏新手开荒记录",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【背景与影响】玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "操控普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】",
+        "cover": {
+          "alt": "新闻演播室与政策文件"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    }
+  }
+}

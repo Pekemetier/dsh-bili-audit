@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1h4kazae7m",
+  "recommendation": {
+    "title": "《灭霸：黄金宝藏》2026.【AI全民制作人】",
+    "author": "土味土豆片",
+    "authorMid": 21245706,
+    "duration": 292,
+    "pubdate": 1796459700,
+    "stats": {
+      "views": 871762,
+      "likes": 56511,
+      "danmaku": 656,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/f66708534c2db856733ce640fdb9096d1f76c0a2.jpg",
+      "alt": "《灭霸：黄金宝藏》2026.【AI全民制作人】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "《灭霸：黄金宝藏》2026，【AI全民制作人】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【观感速评】《灭霸：黄金宝藏》2026.【AI全民制作人】",
+        "cover": {
+          "alt": "画面以观感速评为重点，围绕“《灭霸：黄金宝藏》2026.【AI全民制作人】”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【剧情深挖】《灭霸：黄金宝藏》2026.【AI全民制作人】",
+        "cover": {
+          "alt": "画面重点呈现剧情深挖，围绕“《灭霸：黄金宝藏》2026.【AI全民制作人】”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新片无剧透测评：节奏和表演值不值得进影院",
+        "cover": {
+          "alt": "电影院银幕与观众背影"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "厨房收纳改造：把台面彻底清空",
+        "cover": {
+          "alt": "整洁厨房与分层收纳盒"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「《灭霸：黄金宝藏》2026.【AI全民制作人】」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【剧情与细节】《灭霸：黄金宝藏》2026.【AI全民制作人】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】《灭霸：黄金宝藏》2026.【AI全民制作人】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】《灭霸：黄金宝藏》2026.【AI全民制作人】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "《灭霸：黄金宝藏》2026，【AI全民制作人】",
+        "cover": {
+          "alt": "电影院银幕与观众背影"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】《灭霸：黄金宝藏》2026.【AI全民制作人】",
+        "cover": {
+          "alt": "整洁厨房与分层收纳盒"
+        }
+      }
+    }
+  }
+}

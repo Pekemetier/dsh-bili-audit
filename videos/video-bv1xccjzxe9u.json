@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1xccjzxe9u",
+  "recommendation": {
+    "title": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启",
+    "author": "伊莫",
+    "authorMid": 3546868241926891,
+    "duration": 164,
+    "pubdate": 1796904756,
+    "stats": {
+      "views": 1433608,
+      "likes": 30713,
+      "danmaku": 359,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/14f02a5b5b08ef6efc809cfb9013187ed0996231.jpg",
+      "alt": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "是海，在奏响余韵——S2赛季「鸣海拾音」现已开启"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】是海，在奏响余音——S2赛季「鸣海拾音」现已开启",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“是海，在奏响余音——S2赛季「鸣海拾音」现已开启”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】是海，在奏响余音——S2赛季「鸣海拾音」现已开启",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“是海，在奏响余音——S2赛季「鸣海拾音」现已开启”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「是海，在奏响余音——S2赛季「鸣海拾音」现已开启」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "是海，在奏响余韵——S2赛季「鸣海拾音」现已开启",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】是海，在奏响余音——S2赛季「鸣海拾音」现已开启",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    }
+  }
+}

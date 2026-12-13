@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1cfcwzaesr",
+  "recommendation": {
+    "title": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！",
+    "author": "张敬宜Tea-tia",
+    "authorMid": 487651538,
+    "duration": 130,
+    "pubdate": 1796952543,
+    "stats": {
+      "views": 61122,
+      "likes": 17926,
+      "danmaku": 95,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/df51d640a57039466b6476e1ece21e33d9e2a169.jpg",
+      "alt": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "你可以说我长得不好看，但是我拍的鲸豚超好看！来瞧瞧我耗资百万拍的17种鲸豚吧！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【互动日常】你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！",
+        "cover": {
+          "alt": "画面以互动日常为重点，围绕“你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【行为观察】你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！",
+        "cover": {
+          "alt": "画面重点呈现行为观察，围绕“你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "两只小狗抢玩具，最后居然学会了轮流玩",
+        "cover": {
+          "alt": "两只小狗在客厅争抢玩具"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末旧书店淘书记录",
+        "cover": {
+          "alt": "旧书店书架与翻开的书"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【行为与反应】你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "你可以说我长得不好看，但是我拍的鲸豚超好看！来瞧瞧我耗资百万拍的17种鲸豚吧！",
+        "cover": {
+          "alt": "两只小狗在客厅争抢玩具"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！",
+        "cover": {
+          "alt": "旧书店书架与翻开的书"
+        }
+      }
+    }
+  }
+}

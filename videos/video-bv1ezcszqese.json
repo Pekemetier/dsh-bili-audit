@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1ezcszqese",
+  "recommendation": {
+    "title": "【CS2】优雅 永不过时 #081",
+    "author": "菊咕咕",
+    "authorMid": 9838560,
+    "duration": 526,
+    "pubdate": 1796984602,
+    "stats": {
+      "views": 131173,
+      "likes": 9296,
+      "danmaku": 504,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/04b3e48e69be1e12dc0702d706093c8c25574588.jpg",
+      "alt": "【CS2】优雅 永不过时 #081"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【CS2】雅致 永不过时 #081"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】【CS2】优雅 永不过时 #081",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“【CS2】优雅 永不过时 #081”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】【CS2】优雅 永不过时 #081",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“【CS2】优雅 永不过时 #081”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【CS2】优雅 永不过时 #081」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】【CS2】优雅 永不过时 #081"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【CS2】优雅 永不过时 #081"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【CS2】优雅 永不过时 #081"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【CS2】雅致 永不过时 #081",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【CS2】优雅 永不过时 #081",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    }
+  }
+}

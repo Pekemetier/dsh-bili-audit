@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1ejcizjekm",
+  "recommendation": {
+    "title": "用我的世界进入世界盒子的世界而不是我的世界的世界？",
+    "author": "Kanazawa家",
+    "authorMid": 3546738247862755,
+    "duration": 85,
+    "pubdate": 1796811748,
+    "stats": {
+      "views": 933109,
+      "likes": 94401,
+      "danmaku": 1295,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/5f04414b786a329fb505d4dd90c098ad0dd127b0.jpg",
+      "alt": "用我的世界进入世界盒子的世界而不是我的世界的世界？"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "通过我的世界进入世界盒子的世界而不是我的世界的世界？"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】用我的世界进入世界盒子的世界而不是我的世界的世界？",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“用我的世界进入世界盒子的世界而不是我的世界的世界？”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】用我的世界进入世界盒子的世界而不是我的世界的世界？",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“用我的世界进入世界盒子的世界而不是我的世界的世界？”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "凌晨四点的城市，谁还醒着",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「用我的世界进入世界盒子的世界而不是我的世界的世界？」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】用我的世界进入世界盒子的世界而不是我的世界的世界？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】用我的世界进入世界盒子的世界而不是我的世界的世界？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】用我的世界进入世界盒子的世界而不是我的世界的世界？"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "通过我的世界进入世界盒子的世界而不是我的世界的世界？",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】用我的世界进入世界盒子的世界而不是我的世界的世界？",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    }
+  }
+}

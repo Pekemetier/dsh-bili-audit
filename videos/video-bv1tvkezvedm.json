@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1tvkezvedm",
+  "recommendation": {
+    "title": "警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！",
+    "author": "爱看热闹的大鹏",
+    "authorMid": 696115518,
+    "duration": 712,
+    "pubdate": 1796463000,
+    "stats": {
+      "views": 705510,
+      "likes": 30192,
+      "danmaku": 2336,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/4ff60040e230d94863021e19eb2ebb9cea00bf3e.jpg",
+      "alt": "警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "警察遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【事件经过】警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！",
+        "cover": {
+          "alt": "画面以事件经过为重点，围绕“警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【背景与影响】警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！",
+        "cover": {
+          "alt": "画面重点呈现背景与影响，围绕“警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "同一个历史事件，三种常见误读",
+        "cover": {
+          "alt": "历史地图与档案照片"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新手羽毛球发球练习",
+        "cover": {
+          "alt": "羽毛球场地与球拍"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【背景与影响】警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "警察遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！",
+        "cover": {
+          "alt": "历史地图与档案照片"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！",
+        "cover": {
+          "alt": "羽毛球场地与球拍"
+        }
+      }
+    }
+  }
+}

@@ -2,6 +2,7 @@ node_modules/
 .DSH/
 .env
 .env.*
+.secrets/
 *.log
 *.tmp
 .npmrc

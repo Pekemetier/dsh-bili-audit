@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1nqcfzferf",
+  "recommendation": {
+    "title": "晚安，麻枝准",
+    "author": "邻座的桐山零",
+    "authorMid": 693125132,
+    "duration": 80,
+    "pubdate": 1796728698,
+    "stats": {
+      "views": 502431,
+      "likes": 143622,
+      "danmaku": 6774,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/f5e96d3f05c6a5e6356c34b8f0df4b45baf768b6.jpg",
+      "alt": "晚安，麻枝准"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "晚安，致麻枝准"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【听感体验】晚安，麻枝准",
+        "cover": {
+          "alt": "画面以听感体验为重点，围绕“晚安，麻枝准”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【编曲细节】晚安，麻枝准",
+        "cover": {
+          "alt": "画面重点呈现编曲细节，围绕“晚安，麻枝准”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "现场版和录音室版对比，差别到底在哪",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新手第一次做红烧肉",
+        "cover": {
+          "alt": "锅里正在上色的红烧肉"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「晚安，麻枝准」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【编曲与现场】晚安，麻枝准"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】晚安，麻枝准"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】晚安，麻枝准"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "晚安，致麻枝准",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】晚安，麻枝准",
+        "cover": {
+          "alt": "锅里正在上色的红烧肉"
+        }
+      }
+    }
+  }
+}

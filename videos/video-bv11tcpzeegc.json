@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv11tcpzeegc",
+  "recommendation": {
+    "title": "辛辛苦苦给二哈减了20多天肥，结果它还胖了！",
+    "author": "哈仔十一",
+    "authorMid": 414702734,
+    "duration": 475,
+    "pubdate": 1796957100,
+    "stats": {
+      "views": 115256,
+      "likes": 7305,
+      "danmaku": 665,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/1b82ec7f293a5a868b440805a7c594752cdede1a.jpg",
+      "alt": "辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "辛辛苦苦给二哈减了20多天肥，结局它还胖了！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【互动日常】辛辛苦苦给二哈减了20多天肥，结果它还胖了！",
+        "cover": {
+          "alt": "画面以互动日常为重点，围绕“辛辛苦苦给二哈减了20多天肥，结果它还胖了！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【行为观察】辛辛苦苦给二哈减了20多天肥，结果它还胖了！",
+        "cover": {
+          "alt": "画面重点呈现行为观察，围绕“辛辛苦苦给二哈减了20多天肥，结果它还胖了！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "记录一只幼鸟学飞的第三天",
+        "cover": {
+          "alt": "树枝上的幼鸟与鸟巢"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末旧书店淘书记录",
+        "cover": {
+          "alt": "旧书店书架与翻开的书"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「辛辛苦苦给二哈减了20多天肥，结果它还胖了！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【行为与反应】辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "辛辛苦苦给二哈减了20多天肥，结局它还胖了！",
+        "cover": {
+          "alt": "树枝上的幼鸟与鸟巢"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】辛辛苦苦给二哈减了20多天肥，结果它还胖了！",
+        "cover": {
+          "alt": "旧书店书架与翻开的书"
+        }
+      }
+    }
+  }
+}

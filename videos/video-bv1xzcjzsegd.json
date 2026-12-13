@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1xzcjzsegd",
+  "recommendation": {
+    "title": "篮球宿舍行大战校园行！",
+    "author": "小叮当的伙伴们",
+    "authorMid": 241679003,
+    "duration": 202,
+    "pubdate": 1796893200,
+    "stats": {
+      "views": 461619,
+      "likes": 25199,
+      "danmaku": 204,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/e2946d5836ba29d1246f027ac3299bebe92a8882.jpg",
+      "alt": "篮球宿舍行大战校园行！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "篮球宿舍行对决校园行！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【比赛亮点】篮球宿舍行大战校园行！",
+        "cover": {
+          "alt": "画面以比赛亮点为重点，围绕“篮球宿舍行大战校园行！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【战术复盘】篮球宿舍行大战校园行！",
+        "cover": {
+          "alt": "画面重点呈现战术复盘，围绕“篮球宿舍行大战校园行！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "这场逆转是怎么发生的：关键回合逐球复盘",
+        "cover": {
+          "alt": "球场关键回合与比分牌"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "城市夜景摄影入门",
+        "cover": {
+          "alt": "三脚架与城市夜景"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「篮球宿舍行大战校园行！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【数据与战术】篮球宿舍行大战校园行！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】篮球宿舍行大战校园行！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】篮球宿舍行大战校园行！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "篮球宿舍行对决校园行！",
+        "cover": {
+          "alt": "球场关键回合与比分牌"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】篮球宿舍行大战校园行！",
+        "cover": {
+          "alt": "三脚架与城市夜景"
+        }
+      }
+    }
+  }
+}

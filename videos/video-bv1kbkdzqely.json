@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1kbkdzqely",
+  "recommendation": {
+    "title": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单",
+    "author": "欧の马",
+    "authorMid": 363273957,
+    "duration": 2596,
+    "pubdate": 1796637600,
+    "stats": {
+      "views": 1498115,
+      "likes": 21427,
+      "danmaku": 320,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/0b7e6c696bb8e011d6aec9445b921310b8e5aab3.jpg",
+      "alt": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "“我只有四天工夫让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【听感体验】“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单",
+        "cover": {
+          "alt": "画面以听感体验为重点，围绕““我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【编曲细节】“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单",
+        "cover": {
+          "alt": "画面重点呈现编曲细节，围绕““我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "现场版和录音室版对比，差别到底在哪",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末城市徒步路线分享",
+        "cover": {
+          "alt": "城市步道与方向路牌"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【编曲与现场】“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "“我只有四天工夫让她爱上我”【傲娇の小曲】【你听得到】循环歌单",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单",
+        "cover": {
+          "alt": "城市步道与方向路牌"
+        }
+      }
+    }
+  }
+}

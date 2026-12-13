@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1mgcxzcebv",
+  "recommendation": {
+    "title": "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】",
+    "author": "尼莫老板",
+    "authorMid": 155882454,
+    "duration": 2228,
+    "pubdate": 1796974329,
+    "stats": {
+      "views": 28559,
+      "likes": 3174,
+      "danmaku": 221,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/314effc6bdd45a63d4039aefc518337b6bd69db9.jpg",
+      "alt": "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得顺风顺水 第六天（下）【废墟图书馆x东方】"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得顺风顺水 第六天（下）【废墟图书馆x东方】",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    }
+  }
+}

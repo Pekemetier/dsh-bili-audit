@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv18qcezaejs",
+  "recommendation": {
+    "title": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！",
+    "author": "毓彧庾",
+    "authorMid": 198375523,
+    "duration": 1220,
+    "pubdate": 1796910050,
+    "stats": {
+      "views": 128985,
+      "likes": 16238,
+      "danmaku": 2336,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/538714b5393f54d57bfb3ba84687c7dc3a268cf3.jpg",
+      "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "咒术转盘83:16岁，害怕暴力，遇到霸凌我们就练起来！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【味道体验】咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！",
+        "cover": {
+          "alt": "画面以味道体验为重点，围绕“咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【做法与性价比】咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！",
+        "cover": {
+          "alt": "画面重点呈现做法与性价比，围绕“咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "一周家常菜备餐：下班二十分钟能吃什么",
+        "cover": {
+          "alt": "分装好的家常菜与便当盒"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新赛季上分英雄推荐",
+        "cover": {
+          "alt": "游戏英雄选择界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【步骤与用量】咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "咒术转盘83:16岁，害怕暴力，遇到霸凌我们就练起来！",
+        "cover": {
+          "alt": "分装好的家常菜与便当盒"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！",
+        "cover": {
+          "alt": "游戏英雄选择界面"
+        }
+      }
+    }
+  }
+}

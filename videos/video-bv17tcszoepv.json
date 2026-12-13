@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv17tcszoepv",
+  "recommendation": {
+    "title": "【IGN】《黄昏血族》发售日预告 | TGA 2026",
+    "author": "IGN中国",
+    "authorMid": 652239032,
+    "duration": 188,
+    "pubdate": 1796956198,
+    "stats": {
+      "views": 243082,
+      "likes": 3859,
+      "danmaku": 631,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/ab60dfe373040bf34d058dccd60c8ffaa4581a16.jpg",
+      "alt": "【IGN】《黄昏血族》发售日预告 | TGA 2026"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【IGN】《黄昏血族》发售日期预告 | TGA 2026"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【观感速评】【IGN】《黄昏血族》发售日预告 | TGA 2026",
+        "cover": {
+          "alt": "画面以观感速评为重点，围绕“【IGN】《黄昏血族》发售日预告 | TGA 2026”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【剧情深挖】【IGN】《黄昏血族》发售日预告 | TGA 2026",
+        "cover": {
+          "alt": "画面重点呈现剧情深挖，围绕“【IGN】《黄昏血族》发售日预告 | TGA 2026”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "老电影重看：十年后我注意到了另一层主题",
+        "cover": {
+          "alt": "老电影胶片与经典镜头"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "海边小镇两日散步路线",
+        "cover": {
+          "alt": "海边小镇街道与码头"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【IGN】《黄昏血族》发售日预告 | TGA 2026」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【剧情与细节】【IGN】《黄昏血族》发售日预告 | TGA 2026"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【IGN】《黄昏血族》发售日预告 | TGA 2026"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【IGN】《黄昏血族》发售日预告 | TGA 2026"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【IGN】《黄昏血族》发售日期预告 | TGA 2026",
+        "cover": {
+          "alt": "老电影胶片与经典镜头"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【IGN】《黄昏血族》发售日预告 | TGA 2026",
+        "cover": {
+          "alt": "海边小镇街道与码头"
+        }
+      }
+    }
+  }
+}

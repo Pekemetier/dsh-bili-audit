@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv16cc3zwea2",
+  "recommendation": {
+    "title": "开子ovo在漫展跳猎空舞",
+    "author": "丶Jodi",
+    "authorMid": 9310376,
+    "duration": 23,
+    "pubdate": 1796562087,
+    "stats": {
+      "views": 535889,
+      "likes": 75615,
+      "danmaku": 42,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/9b8ee9240b6110c32cda36920e34b03edb91230d.jpg",
+      "alt": "开子ovo在漫展跳猎空舞"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "开子ovo在展会跳猎空舞"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】开子ovo在漫展跳猎空舞",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“开子ovo在漫展跳猎空舞”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】开子ovo在漫展跳猎空舞",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“开子ovo在漫展跳猎空舞”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "新手开荒第一天：这张地图最容易被忽略的资源点",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "凌晨四点的城市，谁还醒着",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「开子ovo在漫展跳猎空舞」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】开子ovo在漫展跳猎空舞"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】开子ovo在漫展跳猎空舞"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】开子ovo在漫展跳猎空舞"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "开子ovo在展会跳猎空舞",
+        "cover": {
+          "alt": "游戏角色站在开放世界地图的资源点旁"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】开子ovo在漫展跳猎空舞",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    }
+  }
+}

@@ -68,6 +68,9 @@
     "check": "node scripts/check-manifest.mjs && npm test",
     "pack:check": "npm pack --dry-run",
     "crawl:bili": "node scripts/crawl-bilibili.mjs",
-    "run:experiments": "node scripts/run-experiments.mjs"
+    "generate:trajectories": "node scripts/generate-trajectories.mjs",
+    "run:experiments": "node scripts/run-experiments.mjs",
+    "analyze:experiments": "node scripts/analyze-experiments.mjs",
+    "judge:reasons": "node scripts/judge-reasons.mjs"
   }
 }

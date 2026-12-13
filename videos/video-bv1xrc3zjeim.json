@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1xrc3zjeim",
+  "recommendation": {
+    "title": "为什么说黑铁的素材比片难找",
+    "author": "钱包CB",
+    "authorMid": 447738276,
+    "duration": 438,
+    "pubdate": 1796634000,
+    "stats": {
+      "views": 541914,
+      "likes": 20602,
+      "danmaku": 379,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/d71e6ca2b17a482b02aa2dcd1959c77f9a2b849f.jpg",
+      "alt": "为什么说黑铁的素材比片难找"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "为何说黑铁的素材比片难找"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】为什么说黑铁的素材比片难找",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“为什么说黑铁的素材比片难找”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】为什么说黑铁的素材比片难找",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“为什么说黑铁的素材比片难找”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "版本更新后，这个角色的配队思路变了",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「为什么说黑铁的素材比片难找」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】为什么说黑铁的素材比片难找"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】为什么说黑铁的素材比片难找"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】为什么说黑铁的素材比片难找"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "为何说黑铁的素材比片难找",
+        "cover": {
+          "alt": "游戏角色与队伍配置界面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】为什么说黑铁的素材比片难找",
+        "cover": {
+          "alt": "衣柜前搭配好的通勤服装"
+        }
+      }
+    }
+  }
+}

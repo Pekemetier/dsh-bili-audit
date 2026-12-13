@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1btcizxewj",
+  "recommendation": {
+    "title": "挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！",
+    "author": "李如儒也是李蠕蠕",
+    "authorMid": 474853499,
+    "duration": 169,
+    "pubdate": 1796812987,
+    "stats": {
+      "views": 1870137,
+      "likes": 120138,
+      "danmaku": 1854,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/96f70452fad514ddc41f15dfc4af2f83967c09bb.jpg",
+      "alt": "挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "你们说我像谁我就模仿谁，来挑战吧！2026年收官之作，必须狠狠整活呀！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【趣味看点】挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！",
+        "cover": {
+          "alt": "画面以趣味看点为重点，围绕“挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【幕后细节】挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！",
+        "cover": {
+          "alt": "画面重点呈现幕后细节，围绕“挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "本周综艺名场面盘点，最后一幕笑出声",
+        "cover": {
+          "alt": "综艺舞台与嘉宾反应"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "城市郊区露营两天一夜",
+        "cover": {
+          "alt": "帐篷与露营灯"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【现场与幕后】挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "你们说我像谁我就模仿谁，来挑战吧！2026年收官之作，必须狠狠整活呀！",
+        "cover": {
+          "alt": "综艺舞台与嘉宾反应"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！",
+        "cover": {
+          "alt": "帐篷与露营灯"
+        }
+      }
+    }
+  }
+}

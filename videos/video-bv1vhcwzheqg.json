@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1vhcwzheqg",
+  "recommendation": {
+    "title": "人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！",
+    "author": "Topbook",
+    "authorMid": 29959830,
+    "duration": 400,
+    "pubdate": 1796960332,
+    "stats": {
+      "views": 99692,
+      "likes": 6989,
+      "danmaku": 121,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/ef4c800a52143788c3fa4b5215fa5395d3f1c48a.jpg",
+      "alt": "人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "人人都在用 AI，为何反而更累、更乱？可能我们需要第三种智能体！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【上手体验】人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！",
+        "cover": {
+          "alt": "画面以上手体验为重点，围绕“人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种…”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实测数据】人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！",
+        "cover": {
+          "alt": "画面重点呈现实测数据，围绕“人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种…”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "手机摄影对比：白天与夜景样张一次看全",
+        "cover": {
+          "alt": "多部手机并排展示白天与夜景照片"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一锅番茄牛腩的家常做法",
+        "cover": {
+          "alt": "砂锅里的番茄牛腩和一碗米饭"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种…」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【参数与实测】人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "人人都在用 AI，为何反而更累、更乱？可能我们需要第三种智能体！",
+        "cover": {
+          "alt": "多部手机并排展示白天与夜景照片"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！",
+        "cover": {
+          "alt": "砂锅里的番茄牛腩和一碗米饭"
+        }
+      }
+    }
+  }
+}

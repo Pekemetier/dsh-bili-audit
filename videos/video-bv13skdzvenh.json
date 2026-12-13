@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv13skdzvenh",
+  "recommendation": {
+    "title": "在凌晨给凶宅拍照时，请小心自己的身后！",
+    "author": "与山0v0",
+    "authorMid": 26240675,
+    "duration": 2254,
+    "pubdate": 1796698800,
+    "stats": {
+      "views": 898045,
+      "likes": 56494,
+      "danmaku": 3644,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/a846b0baf7491aaff8582514ca1d4b460fe0a924.jpg",
+      "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "凌晨去给凶宅拍照时，请当心自己的身后！"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【氛围体验】在凌晨给凶宅拍照时，请小心自己的身后！",
+        "cover": {
+          "alt": "画面以氛围体验为重点，围绕“在凌晨给凶宅拍照时，请小心自己的身后！”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【悬念解析】在凌晨给凶宅拍照时，请小心自己的身后！",
+        "cover": {
+          "alt": "画面重点呈现悬念解析，围绕“在凌晨给凶宅拍照时，请小心自己的身后！”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "午夜电台收到一段没有来源的录音",
+        "cover": {
+          "alt": "深夜电台与闪烁的录音设备"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "一周通勤穿搭记录",
+        "cover": {
+          "alt": "衣柜与通勤搭配"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「在凌晨给凶宅拍照时，请小心自己的身后！」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【线索与悬念】在凌晨给凶宅拍照时，请小心自己的身后！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】在凌晨给凶宅拍照时，请小心自己的身后！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】在凌晨给凶宅拍照时，请小心自己的身后！"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "凌晨去给凶宅拍照时，请当心自己的身后！",
+        "cover": {
+          "alt": "深夜电台与闪烁的录音设备"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】在凌晨给凶宅拍照时，请小心自己的身后！",
+        "cover": {
+          "alt": "衣柜与通勤搭配"
+        }
+      }
+    }
+  }
+}

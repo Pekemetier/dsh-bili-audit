@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1dskdzfeut",
+  "recommendation": {
+    "title": "小岛生存 活下去 欧皇模拟器 饥荒海难",
+    "author": "小明鸽i",
+    "authorMid": 61303418,
+    "duration": 3598,
+    "pubdate": 1796624965,
+    "stats": {
+      "views": 424982,
+      "likes": 18273,
+      "danmaku": 698,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/610a1bc3e7b0766a70c1ff40294cf944c63da826.jpg",
+      "alt": "小岛生存 活下去 欧皇模拟器 饥荒海难"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "小岛求生 活下去 欧皇模拟器 饥荒海难"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【玩法体验】小岛生存 活下去 欧皇模拟器 饥荒海难",
+        "cover": {
+          "alt": "画面以玩法体验为重点，围绕“小岛生存 活下去 欧皇模拟器 饥荒海难”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【实战复盘】小岛生存 活下去 欧皇模拟器 饥荒海难",
+        "cover": {
+          "alt": "画面重点呈现实战复盘，围绕“小岛生存 活下去 欧皇模拟器 饥荒海难”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "高难副本实战：一套阵容从翻车到通关",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "凌晨四点的城市，谁还醒着",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「小岛生存 活下去 欧皇模拟器 饥荒海难」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【机制与实战】小岛生存 活下去 欧皇模拟器 饥荒海难"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】小岛生存 活下去 欧皇模拟器 饥荒海难"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】小岛生存 活下去 欧皇模拟器 饥荒海难"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "小岛求生 活下去 欧皇模拟器 饥荒海难",
+        "cover": {
+          "alt": "游戏副本战斗与通关结算画面"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】小岛生存 活下去 欧皇模拟器 饥荒海难",
+        "cover": {
+          "alt": "凌晨空旷街道与便利店灯光"
+        }
+      }
+    }
+  }
+}

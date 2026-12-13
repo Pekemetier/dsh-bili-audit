@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1hhkzzxenb",
+  "recommendation": {
+    "title": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字",
+    "author": "赵大猛我爱发明",
+    "authorMid": 3706938453920646,
+    "duration": 44,
+    "pubdate": 1796716053,
+    "stats": {
+      "views": 884614,
+      "likes": 85586,
+      "danmaku": 434,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/9728bdbee380efca21eb597f7ca32d5976da574f.jpg",
+      "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "兄弟们，给我发明的这些钻头起一个响亮霸气的名称"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【内容速览】兄弟们，给我发明的这些钻头起一个响亮霸气的名字",
+        "cover": {
+          "alt": "画面以内容速览为重点，围绕“兄弟们，给我发明的这些钻头起一个响亮霸气的名字”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【深度解读】兄弟们，给我发明的这些钻头起一个响亮霸气的名字",
+        "cover": {
+          "alt": "画面重点呈现深度解读，围绕“兄弟们，给我发明的这些钻头起一个响亮霸气的名字”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "最近发现的三件好用小事",
+        "cover": {
+          "alt": "生活物品与使用场景"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末短途旅行路线",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「兄弟们，给我发明的这些钻头起一个响亮霸气的名字」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【细节与结论】兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "兄弟们，给我发明的这些钻头起一个响亮霸气的名称",
+        "cover": {
+          "alt": "生活物品与使用场景"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】兄弟们，给我发明的这些钻头起一个响亮霸气的名字",
+        "cover": {
+          "alt": "公路与旅行背包"
+        }
+      }
+    }
+  }
+}

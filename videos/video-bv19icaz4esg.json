@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv19icaz4esg",
+  "recommendation": {
+    "title": "地牢酒馆-37《遇袭的血族兄妹》",
+    "author": "粘土工厂",
+    "authorMid": 3546606836124333,
+    "duration": 192,
+    "pubdate": 1796529600,
+    "stats": {
+      "views": 671214,
+      "likes": 93200,
+      "danmaku": 674,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i2.hdslb.com/bfs/archive/5bf6f1fac0d463658d8f890350d46173f17edc2e.jpg",
+      "alt": "地牢酒馆-37《遇袭的血族兄妹》"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "地牢酒馆-37《遭袭的血族兄妹》"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【氛围体验】地牢酒馆-37《遇袭的血族兄妹》",
+        "cover": {
+          "alt": "画面以氛围体验为重点，围绕“地牢酒馆-37《遇袭的血族兄妹》”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【悬念解析】地牢酒馆-37《遇袭的血族兄妹》",
+        "cover": {
+          "alt": "画面重点呈现悬念解析，围绕“地牢酒馆-37《遇袭的血族兄妹》”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "午夜电台收到一段没有来源的录音",
+        "cover": {
+          "alt": "深夜电台与闪烁的录音设备"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "新款笔记本续航实测",
+        "cover": {
+          "alt": "笔记本与续航测试界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「地牢酒馆-37《遇袭的血族兄妹》」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【线索与悬念】地牢酒馆-37《遇袭的血族兄妹》"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】地牢酒馆-37《遇袭的血族兄妹》"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】地牢酒馆-37《遇袭的血族兄妹》"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "地牢酒馆-37《遭袭的血族兄妹》",
+        "cover": {
+          "alt": "深夜电台与闪烁的录音设备"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】地牢酒馆-37《遇袭的血族兄妹》",
+        "cover": {
+          "alt": "笔记本与续航测试界面"
+        }
+      }
+    }
+  }
+}

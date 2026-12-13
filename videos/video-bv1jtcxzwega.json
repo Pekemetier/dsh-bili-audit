@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1jtcxzwega",
+  "recommendation": {
+    "title": "【洛天依原创曲】鸦",
+    "author": "塑料小猪销售中心",
+    "authorMid": 435982573,
+    "duration": 234,
+    "pubdate": 1796979600,
+    "stats": {
+      "views": 29768,
+      "likes": 3468,
+      "danmaku": 127,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/47fcc677464fcb5b0b67bd999cbb4ca6fb1215c9.jpg",
+      "alt": "【洛天依原创曲】鸦"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "【洛天依原唱曲】鸦"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【听感体验】【洛天依原创曲】鸦",
+        "cover": {
+          "alt": "画面以听感体验为重点，围绕“【洛天依原创曲】鸦”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【编曲细节】【洛天依原创曲】鸦",
+        "cover": {
+          "alt": "画面重点呈现编曲细节，围绕“【洛天依原创曲】鸦”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "现场版和录音室版对比，差别到底在哪",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "周末城市徒步路线分享",
+        "cover": {
+          "alt": "城市步道与方向路牌"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「【洛天依原创曲】鸦」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【编曲与现场】【洛天依原创曲】鸦"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】【洛天依原创曲】鸦"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】【洛天依原创曲】鸦"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "【洛天依原唱曲】鸦",
+        "cover": {
+          "alt": "舞台现场与录音棚控制台对比"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】【洛天依原创曲】鸦",
+        "cover": {
+          "alt": "城市步道与方向路牌"
+        }
+      }
+    }
+  }
+}

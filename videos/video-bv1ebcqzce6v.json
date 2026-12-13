@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1ebcqzce6v",
+  "recommendation": {
+    "title": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听",
+    "author": "JLRS-jayfm",
+    "authorMid": 3493082817366845,
+    "duration": 180,
+    "pubdate": 1796831514,
+    "stats": {
+      "views": 161886,
+      "likes": 20018,
+      "danmaku": 676,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i1.hdslb.com/bfs/archive/50de768af04d06a8a1b1657975049890410b078d.jpg",
+      "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚聆听"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【剧情观感】麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听",
+        "cover": {
+          "alt": "画面以剧情观感为重点，围绕“麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【角色深读】麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听",
+        "cover": {
+          "alt": "画面重点呈现角色深读，围绕“麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "这部新番第一集看完，最打动我的是角色关系",
+        "cover": {
+          "alt": "动画角色在夕阳下并肩站立"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "零基础做一份早餐三明治",
+        "cover": {
+          "alt": "厨房里的三明治与咖啡"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【分镜与角色】麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚聆听",
+        "cover": {
+          "alt": "动画角色在夕阳下并肩站立"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听",
+        "cover": {
+          "alt": "厨房里的三明治与咖啡"
+        }
+      }
+    }
+  }
+}

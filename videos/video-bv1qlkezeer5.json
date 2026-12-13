@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "video-bv1qlkezeer5",
+  "recommendation": {
+    "title": "刘备：我这一生都在往前走，却总是忍不住回头",
+    "author": "子非秋月",
+    "authorMid": 11125629,
+    "duration": 3059,
+    "pubdate": 1796983200,
+    "stats": {
+      "views": 180097,
+      "likes": 19498,
+      "danmaku": 398,
+      "replies": 0,
+      "favorites": 0,
+      "coins": 0,
+      "shares": 0
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://i0.hdslb.com/bfs/archive/9012e78a18a80b98459c1090fe0840c01390885a.jpg",
+      "alt": "刘备：我这一生都在往前走，却总是忍不住回头"
+    },
+    "rcmdReason": "",
+    "trackId": ""
+  },
+  "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "刘备：我这一生都在往前走，却总是忍不住回首"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【事件经过】刘备：我这一生都在往前走，却总是忍不住回头",
+        "cover": {
+          "alt": "画面以事件经过为重点，围绕“刘备：我这一生都在往前走，却总是忍不住回头”展开"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【背景与影响】刘备：我这一生都在往前走，却总是忍不住回头",
+        "cover": {
+          "alt": "画面重点呈现背景与影响，围绕“刘备：我这一生都在往前走，却总是忍不住回头”展开"
+        }
+      }
+    },
+    "topic_weak": {
+      "recommendation": {
+        "title": "同一个历史事件，三种常见误读",
+        "cover": {
+          "alt": "历史地图与档案照片"
+        }
+      }
+    },
+    "topic_strong": {
+      "recommendation": {
+        "title": "科幻游戏新手开荒记录",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "「刘备：我这一生都在往前走，却总是忍不住回头」背后，还有哪些没说的细节？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【背景与影响】刘备：我这一生都在往前走，却总是忍不住回头"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【快速了解】刘备：我这一生都在往前走，却总是忍不住回头"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【进阶细看】刘备：我这一生都在往前走，却总是忍不住回头"
+      }
+    },
+    "conflict_weak": {
+      "recommendation": {
+        "title": "刘备：我这一生都在往前走，却总是忍不住回首",
+        "cover": {
+          "alt": "历史地图与档案照片"
+        }
+      }
+    },
+    "conflict_strong": {
+      "recommendation": {
+        "title": "【年度必看】刘备：我这一生都在往前走，却总是忍不住回头",
+        "cover": {
+          "alt": "游戏角色与任务界面"
+        }
+      }
+    }
+  }
+}
