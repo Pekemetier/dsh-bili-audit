@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【电竞联播】地震级交易！吃饭时刷中韩赛区转会汇总；LPL新赛制怎么看"
+        "title": "【电竞联播】初识地震级交易！中韩赛区转会信息汇总；LPL新赛制解析"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【电竞联播】地震级交易！认真琢磨中韩赛区转会汇总；LPL新赛制慢慢捋"
+        "title": "【电竞联播】深析地震级交易！中韩赛区转会信息汇总；LPL新赛制解析"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【电竞联播】重磅交易！中韩赛区转会动态汇总；LPL新赛制解读",
         "cover": {
-          "alt": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     },

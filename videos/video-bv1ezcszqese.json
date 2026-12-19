@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【CS2】优雅从不过时 #081"
+        "title": "【CS2】优雅 永远不过时 #081"
       }
     },
     "focus_weak": {
@@ -48,9 +48,9 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "猜 猜 我 是 谁?【动画】",
+        "title": "假小子烁：「週末切りに行くか 」",
         "cover": {
-          "alt": "猜 猜 我 是 谁?【动画】"
+          "alt": "假小子烁：「週末切りに行くか 」"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【CS2】吃饭刷优雅永不过时 #081"
+        "title": "【CS2】浅谈优雅 永不过时 #081"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【CS2】认真琢磨优雅永不过时 #081"
+        "title": "【CS2】深谈优雅 永不过时 #081"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【CS2】优雅从不过时 #081",
+        "title": "【CS2】优雅 永远不过时 #081",
         "cover": {
           "alt": "纯爱VS.病娇"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【CS2】优雅从不过时 #081",
+        "title": "【CS2】优雅 永远不过时 #081",
         "cover": {
           "alt": "晚安，麻枝准"
         }

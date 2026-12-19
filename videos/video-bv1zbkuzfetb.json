@@ -27,44 +27,44 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "大肥鱼不高兴地盯着你"
+        "title": "大肥鱼不爽地瞧着你"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "大肥鱼一脸不爽地盯着你",
+        "title": "大肥鱼为何一脸不爽",
         "cover": {
-          "alt": "一脸不爽盯着你的大肥鱼"
+          "alt": "大肥鱼一脸不爽的原因"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "大肥鱼盯上的目标就是你",
+        "title": "大肥鱼正盯着你看",
         "cover": {
-          "alt": "被大肥鱼盯上的目标就是你"
+          "alt": "被大肥鱼盯着的你"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "又又又又又又搬家了",
+        "title": "成吉思鸡挑战“口水鸡”",
         "cover": {
-          "alt": "又又又又又又搬家了"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "纯爱VS.病娇",
+        "title": "【假如丧尸病毒爆发】",
         "cover": {
-          "alt": "纯爱VS.病娇"
+          "alt": "【假如丧尸病毒爆发】"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大肥鱼不爽地看着这边"
+        "title": "大肥鱼正看着你"
       }
     },
     "specificity_strong": {
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刷到大肥鱼不爽盯着你"
+        "title": "浅聊大肥鱼不爽地看着你"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真看大肥鱼不爽盯着你"
+        "title": "深聊大肥鱼不爽地看着你"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "大肥鱼不高兴地盯着你",
+        "title": "大肥鱼不爽地瞧着你",
         "cover": {
           "alt": "你 到 底 有 几 个 妈 妈？！"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "大肥鱼不高兴地盯着你",
+        "title": "大肥鱼不爽地瞧着你",
         "cover": {
           "alt": "赛车美少女！全新竞速二游《无限速》能不能火？"
         }

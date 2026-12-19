@@ -30,27 +30,11 @@
         "title": "又碰新欢！"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "新欢又来了！",
-        "cover": {
-          "alt": "又有一位新欢出现"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "怎么又是新欢！",
-        "cover": {
-          "alt": "怎么又遇上一位新欢"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
-        "title": "晚安，麻枝准",
+        "title": "又上了妈妈的当",
         "cover": {
-          "alt": "晚安，麻枝准"
+          "alt": "又上了妈妈的当"
         }
       }
     },
@@ -74,12 +58,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刷到又遇新欢！"
+        "title": "浅聊又遇新欢！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "细想又遇新欢！"
+        "title": "深聊又遇新欢！"
       }
     },
     "conflict_weak": {

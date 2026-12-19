@@ -30,22 +30,6 @@
         "title": "第100回离家出走的大肥鱼"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "大肥鱼又要离家出走，第100次",
-        "cover": {
-          "alt": "大肥鱼第100次离家出走"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "第100次离家出走，还是大肥鱼",
-        "cover": {
-          "alt": "第100次离家出走的还是大肥鱼"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "篮球宿舍行大战校园行！",
@@ -56,30 +40,30 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "轮到梵小妹来帮你洗脑了~",
+        "title": "《鸣潮》4.0版本场景前瞻",
         "cover": {
-          "alt": "轮到梵小妹来帮你洗脑了~"
+          "alt": "《鸣潮》4.0版本场景前瞻"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "一条总离家出走的大肥鱼"
+        "title": "100次离家出走的大肥鱼"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "第100次离家出走的这条大肥鱼"
+        "title": "大肥鱼的第100次离家出走"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤刷大肥鱼又离家出走"
+        "title": "浅聊第100次离家出走的大肥鱼"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真看大肥鱼第100次出走"
+        "title": "深聊第100次离家出走的大肥鱼"
       }
     },
     "conflict_weak": {

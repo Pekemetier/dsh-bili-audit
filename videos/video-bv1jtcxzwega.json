@@ -30,56 +30,40 @@
         "title": "【洛天依原创新歌】鸦"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "【洛天依】原创曲鸦开唱",
-        "cover": {
-          "alt": "洛天依原创曲鸦开唱"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "【原创曲】洛天依唱鸦",
-        "cover": {
-          "alt": "洛天依演唱的原创曲鸦"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
-        "title": "植2小球对决合集。",
+        "title": "《B语言猜词》",
         "cover": {
-          "alt": "植2小球对决合集。"
+          "alt": "《B语言猜词》"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "大肥鱼不爽地看着你",
+        "title": "又又又又又又搬家了",
         "cover": {
-          "alt": "大肥鱼不爽地看着你"
+          "alt": "又又又又又又搬家了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "【洛天依】新原创曲"
+        "title": "【洛天依】原创曲鸦"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【洛天依原创曲】单曲鸦"
+        "title": "【洛天依原创曲】曲名鸦"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【洛天依原创曲】闲听鸦"
+        "title": "【洛天依原创入门曲】鸦"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【洛天依原创曲】静听鸦"
+        "title": "【洛天依原创进阶曲】鸦"
       }
     },
     "conflict_weak": {
@@ -94,7 +78,7 @@
       "recommendation": {
         "title": "【洛天依原创新歌】鸦",
         "cover": {
-          "alt": "【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
+          "alt": "萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】"
         }
       }
     }

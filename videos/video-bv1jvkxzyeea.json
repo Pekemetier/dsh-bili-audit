@@ -30,27 +30,11 @@
         "title": "猜 一 猜 我 是 谁?【动画】"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "猜猜我是谁?去【动画】里找",
-        "cover": {
-          "alt": "去动画里猜猜我是谁"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "找答案去【动画】，猜猜我是谁?",
-        "cover": {
-          "alt": "答案藏在动画里"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
-        "title": "玲珑灭灯了，你现在开心了吧！",
+        "title": "打不过就叫人，却不小心喊来了局长",
         "cover": {
-          "alt": "玲珑灭灯了，你现在开心了吧！"
+          "alt": "打不过就叫人，却不小心喊来了局长"
         }
       }
     },
@@ -74,12 +58,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤时猜猜我是谁?【动画】"
+        "title": "猜猜我是谁?入门版【动画】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来猜猜我是谁?【动画】"
+        "title": "猜猜我是谁?进阶版【动画】"
       }
     },
     "conflict_weak": {

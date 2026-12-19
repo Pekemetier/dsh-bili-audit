@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "史上最离谱，逆天又疯癫--3D版父与子【周余】"
+        "title": "史上最逆天，离谱且疯癫--3D版父与子【周余】"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "史上最逆天的离谱疯癫，来自3D版父与子【周余】",
+        "title": "3D版父与子【周余】到底是一部什么样的作品",
         "cover": {
-          "alt": "史上最逆天的离谱疯癫来自3D版父与子"
+          "alt": "3D版父与子周余到底是一部什么样的作品"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "3D版父与子【周余】，究竟有多离谱多疯癫",
+        "title": "离谱又疯癫--3D版父与子【周余】为何称史上最逆天",
         "cover": {
-          "alt": "周余的3D版父与子到底有多离谱多疯癫"
+          "alt": "离谱疯癫的3D版父与子为何称史上最逆天"
         }
       }
     },
@@ -56,45 +56,45 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "万税爷开始为家族谋出路？准备做点“老钱”生意了",
+        "title": "中国太狠了，在东南亚打穿了一个半岛！【地球知识局】",
         "cover": {
-          "alt": "万税爷开始为家族谋出路？准备做点“老钱”生意了"
+          "alt": "中国太狠了，在东南亚打穿了一个半岛！【地球知识局】"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "这段疯癫又离谱的3D版父与子【周余】来了"
+        "title": "史上最逆天又离谱--3D版父与子【周余】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "史上最逆天、离谱又疯癫的3D版父与子【周余】"
+        "title": "3D版父与子【周余】--史上最逆天，离谱又疯癫"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤刷史上最逆天，离谱又疯癫--3D版父与子【周余】"
+        "title": "浅聊史上最逆天，离谱又疯癫--3D版父与子【周余】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来细看史上最逆天，离谱又疯癫3D版父与子【周余】"
+        "title": "深聊史上最逆天，离谱又疯癫--3D版父与子【周余】"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "史上最离谱，逆天又疯癫--3D版父与子【周余】",
+        "title": "史上最逆天，离谱且疯癫--3D版父与子【周余】",
         "cover": {
-          "alt": "当你以为一起都结束时....."
+          "alt": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "史上最离谱，逆天又疯癫--3D版父与子【周余】",
+        "title": "史上最逆天，离谱且疯癫--3D版父与子【周余】",
         "cover": {
-          "alt": "67宿舍校园跑没跑完，这下惨了"
+          "alt": "又上了妈妈的当"
         }
       }
     }

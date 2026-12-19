@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "29楼出现社恐猫？一言不合就想跳楼！"
+        "title": "29楼惊现社恐猫？一言不合便要跳楼！"
       }
     },
     "focus_weak": {
@@ -64,37 +64,37 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "高楼上出现一只社恐猫？还想往下跳！"
+        "title": "29楼出现社恐猫？一言不合就要跳楼！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "29楼惊现这只社恐猫？一言不合就要往下跳！"
+        "title": "一言不合就要跳楼！29楼惊现社恐猫？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷29楼惊现社恐猫？要跳楼！"
+        "title": "浅聊29楼惊现社恐猫？一言不合就要跳楼！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来看29楼惊现社恐猫？竟要跳楼！"
+        "title": "深聊29楼惊现社恐猫？一言不合就要跳楼！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "29楼出现社恐猫？一言不合就想跳楼！",
+        "title": "29楼惊现社恐猫？一言不合便要跳楼！",
         "cover": {
-          "alt": "迪拜软曲奇的风还是吹到了我这…."
+          "alt": "自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "29楼出现社恐猫？一言不合就想跳楼！",
+        "title": "29楼惊现社恐猫？一言不合便要跳楼！",
         "cover": {
-          "alt": "灭霸和复联一起玩求生之路番外:美班内战"
+          "alt": "【CS2】优雅 永不过时 #081"
         }
       }
     }

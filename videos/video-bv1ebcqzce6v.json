@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "麻枝准《AIR》神尾观铃角色曲「夏影」百万录音棚试听"
+        "title": "麻枝准《AIR》神尾观铃角色曲「夏影」百万级录音棚试听"
       }
     },
     "focus_weak": {
@@ -48,43 +48,43 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\"",
+        "title": "当所有生物都穿上了无尽贪婪装备！我该如何生存 我的世界",
         "cover": {
-          "alt": "【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\""
+          "alt": "当所有生物都穿上了无尽贪婪装备！我该如何生存 我的世界"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？",
+        "title": "萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】",
         "cover": {
-          "alt": "全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？"
+          "alt": "萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "麻枝准《AIR》角色曲「夏影」录音棚试听，配上神尾观铃"
+        "title": "麻枝准《AIR》神尾观铃角色曲「夏影」，百万级录音棚试听"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "麻枝准《AIR》神尾观铃角色曲「夏影」百万级录音棚试听版"
+        "title": "麻枝准《AIR》中神尾观铃的角色曲「夏影」，百万级录音棚试听"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤听麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+        "title": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚大众试听"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真听麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+        "title": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚专业试听"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "麻枝准《AIR》神尾观铃角色曲「夏影」百万录音棚试听",
+        "title": "麻枝准《AIR》神尾观铃角色曲「夏影」百万级录音棚试听",
         "cover": {
           "alt": "植2小球对决合集。"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "麻枝准《AIR》神尾观铃角色曲「夏影」百万录音棚试听",
+        "title": "麻枝准《AIR》神尾观铃角色曲「夏影」百万级录音棚试听",
         "cover": {
           "alt": "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】"
         }

@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "全网热传！土豆姐那7条顶级AI提示词，就这？"
+        "title": "全网疯传！土豆姐的 7 条顶尖 AI 提示词，就这？"
       }
     },
     "focus_weak": {
@@ -56,35 +56,35 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "《灭霸：黄金宝藏》2026.【AI全民制作人】",
+        "title": "强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）",
         "cover": {
-          "alt": "《灭霸：黄金宝藏》2026.【AI全民制作人】"
+          "alt": "强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "网上疯传！土豆姐的 7 条顶级 AI 提示词，就这？"
+        "title": "全网热传！土豆姐的 7 条 AI 提示词，就这？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "全网疯传！土豆姐的这 7 条顶级 AI 提示词，就这？"
+        "title": "土豆姐的 7 条顶级 AI 提示词全网疯传！就这？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤时刷全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？"
+        "title": "全网疯传！土豆姐的 7 条顶级入门向 AI 提示词，就这？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真看全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？"
+        "title": "全网疯传！土豆姐的 7 条顶级专业向 AI 提示词，就这？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "全网热传！土豆姐那7条顶级AI提示词，就这？",
+        "title": "全网疯传！土豆姐的 7 条顶尖 AI 提示词，就这？",
         "cover": {
           "alt": "vibe知识大赏：林则徐"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "全网热传！土豆姐那7条顶级AI提示词，就这？",
+        "title": "全网疯传！土豆姐的 7 条顶尖 AI 提示词，就这？",
         "cover": {
           "alt": "谁握手快谁吃肉干！"
         }

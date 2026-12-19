@@ -30,22 +30,6 @@
         "title": "vibe知识大赏：谈于谦"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "vibe知识大赏：本期于谦",
-        "cover": {
-          "alt": "vibe知识大赏本期于谦"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "于谦专场：vibe知识大赏",
-        "cover": {
-          "alt": "于谦专场vibe知识大赏"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "审稿，是一场玄学仪式",
@@ -56,37 +40,37 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "《鸣潮》4.0版本场景前瞻",
+        "title": "是谁要看的成女合集",
         "cover": {
-          "alt": "《鸣潮》4.0版本场景前瞻"
+          "alt": "是谁要看的成女合集"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "vibe知识大赏：关于于谦"
+        "title": "vibe知识大赏：提到于谦"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "vibe知识大赏：细说于谦"
+        "title": "vibe知识大赏：讲于谦"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "vibe知识大赏：闲看于谦"
+        "title": "vibe知识大赏：浅聊于谦"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "vibe知识大赏：静听于谦"
+        "title": "vibe知识大赏：深聊于谦"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "vibe知识大赏：谈于谦",
         "cover": {
-          "alt": "假如每过一天，你家附近就会出现一只怪物，第18天"
+          "alt": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
         }
       }
     },
@@ -94,7 +78,7 @@
       "recommendation": {
         "title": "vibe知识大赏：谈于谦",
         "cover": {
-          "alt": "为流萤打榜两年半，本以为要退休了...结果，下一个天亮！"
+          "alt": "纯爱VS.病娇"
         }
       }
     }

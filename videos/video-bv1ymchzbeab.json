@@ -48,9 +48,9 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "东京，可能是全球最图一乐的城市...",
+        "title": "29楼惊现社恐猫？一言不合就要跳楼！",
         "cover": {
-          "alt": "东京，可能是全球最图一乐的城市..."
+          "alt": "29楼惊现社恐猫？一言不合就要跳楼！"
         }
       }
     },
@@ -64,29 +64,29 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大家传的矿泉水真的很好喝吗？"
+        "title": "网传多年的高端矿泉水好喝吗？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "网传多年的高端矿泉水，入口到底有多好喝？"
+        "title": "高端矿泉水网传多年，到底有多好喝？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷高端矿泉水有多好喝？"
+        "title": "浅聊网传多年的高端矿泉水到底有多好喝？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来细品高端矿泉水有多好喝？"
+        "title": "深析网传多年的高端矿泉水到底有多好喝？"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "网上流传多年的高端矿泉水到底有多好喝？",
         "cover": {
-          "alt": "67宿舍校园跑没跑完，这下惨了"
+          "alt": "辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
         }
       }
     },

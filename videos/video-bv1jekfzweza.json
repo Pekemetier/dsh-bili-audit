@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "假如丧尸病毒在国内暴发，会变成什么样？"
+        "title": "假如丧尸病毒在中国爆发，会怎么样？"
       }
     },
     "focus_weak": {
@@ -56,9 +56,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "你 到 底 有 几 个 妈 妈？！",
+        "title": "【卫戍金曲】“拥抱部署，创造突袭”",
         "cover": {
-          "alt": "你 到 底 有 几 个 妈 妈？！"
+          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤时想丧尸病毒在中国爆发，会怎么样？"
+        "title": "按电影设定，丧尸病毒在中国爆发会怎样？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来想丧尸病毒在中国爆发，会怎么样？"
+        "title": "按传播模型，丧尸病毒在中国爆发会怎样？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "假如丧尸病毒在国内暴发，会变成什么样？",
+        "title": "假如丧尸病毒在中国爆发，会怎么样？",
         "cover": {
           "alt": "为亚裔发声，希望更多人关注到Jacky事件。"
         }
@@ -92,9 +92,9 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "假如丧尸病毒在国内暴发，会变成什么样？",
+        "title": "假如丧尸病毒在中国爆发，会怎么样？",
         "cover": {
-          "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
         }
       }
     }

@@ -48,17 +48,17 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "【CS2】优雅 永不过时 #081",
+        "title": "“化学界只能有我 一个拉挖稀一个神”",
         "cover": {
-          "alt": "【CS2】优雅 永不过时 #081"
+          "alt": "“化学界只能有我 一个拉挖稀一个神”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "如果丧尸病毒在中国爆发，会怎么样？",
+        "title": "在凌晨给凶宅拍照时，请小心自己的身后！",
         "cover": {
-          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
+          "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刷到⚡“这才是《AIZO》的原版MV！”⚡"
+        "title": "⚡“入门向《AIZO》的原版MV！”⚡"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真看⚡“这才是《AIZO》的原版MV！”⚡"
+        "title": "⚡“进阶向《AIZO》的原版MV！”⚡"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "⚡“这就是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "“化学界只能有我 一个拉挖稀一个神”"
+          "alt": "当所有生物都穿上了无尽贪婪装备！我该如何生存 我的世界"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "⚡“这就是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "【假如丧尸病毒爆发】"
+          "alt": "（邪神必修课）如何获得你的第一位教徒？"
         }
       }
     }

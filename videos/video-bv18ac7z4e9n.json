@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "游乐王子，但成了魔法学校交换生"
+        "title": "游乐王子，霍格沃茨交换生"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "游乐王子，却当上霍格沃茨的交换生"
+        "title": "游乐王子，但他是霍格沃茨交换生"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时看游乐王子当霍格沃茨交换生"
+        "title": "初识游乐王子，却是霍格沃茨交换生"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真琢磨游乐王子当霍格沃茨交换生"
+        "title": "深析游乐王子，竟是霍格沃茨交换生"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "游乐王子，但设定是霍格沃茨交换生",
         "cover": {
-          "alt": "vibe知识大赏：林则徐"
+          "alt": "一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪"
         }
       }
     }

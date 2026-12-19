@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刷到这种文物真的存在吗..."
+        "title": "传说里真有这种文物吗..."
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "细想这种文物真的存在吗..."
+        "title": "史料里真有这种文物吗..."
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "这类文物真的存在吗...",
         "cover": {
-          "alt": "67宿舍校园跑没跑完，这下惨了"
+          "alt": "《白银之城》1.0版本PV | 焚尽灰姑娘"
         }
       }
     }

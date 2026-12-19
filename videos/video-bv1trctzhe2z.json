@@ -48,9 +48,9 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "又上了妈妈的当",
+        "title": "逆天瞬移秒杀！？",
         "cover": {
-          "alt": "又上了妈妈的当"
+          "alt": "逆天瞬移秒杀！？"
         }
       }
     },
@@ -64,29 +64,29 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "喝完就去了"
+        "title": "喝完享福去"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "喝完这杯去享福"
+        "title": "喝完后享福去了"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "饭后喝完享福"
+        "title": "浅聊喝完享福去了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "慢慢喝完这杯享福"
+        "title": "深聊喝完享福去了"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "喝完享清福去了",
         "cover": {
-          "alt": "挖矿回来发现兄弟已经建好冢了"
+          "alt": "这可能是原版mc里最像后室的地方：越深入就越崩坏的维度"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "喝完享清福去了",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "藏狐：爱我就别投喂我……"
         }
       }
     }

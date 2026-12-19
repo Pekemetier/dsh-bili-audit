@@ -32,25 +32,25 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【绝区零】小挽昼的三等分小动画",
+        "title": "【绝区零】小挽昼的三等分模样",
         "cover": {
-          "alt": "小挽昼的三等分小动画"
+          "alt": "小挽昼的三等分模样"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【小动画】竟被三等分的小挽昼",
+        "title": "【绝区零】小动画里的小挽昼被三等分",
         "cover": {
-          "alt": "被三等分的小挽昼"
+          "alt": "小动画里被三等分的小挽昼"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "【卫戍金曲】“拥抱部署，创造突袭”",
+        "title": "玲珑灭灯了，你现在开心了吧！",
         "cover": {
-          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
+          "alt": "玲珑灭灯了，你现在开心了吧！"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【绝区零/小动画】吃饭时看小挽昼"
+        "title": "【绝区零/小动画】初识三等分的小挽昼"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【绝区零/小动画】细品三等分的小挽昼"
+        "title": "【绝区零/小动画】深析三等分的小挽昼"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【绝区零/小动画】小挽昼被三等分了",
         "cover": {
-          "alt": "为什么说黑铁的素材比片难找"
+          "alt": "打不过就叫人，却不小心喊来了局长"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "【绝区零/小动画】小挽昼被三等分了",
         "cover": {
-          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
+          "alt": "藏狐：爱我就别投喂我……"
         }
       }
     }

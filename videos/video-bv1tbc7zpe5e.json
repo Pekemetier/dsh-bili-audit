@@ -30,22 +30,6 @@
         "title": "smells like a teenager"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "a familiar teen smell",
-        "cover": {
-          "alt": "a familiar teen-like smell"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "smells just like a teen",
-        "cover": {
-          "alt": "it smells just like a teen"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "【極·行迹】2026iG世界赛纪录片",
@@ -56,9 +40,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字",
+        "title": "万税爷开始为家族谋出路？准备做点“老钱”生意了",
         "cover": {
-          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
+          "alt": "万税爷开始为家族谋出路？准备做点“老钱”生意了"
         }
       }
     },
@@ -74,12 +58,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "teen smell on commute"
+        "title": "smell like a teen 101"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "study the teen smell"
+        "title": "smell like a teen 301"
       }
     },
     "conflict_weak": {

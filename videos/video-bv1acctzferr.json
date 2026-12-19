@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "我不在家，你偷偷搞啥？？？",
+        "title": "在家背着我做什么？？？",
         "cover": {
-          "alt": "我不在家时你偷偷做的事"
+          "alt": "在家背着我做的事情"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "背着我在家到底干了啥？？？",
+        "title": "在家背着我图什么？？？",
         "cover": {
-          "alt": "背着我在家干的事"
+          "alt": "在家背着我做事的目的"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭猜背着我在家干啥？？？"
+        "title": "初探背着我在家干什么？？？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "细想背着我在家干啥？？？"
+        "title": "解谜背着我在家干什么？？？"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "背着我你在家里干什么？？？",
         "cover": {
-          "alt": "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
+          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
         }
       }
     }

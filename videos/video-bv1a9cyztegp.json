@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "美国不让晾衣服，是为了房价，还是为了别的生意？"
+        "title": "美国限制晾衣绳，跟房价有关，还是跟烘干机生意有关？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "美国限制晾衣绳，究竟为了房价，还是为了烘干机这门生意？"
+        "title": "美国限制晾衣绳，是为了房价还是为了烘干机生意？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷到美国限制晾衣绳，到底为了房价还是烘干机生意？"
+        "title": "浅析美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "愿意细究美国限制晾衣绳，为房价还是为烘干机生意？"
+        "title": "深析美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
       }
     },
     "conflict_weak": {

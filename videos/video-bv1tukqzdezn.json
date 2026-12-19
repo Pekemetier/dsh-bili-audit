@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "跟张天琪看日出真废老命",
+        "title": "和张天琪一起看的那场日出",
         "cover": {
-          "alt": "跟张天琪看日出累得废老命"
+          "alt": "和张天琪同看日出的经历"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "看日出把老命废了，张天琪同行",
+        "title": "看个日出把老命都废了",
         "cover": {
-          "alt": "看这场日出把老命都废了，张天琪同行"
+          "alt": "看一场日出把老命都废了"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷张天琪看日出"
+        "title": "浅聊和张天琪看个日出废老命了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来陪张天琪看日出"
+        "title": "深聊和张天琪看个日出废老命了"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "跟张天琪看日出累得够呛",
         "cover": {
-          "alt": "虚空已然蔓延这个服务器,而你闯入了这里"
+          "alt": "植2小球对决合集。"
         }
       }
     }

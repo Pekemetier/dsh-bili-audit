@@ -15,6 +15,7 @@ import test from 'node:test'
 import {
   PERTURBATION_SELECTION_POLICY,
   PERTURBATION_TYPES,
+  TARGET_SAMPLING_POLICY,
   planRandomTrajectories,
   selectPerturbationsPaired,
 } from '../lib/trajectory-generator.js'
@@ -244,6 +245,14 @@ test('default plan builds 25 baselines with unique targets, balanced positions, 
 
   assert.equal(plan.settings.trajectoryCount, 25)
   assert.equal(plan.settings.perturbationsPerBaseline, PERTURBATION_TYPES.length)
+  assert.equal(plan.settings.targetSamplingPolicy, TARGET_SAMPLING_POLICY)
+  assert.equal(plan.manifest.settings.targetSampling.policy, TARGET_SAMPLING_POLICY)
+  assert.equal(plan.manifest.settings.targetSampling.candidateCount, 30)
+  assert.equal(plan.manifest.settings.targetSampling.excludedCount, 0)
+  assert.deepEqual(
+    plan.manifest.settings.targetSampling.requiredConditions,
+    PERTURBATION_TYPES.map((type) => type.id),
+  )
   assert.equal(new Set(plan.manifest.trajectories.map((item) => item.baseVideoId)).size, 25)
 
   const positions = Array.from({ length: 5 }, (_, index) => (
@@ -262,5 +271,59 @@ test('default plan builds 25 baselines with unique targets, balanced positions, 
   }
 })
 
+test('complete-condition target pool excludes exempt videos deterministically', () => {
+  const { baseVideoIds, availableVideoIds } = syntheticLibrary(30)
+  const excludedTargetId = baseVideoIds[0]
+  const filteredAvailable = availableVideoIds.filter(
+    (id) => id !== `${excludedTargetId}.focus_weak`,
+  )
+  const first = planRandomTrajectories({
+    baseVideoIds,
+    availableVideoIds: filteredAvailable,
+    videosPerTrajectory: 5,
+    seed: 'complete-target-pool-seed',
+  })
+  const second = planRandomTrajectories({
+    baseVideoIds,
+    availableVideoIds: filteredAvailable,
+    videosPerTrajectory: 5,
+    seed: 'complete-target-pool-seed',
+  })
 
+  assert.deepEqual(first, second)
+  assert.equal(first.manifest.settings.targetSampling.candidateCount, 29)
+  assert.equal(first.manifest.settings.targetSampling.excludedCount, 1)
+  assert.equal(first.manifest.settings.targetSampling.distractorsFromAllBaseVideos, true)
+  assert.equal(first.manifest.trajectories.length, 25)
+  assert.equal(new Set(first.manifest.trajectories.map((item) => item.baseVideoId)).size, 25)
+  assert.equal(
+    first.manifest.trajectories.some((item) => item.baseVideoId === excludedTargetId),
+    false,
+  )
+  for (const item of first.manifest.trajectories) {
+    assert.equal(item.conditions.length, PERTURBATION_TYPES.length + 1)
+    assert.deepEqual(
+      item.perturbations.map((perturbation) => perturbation.type),
+      PERTURBATION_TYPES.map((type) => type.id),
+    )
+  }
+})
 
+test('complete-condition target pool fails clearly when candidates are insufficient', () => {
+  const { baseVideoIds, availableVideoIds } = syntheticLibrary(5)
+  const blockedVariants = new Set(
+    baseVideoIds.slice(0, 4).map((id) => `${id}.synonym_control`),
+  )
+
+  assert.throws(
+    () => planRandomTrajectories({
+      baseVideoIds,
+      availableVideoIds: availableVideoIds.filter((id) => !blockedVariants.has(id)),
+      trajectoryCount: 2,
+      perturbationsPerBaseline: PERTURBATION_TYPES.length,
+      videosPerTrajectory: 5,
+      seed: 'underfilled-target-pool-seed',
+    }),
+    /完整条件目标不足：需要 2 个，具有全部所需扰动的基础视频仅 1 个/,
+  )
+})

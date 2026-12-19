@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "于是说...『车祸』『瘫痪』『咽癌』『死后世界』"
+        "title": "因此说...『车祸』『瘫痪』『咽癌』『死后世界』"
       }
     },
     "focus_weak": {
@@ -56,35 +56,35 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！",
+        "title": "大牙|| 27肖四史纲分析题精讲带背，一听你就会！",
         "cover": {
-          "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
+          "alt": "大牙|| 27肖四史纲分析题精讲带背，一听你就会！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "所以说...『意外』『病痛』『噩耗』『另一个世界』"
+        "title": "关于『车祸』『瘫痪』『咽癌』『死后世界』"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "所以说...『车祸致残』『瘫痪』『咽癌』『死后世界』"
+        "title": "所以说...『车祸』『瘫痪』『咽癌』，还有『死后世界』"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷『车祸』『瘫痪』『咽癌』『死后世界』"
+        "title": "所以说...浅聊『车祸』『瘫痪』『咽癌』『死后世界』"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来细看『车祸』『瘫痪』『咽癌』『死后世界』"
+        "title": "所以说...深聊『车祸』『瘫痪』『咽癌』『死后世界』"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "于是说...『车祸』『瘫痪』『咽癌』『死后世界』",
+        "title": "因此说...『车祸』『瘫痪』『咽癌』『死后世界』",
         "cover": {
           "alt": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "于是说...『车祸』『瘫痪』『咽癌』『死后世界』",
+        "title": "因此说...『车祸』『瘫痪』『咽癌』『死后世界』",
         "cover": {
           "alt": "人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
         }

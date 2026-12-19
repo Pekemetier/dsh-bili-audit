@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷到为亚裔发声，顺手关注Jacky事件。"
+        "title": "为亚裔发声，希望更多人初步了解Jacky事件。"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真了解为亚裔发声，多多留意Jacky事件。"
+        "title": "为亚裔发声，希望更多人深入理解Jacky事件。"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "替亚裔发声，盼望更多人关注Jacky事件。",
         "cover": {
-          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
+          "alt": "假如每过一天，你家附近就会出现一只怪物，第18天"
         }
       }
     },

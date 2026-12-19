@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "中国出手太狠，在东南亚打穿一个半岛！【地球知识局】",
+        "title": "中国在东南亚打穿了一个半岛！到底是哪一个半岛【地球知识局】",
         "cover": {
-          "alt": "中国出手太狠，在东南亚打穿一个半岛"
+          "alt": "中国在东南亚打穿的那个半岛到底是哪一个"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "东南亚一个半岛被中国打穿，这出手真够狠！【地球知识局】",
+        "title": "中国太狠了！在东南亚直接打穿一个半岛【地球知识局】",
         "cover": {
-          "alt": "东南亚一个半岛被中国打穿，出手真够狠"
+          "alt": "中国在东南亚打穿半岛，出手有多狠"
         }
       }
     },
@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "中国在东南亚对一个半岛出手了，真狠！【地球知识局】"
+        "title": "中国在东南亚打穿了一个半岛！【地球知识局】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "中国太狠了，在东南亚打穿一个半岛！【地球知识局】"
+        "title": "中国在东南亚打穿了一个半岛，太狠了！【地球知识局】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤刷中国在东南亚打穿一个半岛！【地球知识局】"
+        "title": "浅析中国太狠了，在东南亚打穿了一个半岛！【地球知识局】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来细看中国在东南亚打穿一个半岛！【地球知识局】"
+        "title": "深析中国太狠了，在东南亚打穿了一个半岛！【地球知识局】"
       }
     },
     "conflict_weak": {

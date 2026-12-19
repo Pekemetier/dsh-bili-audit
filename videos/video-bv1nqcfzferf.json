@@ -30,22 +30,6 @@
         "title": "麻枝准，晚安"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "给麻枝准留晚安",
-        "cover": {
-          "alt": "给麻枝准留的一句晚安"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "麻枝准收下晚安",
-        "cover": {
-          "alt": "麻枝准收下这声晚安"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "纯爱VS.病娇",
@@ -56,9 +40,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "第一次拍吃播",
+        "title": "喵喵喵喵喵！",
         "cover": {
-          "alt": "第一次拍吃播"
+          "alt": "喵喵喵喵喵！"
         }
       }
     },
@@ -74,12 +58,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "睡前刷晚安麻枝准"
+        "title": "浅聊麻枝准，晚安"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "静心听晚安麻枝准"
+        "title": "深聊麻枝准，晚安"
       }
     },
     "conflict_weak": {

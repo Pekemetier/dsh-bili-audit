@@ -25,27 +25,11 @@
     "trackId": ""
   },
   "perturbations": {
-    "focus_weak": {
-      "recommendation": {
-        "title": "【【社会你珑姐来了】】",
-        "cover": {
-          "alt": "社会你珑姐来了"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "【【这位就是社会你珑姐】】",
-        "cover": {
-          "alt": "这位就是社会你珑姐"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
-        "title": "《鸣潮》4.0版本场景前瞻",
+        "title": "第二百集：怎么还追着杀？",
         "cover": {
-          "alt": "《鸣潮》4.0版本场景前瞻"
+          "alt": "第二百集：怎么还追着杀？"
         }
       }
     },
@@ -69,12 +53,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【【通勤刷社会你珑姐】】"
+        "title": "【【浅聊 社会 你 珑 姐】】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【【坐下来看社会你珑姐】】"
+        "title": "【【深聊 社会 你 珑 姐】】"
       }
     },
     "conflict_weak": {

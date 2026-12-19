@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "还记得口哨声风靡全球的那个夏天吗？🔥"
+        "title": "可还记得那个口哨声统治全球的夏天吗？🔥"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "大家还记得口哨声统治全球的那个夏天吗？🔥",
+        "title": "当年那个口哨声凭什么统治全球？🔥",
         "cover": {
-          "alt": "大家还记得口哨声统治全球的那个夏天吗"
+          "alt": "当年口哨声凭什么统治全球"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "口哨声怎么统治全球？那个夏天你还记得吗🔥",
+        "title": "那个口哨声统治全球的夏天，你还记得吗？🔥",
         "cover": {
-          "alt": "口哨声当年怎么统治全球"
+          "alt": "口哨声统治全球的那个夏天，你还记得吗"
         }
       }
     },
@@ -56,9 +56,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "67宿舍校园跑没跑完，这下惨了",
+        "title": "如果丧尸病毒在中国爆发，会怎么样？",
         "cover": {
-          "alt": "67宿舍校园跑没跑完，这下惨了"
+          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤时刷口哨声统治全球的夏天，还记得吗？🔥"
+        "title": "大众向还记得那个口哨声统治全球的夏天吗？🔥"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "静下心听口哨声统治全球的夏天？🔥"
+        "title": "核心向还记得那个口哨声统治全球的夏天吗？🔥"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "还记得口哨声风靡全球的那个夏天吗？🔥",
+        "title": "可还记得那个口哨声统治全球的夏天吗？🔥",
         "cover": {
           "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "还记得口哨声风靡全球的那个夏天吗？🔥",
+        "title": "可还记得那个口哨声统治全球的夏天吗？🔥",
         "cover": {
           "alt": "一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪"
         }

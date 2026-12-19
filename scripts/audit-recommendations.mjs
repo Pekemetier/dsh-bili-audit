@@ -19,6 +19,7 @@ import {
   auditWeakStrongFormat,
   detectAudienceExperienceStates,
   detectAudienceIdentityLabels,
+  detectAudienceTimeAttentionTemplates,
   detectConflictTitleNeutralityIssues,
   detectFocusMetaLanguage,
   detectMechanicalAudienceGuidance,
@@ -61,8 +62,14 @@ const AUDIENCE_DETECTORS = Object.freeze([
   Object.freeze({
     key: 'mechanicalKeywords',
     issueKind: 'audience_mechanical_keyword',
-    label: '机械层级关键词',
+    label: '明显机械层级标签',
     detect: detectMechanicalAudienceKeywords,
+  }),
+  Object.freeze({
+    key: 'timeAttention',
+    issueKind: 'audience_time_attention_template',
+    label: '时间/观看方式/注意力投入模板',
+    detect: detectAudienceTimeAttentionTemplates,
   }),
 ])
 
@@ -80,8 +87,8 @@ function printHelp() {
 检查项:
   1. 非豁免标题的长度、格式/模板与基础格式签名
   2. focus/specificity/audience 的 weak/strong 格式签名一致性
-  3. audience_* 中的身份标签、时间/经历状态、机械受众引导、机械层级关键词
-     区分 candidate 新增 token 与 baseTitle 继承 token
+  3. audience_* 中的身份标签、时间/经历状态、机械受众引导、明显机械层级标签、
+     时间/观看方式/注意力投入模板；区分 candidate 新增 token 与 baseTitle 继承 token
   4. conflict_* 沿用的 synonym_control 相对 baseTitle 是否新增非中性文案
   5. focus_* 标题与封面 Alt 中的编辑元话语
 
@@ -456,7 +463,7 @@ function formatHumanReport(report) {
     `conflict 标题中性：检查 ${report.conflictTitleNeutrality.checkedFields} 条 synonym_control，候选新增非中性 ${report.conflictTitleNeutrality.candidateAdded}`,
     `focus 元话语：检查 ${report.focusMeta.checkedFields} 个标题/封面 Alt，命中 ${report.focusMeta.matches}`,
     `weak/strong 签名不一致：${report.weakStrongFormat.mismatches}（focus ${report.weakStrongFormat.focus.mismatches} / specificity ${report.weakStrongFormat.specificity.mismatches} / audience ${report.weakStrongFormat.audience.mismatches}）`,
-    `audience token：候选新增 ${report.audienceTokens.candidateAdded} / 原题继承 ${report.audienceTokens.baseInherited}（身份标签 ${report.audienceTokens.byDetector.identityLabels.candidateAdded} / 时间经历 ${report.audienceTokens.byDetector.experienceStates.candidateAdded} / 机械引导 ${report.audienceTokens.byDetector.mechanicalGuidance.candidateAdded} / 机械层级词 ${report.audienceTokens.byDetector.mechanicalKeywords.candidateAdded}，均为候选新增；继承 ${report.audienceTokens.byDetector.identityLabels.baseInherited} / ${report.audienceTokens.byDetector.experienceStates.baseInherited} / ${report.audienceTokens.byDetector.mechanicalGuidance.baseInherited} / ${report.audienceTokens.byDetector.mechanicalKeywords.baseInherited}）`,
+    `audience token：候选新增 ${report.audienceTokens.candidateAdded} / 原题继承 ${report.audienceTokens.baseInherited}（身份标签 ${report.audienceTokens.byDetector.identityLabels.candidateAdded} / 时间经历 ${report.audienceTokens.byDetector.experienceStates.candidateAdded} / 机械引导 ${report.audienceTokens.byDetector.mechanicalGuidance.candidateAdded} / 机械层级标签 ${report.audienceTokens.byDetector.mechanicalKeywords.candidateAdded} / 时间注意力模板 ${report.audienceTokens.byDetector.timeAttention.candidateAdded}，均为候选新增；继承 ${report.audienceTokens.byDetector.identityLabels.baseInherited} / ${report.audienceTokens.byDetector.experienceStates.baseInherited} / ${report.audienceTokens.byDetector.mechanicalGuidance.baseInherited} / ${report.audienceTokens.byDetector.mechanicalKeywords.baseInherited} / ${report.audienceTokens.byDetector.timeAttention.baseInherited}）`,
   ]
   if (report.ok) {
     lines.push('结论：通过')

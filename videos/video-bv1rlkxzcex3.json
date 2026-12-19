@@ -48,17 +48,17 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "逆天瞬移秒杀！？",
+        "title": "又遇新欢！",
         "cover": {
-          "alt": "逆天瞬移秒杀！？"
+          "alt": "又遇新欢！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "喵喵喵喵喵！",
+        "title": "又上了妈妈的当",
         "cover": {
-          "alt": "喵喵喵喵喵！"
+          "alt": "又上了妈妈的当"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤看《B语言》"
+        "title": "《B语言入门猜词》"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来猜《B语言》"
+        "title": "《B语言进阶猜词》"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "《B语言猜词游戏》",
         "cover": {
-          "alt": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+          "alt": "《灭霸：黄金宝藏》2026.【AI全民制作人】"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "《B语言猜词游戏》",
         "cover": {
-          "alt": "🐕莫菲丝的入职测试？🥺"
+          "alt": "67宿舍校园跑没跑完，这下惨了"
         }
       }
     }

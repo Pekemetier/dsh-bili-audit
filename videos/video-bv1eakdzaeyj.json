@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "人类姓名失去了间隔，如同肉块毫无意义地堆叠在一起"
+        "title": "人类的姓名失去间隔，如同肉块无意义地堆在一起"
       }
     },
     "focus_weak": {
@@ -56,9 +56,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "⚡“这才是《AIZO》的原版MV！”⚡",
+        "title": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？",
         "cover": {
-          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
+          "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
         }
       }
     },
@@ -74,25 +74,25 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷到人类名字失去间隔，像肉块堆在一起"
+        "title": "浅析人类的名字失去间隔，像肉块无意义地堆在一起"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真想人类名字失去间隔，像肉块一样堆在一起"
+        "title": "深析人类的名字失去间隔，像肉块无意义地堆在一起"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "人类姓名失去了间隔，如同肉块毫无意义地堆叠在一起",
+        "title": "人类的姓名失去间隔，如同肉块无意义地堆在一起",
         "cover": {
-          "alt": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
+          "alt": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "人类姓名失去了间隔，如同肉块毫无意义地堆叠在一起",
+        "title": "人类的姓名失去间隔，如同肉块无意义地堆在一起",
         "cover": {
           "alt": "清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
         }

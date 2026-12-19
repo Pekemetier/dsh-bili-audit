@@ -48,9 +48,9 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】",
+        "title": "【EXO】EXO-KASE《Cream》Track Video",
         "cover": {
-          "alt": "“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
+          "alt": "【EXO】EXO-KASE《Cream》Track Video"
         }
       }
     },
@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "近期新剧测评：角色设定到底怎么样？剧情靠谱吗？国产剧请回答"
+        "title": "近期新剧测评：太子还是太监？社恐还是弱智？国产剧请明确回答"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给准确答案"
+        "title": "近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给一个准确答案"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷到新剧测评：太子还是太监？社恐还是弱智？国产剧求个答案"
+        "title": "近期新剧测评入门版：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真看新剧测评：太子还是太监？社恐还是弱智？国产剧请给准确答案"
+        "title": "近期新剧测评进阶版：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案"
       }
     },
     "conflict_weak": {

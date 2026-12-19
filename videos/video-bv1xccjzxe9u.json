@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "S2赛季「鸣海拾音」现已开启，海正奏响余音",
+        "title": "S2赛季「鸣海拾音」现已开启，新赛季正式拉开帷幕",
         "cover": {
-          "alt": "S2赛季鸣海拾音现已开启，海正奏响余音"
+          "alt": "S2赛季鸣海拾音已开启，新赛季正式拉开帷幕"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "海在奏响余音，S2「鸣海拾音」赛季就此开启",
+        "title": "是海，在奏响余音——S2赛季「鸣海拾音」",
         "cover": {
-          "alt": "海在奏响余音，鸣海拾音S2赛季就此开启"
+          "alt": "是海浪在奏响余音，S2赛季鸣海拾音"
         }
       }
     },
@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "新赛季「鸣海拾音」已经开启，余音仍在回荡"
+        "title": "S2赛季「鸣海拾音」现已开启，海上奏响余音"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "是海，在奏响余音——S2赛季「鸣海拾音」现已正式开启"
+        "title": "S2赛季「鸣海拾音」现已开启——是海，在奏响余音"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤听是海，在奏响余音——S2「鸣海拾音」开启"
+        "title": "是海，在奏响余音——浅聊S2赛季「鸣海拾音」现已开启"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "静下心来听是海，在奏响余音——S2「鸣海拾音」开启"
+        "title": "是海，在奏响余音——深聊S2赛季「鸣海拾音」现已开启"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "是海，正回响余音——S2赛季「鸣海拾音」已经开启",
         "cover": {
-          "alt": "又上了妈妈的当"
+          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
         }
       }
     }

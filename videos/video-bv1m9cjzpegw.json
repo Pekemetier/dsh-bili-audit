@@ -48,45 +48,45 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》Track Video",
+        "title": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单",
         "cover": {
-          "alt": "【EXO】EXO-KASE《Cream》Track Video"
+          "alt": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】",
+        "title": "打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛",
         "cover": {
-          "alt": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
+          "alt": "打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "全印度硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
+        "title": "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆电影太抽象了哈哈哈"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆这部开挂电影太抽象了哈哈哈"
+        "title": "印度雷霆开挂电影太抽象了哈哈哈！全印度最后的硬汉，狗路过都得断两根肋骨！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷全印度最后的硬汉！狗路过都得断两根肋骨！这开挂电影太抽象哈哈哈"
+        "title": "浅聊全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "愿意坐下来细看全印度最后的硬汉！狗路过都得断两根肋骨！这开挂片太抽象了哈哈哈"
+        "title": "深聊全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "全印度最后的猛男！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "玲珑灭灯了，你现在开心了吧！"
         }
       }
     },

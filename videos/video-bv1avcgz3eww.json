@@ -48,17 +48,17 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "篮球宿舍行大战校园行！",
+        "title": "成吉思鸡挑战“口水鸡”",
         "cover": {
-          "alt": "篮球宿舍行大战校园行！"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "猜 猜 我 是 谁?【动画】",
+        "title": "cos仿妆系列:圣诞老人",
         "cover": {
-          "alt": "猜 猜 我 是 谁?【动画】"
+          "alt": "cos仿妆系列:圣诞老人"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "藏狐：刷到就记住别投喂"
+        "title": "初识藏狐：爱我就别投喂我……"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "藏狐：细细琢磨爱我就别投喂"
+        "title": "深析藏狐：爱我就别投喂我……"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "藏狐：爱我的话就别投喂我……",
         "cover": {
-          "alt": "纯爱VS.病娇"
+          "alt": "翻车现场"
         }
       }
     }

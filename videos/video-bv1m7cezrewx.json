@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼的诡酒』🍷"
+        "title": "🍸『酒酒酒鬼の酒诡』🍸"
       }
     },
     "focus_weak": {
@@ -56,9 +56,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "篮球宿舍行大战校园行！",
+        "title": "大肥鱼不爽地看着你",
         "cover": {
-          "alt": "篮球宿舍行大战校园行！"
+          "alt": "大肥鱼不爽地看着你"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "🍷通勤刷『酒酒酒鬼』🍷"
+        "title": "🍷入门『酒酒酒鬼の酒诡』🍷"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "🍷坐下细品『酒酒酒鬼』🍷"
+        "title": "🍷进阶『酒酒酒鬼の酒诡』🍷"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼的诡酒』🍷",
+        "title": "🍸『酒酒酒鬼の酒诡』🍸",
         "cover": {
           "alt": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
         }
@@ -92,9 +92,9 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼的诡酒』🍷",
+        "title": "🍸『酒酒酒鬼の酒诡』🍸",
         "cover": {
-          "alt": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
+          "alt": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
         }
       }
     }

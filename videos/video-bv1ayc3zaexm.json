@@ -30,22 +30,6 @@
         "title": "我把【两只沈梦溪】约到了"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "一次约到【两只沈梦溪】",
-        "cover": {
-          "alt": "一次约到两只沈梦溪"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "我把【两只沈梦溪】全约到了",
-        "cover": {
-          "alt": "把两只沈梦溪全部约到"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "《全网最不缺素材之人》",
@@ -74,12 +58,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "随手约到【两只沈梦溪】"
+        "title": "我零基础约到【两只沈梦溪】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真看约到的【两只沈梦溪】"
+        "title": "我有基础约到【两只沈梦溪】"
       }
     },
     "conflict_weak": {
@@ -94,7 +78,7 @@
       "recommendation": {
         "title": "我把【两只沈梦溪】约到了",
         "cover": {
-          "alt": "💓这样能满足你恋爱的条件吗💓"
+          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
         }
       }
     }

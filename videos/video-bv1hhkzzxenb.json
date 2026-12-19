@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "兄弟们，帮我给发明的这些钻头想个好名字吧"
+        "title": "兄弟们，给我发明的钻头起个响亮霸气的名字"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "兄弟们，给我发明的钻头起个响亮霸气又好记的名字"
+        "title": "兄弟们，给我发明的这些钻头起个响亮霸气的名字"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤刷到兄弟们，给我发明的这些钻头起个响亮霸气的名字"
+        "title": "兄弟们，给我发明的这些钻头起个响亮霸气的入门级名字"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真给我发明的这些钻头起个响亮霸气的名字"
+        "title": "兄弟们，给我发明的这些钻头起个响亮霸气的专业级名字"
       }
     },
     "conflict_weak": {

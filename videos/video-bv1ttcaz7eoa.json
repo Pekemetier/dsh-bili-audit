@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "朋友讲巴克什遍地神人？"
+        "title": "朋友讲巴克什盛产神人？"
       }
     },
     "focus_weak": {
@@ -56,35 +56,35 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "“ 夯 级 建 模 ”",
+        "title": "审稿，是一场玄学仪式",
         "cover": {
-          "alt": "“ 夯 级 建 模 ”"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "朋友说那里神人很多？"
+        "title": "朋友说巴克什有神人？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "朋友说巴克什这地盛产神人？"
+        "title": "朋友说，巴克什盛产神人？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刷到朋友说巴克什神人多？"
+        "title": "浅聊朋友说巴克什盛产神人？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "细想朋友说巴克什盛产神人？"
+        "title": "深聊朋友说巴克什盛产神人？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "朋友讲巴克什遍地神人？",
+        "title": "朋友讲巴克什盛产神人？",
         "cover": {
           "alt": "假小子烁：「週末切りに行くか 」"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "朋友讲巴克什遍地神人？",
+        "title": "朋友讲巴克什盛产神人？",
         "cover": {
           "alt": "【EXO】EXO-KASE《Cream》Track Video"
         }

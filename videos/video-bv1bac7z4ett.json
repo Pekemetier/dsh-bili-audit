@@ -30,22 +30,6 @@
         "title": "喵喵喵喵呜！"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "喵呜～喵喵！",
-        "cover": {
-          "alt": "拖长音的柔软喵叫"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "喵喵～喵喵喵喵！",
-        "cover": {
-          "alt": "一声接一声的轻快喵叫"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "放假前最后的晚餐",
@@ -74,12 +58,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "路过听喵喵！"
+        "title": "猫语入门喵喵喵！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真听喵喵喵喵！"
+        "title": "猫语进阶喵喵喵！"
       }
     },
     "conflict_weak": {

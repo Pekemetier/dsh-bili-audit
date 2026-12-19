@@ -56,9 +56,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "又又又又又又搬家了",
+        "title": "放假前最后的晚餐",
         "cover": {
-          "alt": "又又又又又又搬家了"
+          "alt": "放假前最后的晚餐"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤刷成女合集"
+        "title": "是谁要看大众向成女合集"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来细看成女合集"
+        "title": "是谁要看核心向成女合集"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "谁点的成女合集",
         "cover": {
-          "alt": "“本该如此”"
+          "alt": "这谁能忍住不叫声妈妈？"
         }
       }
     },

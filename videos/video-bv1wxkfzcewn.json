@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【通勤刷丧尸病毒爆发】"
+        "title": "【浅析假如丧尸病毒爆发】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【坐下来想丧尸病毒爆发】"
+        "title": "【深析假如丧尸病毒爆发】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【要是丧尸病毒爆发】",
         "cover": {
-          "alt": "当所有生物都穿上了无尽贪婪装备！我该如何生存 我的世界"
+          "alt": "《鸣潮》4.0版本场景前瞻"
         }
       }
     },

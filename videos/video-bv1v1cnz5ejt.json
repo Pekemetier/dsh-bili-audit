@@ -64,29 +64,29 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "打不过叫人，结果来了个大人物"
+        "title": "打不过就求助，却不小心喊来了局长"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "打不过就叫人，不小心把局长喊来了"
+        "title": "打不过就叫人，却一不小心喊来了局长"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷打不过就叫人，却喊来局长"
+        "title": "浅聊打不过就叫人，却不小心喊来了局长"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真看打不过就叫人，却喊来局长"
+        "title": "深聊打不过就叫人，却不小心喊来了局长"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "打不赢就搬救兵，却意外叫来了局长",
         "cover": {
-          "alt": "如果明日方舟有狙击1v1锦标赛"
+          "alt": "每升一级，就切换我的世界版本！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "打不赢就搬救兵，却意外叫来了局长",
         "cover": {
-          "alt": "藏狐：爱我就别投喂我……"
+          "alt": "🐕莫菲丝的入职测试？🥺"
         }
       }
     }

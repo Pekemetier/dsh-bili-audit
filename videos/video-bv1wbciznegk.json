@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "又又又又又搬家了"
+        "title": "又又又又又又搬迁了"
       }
     },
     "focus_weak": {
@@ -56,9 +56,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "植2小球对决合集。",
+        "title": "纯爱VS.病娇",
         "cover": {
-          "alt": "植2小球对决合集。"
+          "alt": "纯爱VS.病娇"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤刷又又又搬家了"
+        "title": "浅聊又又又又又又搬家了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真看又又又搬家了"
+        "title": "深聊又又又又又又搬家了"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "又又又又又搬家了",
+        "title": "又又又又又又搬迁了",
         "cover": {
           "alt": "教你如何做美食適合大家一起吃"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "又又又又又搬家了",
+        "title": "又又又又又又搬迁了",
         "cover": {
           "alt": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
         }

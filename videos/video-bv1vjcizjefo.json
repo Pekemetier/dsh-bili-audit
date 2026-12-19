@@ -48,9 +48,9 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "朋友说巴克什盛产神人？",
+        "title": "我约到了【两只沈梦溪】",
         "cover": {
-          "alt": "朋友说巴克什盛产神人？"
+          "alt": "我约到了【两只沈梦溪】"
         }
       }
     },
@@ -64,29 +64,29 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "谁动作快谁就赢肉干！"
+        "title": "谁握手快谁得肉干！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "谁握手够快就吃肉干！"
+        "title": "谁握手快，谁就吃肉干！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤刷握手快吃肉干！"
+        "title": "浅聊谁握手快谁吃肉干！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真看谁握手快吃肉干！"
+        "title": "深聊谁握手快谁吃肉干！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "谁握手快谁拿肉干！",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
         }
       }
     },

@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "“花两年多时间，用26分钟讲述JOJO的传奇”【年度动画巡礼】"
+        "title": "“耗时两年多，用这26分钟谱写JOJO的传奇”【年度动画巡礼】"
       }
     },
     "focus_weak": {
@@ -56,9 +56,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】",
+        "title": "全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？",
         "cover": {
-          "alt": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+          "alt": "全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
+        "title": "浅谈“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "愿意细看“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
+        "title": "深谈“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "“花两年多时间，用26分钟讲述JOJO的传奇”【年度动画巡礼】",
+        "title": "“耗时两年多，用这26分钟谱写JOJO的传奇”【年度动画巡礼】",
         "cover": {
           "alt": "smelling like a teen"
         }
@@ -92,9 +92,9 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "“花两年多时间，用26分钟讲述JOJO的传奇”【年度动画巡礼】",
+        "title": "“耗时两年多，用这26分钟谱写JOJO的传奇”【年度动画巡礼】",
         "cover": {
-          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
+          "alt": "人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
         }
       }
     }

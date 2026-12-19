@@ -56,30 +56,30 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字",
+        "title": "《灭霸：黄金宝藏》2026.【AI全民制作人】",
         "cover": {
-          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
+          "alt": "《灭霸：黄金宝藏》2026.【AI全民制作人】"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "我年轻时给祖堂重建捐款上了功德碑（喜）"
+        "title": "我24岁给祖堂重建捐款，上了功德碑（喜）"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "我24岁时为祖堂重建捐款，名字上了功德碑（喜）"
+        "title": "我24岁时因给祖堂重建捐款，上了功德碑（喜）"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时听24岁给祖堂重建捐款上功德碑（喜）"
+        "title": "我24岁初识礼俗，为祖堂重建捐款上功德碑（喜）"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "想认真听24岁给祖堂重建捐款上功德碑（喜）"
+        "title": "我24岁深谙礼俗，为祖堂重建捐款上功德碑（喜）"
       }
     },
     "conflict_weak": {

@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "要是家门口不断出现怪物，日子会变成什么样"
+        "title": "假如每天，你家附近就会出现一只怪物，第18天"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "假如每过一天，家附近多一只怪物，到第18天会怎样"
+        "title": "假如每过一天，你家附近就会出现一只怪物，到第18天"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "假如每过一天，你家附近就多一只怪物，第18天扫一眼"
+        "title": "生存入门题 每过一天，你家附近就会出现一只怪物，第18天"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "假如每过一天，你家附近就多一只怪物，愿意一路想到第18天"
+        "title": "生存进阶题 每过一天，你家附近就会出现一只怪物，第18天"
       }
     },
     "conflict_weak": {

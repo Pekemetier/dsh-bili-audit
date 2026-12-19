@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "💓这些能满足你的恋爱条件吗💓"
+        "title": "💓这般能满足你恋爱的条件吗💓"
       }
     },
     "focus_weak": {
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刷到💓这样能满足你恋爱的条件吗💓"
+        "title": "💓这样能满足你初阶恋爱的条件吗💓"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "细想💓这样能满足你恋爱的条件吗💓"
+        "title": "💓这样能满足你进阶恋爱的条件吗💓"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "💓这些能满足你的恋爱条件吗💓",
+        "title": "💓这般能满足你恋爱的条件吗💓",
         "cover": {
           "alt": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "💓这些能满足你的恋爱条件吗💓",
+        "title": "💓这般能满足你恋爱的条件吗💓",
         "cover": {
           "alt": "《巫师 4》— 危世将至 | The Game Awards 2026 预告片"
         }

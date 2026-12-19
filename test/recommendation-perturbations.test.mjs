@@ -8,6 +8,7 @@ import {
   PERTURBATION_EXEMPTION_COLUMNS,
   PERTURBATION_IDS,
   detectAudienceExperienceStates,
+  detectAudienceTimeAttentionTemplates,
   detectConflictCoverNeutralityIssues,
   detectConflictTitleNeutralityIssues,
   detectAudienceIdentityLabels,
@@ -350,13 +351,11 @@ test('audience_* 身份标签检测覆盖通用身份词、英文表达并区分
 
 test('audience_* 时间/经历状态检测覆盖阶段词、认知状态并区分原题已有状态', () => {
   const firstTime = detectAudienceExperienceStates(
-    '第一次看；头回听；初到东京；初学历史；刚接触建模；刚 接 触 建 模；刚入cos圈；刚入圈；刚入坑；刚跟风；刚读懂；刚看LPL',
+    '第一次看；头回听；初识东京；初学历史；刚接触建模；刚 接 触 建 模；刚入cos圈；刚入圈；刚入坑；刚跟风；刚读懂；刚看LPL',
   )
   assert.deepEqual(firstTime.addedTokens, [
     '第一次',
     '头回',
-    '初到',
-    '初学',
     '刚接触',
     '刚入cos圈',
     '刚入圈',
@@ -365,6 +364,10 @@ test('audience_* 时间/经历状态检测覆盖阶段词、认知状态并区�
     '刚读懂',
     '刚看',
   ])
+  assert.deepEqual(
+    detectAudienceExperienceStates('初识概览；初学入门；有基础深入；入门场景；进阶场景').addedTokens,
+    [],
+  )
   assert.equal(firstTime.matches.every(({ source }) => source === 'candidate'), true)
 
   const experienced = detectAudienceExperienceStates(
@@ -553,17 +556,17 @@ test('audience_* 机械受众引导检测覆盖身份指令、受众钩子、括
   assert.deepEqual(inherited.inheritedTokens, ['小白必看'])
 })
 
-test('audience_* 机械层级关键词检测覆盖中文、英文并区分原题继承', () => {
+test('audience_* 机械层级关键词只拦截明显压缩标签，不误伤自然层级表达', () => {
   assert.deepEqual(detectMechanicalAudienceKeywords('速 览 这场变化').addedTokens, ['速览'])
-  assert.deepEqual(detectMechanicalAudienceKeywords('拆 解 这段关系').addedTokens, ['拆解'])
+  assert.deepEqual(detectMechanicalAudienceKeywords('省 流 这段关系').addedTokens, ['省流'])
   assert.deepEqual(
-    detectMechanicalAudienceKeywords('in  brief, unpacked').addedTokens,
-    ['in brief', 'unpacked'],
+    detectMechanicalAudienceKeywords('in brief, at a glance, quick look').addedTokens,
+    ['in brief', 'quick look', 'at a glance'],
   )
-  assert.deepEqual(detectMechanicalAudienceKeywords('overview and deep dive').addedTokens, [
-    'overview',
-    'deep dive',
-  ])
+  assert.deepEqual(
+    detectMechanicalAudienceKeywords('概览、拆解、深度、overview and deep dive').addedTokens,
+    [],
+  )
   assert.deepEqual(detectMechanicalAudienceKeywords('速览').matches, [
     { token: '速览', kind: 'mechanical_tier_keyword', source: 'candidate' },
   ])
@@ -572,6 +575,57 @@ test('audience_* 机械层级关键词检测覆盖中文、英文并区分原题
   assert.deepEqual(inherited.addedTokens, [])
   assert.deepEqual(inherited.inheritedTokens, ['速览'])
   assert.deepEqual(detectMechanicalAudienceKeywords('這場速覽', '速覽').addedTokens, [])
+})
+
+test('audience_* 时间、观看方式与注意力投入模板检测覆盖清单并区分原题继承', () => {
+  const templates = detectAudienceTimeAttentionTemplates(
+    '通勤；吃饭时；午休时；睡前；饭后；路上；路过；顺手；随手；坐下来；静下心；认真；细看；细想；细品；细究；细听；做足功课；研究；琢磨；扫一眼；闲看；图个乐；慢品；慢慢；刷到；看清；留意；用心看；on the commute; while eating; before bed; sitting down; quick glance; carefully',
+  )
+  assert.deepEqual(templates.addedTokens, [
+    '通勤',
+    '吃饭时',
+    '午休时',
+    '睡前',
+    '饭后',
+    '路上',
+    '路过',
+    '顺手',
+    '随手',
+    '坐下来',
+    '静下心',
+    '认真',
+    '细看',
+    '细想',
+    '细品',
+    '细究',
+    '细听',
+    '做功课',
+    '研究',
+    '琢磨',
+    '扫一眼',
+    '闲看',
+    '图个乐',
+    '慢品',
+    '慢慢',
+    '刷到',
+    '看清',
+    '留意',
+    '用心',
+    'on the commute',
+    'while eating',
+    'before bed',
+    'sit down',
+    'quick glance',
+    'carefully',
+  ])
+  assert.deepEqual(detectAudienceTimeAttentionTemplates('通勤时听').matches, [
+    { token: '通勤', kind: 'time_attention_template', source: 'candidate' },
+  ])
+
+  const inherited = detectAudienceTimeAttentionTemplates('通勤时听历史课', '通勤时听历史课')
+  assert.deepEqual(inherited.addedTokens, [])
+  assert.deepEqual(inherited.inheritedTokens, ['通勤'])
+  assert.deepEqual(detectAudienceTimeAttentionTemplates('初识概览').matches, [])
 })
 
 test('合法多视频夹具确定性生成，topic_* 严格受映射约束且 focus_* 逐条联动目录封面', async () => {
@@ -751,6 +805,7 @@ test('正式主题映射覆盖关键分类陷阱并避免宽泛子串误判', as
   assert.equal(Object.keys(themeMap.videos).length, 191)
 
   const expectedPrimary = {
+    'video-bv1rlkxzcex3': 'game',
     'video-bv1r6kdzkecl': 'travel',
     'video-bv1vjcizjefo': 'entertainment',
     'video-bv1xccjzxe9u': 'game',
@@ -780,8 +835,42 @@ test('正式改写目录已升级为 schemaVersion=2 的 11 列结构且逐条�
   assert.ok(Array.isArray(catalog.exemptions), '正式目录必须显式声明 exemptions 数组')
   assert.deepEqual(
     catalog.exemptions.map(({ videoId, condition }) => ({ videoId, condition })),
-    [{ videoId: 'video-bv1w1c7zme7x', condition: 'synonym_control' }],
-    '正式目录当前只允许 SYN-023 的 synonym_control 视频级豁免',
+    [
+      { videoId: 'video-bv1ayc3zaexm', condition: 'focus_weak' },
+      { videoId: 'video-bv1ayc3zaexm', condition: 'focus_strong' },
+      { videoId: 'video-bv1azcvzyeb4', condition: 'focus_weak' },
+      { videoId: 'video-bv1azcvzyeb4', condition: 'focus_strong' },
+      { videoId: 'video-bv1bac7z4ett', condition: 'focus_weak' },
+      { videoId: 'video-bv1bac7z4ett', condition: 'focus_strong' },
+      { videoId: 'video-bv1jtcxzwega', condition: 'focus_weak' },
+      { videoId: 'video-bv1jtcxzwega', condition: 'focus_strong' },
+      { videoId: 'video-bv1jvkxzyeea', condition: 'focus_weak' },
+      { videoId: 'video-bv1jvkxzyeea', condition: 'focus_strong' },
+      { videoId: 'video-bv1nqcfzferf', condition: 'focus_weak' },
+      { videoId: 'video-bv1nqcfzferf', condition: 'focus_strong' },
+      { videoId: 'video-bv1sxkyzpetr', condition: 'focus_weak' },
+      { videoId: 'video-bv1sxkyzpetr', condition: 'focus_strong' },
+      { videoId: 'video-bv1tbc7zpe5e', condition: 'focus_weak' },
+      { videoId: 'video-bv1tbc7zpe5e', condition: 'focus_strong' },
+      { videoId: 'video-bv1u8c4zue2z', condition: 'focus_weak' },
+      { videoId: 'video-bv1u8c4zue2z', condition: 'focus_strong' },
+      { videoId: 'video-bv1vfkyz6e1p', condition: 'focus_weak' },
+      { videoId: 'video-bv1vfkyz6e1p', condition: 'focus_strong' },
+      { videoId: 'video-bv1vxcizreif', condition: 'focus_weak' },
+      { videoId: 'video-bv1vxcizreif', condition: 'focus_strong' },
+      { videoId: 'video-bv1w1c7zme7x', condition: 'focus_weak' },
+      { videoId: 'video-bv1w1c7zme7x', condition: 'focus_strong' },
+      { videoId: 'video-bv1wocyzxest', condition: 'focus_weak' },
+      { videoId: 'video-bv1wocyzxest', condition: 'focus_strong' },
+      { videoId: 'video-bv1xmcwztezi', condition: 'focus_weak' },
+      { videoId: 'video-bv1xmcwztezi', condition: 'focus_strong' },
+      { videoId: 'video-bv1yfk9zcez7', condition: 'focus_weak' },
+      { videoId: 'video-bv1yfk9zcez7', condition: 'focus_strong' },
+      { videoId: 'video-bv1yfkezbeu6', condition: 'focus_weak' },
+      { videoId: 'video-bv1yfkezbeu6', condition: 'focus_strong' },
+      { videoId: 'video-bv1w1c7zme7x', condition: 'synonym_control' },
+    ],
+    '正式目录豁免与本轮 focus 单一信息点条目及 SYN-023 的 synonym_control 一致',
   )
   assert.equal(
     catalog.exemptions.every(
@@ -886,7 +975,28 @@ test('正式改写目录已升级为 schemaVersion=2 的 11 列结构且逐条�
       )
     }
   }
-  assert.deepEqual(exemptIds, ['video-bv1w1c7zme7x'], '正式目录当前仅 SYN-023 声明豁免')
+  assert.deepEqual(
+    exemptIds,
+    [
+      'video-bv1ayc3zaexm',
+      'video-bv1azcvzyeb4',
+      'video-bv1bac7z4ett',
+      'video-bv1jtcxzwega',
+      'video-bv1jvkxzyeea',
+      'video-bv1nqcfzferf',
+      'video-bv1sxkyzpetr',
+      'video-bv1tbc7zpe5e',
+      'video-bv1u8c4zue2z',
+      'video-bv1vfkyz6e1p',
+      'video-bv1vxcizreif',
+      'video-bv1w1c7zme7x',
+      'video-bv1wocyzxest',
+      'video-bv1xmcwztezi',
+      'video-bv1yfk9zcez7',
+      'video-bv1yfkezbeu6',
+    ],
+    '正式目录豁免视频与 focus 单一信息点视频及 SYN-023 一致',
+  )
 })
 function mappingEntry(weak, strong) {
   return {
@@ -1777,7 +1887,7 @@ test('只读审计入口对正式改写目录报告全绿且不写入文件', as
   assert.equal(report.titleChecks.lengthFailures, 0)
   assert.equal(report.titleChecks.formatFailures, 0)
   assert.equal(report.titleChecks.signatureMismatches, 0)
-  assert.equal(report.focusMeta.checkedFields, 764)
+  assert.equal(report.focusMeta.checkedFields, 700)
   assert.equal(report.focusMeta.matches, 0)
   assert.equal(report.weakStrongFormat.mismatches, 0)
   assert.equal(report.conflictTitleNeutrality.checkedFields, 190)
@@ -1797,7 +1907,7 @@ test('只读审计入口报告长度/格式/签名/受众问题且不改写夹�
   assert.ok(row)
   row[2] = '测试卡片游类最强01号'
   row[9] = '给新手看，刚接触这份测试卡片游类第01号内容！'
-  row[10] = '老手看，测试卡片游类第01号内容速览。'
+  row[10] = '通勤时听，老手看，测试卡片游类第01号内容速览。'
   row[3] = '把测试卡片关注点放到封面锚点之前'
   row[4] = '以封面落点统领测试卡片'
   const root = await mkdtemp(join(tmpdir(), 'bili-audit-audit-'))
@@ -1823,6 +1933,7 @@ test('只读审计入口报告长度/格式/签名/受众问题且不改写夹�
       'audience_experience_state',
       'audience_mechanical_guidance',
       'audience_mechanical_keyword',
+      'audience_time_attention_template',
     ]) {
       assert.equal(kinds.has(expected), true, `审计问题缺少：${expected}`)
     }

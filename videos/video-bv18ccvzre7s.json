@@ -48,9 +48,9 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "第二百集：怎么还追着杀？",
+        "title": "【洛天依原创曲】鸦",
         "cover": {
-          "alt": "第二百集：怎么还追着杀？"
+          "alt": "【洛天依原创曲】鸦"
         }
       }
     },
@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "都是熟人了 干脆不演了"
+        "title": "都是老串子，不演了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "全是老串子 这回真不演了"
+        "title": "都是老串子了，不演了"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤时刷老串子不演了"
+        "title": "初识老串子们 不演了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "愿意细品老串子不演了"
+        "title": "深析老串子们 不演了"
       }
     },
     "conflict_weak": {

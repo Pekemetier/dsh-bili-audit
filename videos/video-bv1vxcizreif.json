@@ -30,22 +30,6 @@
         "title": "千早爱音又跑来给你洗脑啦！！！"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "千早爱音又来，继续给你洗脑！！！",
-        "cover": {
-          "alt": "千早爱音又回来给你洗脑"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "洗脑又来，千早爱音冲你来了！！！",
-        "cover": {
-          "alt": "千早爱音的洗脑又朝你来了"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "为什么说黑铁的素材比片难找",
@@ -56,30 +40,30 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "和张天琪看个日出废老命了",
+        "title": "67宇宙动物园规则怪谈全集",
         "cover": {
-          "alt": "和张天琪看个日出废老命了"
+          "alt": "67宇宙动物园规则怪谈全集"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "爱音又来找你洗脑啦！！！"
+        "title": "千早爱音又来洗脑啦！！！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "千早爱音又上线给你洗脑啦！！！"
+        "title": "千早爱音又来啦，给你洗脑！！！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤听千早爱音又来洗脑啦！！！"
+        "title": "浅聊千早爱音又来给你洗脑啦！！！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来听千早爱音又来洗脑！！！"
+        "title": "深聊千早爱音又来给你洗脑啦！！！"
       }
     },
     "conflict_weak": {
@@ -94,7 +78,7 @@
       "recommendation": {
         "title": "千早爱音又跑来给你洗脑啦！！！",
         "cover": {
-          "alt": "又又又又又又搬家了"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     }

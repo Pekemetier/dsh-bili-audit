@@ -27,23 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "假如明日方舟办狙击1v1锦标赛"
-      }
-    },
-    "focus_weak": {
-      "recommendation": {
-        "title": "明日方舟里的狙击1v1锦标赛设想",
-        "cover": {
-          "alt": "设想一下明日方舟里的狙击1v1锦标赛"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "狙击1v1锦标赛搬进明日方舟会怎样",
-        "cover": {
-          "alt": "把狙击1v1锦标赛搬进明日方舟会怎样"
-        }
+        "title": "倘若明日方舟有狙击1v1锦标赛"
       }
     },
     "topic_weak": {
@@ -56,35 +40,35 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "【卫戍金曲】“拥抱部署，创造突袭”",
+        "title": "原地跑4.0现场版震撼首发",
         "cover": {
-          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
+          "alt": "原地跑4.0现场版震撼首发"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "假如游戏里办一场狙击对决赛"
+        "title": "如果明日方舟有狙击1v1比赛"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "如果明日方舟办狙击1v1单挑赛"
+        "title": "如果明日方舟有1v1狙击锦标赛"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤刷明日方舟狙击1v1赛"
+        "title": "浅聊如果明日方舟有狙击1v1锦标赛"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来细想明日方舟狙击1v1赛"
+        "title": "深聊如果明日方舟有狙击1v1锦标赛"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "假如明日方舟办狙击1v1锦标赛",
+        "title": "倘若明日方舟有狙击1v1锦标赛",
         "cover": {
           "alt": "纯爱VS.病娇"
         }
@@ -92,7 +76,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "假如明日方舟办狙击1v1锦标赛",
+        "title": "倘若明日方舟有狙击1v1锦标赛",
         "cover": {
           "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
         }

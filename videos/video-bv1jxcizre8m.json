@@ -48,17 +48,17 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "⚡“这才是《AIZO》的原版MV！”⚡",
+        "title": "《白银之城》1.0版本PV | 焚尽灰姑娘",
         "cover": {
-          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
+          "alt": "《白银之城》1.0版本PV | 焚尽灰姑娘"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "在凌晨给凶宅拍照时，请小心自己的身后！",
+        "title": "（邪神必修课）如何获得你的第一位教徒？",
         "cover": {
-          "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
+          "alt": "（邪神必修课）如何获得你的第一位教徒？"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤看《向南》动画    happywan漫画分镜"
+        "title": "《向南》动画    happywan的漫画分镜概览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真看《向南》动画    happywan漫画分镜"
+        "title": "《向南》动画    happywan的漫画分镜拆解"
       }
     },
     "conflict_weak": {

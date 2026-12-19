@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【極·行迹】2026 iG世界赛纪录长片"
+        "title": "【極·行迹】2026iG世界赛纪录影片"
       }
     },
     "focus_weak": {
@@ -56,9 +56,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "人类的名字失去间隔，像肉块无意义地堆在一起",
+        "title": "你 到 底 有 几 个 妈 妈？！",
         "cover": {
-          "alt": "人类的名字失去间隔，像肉块无意义地堆在一起"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     },
@@ -74,27 +74,27 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【極·行迹】通勤时刷2026iG世界赛"
+        "title": "【極·行迹】入门向2026iG世界赛纪录片"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【極·行迹】坐下来细看2026iG世界赛"
+        "title": "【極·行迹】进阶向2026iG世界赛纪录片"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【極·行迹】2026 iG世界赛纪录长片",
+        "title": "【極·行迹】2026iG世界赛纪录影片",
         "cover": {
-          "alt": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
+          "alt": "“本该如此”"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【極·行迹】2026 iG世界赛纪录长片",
+        "title": "【極·行迹】2026iG世界赛纪录影片",
         "cover": {
-          "alt": "警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
+          "alt": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
         }
       }
     }

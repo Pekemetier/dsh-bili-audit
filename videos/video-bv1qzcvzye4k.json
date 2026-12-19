@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "于是说...“妄想”“感伤”“代偿”“联盟”（全篇）"
+        "title": "因此说...“妄想”“感伤”“代偿”“联盟”（完整版）"
       }
     },
     "focus_weak": {
@@ -56,9 +56,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》Track Video",
+        "title": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单",
         "cover": {
-          "alt": "【EXO】EXO-KASE《Cream》Track Video"
+          "alt": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷“妄想”“感伤”“代偿”“联盟”（完整版）"
+        "title": "所以说...浅析“妄想”“感伤”“代偿”“联盟”（完整版）"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来细想“妄想”“感伤”“代偿”“联盟”（完整版）"
+        "title": "所以说...深析“妄想”“感伤”“代偿”“联盟”（完整版）"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "于是说...“妄想”“感伤”“代偿”“联盟”（全篇）",
+        "title": "因此说...“妄想”“感伤”“代偿”“联盟”（完整版）",
         "cover": {
           "alt": "同志，该增加磁场了！2027是______？"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "于是说...“妄想”“感伤”“代偿”“联盟”（全篇）",
+        "title": "因此说...“妄想”“感伤”“代偿”“联盟”（完整版）",
         "cover": {
           "alt": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
         }

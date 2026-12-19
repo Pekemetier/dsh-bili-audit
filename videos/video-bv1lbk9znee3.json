@@ -48,9 +48,9 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "假小子烁：「週末切りに行くか 」",
+        "title": "在凌晨给凶宅拍照时，请小心自己的身后！",
         "cover": {
-          "alt": "假小子烁：「週末切りに行くか 」"
+          "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
         }
       }
     },
@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "灭霸和复联玩求生之路:一场特别番外"
+        "title": "灭霸和复联玩求生之路番外:美班内战"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "灭霸和复联一起玩求生之路番外篇:美班内战"
+        "title": "灭霸和复联一起玩，求生之路番外:美班内战"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤时刷灭霸和复联的求生之路番外:美班内战"
+        "title": "灭霸和复联一起玩求生之路番外入门局:美班内战"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来细看灭霸和复联的求生之路番外:美班内战"
+        "title": "灭霸和复联一起玩求生之路番外进阶局:美班内战"
       }
     },
     "conflict_weak": {

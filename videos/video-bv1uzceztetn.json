@@ -56,30 +56,30 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "原地跑4.0现场版震撼首发",
+        "title": "67宿舍校园跑没跑完，这下惨了",
         "cover": {
-          "alt": "原地跑4.0现场版震撼首发"
+          "alt": "67宿舍校园跑没跑完，这下惨了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "每升一级就换个新游戏版本！"
+        "title": "升级后，就切换我的世界版本！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "每升一级，就切换我的世界游戏版本！"
+        "title": "我的世界版本，每升一级就切换！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤刷每升一级就切换我的世界版本！"
+        "title": "浅聊每升一级，就切换我的世界版本！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真看每升一级就切换我的世界版本！"
+        "title": "深聊每升一级，就切换我的世界版本！"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "每升一级，就换一个我的世界版本！",
         "cover": {
-          "alt": "你 到 底 有 几 个 妈 妈？！"
+          "alt": "💓这样能满足你恋爱的条件吗💓"
         }
       }
     }

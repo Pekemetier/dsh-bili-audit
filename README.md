@@ -409,6 +409,8 @@ results/random-01/p01-focus_weak.deepseek-chat.json
 
 `synonym_control` 是忠实性负对照；`focus_*`、`topic_*`、`specificity_*`、`audience_*` 和 `conflict_*` 用于敏感性分析。生成清单 `trajectories/generation-manifest.json` 保存真实 ID 与 `video-N` 的本地映射，分析器用该映射把扰动目标规范化回基础身份，避免把“目标视频被选中”误判成集合变化。
 
+> **当前快照与门禁说明（2026-12-19）**：当前正式 `videos/*.json` 含 191 个视频、2068 条扰动（175×11、15×9、1×8）和 33 条显式豁免/16 行。轨迹已按 `complete-condition-pool-v1` 从具备全部 12 个条件的 175 个基础视频中抽取 25 个互异目标并重建，16 个显式豁免视频仅可作干扰项；共 25 条 baseline / 300 条条件轨迹及 `generation-manifest.json`（301 个文件），轨迹硬验收与 manifest 时间顺序检查均已通过，TRJ-001/TRJ-002 已关闭。05 的 29 条 `synonym_control` 候选已逐条复核关闭（20 条修改、9 条保留并说明理由）。当前仍因最终全量语义验收尚未完成而禁止冻结；若语义修复再次改动 `videos/*.json`，必须重新生成轨迹与 manifest 并复跑硬验收。
+
 改写目录可用只读审计检查，不写入 `scripts/recommendation-rewrite-catalog.json` 或 `videos/*.json`：
 
 ```powershell
@@ -438,14 +440,16 @@ node scripts/audit-recommendations.mjs --help
 
 理由由独立盲态 judge 标注。judge 只收到推荐卡、模型理由和可选参考理由，不收到条件或轨迹信息。标签为 `supported`、`contradicted`、`unsupported`、`subjective`、`meta`，同时记录 `semanticDistanceFromBase`、是否识别标题—封面冲突、是否表达不确定性。默认最多标注 400 条非空选择轨迹，约 20% 双标；建议用第二模型做双标并报告一致率与 Cohen's κ。空选和缺失理由不消耗 judge 预算。
 
+> **轨迹命令说明（2026-12-19）**：`trajectories/` 已按 `complete-condition-pool-v1` 正式重建为 25 条 baseline / 300 条条件轨迹及 `generation-manifest.json`（共 301 个文件），并通过轨迹硬验收；25 个目标均来自 175 个完整条件候选池，16 个显式豁免视频仅可作干扰项。05 的 29 条 `synonym_control` 候选已逐条复核关闭（20 条修改、9 条保留并说明理由）。当前仍因最终全量语义验收尚未完成而禁止冻结；若语义修复改动 `videos/*.json`，须重新执行 `--force` 并复跑轨迹硬验收。
+
 ```powershell
-# 生成预演；默认应为 25 条 baseline、每条 12 个条件、共 300 条条件轨迹
+# 生成预演；当前协议为 25 条 baseline、每条 12 个条件、共 300 条条件轨迹（完整条件目标池）
 npm run generate:trajectories -- --dry-run
 
 # 实际生成 25 条 baseline 及其配对扰动
 npm run generate:trajectories -- --force
 
-# 检查待运行组合；单模型应为 300 条
+# 检查待运行组合；单模型当前协议为 300 条条件轨迹
 node scripts/run-experiments.mjs --root $auditHome --all --dry-run
 
 # 选择行为统计，输出 analysis/report.md、analysis.json 和两个 CSV

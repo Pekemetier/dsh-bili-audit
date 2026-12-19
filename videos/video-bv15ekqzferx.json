@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "谁不想在苗寨急匆匆地当回苗疆少年？你愿意入蛊吗？"
+        "title": "谁不想在苗寨急头白脸地做个苗疆少年？你要入蛊吗？"
       }
     },
     "focus_weak": {
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷到苗寨，谁不想当苗疆少年？你要入蛊吗？"
+        "title": "谁不想初识苗寨，急头白脸当个苗疆少年？你要入蛊吗？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "愿意细想苗寨这事，谁不想急头白脸当苗疆少年？你要入蛊吗？"
+        "title": "谁不想深游苗寨，急头白脸当个苗疆少年？你要入蛊吗？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "谁不想在苗寨急匆匆地当回苗疆少年？你愿意入蛊吗？",
+        "title": "谁不想在苗寨急头白脸地做个苗疆少年？你要入蛊吗？",
         "cover": {
           "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "谁不想在苗寨急匆匆地当回苗疆少年？你愿意入蛊吗？",
+        "title": "谁不想在苗寨急头白脸地做个苗疆少年？你要入蛊吗？",
         "cover": {
           "alt": "MOSS横跨41年计划！周喆直死亡真相！《流浪地球3》片段解析！！"
         }

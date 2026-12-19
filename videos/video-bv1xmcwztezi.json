@@ -30,22 +30,6 @@
         "title": "用决斗 给大家展示格调龙！【无余】"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "靠决斗把格调龙带到大家面前！【无余】",
-        "cover": {
-          "alt": "靠决斗把格调龙带到大家面前"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "格调龙亮相，用决斗带到大家眼前！【无余】",
-        "cover": {
-          "alt": "格调龙通过决斗亮相给大家"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "千早爱音又来给你洗脑啦！！！",
@@ -56,30 +40,30 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "（邪神必修课）如何获得你的第一位教徒？",
+        "title": "还记得那个口哨声统治全球的夏天吗？🔥",
         "cover": {
-          "alt": "（邪神必修课）如何获得你的第一位教徒？"
+          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "用决斗带来一套龙卡组！【无余】"
+        "title": "用决斗把格调龙带来！【无余】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "用决斗 给大家带来格调龙卡组！【无余】"
+        "title": "用决斗给大家带来格调龙！【无余】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤刷决斗带来格调龙！【无余】"
+        "title": "浅聊用决斗 给大家带来格调龙！【无余】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来看用决斗带来格调龙！【无余】"
+        "title": "深聊用决斗 给大家带来格调龙！【无余】"
       }
     },
     "conflict_weak": {

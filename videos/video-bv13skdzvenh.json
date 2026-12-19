@@ -32,9 +32,9 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "凌晨到凶宅拍照，取景之外还得顾着四周！",
+        "title": "凌晨给凶宅拍照，为什么要挑这个时间！",
         "cover": {
-          "alt": "凌晨在凶宅取景拍照"
+          "alt": "凌晨去凶宅拍照的时间选择"
         }
       }
     },
@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "凌晨给旧宅拍照时，记得留心自己身后！"
+        "title": "凌晨去凶宅拍照时，记得当心自己身后！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "凌晨在凶宅里拍照时，请格外小心自己身后！"
+        "title": "在凌晨给凶宅拍照时，请当心自己的身后！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "凌晨随手拍凶宅，请小心自己身后！"
+        "title": "凌晨给凶宅拍照时，入门请小心自己的身后！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "凌晨认真拍凶宅，请格外小心身后！"
+        "title": "凌晨给凶宅拍照时，进阶请小心自己的身后！"
       }
     },
     "conflict_weak": {

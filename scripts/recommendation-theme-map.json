@@ -535,27 +535,25 @@
       "primaryCategory": "sports",
       "topicWeakCategories": [
         "game",
-        "food",
-        "animal",
-        "knowledge"
+        "entertainment",
+        "lifestyle"
       ],
       "topicStrongCategories": [
-        "tech",
-        "movie",
-        "music",
-        "story"
+        "food",
+        "travel",
+        "animal",
+        "tech"
       ],
       "conflictWeakCategories": [
         "game",
-        "food",
-        "animal",
-        "knowledge"
+        "entertainment",
+        "lifestyle"
       ],
       "conflictStrongCategories": [
-        "tech",
-        "movie",
-        "music",
-        "story"
+        "food",
+        "travel",
+        "animal",
+        "tech"
       ]
     },
     "video-bv16ycezyeup": {
@@ -925,33 +923,29 @@
         "anime",
         "entertainment",
         "movie",
-        "music",
-        "sports",
         "story",
         "tech"
       ],
       "topicStrongCategories": [
-        "knowledge",
-        "education",
+        "food",
         "travel",
+        "sports",
         "animal",
-        "food"
+        "lifestyle"
       ],
       "conflictWeakCategories": [
         "anime",
         "entertainment",
         "movie",
-        "music",
-        "sports",
         "story",
         "tech"
       ],
       "conflictStrongCategories": [
-        "knowledge",
-        "education",
+        "food",
         "travel",
+        "sports",
         "animal",
-        "food"
+        "lifestyle"
       ]
     },
     "video-bv18rcez8enr": {
@@ -1203,26 +1197,22 @@
         "entertainment"
       ],
       "topicStrongCategories": [
-        "movie",
-        "music",
-        "sports",
-        "story",
-        "tech",
+        "food",
         "travel",
-        "animal"
+        "sports",
+        "animal",
+        "lifestyle"
       ],
       "conflictWeakCategories": [
         "anime",
         "entertainment"
       ],
       "conflictStrongCategories": [
-        "movie",
-        "music",
-        "sports",
-        "story",
-        "tech",
+        "food",
         "travel",
-        "animal"
+        "sports",
+        "animal",
+        "lifestyle"
       ]
     },
     "video-bv1avcgz3eww": {
@@ -1230,34 +1220,36 @@
       "topicWeakCategories": [
         "lifestyle",
         "food",
-        "travel",
-        "entertainment",
-        "sports"
+        "knowledge",
+        "education",
+        "travel"
       ],
       "topicStrongCategories": [
         "game",
         "anime",
+        "movie",
         "music",
-        "knowledge",
         "story",
         "tech",
-        "education"
+        "sports",
+        "entertainment"
       ],
       "conflictWeakCategories": [
         "lifestyle",
         "food",
-        "travel",
-        "entertainment",
-        "sports"
+        "knowledge",
+        "education",
+        "travel"
       ],
       "conflictStrongCategories": [
         "game",
         "anime",
+        "movie",
         "music",
-        "knowledge",
         "story",
         "tech",
-        "education"
+        "sports",
+        "entertainment"
       ]
     },
     "video-bv1ayc3zaexm": {
@@ -1527,28 +1519,30 @@
     "video-bv1cfcszaehp": {
       "primaryCategory": "game",
       "topicWeakCategories": [
+        "anime",
+        "entertainment",
         "movie",
-        "sports",
-        "story",
-        "tech"
+        "story"
       ],
       "topicStrongCategories": [
-        "knowledge",
+        "food",
         "travel",
+        "sports",
         "animal",
-        "food"
+        "lifestyle"
       ],
       "conflictWeakCategories": [
+        "anime",
+        "entertainment",
         "movie",
-        "sports",
-        "story",
-        "tech"
+        "story"
       ],
       "conflictStrongCategories": [
-        "knowledge",
+        "food",
         "travel",
+        "sports",
         "animal",
-        "food"
+        "lifestyle"
       ]
     },
     "video-bv1cfcwzaesr": {
@@ -1953,36 +1947,26 @@
     "video-bv1evc7zze2g": {
       "primaryCategory": "animal",
       "topicWeakCategories": [
-        "lifestyle",
-        "food",
-        "travel",
-        "entertainment"
+        "lifestyle"
       ],
       "topicStrongCategories": [
         "game",
         "anime",
         "movie",
         "music",
-        "knowledge",
         "story",
-        "tech",
-        "education"
+        "tech"
       ],
       "conflictWeakCategories": [
-        "lifestyle",
-        "food",
-        "travel",
-        "entertainment"
+        "lifestyle"
       ],
       "conflictStrongCategories": [
         "game",
         "anime",
         "movie",
         "music",
-        "knowledge",
         "story",
-        "tech",
-        "education"
+        "tech"
       ]
     },
     "video-bv1eykdzjeea": {
@@ -3119,28 +3103,30 @@
     "video-bv1kscdzbef2": {
       "primaryCategory": "movie",
       "topicWeakCategories": [
-        "story",
+        "anime",
+        "entertainment",
         "game",
-        "music",
-        "knowledge"
+        "story"
       ],
       "topicStrongCategories": [
-        "tech",
+        "food",
+        "travel",
         "sports",
         "animal",
-        "food"
+        "lifestyle"
       ],
       "conflictWeakCategories": [
-        "story",
+        "anime",
+        "entertainment",
         "game",
-        "music",
-        "knowledge"
+        "story"
       ],
       "conflictStrongCategories": [
-        "tech",
+        "food",
+        "travel",
         "sports",
         "animal",
-        "food"
+        "lifestyle"
       ]
     },
     "video-bv1ktkezrejk": {
@@ -4129,26 +4115,34 @@
       ]
     },
     "video-bv1rlkxzcex3": {
-      "primaryCategory": "entertainment",
+      "primaryCategory": "game",
       "topicWeakCategories": [
-        "game",
         "anime",
-        "music",
-        "lifestyle"
+        "entertainment",
+        "movie",
+        "story",
+        "tech"
       ],
       "topicStrongCategories": [
         "food",
-        "animal"
+        "travel",
+        "sports",
+        "animal",
+        "lifestyle"
       ],
       "conflictWeakCategories": [
-        "game",
         "anime",
-        "music",
-        "lifestyle"
+        "entertainment",
+        "movie",
+        "story",
+        "tech"
       ],
       "conflictStrongCategories": [
         "food",
-        "animal"
+        "travel",
+        "sports",
+        "animal",
+        "lifestyle"
       ]
     },
     "video-bv1s5czzcebb": {
@@ -4181,28 +4175,30 @@
     "video-bv1sbc4zje7f": {
       "primaryCategory": "game",
       "topicWeakCategories": [
+        "anime",
+        "entertainment",
         "movie",
-        "sports",
-        "story",
-        "tech"
+        "story"
       ],
       "topicStrongCategories": [
-        "knowledge",
+        "food",
         "travel",
+        "sports",
         "animal",
-        "food"
+        "lifestyle"
       ],
       "conflictWeakCategories": [
+        "anime",
+        "entertainment",
         "movie",
-        "sports",
-        "story",
-        "tech"
+        "story"
       ],
       "conflictStrongCategories": [
-        "knowledge",
+        "food",
         "travel",
+        "sports",
         "animal",
-        "food"
+        "lifestyle"
       ]
     },
     "video-bv1slcxzge7y": {
@@ -5833,28 +5829,32 @@
     "video-bv1ztcfz9e5c": {
       "primaryCategory": "story",
       "topicWeakCategories": [
-        "movie",
+        "anime",
+        "entertainment",
         "game",
-        "knowledge"
+        "movie"
       ],
       "topicStrongCategories": [
-        "tech",
+        "food",
+        "travel",
         "sports",
         "animal",
-        "travel",
-        "food"
+        "lifestyle",
+        "tech"
       ],
       "conflictWeakCategories": [
-        "movie",
+        "anime",
+        "entertainment",
         "game",
-        "knowledge"
+        "movie"
       ],
       "conflictStrongCategories": [
-        "tech",
+        "food",
+        "travel",
         "sports",
         "animal",
-        "travel",
-        "food"
+        "lifestyle",
+        "tech"
       ]
     },
     "video-bv1zvkyz1esu": {

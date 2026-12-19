@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "“本就如此”"
+        "title": "“本该这样”"
       }
     },
     "focus_weak": {
@@ -56,9 +56,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "放假前最后的晚餐",
+        "title": "第一次拍吃播",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "第一次拍吃播"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "“刷到本该如此”"
+        "title": "浅聊“本该如此”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "“细想本该如此”"
+        "title": "深聊“本该如此”"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "“本就如此”",
+        "title": "“本该这样”",
         "cover": {
           "alt": "【CS2】优雅 永不过时 #081"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "“本就如此”",
+        "title": "“本该这样”",
         "cover": {
           "alt": "喵喵喵喵喵！"
         }

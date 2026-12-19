@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "审稿，像一场玄学仪式"
+        "title": "审稿，是场玄学仪式"
       }
     },
     "focus_weak": {
@@ -64,27 +64,27 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "审稿，像一种说不清的仪式"
+        "title": "审稿是种玄学仪式"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "审稿，真是一场玄学仪式"
+        "title": "审稿这事，是一场玄学仪式"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "午休时看审稿玄学仪式"
+        "title": "初识审稿，是一场玄学仪式"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来细品审稿玄学仪式"
+        "title": "深析审稿，是一场玄学仪式"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "审稿，像一场玄学仪式",
+        "title": "审稿，是场玄学仪式",
         "cover": {
           "alt": "人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "审稿，像一场玄学仪式",
+        "title": "审稿，是场玄学仪式",
         "cover": {
           "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
         }

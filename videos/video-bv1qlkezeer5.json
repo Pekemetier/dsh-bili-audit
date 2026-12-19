@@ -48,45 +48,45 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "当你和你的辣条固排假装情侣整蛊初中同学",
+        "title": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字",
         "cover": {
-          "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
+          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "小岛生存 活下去 欧皇模拟器 饥荒海难",
+        "title": "《向南》动画    happywan漫画分镜",
         "cover": {
-          "alt": "小岛生存 活下去 欧皇模拟器 饥荒海难"
+          "alt": "《向南》动画    happywan漫画分镜"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "刘备：这一生做过不少选择，也总在回望"
+        "title": "刘备：这一生都在往前走，却总忍不住回头"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "刘备：这一生不断向前赶路，却总忍不住回头"
+        "title": "刘备：这一生我都在往前走，却总是忍不住回头"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃饭时刷刘备：这一生往前走，却总忍不住回头"
+        "title": "浅聊刘备：我这一生都在往前走，却总是忍不住回头"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来细想刘备：这一生往前走，却总忍不住回头"
+        "title": "深聊刘备：我这一生都在往前走，却总是忍不住回头"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "刘备：这一生始终向前走，却总忍不住回望",
         "cover": {
-          "alt": "这谁能忍住不叫声妈妈？"
+          "alt": "背着我在家干什么？？？"
         }
       }
     },

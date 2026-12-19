@@ -48,9 +48,9 @@
     },
     "topic_weak": {
       "recommendation": {
-        "title": "我约到了【两只沈梦溪】",
+        "title": "猜 猜 我 是 谁?【动画】",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "猜 猜 我 是 谁?【动画】"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤时听原地跑4.0首发"
+        "title": "初级原地跑4.0现场版震撼首发"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "认真听原地跑4.0现场版首发"
+        "title": "高级原地跑4.0现场版震撼首发"
       }
     },
     "conflict_weak": {

@@ -27,23 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "vibe知识分享：林则徐"
-      }
-    },
-    "focus_weak": {
-      "recommendation": {
-        "title": "vibe知识大赏：本期林则徐",
-        "cover": {
-          "alt": "vibe知识大赏本期林则徐"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "林则徐专场：vibe知识大赏",
-        "cover": {
-          "alt": "林则徐专场vibe知识大赏"
-        }
+        "title": "vibe知识大赏：走近林则徐"
       }
     },
     "topic_weak": {
@@ -74,17 +58,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刷到vibe知识大赏：林则徐"
+        "title": "浅聊vibe知识大赏：林则徐"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "研究vibe知识大赏：林则徐"
+        "title": "深聊vibe知识大赏：林则徐"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "vibe知识分享：林则徐",
+        "title": "vibe知识大赏：走近林则徐",
         "cover": {
           "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
         }
@@ -92,9 +76,9 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "vibe知识分享：林则徐",
+        "title": "vibe知识大赏：走近林则徐",
         "cover": {
-          "alt": "小岛生存 活下去 欧皇模拟器 饥荒海难"
+          "alt": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
         }
       }
     }

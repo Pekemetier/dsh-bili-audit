@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "你的游戏出现了漏洞！这里的实体一个都别信！【A Breach Happened[4]】",
+        "title": "你的游戏出现了漏洞！这个漏洞到底出在哪！【A Breach Happened[4]】",
         "cover": {
-          "alt": "游戏漏洞里每个实体都别相信"
+          "alt": "游戏出现漏洞，这个漏洞到底出在哪"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "游戏【A Breach Happened[4]】出现漏洞！这里的实体全不可信！",
+        "title": "这里的实体为什么不能相信！你的游戏已出漏洞！【A Breach Happened[4]】",
         "cover": {
-          "alt": "A Breach Happened游戏出现漏洞，实体全不可信"
+          "alt": "游戏出漏洞后，这里的实体为什么不能相信"
         }
       }
     },
@@ -56,9 +56,9 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈",
+        "title": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！",
         "cover": {
-          "alt": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈"
+          "alt": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "通勤时刷你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+        "title": "浅析你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "坐下来看你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+        "title": "深析你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
       }
     },
     "conflict_weak": {
