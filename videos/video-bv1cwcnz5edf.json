@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚听到这题，你 有 几 个 妈 妈 ？！"
+        "title": "你 有 几 个 妈 妈 ？！快速概览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "熟悉后再看，你 有 几 个 妈 妈 ？！"
+        "title": "你 有 几 个 妈 妈 ？！深度拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "你 到 底 有 几 位 妈 妈 ？！",
         "cover": {
-          "alt": "东京，可能是全球最图一乐的城市..."
+          "alt": "辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "你 到 底 有 几 位 妈 妈 ？！",
         "cover": {
-          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
+          "alt": "是谁要看的成女合集"
         }
       }
     }

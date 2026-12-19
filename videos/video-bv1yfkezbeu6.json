@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新人翻车"
+        "title": "现场翻车速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手翻车"
+        "title": "现场翻车拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "翻车瞬间",
         "cover": {
-          "alt": "晚安，麻枝准"
+          "alt": "【EXO】EXO-KASE《Cream》Track Video"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "翻车瞬间",
         "cover": {
-          "alt": "第一次拍吃播"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     }

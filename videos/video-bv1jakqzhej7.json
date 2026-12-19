@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚听（邪神必修课），怎样获得第一位教徒？"
+        "title": "（邪神必修课速览）怎样获得第一位教徒？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "学完（邪神必修课）再问，如何得到第一位教徒？"
+        "title": "（邪神必修课拆解）如何得到第一位教徒？"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "（邪神必修课）怎样得到你的第一位教徒？",
         "cover": {
-          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
+          "alt": "有一只 芙宁娜 在草坪上【动画】"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "（邪神必修课）怎样得到你的第一位教徒？",
         "cover": {
-          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
+          "alt": "【EXO】EXO-KASE《Cream》Track Video"
         }
       }
     }

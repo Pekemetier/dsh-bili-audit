@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【極·行迹】刚看2026 iG世界赛纪录片"
+        "title": "【極·行迹】2026 iG世界赛纪录片速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【極·行迹】二刷2026 iG世界赛纪录片"
+        "title": "【極·行迹】2026 iG世界赛纪录片拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【極·行迹】2026 iG世界赛纪录长片",
         "cover": {
-          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
+          "alt": "【假如丧尸病毒爆发】"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "【極·行迹】2026 iG世界赛纪录长片",
         "cover": {
-          "alt": "人类的名字失去间隔，像肉块无意义地堆在一起"
+          "alt": "放假前最后的晚餐"
         }
       }
     }

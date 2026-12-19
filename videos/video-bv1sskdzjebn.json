@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新观众能忍住不叫声妈妈？"
+        "title": "叫声妈妈速览，谁忍得住？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老观众也忍不住叫声妈妈？"
+        "title": "叫声妈妈细拆，谁忍得住？"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "谁能忍住不喊声妈妈？",
         "cover": {
-          "alt": "轮到梵小妹来帮你洗脑了~"
+          "alt": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "谁能忍住不喊声妈妈？",
         "cover": {
-          "alt": "审稿，是一场玄学仪式"
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     }

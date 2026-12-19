@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚听这个假设，丧尸病毒在中国爆发会怎样？"
+        "title": "丧尸病毒在中国爆发后，速览后果会怎样？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "推演到最后，丧尸病毒在中国爆发会怎样？"
+        "title": "丧尸病毒在中国爆发后，分步推演会怎样？"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "假如丧尸病毒在国内暴发，会变成什么样？",
         "cover": {
-          "alt": "“天下万般兵刃 唯有过往伤人最深”"
+          "alt": "为亚裔发声，希望更多人关注到Jacky事件。"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "假如丧尸病毒在国内暴发，会变成什么样？",
         "cover": {
-          "alt": "你 到 底 有 几 个 妈 妈？！"
+          "alt": "67宿舍校园跑没跑完，这下惨了"
         }
       }
     }

@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "一起喵喵喵喵喵！"
+        "title": "喵喵喵喵速览！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "再听喵喵喵喵！"
+        "title": "喵喵喵喵拆解！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "喵喵喵喵呜！",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "迪拜软曲奇的风还是吹到了我这…."
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "喵喵喵喵呜！",
         "cover": {
-          "alt": "“本该如此”"
+          "alt": "游乐王子，但是霍格沃茨交换生"
         }
       }
     }

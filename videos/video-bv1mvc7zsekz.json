@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【卫戍金曲】刚听“拥抱部署，创造突袭”"
+        "title": "【卫戍金曲速览】“拥抱部署，创造突袭”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【卫戍金曲】细品“拥抱部署，创造突袭”"
+        "title": "【卫戍金曲拆解】“拥抱部署，创造突袭”"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【卫戍金曲】“拥抱部署 创造突袭”",
         "cover": {
-          "alt": "打不过就叫人，却不小心喊来了局长"
+          "alt": "穿着自己做的cos服去绝区零fes也能被当成官c？"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "【卫戍金曲】“拥抱部署 创造突袭”",
         "cover": {
-          "alt": "灭霸和复联一起玩求生之路番外:美班内战"
+          "alt": "当植物发射特殊子弹"
         }
       }
     }

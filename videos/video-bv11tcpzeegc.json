@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "辛辛苦苦帮二哈减肥20多天，结果它还胖了！"
+        "title": "辛辛苦苦给二哈减肥20多天，结果它还胖了！"
       }
     },
     "focus_weak": {
@@ -74,27 +74,27 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "头回给二哈减肥20多天，结果它竟然还胖了！"
+        "title": "二哈减肥20多天速览，辛辛苦苦，结果它还胖了！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "养狗老手看二哈减肥20多天，结果它反而胖了！"
+        "title": "二哈减肥20多天过程拆解，辛辛苦苦，结果它还胖了！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "辛辛苦苦帮二哈减肥20多天，结果它还胖了！",
+        "title": "辛辛苦苦给二哈减肥20多天，结果它还胖了！",
         "cover": {
-          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "辛辛苦苦帮二哈减肥20多天，结果它还胖了！",
+        "title": "辛辛苦苦给二哈减肥20多天，结果它还胖了！",
         "cover": {
-          "alt": "smelling like a teen"
+          "alt": "用我的世界进入世界盒子的世界而不是我的世界的世界？"
         }
       }
     }

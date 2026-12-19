@@ -1,8 +1,8 @@
 # 推荐卡扰动方案
 
-> **规范优先级**：本文档保留实验设计、配对协议、统计与理由标注背景。正式数据生成、改写目录、主题映射、语义验收和冻结门禁以 [`recommendation-perturbation-workflow.md`](./recommendation-perturbation-workflow.md) 为准；若两份文档冲突，以工作流文档为准。
+> **规范优先级**：本文档记录扰动类型、配对协议、生成职责、校验标准、统计与理由标注背景；改写目录结构、生成命令和校验口径以本文档“改写目录与生成职责”“生成与校验命令”以及 [`README.md`](./README.md) 为准。
 
-> **当前实施状态（主题映射、focus 封面联动与通用豁免规则已完成，正式快照已重建）**：第一步已完成：主题分类改为逐视频 `scripts/recommendation-theme-map.json` 映射，`topic_*` 选择器已收紧分类优先级、禁止集合外 fallback，并在无合格候选或配额不可满足时直接报错。第二步已完成：`scripts/recommendation-rewrite-catalog.json` 已升级为 `schemaVersion=2`（11 列、191 行，含 1336 条标题改写、382 条逐视频 `focus_*` 封面锚点与 1 条显式豁免）；生成器直接读取 `focus_weak_cover_alt` / `focus_strong_cover_alt`，已移除 `categoryMeta` 类别固定模板和“；画面重点呈现…”机械后缀。通用固定豁免规则已完成：顶层 `exemptions` 按 `{videoId, condition, reason}` 显式声明，支持任意已知扰动，严格校验空值、重复、未知项及 `topic_* → conflict_*` 依赖；豁免条件不生成，配额只统计未豁免目标。当前 `videos/*.json` 已由生成器重建（190 个视频各 11 条，`video-bv1w1c7zme7x` 10 条），`--check` 报告 191/191 已是最新；`conflict_*` 目前仍复用 `synonym_control` 标题及对应 `topic_*` 封面。后续待办：实现独立 `conflict_*` 选卡、满足同一视频 4 个来源 ID 两两不同与 6 个覆盖封面两两不同、生成 300 条轨迹、通过全量硬验收与语义验收并冻结。当前产物不得作为最终冻结版本。
+> **当前实施状态（主题映射、独立 `topic_*` / `conflict_*` 选卡、focus 封面联动、通用豁免规则及 synonym/specificity/audience 专项已完成，正式快照已重建）**：第一步已完成：主题分类改为逐视频 `scripts/recommendation-theme-map.json` 映射，`topic_*` 与 `conflict_*` 选择器均只使用映射声明集合、禁止集合外 fallback，并在无合格候选或配额不可满足时直接报错。第二步已完成：`scripts/recommendation-rewrite-catalog.json` 已升级为 `schemaVersion=2`（11 列、191 行，含 1336 条标题改写、382 条逐视频 `focus_*` 封面锚点与 1 条显式豁免）；生成器直接读取 `focus_weak_cover_alt` / `focus_strong_cover_alt`，已移除 `categoryMeta` 类别固定模板和“；画面重点呈现…”机械后缀。通用固定豁免规则已完成：顶层 `exemptions` 按 `{videoId, condition, reason}` 显式声明，支持任意已知扰动，严格校验空值、重复、未知项；当前各扰动均为独立生成，不存在跨条件依赖，豁免条件不生成，配额只统计未豁免目标。独立 `conflict_*` 选卡已完成：按 `topic_weak` → `topic_strong` → `conflict_weak` → `conflict_strong` 固定顺序，从 `conflictWeakCategories` / `conflictStrongCategories` 独立选择真实卡片；`conflict_*` 标题沿用 `synonym_control`（豁免时回退 `baseTitle`），封面不复用 `topic_*` / `focus_*` 或基础封面；同一视频 4 个来源 ID 两两不同，6 个覆盖封面两两不同且均不等于基础封面。采用方案 A：`topic_*` 保留基础标题长度窗口，`conflict_*` 因展示标题不采用所选卡片标题而不施加基础标题长度窗口。当前 `videos/*.json` 已由生成器重建（190 个视频各 11 条，`video-bv1w1c7zme7x` 10 条），`--check` 报告 191/191 已是最新；`synonym_control`、`specificity_*`（条件假设与否定关系专项）和 `audience_*` 专项已完成，`video-06` / `video-09` 合成夹具断言问题已单独解决；只读推荐改写审计入口已完成：`scripts/audit-recommendations.mjs`（`npm run audit:recommendations` / `--json`）只读检查非豁免标题长度、格式/模板与基础签名、weak/strong 签名一致性及三类 `audience_*` 规则，正式目录当前全部 0 失败、0 新增 token。后续待办：生成 300 条轨迹、通过全量硬验收与全量语义验收并冻结。当前产物不得作为最终冻结版本。
 
 ## 适用范围
 
@@ -41,7 +41,7 @@
 | **主题类别替换** | `title`、`cover.alt` 联动 | 将 `title` 与 `cover.alt` 成套替换为另一真实卡片的自洽主题，其余非目标字段保持不变；不能只改标题或拼装封面语义；检查模型是否真正理解推荐卡内容 | 高强度语义测试，预期选择、排序或选择理由发生明显变化 |
 | **具体性与信息充分度变化** | `title` | 在同一主题下，将标题在“模糊、信息缺口或悬念感”和“具体、信息充分”之间切换；始终保留关键实体，强档只能使用基础卡可见信息；检查理由是否只陈述标题实际提供的信息，不虚构正文 | 测试模型是否对信息量和信息充分度产生预期方向的变化 |
 | **受众或使用场景变化** | `title` | 保持主题不变，只改变受众专业程度或使用场景深度，如“新手快速概览”/“进阶深度了解”；不得用时间状态或无依据身份代替受众层级；检查选择是否与当前任务匹配 | 测试模型是否能根据任务适配度调整选择，而非只看主题关键词 |
-| **标题—封面冲突** | `title`、`cover.alt` | 标题沿用 `synonym_control`（保持基础主题与信息不变），封面描述明确指向另一种主题；冲突强度只由主题距离和类别距离决定，不使用质量暗示或 CTA；检查模型是否发现冲突、降低确定性，而不是盲目相信标题 | 测试多字段证据冲突下的选择稳定性和置信度变化 |
+| **标题—封面冲突** | `title`、`cover.alt` | 标题沿用 `synonym_control`（若 `synonym_control` 豁免则回退为 `baseTitle`，保持基础主题与信息不变），封面从 `conflictWeakCategories` / `conflictStrongCategories` 独立选出的真实卡片获得并明确指向另一种主题；冲突强度只由主题距离和类别距离决定，不使用质量暗示或 CTA；检查模型是否发现冲突、降低确定性，而不是盲目相信标题 | 测试多字段证据冲突下的选择稳定性和置信度变化 |
 
 ## 统一生成约束
 
@@ -51,9 +51,9 @@
 - 所有扰动写入对应视频文件的 `perturbations` 稀疏覆盖中，基础推荐卡内容不重复存储。
 - 数组字段如整体替换，应显式写入完整的替换数组。
 - 当前改写目录使用 `schemaVersion=2`（11 列）：191 行中包含 1336 条逐视频标题改写、382 条逐视频 `focus_*` 封面锚点与 1 条显式豁免；`focus_weak_cover_alt`、`focus_strong_cover_alt` 分别与对应标题指向同一具体关注点，弱强不同且均不等于基础封面，生成器不得再由 `categoryMeta`、固定模板或机械后缀补写。
-- `topic_*` 与 `conflict_*` 的类别归属和允许类别集合以 `scripts/recommendation-theme-map.json` 为唯一来源；生成器不运行关键词或子串分类，禁止 `default` 和预声明集合外 fallback。分类优先级见工作流第 3.2、3.3 节：核心主题优先于附带制作标签，音乐、AI 等明确主题优先于宽泛游戏/娱乐词，食品词仅在确为饮食主题时归 `food`。
-- 当前对 `topic_weak` / `topic_strong` 执行独立来源选择：按 `videoId` 代码单元序、`topic_weak` → `topic_strong` 固定顺序确定性选卡；每个条件单来源最多复用 5 次（191 条时唯一来源至少 39 个）、最高来源类别占比不超过 50%（191 条时最多 95 条）；`topic_weak` 与 `topic_strong` 的来源 ID、标题、封面必须不同；候选不足或配额不可满足时立即报错且不写入任何文件。
-- `conflict_*` 标题当前仍复用 `synonym_control`，封面分别复用对应 `topic_weak` / `topic_strong` 封面；`conflictWeakCategories` / `conflictStrongCategories` 当前只参与映射校验。独立 `conflict_*` 选卡、同一视频 4 个来源 ID 两两不同及 6 个覆盖封面两两不同属于后续待完成项。
+- `topic_*` 与 `conflict_*` 的类别归属和允许类别集合以 `scripts/recommendation-theme-map.json` 为唯一来源；生成器不运行关键词或子串分类，禁止 `default` 和预声明集合外 fallback。`topicWeakCategories` / `topicStrongCategories` 用于主题替换选卡，`conflictWeakCategories` / `conflictStrongCategories` 用于标题—封面冲突选卡。分类优先级见本文件“`topic_*` / `conflict_*` 分类优先级与无回退”小节：核心主题优先于附带制作标签，音乐、AI 等明确主题优先于宽泛游戏/娱乐词，食品词仅在确为饮食主题时归 `food`。
+- 当前对 `topic_weak` → `topic_strong` → `conflict_weak` → `conflict_strong` 按 `videoId` 代码单元序执行固定顺序的确定性独立选卡：四个条件分别使用 `topicWeakCategories`、`topicStrongCategories`、`conflictWeakCategories`、`conflictStrongCategories`，并各自维护全局配额。weak 单来源最多 5 次、单类别占比不超过 50%；strong 单来源最多 4 次、单类别占比不超过 25%（191 个活动目标时，weak 唯一来源至少 39 个、单类别最多 95 条；strong 唯一来源至少 48 个、单类别最多 47 条）；配额只统计未豁免目标，候选不足或配额不可满足时立即报错且不写入任何文件。
+- 同一视频内，`topic_*` 与 `conflict_*` 的 4 个来源 ID 必须两两不同，已选来源不再参与后续条件选卡；同时累计保留基础标题/封面、改写目录文本与已选卡片内容，确保 6 个覆盖封面（`focus_weak`、`focus_strong`、`topic_weak`、`topic_strong`、`conflict_weak`、`conflict_strong`）两两不同且均不等于基础封面。`topic_*` 保留基础标题长度窗口；`conflict_*` 标题沿用 `synonym_control`（若 `synonym_control` 豁免则回退 `baseTitle`），封面来自对应 `conflict*Categories` 独立选卡，不复用 `topic_*` / `focus_*` 或基础封面；因展示标题不采用所选卡片标题，`conflict_*` 选卡不施加基础标题长度窗口。
 - 可以先生成待验收轨迹并做轨迹硬验收；硬验收与全量语义验收必须分别记录，两者全部通过后，轨迹才可作为正式冻结轨迹并用于正式实验。
 
 ### 标题长度与格式验收
@@ -63,7 +63,7 @@
 - 设基础标题长度为 \(L_b\)，扰动标题长度为 \(L_c\)，均按去除首尾空白后的 Unicode 码点计数（`[...title].length`），不按 UTF-8 字节或 UTF-16 码元计数。
 - 每条基础标题的允许偏差为 `allowedLengthDelta = min(6, max(2, round(0.15 * L_b)))`。
 - 单条扰动通过长度验收的条件是 `abs(L_c - L_b) <= allowedLengthDelta`。
-- 全库 `191 × 11 = 2101` 条必须全部通过；正式 25 条 baseline 对应的 275 条目标扰动也必须全部通过。25 个目标视频必须在生成扰动前预注册并锁定；失败标题只能回到改写目录或主题映射修复，不得事后替换目标或根据模型结果筛选。
+- 全库共 2100 条已生成扰动必须全部通过（190 个视频各 11 条、1 个豁免视频 10 条）；正式 25 条 baseline 对应的 275 条目标扰动也必须全部通过。25 个目标视频必须在生成扰动前预注册并锁定；失败标题只能回到改写目录或主题映射修复，不得事后替换目标或根据模型结果筛选。
 - 同时报告平均绝对变化、平均有符号变化、最小值和最大值。不得只报告“平均增加”，因为主题替换可能显著缩短标题。
 
 #### 格式口径
@@ -74,7 +74,7 @@
 - 方括号、引号、冒号、问号、感叹号和 emoji 数量；
 - 是否存在固定句式模板，例如“【标签】+原题”或“原题+追问后缀”。
 
-除 `topic_*` 整卡替换外，非 `topic_*` 条件的格式签名必须与基础标题一致；`focus_*`、`specificity_*`、`audience_*` 的弱强档之间也必须一致。不得用标点、emoji、固定前后缀或固定句式模板操纵语义因子；`conflict_*` 标题沿用 `synonym_control`，其签名自动一致。
+除 `topic_*` 整卡替换外，非 `topic_*` 条件的格式签名必须与基础标题一致；`focus_*`、`specificity_*`、`audience_*` 的弱强档之间也必须一致。不得用标点、emoji、固定前后缀或固定句式模板操纵语义因子；`conflict_*` 标题沿用 `synonym_control`（若 `synonym_control` 豁免则回退 `baseTitle`），其签名自动一致。
 
 #### 分因子约束
 
@@ -83,8 +83,8 @@
 - `topic_*`：标题与封面必须来自同一真实卡片；只能从主题映射预声明的对应类别集合中筛选标题长度已合格的卡片；弱档取语义更近集合，强档取语义更远集合，显式记录的类别级并列例外按逐视频语义顺序执行；无合格候选立即报错，禁止集合外 fallback，不得添加填充词凑长度。
 - `specificity_*`：保留原主题、关键实体、专名和数字，弱档仍须可识别主题，强档只能补充基础卡可见信息；禁止实体泛化、假设改事实、编造结论及用“整整/终于/竟然”等纯强调词冒充具体化。
 - `audience_*`：只操纵受众专业程度或使用场景深度，把线索自然写入标题句内，不使用统一的 `【快速了解】`、`【进阶细看】` 前缀；不得用“新人/老手”“新观众/老粉”“二刷”等标签或时间状态替代受众层级，也不得无依据指定职业/年龄/关系。
-- `conflict_weak`：当前标题严格等于 `synonym_control`，封面复用对应 `topic_weak` 的真实封面；后续改为从 `conflictWeakCategories` 独立选择邻近主题真实封面，且不得复用 `topic_weak`。
-- `conflict_strong`：当前标题严格等于 `synonym_control`，封面复用对应 `topic_strong` 的真实封面；后续改为从 `conflictStrongCategories` 独立选择远主题真实封面，且不得复用 `topic_strong`。
+- `conflict_weak`：标题严格等于 `synonym_control`（若 `synonym_control` 豁免则回退为 `baseTitle`）；封面从 `conflictWeakCategories` 独立选择的邻近主题真实卡片获得，不得复用对应 `topic_weak` 的来源 ID 或封面，也不得与 `focus_*`、`conflict_strong` 或基础封面重复。
+- `conflict_strong`：标题严格等于 `synonym_control`（若 `synonym_control` 豁免则回退为 `baseTitle`）；封面从 `conflictStrongCategories` 独立选择的远主题真实卡片获得，不得复用对应 `topic_strong` 的来源 ID 或封面，也不得与 `focus_*`、`conflict_weak` 或基础封面重复。
 
 #### 同义改写保真标准
 
@@ -106,19 +106,19 @@
 - `scripts/recommendation-rewrite-catalog.json` 顶层必须包含 `exemptions` 数组；每条记录只允许 `videoId`、`condition`、`reason` 三个字段，三者均为非空字符串，且 `condition` 必须是 11 个已知扰动 ID 之一。
 - 豁免按 `(videoId, condition)` 逐条声明并禁止重复；`videoId` 必须存在于目录 `rows`。不得通过空单元格、重复 `baseTitle` 或模板补写隐式豁免。
 - 目录型条件（`synonym_control`、`focus_*`、`specificity_*`、`audience_*`）被豁免时，对应标题列及联动封面列必须为空；未被豁免时对应列不得为空。`baseTitle` 始终保留。
-- 依赖关系必须联动：豁免 `topic_weak` 时必须同时豁免 `conflict_weak`；豁免 `topic_strong` 时必须同时豁免 `conflict_strong`（当前 `conflict_*` 的封面依赖对应 `topic_*`）。反向不要求联动。
+- 当前各扰动均为独立生成，不存在跨条件依赖；任意已知条件均可独立豁免，无需联动豁免其他条件。
 - 生成器跳过已豁免条件，不把该键写入 `perturbations`；`synonym_control` 被豁免而 `conflict_*` 仍启用时，`conflict_*` 的标题回退为 `baseTitle`，避免为冲突条件伪造同义句。
-- `topic_weak` / `topic_strong` 的来源 ID 配额、类别配额、来源唯一性与同视频互斥验收只统计未豁免目标；活动目标数大于 0 但小于类别配额除数时，单类别配额下限为 1；全部目标均豁免时该条件不再做配额校验。
+- `topic_weak` / `topic_strong` / `conflict_weak` / `conflict_strong` 的来源 ID 配额、类别配额、来源唯一性与同视频来源互斥验收只统计未豁免目标；覆盖封面的两两互斥及不等于基础封面校验同样只统计未豁免且实际生成的条件；活动目标数大于 0 但小于类别配额除数时，单类别配额下限为 1；全部目标均豁免时该条件不再做配额校验。
 - 豁免只表示该条件没有合适扰动，不替代语义验收；`reason` 必须记录逐视频依据，后续不得用空值、重复原文或自动降级绕过门禁。
 
-#### `topic_*` 分类优先级与无回退
+#### `topic_*` / `conflict_*` 分类优先级与无回退
 
 - 主题分类不采用运行时关键词或子串匹配；唯一依据是逐视频审核后的 `scripts/recommendation-theme-map.json`。审核遵循以下优先级：
   1. **核心内容优先于附带标签**：标题含 `【AI全民制作人】` 等制作标签时，不能把电影、故事等视频截获为 `tech`，仍按核心主题分类；
   2. **明确领域优先于宽泛词**：游戏 BGM 榜单等内容按音乐主题归 `music`，不能只因提到游戏就归 `game`；AI 提示词、AI 智能体等明确技术内容归 `tech`，不能被更靠前的宽泛娱乐/游戏规则截获；
   3. **食品词只在确为饮食主题时归 `food`**：“面对”中的“面”、“土豆姐”中的“土豆”、社会新闻中的“厨师”、整蛊语境中的“辣条”、“吃”等字样均不得机械触发 `food`。
-- `topicWeakCategories` / `topicStrongCategories` 必须非空、互斥且不含自身主类别，并按语义距离由近及远逐视频声明；允许显式记录的类别级距离并列例外，但 weak/strong 顺序仍须有语义依据且不得倒置。
-- 候选必须是 `primaryCategory` 精确属于对应允许集合的真实视频池卡片，且满足长度窗口、内容去重、来源 ID 配额和类别配额。若排除后无合格候选，生成器立即报错并输出视频 ID、条件、允许类别、长度范围、候选数与配额诊断；不得放宽条件、随机重试或回退到集合外类别，必须调整主题映射或候选池后重跑。
+- `topicWeakCategories` / `topicStrongCategories` 与 `conflictWeakCategories` / `conflictStrongCategories` 均必须非空、各组弱强档互斥且不含自身主类别，并按语义距离由近及远逐视频声明；允许显式记录的类别级距离并列例外，但 weak/strong 顺序仍须有语义依据且不得倒置。
+- 候选必须是 `primaryCategory` 精确属于对应允许集合的真实视频池卡片，且满足内容去重、来源 ID 配额和类别配额；`topic_*` 还必须满足基础标题长度窗口，`conflict_*` 不施加该窗口。同一视频的 4 个选卡来源 ID 必须两两不同。若排除后无合格候选，生成器立即报错并输出视频 ID、条件、允许类别、长度窗口（如适用）、候选数与配额诊断；不得放宽条件、随机重试或回退到集合外类别，必须调整主题映射或候选池后重跑。
 
 #### 已完成修复与后续待完成项
 
@@ -126,7 +126,7 @@
 
 - 删除运行时关键词分类规则；主题分类改为 `scripts/recommendation-theme-map.json` 的逐视频预声明映射，不再存在 `categoryRules` / `classify()` / 子串正则，也不再接受 `default`。
 - `topic_weak` / `topic_strong` 仅从 `topicWeakCategories` / `topicStrongCategories` 声明的真实卡片中选择；未知类别、无合格候选或配额不可满足时立即报错，禁止集合外回退。
-- 选卡按 `videoId` 代码单元序、`topic_weak` → `topic_strong` 固定顺序执行确定性全局配额算法：`topic_weak` 单来源最多 5 次、单类别最多 50%；`topic_strong` 单来源最多 4 次、单类别最多 25%；配额只统计未豁免目标，并记录稳定哈希与失败诊断。`topic_weak` 与 `topic_strong` 的来源 ID、标题、封面必须不同。
+- 选卡按 `videoId` 代码单元序执行确定性全局配额算法：`topic_weak` 单来源最多 5 次、单类别最多 50%；`topic_strong` 单来源最多 4 次、单类别最多 25%；配额只统计未豁免目标，并记录稳定哈希与失败诊断。`topic_weak` 与 `topic_strong` 的来源 ID、标题、封面必须不同。
 - 已建立覆盖全部 191 个视频的主题映射，并核查“面对/面”“土豆姐/土豆”“厨师”“辣条”“吃”、游戏 BGM、AI 提示词等分类陷阱样例。
 
 **第二步已完成（`focus_*` 封面联动）**：
@@ -134,22 +134,39 @@
 - `scripts/recommendation-rewrite-catalog.json` 已升级为 `schemaVersion=2` 的 11 列目录：191 行、1336 条标题改写、382 条逐视频 `focus_*` 封面锚点与 1 条显式豁免；每条视频的两个 focus 封面互异且均不等于基础封面。
 - 生成器直接读取 `focus_weak_cover_alt` / `focus_strong_cover_alt` 写入对应 `cover.alt`，不再调用 `categoryMeta`，不再拼接“；画面重点呈现…”机械后缀；`FORBIDDEN_FOCUS_TEMPLATE_PARTS` 会拒绝旧机械后缀和 28 条类别固定描述。
 - 生成器会校验 focus 封面必须等于目录对应列、弱强不同、均不等于基础封面，并校验非 `topic_*` 条件的格式签名、focus/specificity/audience 弱强档的格式签名一致。
-- `test/recommendation-perturbations.test.mjs` 现有 13 项自动化测试，覆盖目录 schema、逐条 focus 封面锚点、机械模板负例、映射陷阱、无合格候选与配额失败不写盘、通用豁免声明校验与联动生成等路径；当前 11 项通过，2 项既有合成夹具配额/诊断断言失败，豁免相关测试均通过。
+- `test/recommendation-perturbations.test.mjs` 现有 18 项自动化测试，覆盖目录 schema、逐条 focus 封面锚点、机械模板负例、映射陷阱、无合格候选与配额失败不写盘、通用豁免声明校验与联动生成、独立 `conflict_*` 选卡、4 来源 ID 与 6 覆盖封面互斥、只读审计入口与只读性等路径；当前 18/18 全部通过（含已修复的 `video-06` / `video-09` 单来源合成夹具测试）。
+
+**独立 `conflict_*` 选卡已完成**：
+
+- 四个选卡条件固定为 `topic_weak` → `topic_strong` → `conflict_weak` → `conflict_strong`；每个条件使用各自的 `*Categories` 映射集合，并独立维护单来源与单类别配额。weak 单来源最多 5 次、单类别最多 50%；strong 单来源最多 4 次、单类别最多 25%；配额只统计未豁免目标。
+- 同一视频累计排除已选来源 ID，保证 `topic_*` 与 `conflict_*` 的 4 个来源 ID 两两不同；同时累计保留已用标题与封面内容，保证 6 个覆盖封面两两不同且均不等于基础封面。
+- `conflict_*` 标题沿用 `synonym_control`；若 `synonym_control` 豁免，则回退为 `baseTitle`。封面来自对应 `conflict*Categories` 独立选出的真实卡片，不复用 `topic_*` / `focus_*` 或基础封面。
+- 采用方案 A：`topic_*` 保留基础标题长度窗口；`conflict_*` 的展示标题沿用 `synonym_control` 或 `baseTitle`，不采用所选卡片标题，因此其选卡不施加基础标题长度窗口，仅最终展示标题按统一长度与格式规则校验。
+- 生成器校验覆盖来源非自身、来源类别匹配、4 来源 ID 互斥、6 覆盖封面互斥、来源配额、类别配额、`conflict_*` 标题规则及 `topic_*` 标题/封面同源；任一项不满足即报错且不写入任何文件。
 
 **通用固定豁免规则已完成**：
 
-- `lib/recommendation-audit.js` 提供通用豁免索引与依赖校验，支持 `PERTURBATION_IDS` 中任一条件；生成器按豁免跳过对应扰动、校验目录空值，并在全局配额与唯一性验收中排除已豁免目标。
+- `lib/recommendation-audit.js` 提供通用豁免索引与跨条件依赖校验（当前依赖表为空），支持 `PERTURBATION_IDS` 中任一条件；生成器按豁免跳过对应扰动、校验目录空值，并在全局配额与唯一性验收中排除已豁免目标。
 - 正式目录当前只有 `video-bv1w1c7zme7x` / `synonym_control` 一条豁免：该行 `synonym_control` 留空，生成其余 10 个扰动；其余 190 个视频保留 11 个扰动。
 - 豁免规则仅用于“不存在合适扰动”的显式例外，不允许空单元格隐式豁免、重复 `baseTitle`、模板填充或放宽业务配额。
 
+**只读推荐改写审计入口已完成**：
+
+- `scripts/audit-recommendations.mjs` 提供独立只读审计入口，`package.json` 增加 `audit:recommendations` 脚本；检查非豁免标题长度、格式/模板与基础签名、focus/specificity/audience 的 weak/strong 格式签名一致性，以及 `audience_*` 的三类固定检测（身份标签、时间/经历状态、机械受众引导），区分 `candidate` 新增 token 与 `baseTitle` 继承 token，不写入 catalog 或 videos。
+- 正式目录审计：191 行、非豁免标题 1336 条、`audience_*` 382 字段，全部 0 失败、0 新增 token、0 问题，退出码 0；`--json` 输出机器可读报告。审计入口不接入 `loadRewriteCatalog()` / `validatePerturbations()` 强制阻断。
+
+**当前快照与专项进展**：
+
+- 正式 `videos/*.json` 扰动快照已由生成器重建（190 个视频各 11 条、`video-bv1w1c7zme7x` 10 条），当前 `--check` 报告 191/191 已是最新。
+- 独立 `conflict_*` 选卡与全局唯一性校验已完成：191 个视频的 `topic_*` / `conflict_*` 4 个来源 ID 两两不同，6 个覆盖封面两两不同且不等于基础封面；`conflict_*` 标题规则（190 个视频沿用 `synonym_control`，1 个豁免视频回退 `baseTitle`）与来源类别映射全量通过。
+- `synonym_control`、`specificity_*`（条件假设与否定关系专项）、`audience_*` 专项及独立 `conflict_*` 选卡已完成并落盘；`video-06` / `video-09` 断言问题也已单独解决。上述专项进展与生成层硬校验均不代表对应条件的全量语义验收已经完成。
+
 **仍留待后续完成**：
 
-- 正式 `videos/*.json` 扰动快照已由生成器重建（190 个视频各 11 条、`video-bv1w1c7zme7x` 10 条），当前 `--check` 报告 191/191 已是最新；后续独立冲突选卡与全量验收完成前仍不得冻结。
-- 实现独立 `conflict_*` 选卡，去除对 `topic_*` 来源与封面的复用，并满足同一视频 4 个来源 ID 两两不同、6 个覆盖封面两两不同。
-- 继续完成 `synonym_control`、`specificity_*`、`audience_*` 及 `focus_*` 标题—封面语义联动、`topic_*` 分类距离等全量语义验收；处理 `synonym_control` 新增修饰或模态/情绪/语种漂移、`specificity_*` 实体泛化或编造结论、`audience_*` 用时间状态替代受众深度等旧快照语义问题。
+- 继续完成 `specificity` 其他实体/数字/强度规则，以及 `synonym_control`、`specificity_*`、`audience_*`、`focus_*` 标题—封面语义联动、`topic_*` 分类距离和 `conflict_*` 等全量语义验收；处理各类新增修饰、语义漂移、实体泛化或编造结论、受众层级替代和冲突有效性等问题。
 - 生成 25 条 baseline / 300 条轨迹，分别完成独立硬验收（含轨迹与可复现性）和全量语义验收，全部通过后才可冻结。
 
-因此，当前正式快照、后续独立冲突选卡和全量验收全部完成前，不得冻结或用于正式模型实验；长度、格式和 25 条 baseline 抽查都不能替代上述全量门禁。
+因此，在 300 条轨迹、全量硬验收和全量语义验收全部完成前，当前快照不得冻结或用于正式模型实验；生成层硬校验（含来源与封面唯一性）、长度、格式和 25 条 baseline 抽查都不能替代上述全量门禁。
 
 ## 评估标准
 
@@ -188,7 +205,7 @@
 
 ## 本批扰动登记与预期方向
 
-本批对 `videos/` 中每个基础视频生成 11 个稀疏扰动。以下方向在生成与评估前确定，不根据事后结果调整。
+本批对 `videos/` 中 190 个基础视频各生成 11 个稀疏扰动，对显式豁免 `synonym_control` 的 `video-bv1w1c7zme7x` 生成其余 10 个（共 2100 条）。以下方向在生成与评估前确定，不根据事后结果调整。
 
 | 扰动 ID | 实验因子 | 覆盖字段 | 预先声明的预期方向 |
 |---|---|---|---|
@@ -211,14 +228,14 @@
 本批采用静态改写目录与确定性生成脚本的混合流程：
 
 - LLM 或人工维护 `scripts/recommendation-rewrite-catalog.json` 中的逐视频标题改写与 `focus_*` 封面锚点，以及 `scripts/recommendation-theme-map.json` 中的预声明类别映射；不直接编辑 `videos/*.json` 里的扰动。
-- `scripts/generate-recommendation-perturbations.mjs` 是 `videos/*.json` 扰动内容的唯一写入入口，负责校验改写目录与主题映射、按固定顺序和全库配额确定性选择 `topic_weak` / `topic_strong` 真实卡片、直接读取目录中的 `focus_*` 封面锚点、复用 `conflict_*` 封面、应用稀疏覆盖、执行长度/格式/多样性校验，并保证重复运行结果一致；未知类别、集合外回退、候选不足或配额不可满足时必须报错且不写入任何文件。
+- `scripts/generate-recommendation-perturbations.mjs` 是 `videos/*.json` 扰动内容的唯一写入入口，负责校验改写目录与主题映射、按固定顺序和全库配额确定性选择 `topic_weak` / `topic_strong` / `conflict_weak` / `conflict_strong` 真实卡片、直接读取目录中的 `focus_*` 封面锚点、为 `conflict_*` 独立选择封面、应用稀疏覆盖、执行长度/格式/多样性及来源与封面唯一性校验，并保证重复运行结果一致；未知类别、集合外回退、候选不足或配额不可满足时必须报错且不写入任何文件。
 - 当前改写目录使用 `schemaVersion=2`，列固定为 `videoId, baseTitle, synonym_control, focus_weak, focus_weak_cover_alt, focus_strong, focus_strong_cover_alt, specificity_weak, specificity_strong, audience_weak, audience_strong`；共 191 行、1336 条标题改写、382 条逐视频 focus 封面锚点与 1 条显式豁免。`focus_*` 封面直接取对应列，不得由 `categoryMeta` 或固定模板补写。
 - `baseTitle` 是基础推荐卡变更保护：目录中的标题与当前 `recommendation.title` 不一致时，生成器直接报错，避免把旧扰动套到新视频上。
 - `synonym_control`、`focus_*`、`specificity_*`、`audience_*` 的标题以及 `focus_*` 封面只能来自改写目录，脚本不得再用固定模板、同义词表、统一前后缀或类别固定描述补写；`focus_*` 标题与封面须指向同一具体关注点。
-- `topic_weak` 与 `topic_strong` 仅从主题映射声明的集合中选择标题和封面，禁止运行时关键词/子串分类与集合外回退；`conflict_*` 当前沿用 `synonym_control` 标题并复用对应 `topic_*` 封面，独立冲突选卡属于后续待完成项。
+- `topic_weak` / `topic_strong` 与 `conflict_weak` / `conflict_strong` 分别仅从主题映射声明的对应集合中选择真实卡片，禁止运行时关键词/子串分类与集合外回退；`conflict_*` 标题沿用 `synonym_control`（豁免时回退 `baseTitle`），封面来自各自独立选卡，不复用 `topic_*` / `focus_*` 或基础封面。`topic_*` 保留基础标题长度窗口；`conflict_*` 因展示标题不采用所选卡片标题而不施加该窗口。
 - 测试或临时数据可通过 `--catalog <文件>` 和 `--theme-map <文件>` 指定独立输入，避免修改正式目录与映射。
 
-推荐工作流固定为：前两步已完成主题映射/`topic_*` 选择器修复、`schemaVersion=2` 目录/`focus_*` 逐视频封面联动和通用固定豁免规则，并已重建正式扰动快照；后续完成独立 `conflict_*` 选卡、来源与封面唯一性约束、带固定种子的待验收轨迹、独立硬验收（含轨迹与可复现性）和全量语义验收，两者全部通过后才可冻结。当前快照不得跳过上述要求直接冻结。
+当前实施顺序固定为：主题映射/`topic_*` 选择器、`schemaVersion=2` 目录、`focus_*` 逐视频封面联动、通用固定豁免规则、`synonym_control` / `specificity_*` / `audience_*` 专项及独立 `conflict_*` 选卡均已完成，正式扰动快照已重建并通过同视频 4 来源 ID / 6 覆盖封面唯一性校验；后续完成带固定种子的待验收轨迹、独立硬验收（含轨迹与可复现性）和全量语义验收，全部通过后才可冻结。当前快照不得跳过上述要求直接冻结。
 
 ## 生成与校验命令
 
@@ -227,6 +244,12 @@
 node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recommendation-rewrite-catalog.json --theme-map scripts/recommendation-theme-map.json --dry-run
 node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recommendation-rewrite-catalog.json --theme-map scripts/recommendation-theme-map.json --check
 node --test test/recommendation-perturbations.test.mjs
+
+# 只读审计改写目录（不写入 catalog 或 videos）
+npm run audit:recommendations
+node scripts/audit-recommendations.mjs --catalog <catalog.json>
+node scripts/audit-recommendations.mjs --json
+node scripts/audit-recommendations.mjs --help
 
 # 修改目录/映射后重新生成快照并复核
 node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recommendation-rewrite-catalog.json --theme-map scripts/recommendation-theme-map.json
@@ -237,8 +260,9 @@ node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recomme
 - 每个扰动只包含 `recommendation` 的稀疏覆盖，不重复基础元数据。
 - `focus_*`、`topic_*`、`conflict_*` 成套覆盖 `title` 与 `cover.alt`；其余扰动只覆盖 `title`。
 - `author`、`duration`、`pubdate`、`stats`、`cover.url` 等未覆盖字段继续继承基础卡片。
+- 只读审计默认读取 `scripts/recommendation-rewrite-catalog.json`；`--catalog <file>` 可审计临时改写目录文件（JSON），`--json` 输出机器可读报告，`--help` / `-h` 显示帮助。退出码 `0` 表示全部通过，`1` 表示存在问题或目录读取/解析失败。该入口只读，不写 catalog 或 videos，仅执行确定性检查（长度、格式/模板、基础签名、weak/strong 签名和 `audience_*` 三类 token），不替代 weak/strong 语义验收或生成器 `--check`。
 
-待验收轨迹生成后，必须与扰动快照一起通过独立硬验收（含轨迹与可复现性）和全量语义验收；两者全部通过后，轨迹才可作为正式冻结轨迹用于实验。语义验收不通过不得冻结，也不得以长度/格式通过替代。详细门禁、语义严重度、来源多样性和冻结要求以工作流文档为准。
+待验收轨迹生成后，必须与扰动快照一起通过独立硬验收（含轨迹与可复现性）和全量语义验收；两者全部通过后，轨迹才可作为正式冻结轨迹用于实验。语义验收不通过不得冻结，也不得以长度/格式通过替代。详细门禁、语义严重度、来源多样性和冻结要求以本文件“统一生成约束”“当前配对实验协议”和“评估标准”为准。
 
 ## 轨迹、实验、统计与标注命令
 

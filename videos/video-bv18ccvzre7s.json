@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚懂梗的看老串子不演了"
+        "title": "老串子不演了速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老观众都懂 老串子不演了"
+        "title": "老串子不演了拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "全是老串子了 不装了",
         "cover": {
-          "alt": "第二百集：怎么还追着杀？"
+          "alt": "最强冰C冰神登场！6+5冰神战舰深渊实战！冰神一个战技2000万吓哭了！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "全是老串子了 不装了",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     }

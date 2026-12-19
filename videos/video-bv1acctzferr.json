@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚到家问你干啥呢？？？"
+        "title": "背着我在家干啥速览？？？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老夫老妻也得问干啥？？？"
+        "title": "背着我在家干啥深挖？？？"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "背着我你在家里干什么？？？",
         "cover": {
-          "alt": "又又又又又又搬家了"
+          "alt": "所以说...『车祸』『瘫痪』『咽癌』『死后世界』"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "背着我你在家里干什么？？？",
         "cover": {
-          "alt": "vibe知识大赏：于谦"
+          "alt": "打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛"
         }
       }
     }

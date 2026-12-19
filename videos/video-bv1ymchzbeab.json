@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "传了很多年的高端矿泉水究竟多好喝？"
+        "title": "网上流传多年的高端矿泉水到底有多好喝？"
       }
     },
     "focus_weak": {
@@ -74,27 +74,27 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "第一次喝高端矿泉水，到底有多好喝？"
+        "title": "网传多年的高端矿泉水速览，到底有多好喝？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "常喝矿泉水的人评高端款，到底有多好喝？"
+        "title": "网传多年的高端矿泉水细拆，到底有多好喝？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "传了很多年的高端矿泉水究竟多好喝？",
+        "title": "网上流传多年的高端矿泉水到底有多好喝？",
         "cover": {
-          "alt": "东京，可能是全球最图一乐的城市..."
+          "alt": "29楼惊现社恐猫？一言不合就要跳楼！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "传了很多年的高端矿泉水究竟多好喝？",
+        "title": "网上流传多年的高端矿泉水到底有多好喝？",
         "cover": {
-          "alt": "【CS2】优雅 永不过时 #081"
+          "alt": "【鸣潮】4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约"
         }
       }
     }

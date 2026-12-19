@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "你的游戏出漏洞了！千万别相信这里的实体！【A Breach Happened[4]】"
+        "title": "你的游戏出漏洞了！不要相信这里的实体！【A Breach Happened[4]】"
       }
     },
     "focus_weak": {
@@ -74,27 +74,27 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚进游戏就发现漏洞！新手别相信这里的实体！【A Breach Happened[4]】"
+        "title": "你的游戏出现漏洞，速览一下！不要相信这里的实体！【A Breach Happened[4]】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "玩过不少游戏也遇到漏洞！老手也别信这里的实体！【A Breach Happened[4]】"
+        "title": "你的游戏出现漏洞！不要相信这里的实体，细拆异常现象！【A Breach Happened[4]】"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "你的游戏出漏洞了！千万别相信这里的实体！【A Breach Happened[4]】",
+        "title": "你的游戏出漏洞了！不要相信这里的实体！【A Breach Happened[4]】",
         "cover": {
-          "alt": "【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？"
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "你的游戏出漏洞了！千万别相信这里的实体！【A Breach Happened[4]】",
+        "title": "你的游戏出漏洞了！不要相信这里的实体！【A Breach Happened[4]】",
         "cover": {
-          "alt": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈"
+          "alt": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
         }
       }
     }

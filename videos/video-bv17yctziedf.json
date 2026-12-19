@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚进这个服务器就遇虚空蔓延,你居然闯进来了"
+        "title": "虚空蔓延这个服务器,你闯入这里的前情速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "熟悉服务器的人看虚空蔓延,你竟闯进来了"
+        "title": "虚空蔓延这个服务器,你闯入这里的细节拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "虚空已经蔓延到这个服务器,可你闯进了这里",
         "cover": {
-          "alt": "【绝区零/小动画】三等分的小挽昼"
+          "alt": "循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "虚空已经蔓延到这个服务器,可你闯进了这里",
         "cover": {
-          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
+          "alt": "冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活"
         }
       }
     }

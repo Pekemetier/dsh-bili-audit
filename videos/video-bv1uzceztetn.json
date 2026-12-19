@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚玩时每升一级就换世界版本！"
+        "title": "每升一级，我的世界版本切换速览！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老玩家每升一级就换我的世界版本！"
+        "title": "每升一级，细拆我的世界版本切换！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "每升一级，就换一个我的世界版本！",
         "cover": {
-          "alt": "【绝区零/小动画】三等分的小挽昼"
+          "alt": "游乐王子，但是霍格沃茨交换生"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "每升一级，就换一个我的世界版本！",
         "cover": {
-          "alt": "原地跑4.0现场版震撼首发"
+          "alt": "💓这样能满足你恋爱的条件吗💓"
         }
       }
     }

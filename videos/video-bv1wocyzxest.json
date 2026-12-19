@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚入坑想看明日方舟狙击对决"
+        "title": "假如明日方舟有狙击1v1赛，速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老玩家想看明日方舟狙击1v1赛"
+        "title": "假如明日方舟有狙击1v1赛，拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "假如明日方舟办狙击1v1锦标赛",
         "cover": {
-          "alt": "假小子烁：「週末切りに行くか 」"
+          "alt": "纯爱VS.病娇"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "假如明日方舟办狙击1v1锦标赛",
         "cover": {
-          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
+          "alt": "又上了妈妈的当"
         }
       }
     }

@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新人又又又又搬家了"
+        "title": "又又又又又又搬家的速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老住户又又又又搬家了"
+        "title": "又又又又又又搬家的拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "又又又又又搬家了",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "又又又又又搬家了",
         "cover": {
-          "alt": "植2小球对决合集。"
+          "alt": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
         }
       }
     }

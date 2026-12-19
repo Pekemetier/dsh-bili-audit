@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "给新人看的成女合集"
+        "title": "成女合集亮点速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老粉收藏的成女合集"
+        "title": "成女合集细节拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "谁点的成女合集",
         "cover": {
-          "alt": "谁握手快谁吃肉干！"
+          "alt": "“本该如此”"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "谁点的成女合集",
         "cover": {
-          "alt": "又又又又又又搬家了"
+          "alt": "【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
         }
       }
     }

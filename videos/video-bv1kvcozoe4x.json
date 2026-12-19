@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "“刚 接 触 建 模”"
+        "title": "“ 建 模 速 览 ”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "“熟 悉 建 模 后 看”"
+        "title": "“ 建 模 拆 解 ”"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "“ 夯 级 的 建 模 ”",
         "cover": {
-          "alt": "这种文物真的存在吗..."
+          "alt": "第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "“ 夯 级 的 建 模 ”",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+          "alt": "良子人设翻车，娟儿算盘落空，大胃带因何偷偷减肥？"
         }
       }
     }

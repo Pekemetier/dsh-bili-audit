@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚看假小子烁：「週末剪发 」"
+        "title": "假小子烁速览：「週末切りに行くか 」"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "再看假小子烁：「週末去剪头发 」"
+        "title": "假小子烁拆解：「週末切りに行くか 」"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "假小子烁：「週末に散髪するか 」",
         "cover": {
-          "alt": "挖矿回来发现兄弟已经建好冢了"
+          "alt": "每升一级，就切换我的世界版本！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "假小子烁：「週末に散髪するか 」",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事"
         }
       }
     }

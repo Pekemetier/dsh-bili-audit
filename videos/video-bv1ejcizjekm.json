@@ -64,29 +64,29 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "我的世界遇上世界盒子，到底会变成哪个世界？"
+        "title": "我的世界进入世界盒子的世界而不是我的世界的世界，会怎样？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "用我的世界进入世界盒子里的世界，而不是原版世界？"
+        "title": "用我的世界进入世界盒子里的世界，而不是我的世界的世界？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚接触世界盒子的玩家，能用我的世界进入其中吗？"
+        "title": "我的世界进入世界盒子这件事速览，两个世界怎么互通？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "玩熟世界盒子和我的世界后，再看两个世界怎么互通？"
+        "title": "用我的世界进入世界盒子的世界后，两界互通方式拆解？"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "用我的世界进入世界盒子而非我的世界的世界？",
         "cover": {
-          "alt": "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
+          "alt": "《赛博朋克：Night City Stories》 | 官方预告"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "用我的世界进入世界盒子而非我的世界的世界？",
         "cover": {
-          "alt": "辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
+          "alt": "我可以不远千里去见你 我想如果能见面的话 在乎的话 时间算什么 距离又算什么 只要你说能外出 凌晨的路我也去 天南地北我都去找你.#星际导航 #高德地图"
         }
       }
     }

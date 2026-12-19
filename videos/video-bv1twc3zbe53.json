@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "路人看植物发射子弹"
+        "title": "植物发射特殊子弹概览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看植物特殊子弹"
+        "title": "植物发射特殊子弹拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "当植物射出特殊子弹",
         "cover": {
-          "alt": "背着我在家干什么？？？"
+          "alt": "玲珑灭灯了，你现在开心了吧！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "当植物射出特殊子弹",
         "cover": {
-          "alt": "又上了妈妈的当"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     }

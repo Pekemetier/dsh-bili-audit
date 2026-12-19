@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "逆天瞬移直接秒杀！？"
+        "title": "逆天瞬移秒掉！？"
       }
     },
     "focus_weak": {
@@ -74,27 +74,27 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚看瞬移秒杀！？"
+        "title": "离谱瞬移秒杀速览！？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老玩家看瞬移秒杀！？"
+        "title": "离谱瞬移秒杀拆解！？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "逆天瞬移直接秒杀！？",
+        "title": "逆天瞬移秒掉！？",
         "cover": {
-          "alt": "《B语言猜词》"
+          "alt": "cos仿妆系列:圣诞老人"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "逆天瞬移直接秒杀！？",
+        "title": "逆天瞬移秒掉！？",
         "cover": {
-          "alt": "又上了妈妈的当"
+          "alt": "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】"
         }
       }
     }

@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚看结束，其实才开头....."
+        "title": "结束其实才开头，速览....."
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "追熟才懂，结束也是新开始....."
+        "title": "结束其实才开头，拆解....."
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "当你以为一切都已结束时.....",
         "cover": {
-          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
+          "alt": "《向南》动画    happywan漫画分镜"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "当你以为一切都已结束时.....",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
         }
       }
     }

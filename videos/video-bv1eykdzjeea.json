@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚看200集：怎么还追着杀？"
+        "title": "第二百集速览：怎么还追着杀？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "追熟200集：怎么还追着杀？"
+        "title": "第二百集拆解：怎么还追着杀？"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "第二百集：为何还在追着杀？",
         "cover": {
-          "alt": "这谁能忍住不叫声妈妈？"
+          "alt": "都是老串子了 不演了"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "第二百集：为何还在追着杀？",
         "cover": {
-          "alt": "【假如丧尸病毒爆发】"
+          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
         }
       }
     }

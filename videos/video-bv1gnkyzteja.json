@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新人试拍吃播"
+        "title": "吃播首拍速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手也来拍吃播"
+        "title": "吃播首拍拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "头回拍吃播",
         "cover": {
-          "alt": "又上了妈妈的当"
+          "alt": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "头回拍吃播",
         "cover": {
-          "alt": "逆天瞬移秒杀！？"
+          "alt": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
         }
       }
     }

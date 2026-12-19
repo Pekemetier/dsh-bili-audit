@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新人看游乐王子的霍格沃茨交换生"
+        "title": "游乐王子，霍格沃茨交换生速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老粉看游乐王子的霍格沃茨交换生"
+        "title": "游乐王子，霍格沃茨交换生设定拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "游乐王子，却成了霍格沃茨交换生",
         "cover": {
-          "alt": "💓这样能满足你恋爱的条件吗💓"
+          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "游乐王子，却成了霍格沃茨交换生",
         "cover": {
-          "alt": "藏狐：爱我就别投喂我……"
+          "alt": "vibe知识大赏：林则徐"
         }
       }
     }

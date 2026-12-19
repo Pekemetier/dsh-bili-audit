@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "菜鸟见大肥鱼不爽看你"
+        "title": "瞥见大肥鱼不爽地看着你"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老粉见大肥鱼不爽看你"
+        "title": "端详大肥鱼不爽地看着你"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "大肥鱼不高兴地盯着你",
         "cover": {
-          "alt": "又又又又又又搬家了"
+          "alt": "放假前最后的晚餐"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "大肥鱼不高兴地盯着你",
         "cover": {
-          "alt": "纯爱VS.病娇"
+          "alt": "赛车美少女！全新竞速二游《无限速》能不能火？"
         }
       }
     }

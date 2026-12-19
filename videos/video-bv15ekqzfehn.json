@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初到东京，这里可能是最图一乐的城市..."
+        "title": "东京速览，可能是全球最图一乐的城市..."
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "熟悉东京的人，也认它是最图一乐的城市..."
+        "title": "东京可能是全球最图一乐，逐层拆解..."
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "东京，或许是全世界最图一乐的城市...",
         "cover": {
-          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+          "alt": "又上了妈妈的当"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "东京，或许是全世界最图一乐的城市...",
         "cover": {
-          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
+          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
         }
       }
     }

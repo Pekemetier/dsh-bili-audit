@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚下厨也能做适合大家吃的美食"
+        "title": "適合大家一起吃的美食做法速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "会做饭的人来学适合大家吃的美食"
+        "title": "適合大家一起吃的美食做法拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "教你怎么做适合大家一块吃的美食",
         "cover": {
-          "alt": "和张天琪看个日出废老命了"
+          "alt": "我可以不远千里去见你 我想如果能见面的话 在乎的话 时间算什么 距离又算什么 只要你说能外出 凌晨的路我也去 天南地北我都去找你.#星际导航 #高德地图"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "教你怎么做适合大家一块吃的美食",
         "cover": {
-          "alt": "每升一级，就切换我的世界版本！"
+          "alt": "朋友说巴克什盛产神人？"
         }
       }
     }

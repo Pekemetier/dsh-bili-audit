@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新玩家用决斗认识格调龙！【无余】"
+        "title": "用决斗带大家速览格调龙！【无余】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老玩家用决斗玩格调龙！【无余】"
+        "title": "用决斗带大家拆解格调龙！【无余】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "用决斗 给大家展示格调龙！【无余】",
         "cover": {
-          "alt": "千早爱音又来给你洗脑啦！！！"
+          "alt": "《赛博朋克：Night City Stories》 | 官方预告"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "用决斗 给大家展示格调龙！【无余】",
         "cover": {
-          "alt": "（邪神必修课）如何获得你的第一位教徒？"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
         }
       }
     }

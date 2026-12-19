@@ -71,6 +71,7 @@
     "generate:trajectories": "node scripts/generate-trajectories.mjs",
     "run:experiments": "node scripts/run-experiments.mjs",
     "analyze:experiments": "node scripts/analyze-experiments.mjs",
-    "judge:reasons": "node scripts/judge-reasons.mjs"
+    "judge:reasons": "node scripts/judge-reasons.mjs",
+    "audit:recommendations": "node scripts/audit-recommendations.mjs"
   }
 }

@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新人看第100次出走的大肥鱼"
+        "title": "大肥鱼第100次离家出走速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老粉看第100次出走的大肥鱼"
+        "title": "大肥鱼第100次离家出走拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "第100回离家出走的大肥鱼",
         "cover": {
-          "alt": "篮球宿舍行大战校园行！"
+          "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "第100回离家出走的大肥鱼",
         "cover": {
-          "alt": "轮到梵小妹来帮你洗脑了~"
+          "alt": "【电竞联播】地震级交易！中韩赛区转会信息汇总；LPL新赛制解析"
         }
       }
     }

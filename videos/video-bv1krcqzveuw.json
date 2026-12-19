@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "⚡刚听“这才是《AIZO》的原版MV！”⚡"
+        "title": "⚡“速览《AIZO》原版MV亮点！”⚡"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "⚡再听“这才是《AIZO》的原版MV！”⚡"
+        "title": "⚡“拆解《AIZO》原版MV细节！”⚡"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "⚡“这就是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "【CS2】优雅 永不过时 #081"
+          "alt": "当所有生物都穿上了无尽贪婪装备！我该如何生存 我的世界"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "⚡“这就是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
+          "alt": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
         }
       }
     }

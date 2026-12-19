@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新人又遇新欢！"
+        "title": "再遇新欢速览！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老友又遇新欢！"
+        "title": "再遇新欢拆解！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "又碰新欢！",
         "cover": {
-          "alt": "晚安，麻枝准"
+          "alt": "又又又又又又搬家了"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "又碰新欢！",
         "cover": {
-          "alt": "第一次拍吃播"
+          "alt": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
         }
       }
     }

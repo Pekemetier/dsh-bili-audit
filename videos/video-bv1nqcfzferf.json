@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "晚安啦，麻枝准"
+        "title": "麻枝准，晚安"
       }
     },
     "focus_weak": {
@@ -74,27 +74,27 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚听晚安，麻枝准"
+        "title": "晚安，速览麻枝准"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老粉晚安，麻枝准"
+        "title": "晚安，深聊麻枝准"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "晚安啦，麻枝准",
+        "title": "麻枝准，晚安",
         "cover": {
-          "alt": "纯爱VS.病娇"
+          "alt": "良子人设翻车，娟儿算盘落空，大胃带因何偷偷减肥？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "晚安啦，麻枝准",
+        "title": "麻枝准，晚安",
         "cover": {
-          "alt": "第一次拍吃播"
+          "alt": "第二百集：怎么还追着杀？"
         }
       }
     }

@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "小白看《白银之城》1.0版PV | 焚尽灰姑娘"
+        "title": "《白银之城》1.0版本PV速览 | 焚尽灰姑娘"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老玩家看《白银之城》1.0版PV | 焚尽灰姑娘"
+        "title": "《白银之城》1.0版本PV拆解 | 焚尽灰姑娘"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "《白银之城》1.0版PV | 焚尽灰姑娘",
         "cover": {
-          "alt": "《灭霸：黄金宝藏》2026.【AI全民制作人】"
+          "alt": "当你以为一起都结束时....."
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "《白银之城》1.0版PV | 焚尽灰姑娘",
         "cover": {
-          "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
+          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
         }
       }
     }

@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "首次去凶宅拍照，记得小心自己身后！"
+        "title": "凌晨凶宅拍照速览，记得小心身后！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "常拍凶宅的老手也请小心自己身后！"
+        "title": "凌晨凶宅拍照细节拆解，请小心自己身后！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "凌晨去凶宅拍照的时候，请留意自己背后！",
         "cover": {
-          "alt": "虚空已然蔓延这个服务器,而你闯入了这里"
+          "alt": "用我的世界进入世界盒子的世界而不是我的世界的世界？"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "凌晨去凶宅拍照的时候，请留意自己背后！",
         "cover": {
-          "alt": "你 到 底 有 几 个 妈 妈？！"
+          "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
         }
       }
     }

@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "谁握手更快谁拿肉干！"
+        "title": "谁握手快谁拿肉干！"
       }
     },
     "focus_weak": {
@@ -74,27 +74,27 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新人比握手快抢肉干！"
+        "title": "握手快才吃肉干，速览！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手比握手快抢肉干！"
+        "title": "握手快才吃肉干，拆解！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "谁握手更快谁拿肉干！",
+        "title": "谁握手快谁拿肉干！",
         "cover": {
-          "alt": "朋友说巴克什盛产神人？"
+          "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "谁握手更快谁拿肉干！",
+        "title": "谁握手快谁拿肉干！",
         "cover": {
-          "alt": "🐕莫菲丝的入职测试？🥺"
+          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
         }
       }
     }

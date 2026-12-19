@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚接触审稿看这玄学仪式"
+        "title": "审稿，玄学仪式速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老审稿人都懂这玄学仪式"
+        "title": "审稿，玄学仪式拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "审稿，像一场玄学仪式",
         "cover": {
-          "alt": "vibe知识大赏：林则徐"
+          "alt": "打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "审稿，像一场玄学仪式",
         "cover": {
-          "alt": "【洛天依原创曲】鸦"
+          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
         }
       }
     }

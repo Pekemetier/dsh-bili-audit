@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "上过妈妈当的人来看"
+        "title": "又上妈妈的当速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "总上妈妈当的更该看"
+        "title": "又上妈妈的当拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "又中了妈妈的圈套",
         "cover": {
-          "alt": "喵喵喵喵喵！"
+          "alt": "大肥鱼不爽地看着你"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "又中了妈妈的圈套",
         "cover": {
-          "alt": "纯爱VS.病娇"
+          "alt": "【绝区零/小动画】三等分的小挽昼"
         }
       }
     }

@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "第一次等放假前晚餐"
+        "title": "放假前最后晚餐速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老员工盼放假前晚餐"
+        "title": "放假前最后晚餐拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "放假前最后一顿晚餐",
         "cover": {
-          "alt": "大肥鱼不爽地看着你"
+          "alt": "第100次离家出走的大肥鱼"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "放假前最后一顿晚餐",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "《巫师 4》— 危世将至 | The Game Awards 2026 预告片"
         }
       }
     }

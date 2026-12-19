@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初遇藏狐：爱我就别喂……"
+        "title": "藏狐速览：爱我就别投喂我……"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "懂藏狐的：爱我就别投喂……"
+        "title": "藏狐详解：爱我就别投喂我……"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "藏狐：真爱我就别再投喂了……",
         "cover": {
-          "alt": "篮球宿舍行大战校园行！"
+          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "藏狐：真爱我就别再投喂了……",
         "cover": {
-          "alt": "猜 猜 我 是 谁?【动画】"
+          "alt": "纯爱VS.病娇"
         }
       }
     }

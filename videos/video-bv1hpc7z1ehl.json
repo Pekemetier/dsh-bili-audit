@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "这种文物难道真的存在..."
+        "title": "这类文物真的存在吗..."
       }
     },
     "focus_weak": {
@@ -74,27 +74,27 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "这文物真存在吗，刚看见..."
+        "title": "这种文物真存在吗，速览..."
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "考据后问这文物真存在吗..."
+        "title": "这种文物真存在吗，细拆..."
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "这种文物难道真的存在...",
+        "title": "这类文物真的存在吗...",
         "cover": {
-          "alt": "“ 夯 级 建 模 ”"
+          "alt": "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "这种文物难道真的存在...",
+        "title": "这类文物真的存在吗...",
         "cover": {
-          "alt": "🐕莫菲丝的入职测试？🥺"
+          "alt": "《白银之城》1.0版本PV | 焚尽灰姑娘"
         }
       }
     }

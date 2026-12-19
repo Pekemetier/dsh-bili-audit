@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "💓刚恋爱的人，这样满足条件吗💓"
+        "title": "💓速览这些恋爱条件，能满足吗💓"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "💓恋爱老手看，这样条件能接受吗💓"
+        "title": "💓细拆这些恋爱条件，能接受吗💓"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "💓这些能满足你的恋爱条件吗💓",
         "cover": {
-          "alt": "藏狐：爱我就别投喂我……"
+          "alt": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "💓这些能满足你的恋爱条件吗💓",
         "cover": {
-          "alt": "千早爱音又来给你洗脑啦！！！"
+          "alt": "有一只 芙宁娜 在草坪上【动画】"
         }
       }
     }

@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "🍷刚看『酒酒酒鬼の酒诡』🍷"
+        "title": "🍷『酒酒酒鬼の酒诡』速览🍷"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "🍷酒友看『酒酒酒鬼酒诡』🍷"
+        "title": "🍷『酒酒酒鬼の酒诡』拆解🍷"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "🍷『酒酒酒鬼的诡酒』🍷",
         "cover": {
-          "alt": "【假如丧尸病毒爆发】"
+          "alt": "千早爱音又来给你洗脑啦！！！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "🍷『酒酒酒鬼的诡酒』🍷",
         "cover": {
-          "alt": "篮球宿舍行大战校园行！"
+          "alt": "刘备：我这一生都在往前走，却总是忍不住回头"
         }
       }
     }

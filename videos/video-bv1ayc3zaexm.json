@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "带新人看【两只沈梦溪】"
+        "title": "我约到【两只沈梦溪】速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老玩家约到【两只沈梦溪】"
+        "title": "我约到【两只沈梦溪】拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "我把【两只沈梦溪】约到了",
         "cover": {
-          "alt": "《全网最不缺素材之人》"
+          "alt": "【绝区零/小动画】三等分的小挽昼"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "我把【两只沈梦溪】约到了",
         "cover": {
-          "alt": "第100次离家出走的大肥鱼"
+          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
         }
       }
     }

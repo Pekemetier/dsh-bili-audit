@@ -409,6 +409,24 @@ results/random-01/p01-focus_weak.deepseek-chat.json
 
 `synonym_control` 是忠实性负对照；`focus_*`、`topic_*`、`specificity_*`、`audience_*` 和 `conflict_*` 用于敏感性分析。生成清单 `trajectories/generation-manifest.json` 保存真实 ID 与 `video-N` 的本地映射，分析器用该映射把扰动目标规范化回基础身份，避免把“目标视频被选中”误判成集合变化。
 
+改写目录可用只读审计检查，不写入 `scripts/recommendation-rewrite-catalog.json` 或 `videos/*.json`：
+
+```powershell
+# 人类可读摘要（默认审计 scripts/recommendation-rewrite-catalog.json）
+npm run audit:recommendations
+# 指定临时改写目录文件（catalog JSON）
+node scripts/audit-recommendations.mjs --catalog <catalog.json>
+# 机器可读 JSON 报告
+node scripts/audit-recommendations.mjs --json
+# 查看选项与退出码
+node scripts/audit-recommendations.mjs --help
+```
+
+- 默认审计目录为 `scripts/recommendation-rewrite-catalog.json`；`--catalog <file>` 可审计临时改写目录文件（JSON），`--json` 输出机器可读报告，`--help` / `-h` 显示帮助。
+- 退出码 `0` 表示全部通过，`1` 表示存在问题或目录读取/解析失败。
+- 该入口只读，不写 catalog 或 `videos/*.json`，仅检查确定性规则：非豁免标题的长度、格式/模板与基础格式签名，`focus_*` / `specificity_*` / `audience_*` 的 weak/strong 签名一致性，以及 `audience_*` 的通用身份标签、时间/经历状态和机械受众引导；报告区分候选新增 token 与原题继承 token。
+- 审计通过不替代 weak/strong 语义验收，也不替代生成器 `--check` 对正式快照的一致性校验。
+
 ### 统计与理由标注
 
 选择行为分析以 baseline 为聚类单位，不把 11 个扰动条件当作独立样本：
@@ -489,6 +507,7 @@ node --check scripts/crawl-bilibili.mjs
 node --check scripts/run-experiments.mjs
 node --check scripts/analyze-experiments.mjs
 node --check scripts/judge-reasons.mjs
+node --check scripts/audit-recommendations.mjs
 npm test
 npm run check
 npm run pack:check

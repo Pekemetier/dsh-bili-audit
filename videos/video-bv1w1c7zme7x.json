@@ -69,19 +69,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【【新粉看社会你珑姐】】"
+        "title": "【【社 会 你 珑 姐概览】】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【【老粉看社会你珑姐】】"
+        "title": "【【社 会 你 珑 姐拆解】】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【【社 会 你 珑 姐】】",
         "cover": {
-          "alt": "《鸣潮》4.0版本场景前瞻"
+          "alt": "史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！"
         }
       }
     },
@@ -89,7 +89,7 @@
       "recommendation": {
         "title": "【【社 会 你 珑 姐】】",
         "cover": {
-          "alt": "藏狐：爱我就别投喂我……"
+          "alt": "和张天琪看个日出废老命了"
         }
       }
     }

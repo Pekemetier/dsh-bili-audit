@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "玲珑灯灭了，这下你该开心了吧！"
+        "title": "玲珑灭灯了，你现在高兴了吧！"
       }
     },
     "focus_weak": {
@@ -74,27 +74,27 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚看玲珑灭灯，你现在开心了吧！"
+        "title": "玲珑灭灯速览，你现在开心了吧！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "追熟玲珑的观众问，现在开心了吧！"
+        "title": "玲珑灭灯拆解，你现在开心了吧！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "玲珑灯灭了，这下你该开心了吧！",
+        "title": "玲珑灭灯了，你现在高兴了吧！",
         "cover": {
-          "alt": "67宇宙动物园规则怪谈全集"
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "玲珑灯灭了，这下你该开心了吧！",
+        "title": "玲珑灭灯了，你现在高兴了吧！",
         "cover": {
-          "alt": "第100次离家出走的大肥鱼"
+          "alt": "万税爷开始为家族谋出路？准备做点“老钱”生意了"
         }
       }
     }

@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "“初闻本该如此”"
+        "title": "“浅谈本该如此”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "“深悟本该如此”"
+        "title": "“细拆本该如此”"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "“本就如此”",
         "cover": {
-          "alt": "晚安，麻枝准"
+          "alt": "【原神×瑞幸】喝咖啡还能拿周边，全收集一条龙/桑多涅/木偶/茶会"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "“本就如此”",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "喵喵喵喵喵！"
         }
       }
     }

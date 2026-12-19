@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚看《赛博朋克：Night City Stories》 | 官方预告"
+        "title": "《赛博朋克：Night City Stories》速览 | 官方预告"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "二刷《赛博朋克：Night City Stories》 | 官方预告"
+        "title": "《赛博朋克：Night City Stories》拆解 | 官方预告"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "《赛博朋克：Night City Stories》| 官方预告片",
         "cover": {
-          "alt": "MOSS横跨41年计划！周喆直死亡真相！《流浪地球3》片段解析！！"
+          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "《赛博朋克：Night City Stories》| 官方预告片",
         "cover": {
-          "alt": "玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】"
+          "alt": "【假如丧尸病毒爆发】"
         }
       }
     }

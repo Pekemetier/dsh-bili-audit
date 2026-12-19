@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新人挖矿回来见兄弟建好冢"
+        "title": "挖矿回来，速览兄弟建好冢的意外"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手挖矿回来见兄弟建好冢"
+        "title": "挖矿回来，细拆兄弟建好冢的反差"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "采矿回来发现兄弟已经建好坟了",
         "cover": {
-          "alt": "有一只 芙宁娜 在草坪上【动画】"
+          "alt": "《向南》动画    happywan漫画分镜"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "采矿回来发现兄弟已经建好坟了",
         "cover": {
-          "alt": "67宇宙动物园规则怪谈全集"
+          "alt": "又又又又又又搬家了"
         }
       }
     }

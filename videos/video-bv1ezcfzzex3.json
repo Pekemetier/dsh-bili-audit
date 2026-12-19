@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚了解此事的人，请为亚裔发声并关注Jacky事件。"
+        "title": "为亚裔发声，Jacky事件速览并请关注。"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "一直关注亚裔议题的人，更该盯紧Jacky事件。"
+        "title": "为亚裔发声，深层拆解Jacky事件为何值得关注。"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "替亚裔发声，盼望更多人关注Jacky事件。",
         "cover": {
-          "alt": "（邪神必修课）如何获得你的第一位教徒？"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "替亚裔发声，盼望更多人关注Jacky事件。",
         "cover": {
-          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+          "alt": "第100次离家出走的大肥鱼"
         }
       }
     }

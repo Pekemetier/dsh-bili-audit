@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "还记得入坑时那个口哨声夏天吗？🔥"
+        "title": "口哨声统治全球的夏天全貌速览，还记得吗？🔥"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "听过无数遍口哨声，还记得那年夏天吗？🔥"
+        "title": "口哨声统治全球的夏天细节拆解，还记得吗？🔥"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "还记得口哨声风靡全球的那个夏天吗？🔥",
         "cover": {
-          "alt": "当你以为一起都结束时....."
+          "alt": "纯爱VS.病娇"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "还记得口哨声风靡全球的那个夏天吗？🔥",
         "cover": {
-          "alt": "67宿舍校园跑没跑完，这下惨了"
+          "alt": "人类的名字失去间隔，像肉块无意义地堆在一起"
         }
       }
     }

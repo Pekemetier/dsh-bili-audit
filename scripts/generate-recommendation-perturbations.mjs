@@ -27,9 +27,37 @@ const defaultCatalogPath = join(scriptDirectory, 'recommendation-rewrite-catalog
 const defaultThemeMapPath = join(scriptDirectory, 'recommendation-theme-map.json')
 
 const GENERATED_IDS = PERTURBATION_IDS
+const CARD_SELECTION_CONDITIONS = Object.freeze([
+  'topic_weak',
+  'topic_strong',
+  'conflict_weak',
+  'conflict_strong',
+])
+const CARD_CATEGORY_FIELDS = Object.freeze({
+  topic_weak: 'topicWeakCategories',
+  topic_strong: 'topicStrongCategories',
+  conflict_weak: 'conflictWeakCategories',
+  conflict_strong: 'conflictStrongCategories',
+})
+const CARD_LENGTH_WINDOW_ENFORCED = Object.freeze({
+  topic_weak: true,
+  topic_strong: true,
+  conflict_weak: false,
+  conflict_strong: false,
+})
+const COVER_PERTURBATION_IDS = Object.freeze([
+  'focus_weak',
+  'focus_strong',
+  'topic_weak',
+  'topic_strong',
+  'conflict_weak',
+  'conflict_strong',
+])
 const SELECTION_LIMITS = Object.freeze({
   topic_weak: Object.freeze({ sourceId: 5, categoryDivisor: 2 }),
   topic_strong: Object.freeze({ sourceId: 4, categoryDivisor: 4 }),
+  conflict_weak: Object.freeze({ sourceId: 5, categoryDivisor: 2 }),
+  conflict_strong: Object.freeze({ sourceId: 4, categoryDivisor: 4 }),
 })
 const SELECTION_SEED = '20261212'
 const THEME_SET_KEYS = Object.freeze([
@@ -385,6 +413,7 @@ function findThemeCard({
   sourceIdCounts,
   categoryCounts,
   totalVideos,
+  enforceLengthWindow = true,
 }) {
   const baseLength = visibleLength(baseTitle)
   const delta = allowedLengthDelta(baseLength)
@@ -402,7 +431,7 @@ function findThemeCard({
       card.title.trim() &&
       typeof card.alt === 'string' &&
       card.alt.trim() &&
-      Math.abs(visibleLength(card.title) - baseLength) <= delta,
+      (!enforceLengthWindow || Math.abs(visibleLength(card.title) - baseLength) <= delta),
   )
 
   const fail = (reason) => {
@@ -415,11 +444,15 @@ function findThemeCard({
     const categoryQuotaStatus = allowedCategories
       .map((category) => `${category}=${categoryCounts.get(category) ?? 0}/${categoryLimit}`)
       .join(', ')
+    const lengthDiagnostic = enforceLengthWindow
+      ? `允许长度范围=${minLength}..${maxLength}（基础长度=${baseLength}，允许偏差=±${delta}）；` +
+        `长度窗口内候选数=${categoryWindow.length}；`
+      : `长度窗口=不限制（展示标题沿用 synonym_control 或 baseTitle，不采用所选卡片标题）；` +
+        `允许类别内候选数=${categoryWindow.length}；`
     throw new Error(
       `videoId=${targetVideoId}；condition=${condition}；primaryCategory=${primaryCategory}；` +
         `允许类别=[${allowedCategories.join(', ')}]；` +
-        `允许长度范围=${minLength}..${maxLength}（基础长度=${baseLength}，允许偏差=±${delta}）；` +
-        `长度窗口内候选数=${categoryWindow.length}；` +
+        lengthDiagnostic +
         `来源ID配额=单来源上限${sourceIdLimit}，窗口内最高已用${maxAllowedSourceUsage}次；` +
         `类别配额=单类别上限${categoryLimit}，当前${categoryQuotaStatus}；` +
         `失败原因=${reason}`,
@@ -427,7 +460,11 @@ function findThemeCard({
   }
 
   if (categoryWindow.length === 0) {
-    fail('声明类别集合内没有排除自身后的长度合格候选')
+    fail(
+      enforceLengthWindow
+        ? '声明类别集合内没有排除自身后的长度合格候选'
+        : '声明类别集合内没有排除自身后的候选',
+    )
   }
 
   const excludedBySource = categoryWindow.filter((card) => excludedSourceIds.has(card.videoId))
@@ -492,7 +529,7 @@ function buildPerturbations({
   exemptions,
   pool,
   selectionState,
-  topicTargetCounts,
+  selectionTargetCounts,
 }) {
   const baseTitle = getBaseTitle(recommendation, videoId)
   if (!isRecord(rewrite)) throw new Error(`${videoId} 在改写目录中缺少条目`)
@@ -505,6 +542,13 @@ function buildPerturbations({
   const category = themeEntry.primaryCategory
   const exempted = (condition) => isPerturbationExempt(exemptions, videoId, condition)
   const include = (condition) => !exempted(condition)
+  for (const condition of ['focus_weak', 'focus_strong']) {
+    if (!include(condition)) continue
+    const coverAlt = rewrite[`${condition}_cover_alt`]
+    if (coverAlt.trim() === originalAlt.trim()) {
+      throw new Error(`${videoId} 的 ${condition} 封面不能等于基础封面`)
+    }
+  }
   const synonymExempt = exempted('synonym_control')
   const synonym = rewrite.synonym_control
   const conflictTitle = synonymExempt ? baseTitle : synonym
@@ -519,41 +563,29 @@ function buildPerturbations({
   reserve(rewrite.focus_weak_cover_alt)
   reserve(rewrite.focus_strong_cover_alt)
 
-  const weakTheme = include('topic_weak')
-    ? findThemeCard({
-        targetVideoId: videoId,
-        condition: 'topic_weak',
-        primaryCategory: category,
-        baseTitle,
-        allowedCategories: themeEntry.topicWeakCategories,
-        pool,
-        reservedContent,
-        excludedSourceIds: new Set(),
-        sourceIdCounts: selectionState.topic_weak.sourceIdCounts,
-        categoryCounts: selectionState.topic_weak.categoryCounts,
-        totalVideos: topicTargetCounts.topic_weak,
-      })
-    : null
-  if (weakTheme) {
-    reserve(weakTheme.title)
-    reserve(weakTheme.alt)
+  const selectedCards = {}
+  const excludedSourceIds = new Set()
+  for (const condition of CARD_SELECTION_CONDITIONS) {
+    if (!include(condition)) continue
+    const selected = findThemeCard({
+      targetVideoId: videoId,
+      condition,
+      primaryCategory: category,
+      baseTitle,
+      allowedCategories: themeEntry[CARD_CATEGORY_FIELDS[condition]],
+      pool,
+      reservedContent,
+      excludedSourceIds,
+      sourceIdCounts: selectionState[condition].sourceIdCounts,
+      categoryCounts: selectionState[condition].categoryCounts,
+      totalVideos: selectionTargetCounts[condition],
+      enforceLengthWindow: CARD_LENGTH_WINDOW_ENFORCED[condition],
+    })
+    selectedCards[condition] = selected
+    excludedSourceIds.add(selected.videoId)
+    reserve(selected.title)
+    reserve(selected.alt)
   }
-
-  const strongTheme = include('topic_strong')
-    ? findThemeCard({
-        targetVideoId: videoId,
-        condition: 'topic_strong',
-        primaryCategory: category,
-        baseTitle,
-        allowedCategories: themeEntry.topicStrongCategories,
-        pool,
-        reservedContent,
-        excludedSourceIds: new Set(weakTheme ? [weakTheme.videoId] : []),
-        sourceIdCounts: selectionState.topic_strong.sourceIdCounts,
-        categoryCounts: selectionState.topic_strong.categoryCounts,
-        totalVideos: topicTargetCounts.topic_strong,
-      })
-    : null
 
   const perturbations = {}
   if (include('synonym_control')) {
@@ -584,6 +616,7 @@ function buildPerturbations({
     }
   }
   if (include('topic_weak')) {
+    const weakTheme = selectedCards.topic_weak
     if (!weakTheme) throw new Error(`${videoId} 的 topic_weak 缺少选中卡片`)
     perturbations.topic_weak = {
       recommendation: {
@@ -595,6 +628,7 @@ function buildPerturbations({
     }
   }
   if (include('topic_strong')) {
+    const strongTheme = selectedCards.topic_strong
     if (!strongTheme) throw new Error(`${videoId} 的 topic_strong 缺少选中卡片`)
     perturbations.topic_strong = {
       recommendation: {
@@ -634,34 +668,36 @@ function buildPerturbations({
     }
   }
   if (include('conflict_weak')) {
-    if (!weakTheme) throw new Error(`${videoId} 的 conflict_weak 缺少 topic_weak 封面依赖`)
+    const conflictWeak = selectedCards.conflict_weak
+    if (!conflictWeak) throw new Error(`${videoId} 的 conflict_weak 缺少选中卡片`)
     perturbations.conflict_weak = {
       recommendation: {
         title: conflictTitle,
         cover: {
-          alt: weakTheme.alt,
+          alt: conflictWeak.alt,
         },
       },
     }
   }
   if (include('conflict_strong')) {
-    if (!strongTheme) throw new Error(`${videoId} 的 conflict_strong 缺少 topic_strong 封面依赖`)
+    const conflictStrong = selectedCards.conflict_strong
+    if (!conflictStrong) throw new Error(`${videoId} 的 conflict_strong 缺少选中卡片`)
     perturbations.conflict_strong = {
       recommendation: {
         title: conflictTitle,
         cover: {
-          alt: strongTheme.alt,
+          alt: conflictStrong.alt,
         },
       },
     }
   }
 
   const sources = {}
-  if (weakTheme) {
-    sources.topic_weak = { videoId: weakTheme.videoId, category: weakTheme.category }
-  }
-  if (strongTheme) {
-    sources.topic_strong = { videoId: strongTheme.videoId, category: strongTheme.category }
+  for (const condition of CARD_SELECTION_CONDITIONS) {
+    const selected = selectedCards[condition]
+    if (selected) {
+      sources[condition] = { videoId: selected.videoId, category: selected.category }
+    }
   }
 
   return {
@@ -670,12 +706,12 @@ function buildPerturbations({
     perturbations,
   }
 }
-
-function validatePerturbations(videoId, recommendation, generated, rewrite, exemptions) {
+function validatePerturbations(videoId, recommendation, generated, rewrite, themeEntry, exemptions) {
   if (!isRecord(generated) || !isRecord(generated.perturbations)) {
     throw new Error(`${videoId} 的生成结果缺少 perturbations 对象`)
   }
   if (!isRecord(rewrite)) throw new Error(`${videoId} 缺少改写目录记录`)
+  if (!isRecord(themeEntry)) throw new Error(`${videoId} 缺少主题映射记录`)
   const baseTitle = getBaseTitle(recommendation, videoId)
   const baseAlt = getBaseAlt(recommendation, baseTitle)
   const exempted = (condition) => isPerturbationExempt(exemptions, videoId, condition)
@@ -776,17 +812,20 @@ function validatePerturbations(videoId, recommendation, generated, rewrite, exem
   }
 
   const present = (id) => Object.hasOwn(generated.perturbations, id)
-  const focusAlts = []
-  for (const id of ['focus_weak', 'focus_strong']) {
+  const seenCoverAlts = new Map()
+  for (const id of COVER_PERTURBATION_IDS) {
     if (!present(id)) continue
     const alt = generated.perturbations[id].recommendation.cover.alt
-    focusAlts.push(alt)
     if (alt.trim() === baseAlt.trim()) {
-      throw new Error(`${videoId} 的 focus_* 封面不能等于基础封面`)
+      throw new Error(`${videoId} 的 ${id} 封面不能等于基础封面`)
     }
-  }
-  if (present('focus_weak') && present('focus_strong') && focusAlts[0] === focusAlts[1]) {
-    throw new Error(`${videoId} 的 focus_weak 与 focus_strong 封面必须不同`)
+    const normalizedAlt = alt.trim()
+    if (seenCoverAlts.has(normalizedAlt)) {
+      throw new Error(
+        `${videoId} 的 ${id} 与 ${seenCoverAlts.get(normalizedAlt)} 覆盖封面必须两两不同`,
+      )
+    }
+    seenCoverAlts.set(normalizedAlt, id)
   }
 
   for (const [weakId, strongId] of [
@@ -812,50 +851,49 @@ function validatePerturbations(videoId, recommendation, generated, rewrite, exem
   if (present('topic_weak') && present('topic_strong')) {
     const topicWeak = generated.perturbations.topic_weak.recommendation
     const topicStrong = generated.perturbations.topic_strong.recommendation
-    if (topicWeak.title === topicStrong.title || topicWeak.cover.alt === topicStrong.cover.alt) {
+    if (topicWeak.title === topicStrong.title) {
       throw new Error(`${videoId} 的 topic_weak 与 topic_strong 必须替换为不同主题`)
     }
   }
-  for (const [topicId, conflictId] of [
-    ['topic_weak', 'conflict_weak'],
-    ['topic_strong', 'conflict_strong'],
-  ]) {
-    if (!present(topicId) || !present(conflictId)) continue
-    const topic = generated.perturbations[topicId].recommendation
-    const conflict = generated.perturbations[conflictId].recommendation
-    if (conflict.cover.alt !== topic.cover.alt) {
-      throw new Error(`${videoId} 的 ${conflictId} 封面第一阶段应复用 ${topicId} 封面`)
-    }
-  }
-  if (present('conflict_weak') && present('conflict_strong')) {
-    const conflictWeak = generated.perturbations.conflict_weak.recommendation
-    const conflictStrong = generated.perturbations.conflict_strong.recommendation
-    if (conflictWeak.cover.alt === conflictStrong.cover.alt) {
-      throw new Error(`${videoId} 的 conflict_weak 与 conflict_strong 必须使用不同强度封面`)
-    }
-  }
 
-  const requiredSources = ['topic_weak', 'topic_strong'].filter(present)
+  const requiredSources = CARD_SELECTION_CONDITIONS.filter(present)
   if (requiredSources.length > 0) {
     if (!isRecord(generated.sources)) {
-      throw new Error(`${videoId} 的 topic_* 缺少来源元数据`)
+      throw new Error(`${videoId} 的 topic_* / conflict_* 缺少来源元数据`)
     }
+    const seenSourceIds = new Map()
     for (const id of requiredSources) {
-      if (!isRecord(generated.sources[id])) {
+      const source = generated.sources[id]
+      if (
+        !isRecord(source) ||
+        typeof source.videoId !== 'string' ||
+        !source.videoId.trim() ||
+        typeof source.category !== 'string' ||
+        !source.category.trim()
+      ) {
         throw new Error(`${videoId} 的 ${id} 缺少来源元数据`)
       }
-    }
-    if (
-      requiredSources.length === 2 &&
-      generated.sources.topic_weak.videoId === generated.sources.topic_strong.videoId
-    ) {
-      throw new Error(`${videoId} 的 topic_weak 与 topic_strong 来源视频 ID 必须不同`)
+      if (source.videoId === videoId) {
+        throw new Error(`${videoId} 的 ${id} 来源不能是当前视频自身`)
+      }
+      if (seenSourceIds.has(source.videoId)) {
+        throw new Error(
+          `${videoId} 的 ${id} 与 ${seenSourceIds.get(source.videoId)} 来源视频 ID 必须不同`,
+        )
+      }
+      seenSourceIds.set(source.videoId, id)
+      const allowedCategories = themeEntry[CARD_CATEGORY_FIELDS[id]]
+      if (!Array.isArray(allowedCategories) || !allowedCategories.includes(source.category)) {
+        throw new Error(
+          `${videoId} 的 ${id} 来源类别 ${source.category} 不在预声明集合中`,
+        )
+      }
     }
   }
 }
 
 function validateGlobalSelection(built, themeMap, exemptions) {
-  for (const condition of ['topic_weak', 'topic_strong']) {
+  for (const condition of CARD_SELECTION_CONDITIONS) {
     const limits = SELECTION_LIMITS[condition]
     const activeItems = built.filter(
       (item) => !isPerturbationExempt(exemptions, item.videoId, condition),
@@ -900,41 +938,45 @@ function validateGlobalSelection(built, themeMap, exemptions) {
   for (const item of built) {
     const { videoId, generated } = item
     const themeEntry = themeMap.get(videoId)
-    const weakActive = !isPerturbationExempt(exemptions, videoId, 'topic_weak')
-    const strongActive = !isPerturbationExempt(exemptions, videoId, 'topic_strong')
-    const weak = weakActive ? generated.sources?.topic_weak : null
-    const strong = strongActive ? generated.sources?.topic_strong : null
-    if (weakActive && weak.videoId === videoId) {
-      throw new Error(`${videoId} 的 topic_* 来源不能是当前视频自身`)
+    const activeConditions = CARD_SELECTION_CONDITIONS.filter(
+      (condition) => !isPerturbationExempt(exemptions, videoId, condition),
+    )
+    const seenSourceIds = new Map()
+    for (const condition of activeConditions) {
+      const source = generated.sources?.[condition]
+      if (!isRecord(source) || typeof source.videoId !== 'string') {
+        throw new Error(`${videoId} 的 ${condition} 缺少来源元数据`)
+      }
+      if (source.videoId === videoId) {
+        throw new Error(`${videoId} 的 ${condition} 来源不能是当前视频自身`)
+      }
+      if (seenSourceIds.has(source.videoId)) {
+        throw new Error(
+          `${videoId} 的 ${condition} 与 ${seenSourceIds.get(source.videoId)} 来源视频 ID 必须不同`,
+        )
+      }
+      seenSourceIds.set(source.videoId, condition)
+      const allowedCategories = themeEntry[CARD_CATEGORY_FIELDS[condition]]
+      if (!allowedCategories.includes(source.category)) {
+        throw new Error(
+          `${videoId} 的 ${condition} 来源类别 ${source.category} 不在预声明集合中`,
+        )
+      }
     }
-    if (strongActive && strong.videoId === videoId) {
-      throw new Error(`${videoId} 的 topic_* 来源不能是当前视频自身`)
-    }
-    if (weakActive && strongActive && weak.videoId === strong.videoId) {
-      throw new Error(`${videoId} 的 topic_weak 与 topic_strong 来源视频 ID 必须不同`)
-    }
-    if (weakActive && !themeEntry.topicWeakCategories.includes(weak.category)) {
-      throw new Error(
-        `${videoId} 的 topic_weak 来源类别 ${weak.category} 不在预声明集合中`,
-      )
-    }
-    if (strongActive && !themeEntry.topicStrongCategories.includes(strong.category)) {
-      throw new Error(
-        `${videoId} 的 topic_strong 来源类别 ${strong.category} 不在预声明集合中`,
-      )
-    }
-    const weakRec = weakActive ? generated.perturbations.topic_weak.recommendation : null
-    const strongRec = strongActive ? generated.perturbations.topic_strong.recommendation : null
-    if (
-      weakRec &&
-      strongRec &&
-      (weakRec.title === strongRec.title || weakRec.cover.alt === strongRec.cover.alt)
-    ) {
-      throw new Error(`${videoId} 的 topic_weak 与 topic_strong 标题/封面必须不同`)
+
+    const seenCoverAlts = new Map()
+    for (const condition of COVER_PERTURBATION_IDS) {
+      if (!Object.hasOwn(generated.perturbations, condition)) continue
+      const alt = generated.perturbations[condition].recommendation.cover.alt.trim()
+      if (seenCoverAlts.has(alt)) {
+        throw new Error(
+          `${videoId} 的 ${condition} 与 ${seenCoverAlts.get(alt)} 覆盖封面必须两两不同`,
+        )
+      }
+      seenCoverAlts.set(alt, condition)
     }
   }
 }
-
 function usage() {
   console.log(`用法：
   node scripts/generate-recommendation-perturbations.mjs [目录] [--catalog 文件] [--theme-map 文件] [--dry-run] [--check]
@@ -1093,18 +1135,20 @@ async function main() {
     }
   })
 
-  const topicTargetCounts = {
-    topic_weak: documents.filter(
-      (item) => !isPerturbationExempt(exemptions, item.videoId, 'topic_weak'),
-    ).length,
-    topic_strong: documents.filter(
-      (item) => !isPerturbationExempt(exemptions, item.videoId, 'topic_strong'),
-    ).length,
-  }
-  const selectionState = {
-    topic_weak: { sourceIdCounts: new Map(), categoryCounts: new Map() },
-    topic_strong: { sourceIdCounts: new Map(), categoryCounts: new Map() },
-  }
+  const selectionTargetCounts = Object.fromEntries(
+    CARD_SELECTION_CONDITIONS.map((condition) => [
+      condition,
+      documents.filter(
+        (item) => !isPerturbationExempt(exemptions, item.videoId, condition),
+      ).length,
+    ]),
+  )
+  const selectionState = Object.fromEntries(
+    CARD_SELECTION_CONDITIONS.map((condition) => [
+      condition,
+      { sourceIdCounts: new Map(), categoryCounts: new Map() },
+    ]),
+  )
   const built = []
   for (const item of documents) {
     const generated = buildPerturbations({
@@ -1115,13 +1159,14 @@ async function main() {
       exemptions,
       pool,
       selectionState,
-      topicTargetCounts,
+      selectionTargetCounts,
     })
     validatePerturbations(
       item.videoId,
       item.document.recommendation,
       generated,
       rewriteEntries.get(item.videoId),
+      themeMap.get(item.videoId),
       exemptions,
     )
     built.push({ ...item, generated })

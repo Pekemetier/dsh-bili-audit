@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "这下轮到梵小妹给你洗脑了~"
+        "title": "轮到梵小妹来给你洗脑了~"
       }
     },
     "focus_weak": {
@@ -74,27 +74,27 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "给新人看梵小妹洗脑~"
+        "title": "梵小妹给你洗脑套路速览~"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老粉看梵小妹给你洗脑~"
+        "title": "梵小妹给你洗脑套路拆解~"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "这下轮到梵小妹给你洗脑了~",
+        "title": "轮到梵小妹来给你洗脑了~",
         "cover": {
-          "alt": "都是老串子了 不演了"
+          "alt": "【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\""
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "这下轮到梵小妹给你洗脑了~",
+        "title": "轮到梵小妹来给你洗脑了~",
         "cover": {
-          "alt": "这种文物真的存在吗..."
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     }

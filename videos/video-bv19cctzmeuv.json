@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "刚干活的看，才没偷懒呢！"
+        "title": "才...才没偷懒，速览！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老员工才懂我没偷懒呢！"
+        "title": "才...才没偷懒，拆解！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "才...才没有偷懒呢！",
         "cover": {
-          "alt": "是谁要看的成女合集"
+          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "才...才没有偷懒呢！",
         "cover": {
-          "alt": "审稿，是一场玄学仪式"
+          "alt": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
         }
       }
     }

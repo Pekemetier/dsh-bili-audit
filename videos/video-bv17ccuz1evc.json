@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "给新手看草坪上的 芙宁娜【动画】"
+        "title": "草坪上 芙宁娜 看点速览【动画】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老观众看草坪上的 芙宁娜【动画】"
+        "title": "草坪上 芙宁娜 细节拆解【动画】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "草坪上有一只 芙宁娜【动画】",
         "cover": {
-          "alt": "MJ宇宙校园浣彩霞吃浣熊陷汤圆"
+          "alt": "翻车现场"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "草坪上有一只 芙宁娜【动画】",
         "cover": {
-          "alt": "29楼惊现社恐猫？一言不合就要跳楼！"
+          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
         }
       }
     }

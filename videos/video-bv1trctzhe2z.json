@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "年轻人喝完享福"
+        "title": "喝完享福速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老酒友喝完享福"
+        "title": "喝完享福拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "喝完享清福去了",
         "cover": {
-          "alt": "又上了妈妈的当"
+          "alt": "【无畏契约】《夜临行动》 // 官方预告片"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "喝完享清福去了",
         "cover": {
-          "alt": "喵喵喵喵喵！"
+          "alt": "藏狐：爱我就别投喂我……"
         }
       }
     }

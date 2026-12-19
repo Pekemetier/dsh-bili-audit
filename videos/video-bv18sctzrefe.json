@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【绝区零/小动画】新手看三等分小挽昼"
+        "title": "【绝区零/小动画】三等分小挽昼速览"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【绝区零/小动画】老粉看三等分小挽昼"
+        "title": "【绝区零/小动画】三等分小挽昼拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【绝区零/小动画】小挽昼被三等分了",
         "cover": {
-          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
+          "alt": "【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "【绝区零/小动画】小挽昼被三等分了",
         "cover": {
-          "alt": "💓这样能满足你恋爱的条件吗💓"
+          "alt": "藏狐：爱我就别投喂我……"
         }
       }
     }
