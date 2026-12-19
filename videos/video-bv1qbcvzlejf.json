@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "谁要看这集成女合集",
+        "title": "成女合集已经备好",
         "cover": {
-          "alt": "成女合集被谁要看的问题"
+          "alt": "成女合集已经整理好"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "到底是谁要看成女合集",
+        "title": "点名要成女合集的是哪位",
         "cover": {
-          "alt": "把是谁要看成女合集作为封面追问"
+          "alt": "点名要成女合集的是谁"
         }
       }
     },
@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大家想看的合集"
+        "title": "成女合集，有人想看吗"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "这份成女合集请查收"
+        "title": "这份成女合集，是谁要看"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "成女合集亮点速览"
+        "title": "通勤刷成女合集"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "成女合集细节拆解"
+        "title": "坐下来细看成女合集"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "谁点的成女合集",
         "cover": {
-          "alt": "【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
+          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
         }
       }
     }

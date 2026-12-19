@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "⚡“《AIZO》的这支才是原版MV！”⚡",
+        "title": "⚡“《AIZO》原版MV只认这一版！”⚡",
         "cover": {
-          "alt": "AIZO原版MV的辨认焦点"
+          "alt": "AIZO原版MV只认这一版"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "⚡“《AIZO》原版MV正是这一支！”⚡",
+        "title": "⚡“原版《AIZO》MV原来长这样！”⚡",
         "cover": {
-          "alt": "以AIZO原版MV这一支作为封面识别点"
+          "alt": "AIZO原版MV原来长这样"
         }
       }
     },
@@ -64,29 +64,29 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "⚡“这才是《AIZO》的MV！”⚡"
+        "title": "⚡“这是《AIZO》的原版MV！”⚡"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "⚡“这才是《AIZO》真正的原版MV！”⚡"
+        "title": "⚡“《AIZO》原版MV，就是这一版！”⚡"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "⚡“速览《AIZO》原版MV亮点！”⚡"
+        "title": "刷到⚡“这才是《AIZO》的原版MV！”⚡"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "⚡“拆解《AIZO》原版MV细节！”⚡"
+        "title": "认真看⚡“这才是《AIZO》的原版MV！”⚡"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "⚡“这就是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "当所有生物都穿上了无尽贪婪装备！我该如何生存 我的世界"
+          "alt": "“化学界只能有我 一个拉挖稀一个神”"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "⚡“这就是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
+          "alt": "【假如丧尸病毒爆发】"
         }
       }
     }

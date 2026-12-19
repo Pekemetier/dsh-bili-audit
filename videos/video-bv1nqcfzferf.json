@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "晚安了，麻枝准",
+        "title": "给麻枝准留晚安",
         "cover": {
-          "alt": "给麻枝准的晚安问候"
+          "alt": "给麻枝准留的一句晚安"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "对麻枝准道声晚安",
+        "title": "麻枝准收下晚安",
         "cover": {
-          "alt": "把对麻枝准道晚安作为封面落点"
+          "alt": "麻枝准收下这声晚安"
         }
       }
     },
@@ -64,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "睡前说声晚安"
+        "title": "晚安啦，麻枝准"
       }
     },
     "specificity_strong": {
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "晚安，速览麻枝准"
+        "title": "睡前刷晚安麻枝准"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "晚安，深聊麻枝准"
+        "title": "静心听晚安麻枝准"
       }
     },
     "conflict_weak": {

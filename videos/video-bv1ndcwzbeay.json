@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "《赛博朋克：Night City Stories》| 官方预告内容",
+        "title": "《赛博朋克：Night City Stories》夜之城故事来了",
         "cover": {
-          "alt": "赛博朋克Night City Stories官方预告内容"
+          "alt": "赛博朋克Night City Stories的夜之城故事"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "《赛博朋克：Night City Stories》| 官方预告正式公开",
+        "title": "官方预告：《赛博朋克》Night City Stories亮相",
         "cover": {
-          "alt": "把官方预告正式公开作为封面锚点"
+          "alt": "官方预告里亮相的Night City Stories"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "《赛博朋克：Night City Stories》速览 | 官方预告"
+        "title": "吃饭时刷到《赛博朋克：Night City Stories》官方预告"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "《赛博朋克：Night City Stories》拆解 | 官方预告"
+        "title": "坐下来细看《赛博朋克：Night City Stories》官方预告"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "《赛博朋克：Night City Stories》| 官方预告片",
         "cover": {
-          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
+          "alt": "喝完享福去了"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "《赛博朋克：Night City Stories》| 官方预告片",
         "cover": {
-          "alt": "【假如丧尸病毒爆发】"
+          "alt": "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
         }
       }
     }

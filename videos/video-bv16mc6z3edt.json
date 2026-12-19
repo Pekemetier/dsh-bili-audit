@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "这次梵小妹帮你洗脑来了~",
+        "title": "轮到梵小妹接棒，来给你洗脑~",
         "cover": {
-          "alt": "梵小妹这次来帮人洗脑的互动主题"
+          "alt": "接棒给你洗脑的梵小妹"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "梵小妹的洗脑时间到了~",
+        "title": "洗脑时间到，这次让梵小妹来~",
         "cover": {
-          "alt": "把梵小妹的洗脑环节放到中心"
+          "alt": "轮到梵小妹的洗脑时间"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "梵小妹给你洗脑套路速览~"
+        "title": "吃饭时听梵小妹洗脑~"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "梵小妹给你洗脑套路拆解~"
+        "title": "想认真听梵小妹洗脑~"
       }
     },
     "conflict_weak": {

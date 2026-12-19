@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "vibe知识大赏：看林则徐",
+        "title": "vibe知识大赏：本期林则徐",
         "cover": {
-          "alt": "vibe知识大赏里的林则徐一期"
+          "alt": "vibe知识大赏本期林则徐"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "林则徐：vibe知识大赏人物",
+        "title": "林则徐专场：vibe知识大赏",
         "cover": {
-          "alt": "把林则徐作为vibe知识大赏人物主角"
+          "alt": "林则徐专场vibe知识大赏"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "vibe知识大赏：速览林则徐"
+        "title": "刷到vibe知识大赏：林则徐"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "vibe知识大赏：拆解林则徐"
+        "title": "研究vibe知识大赏：林则徐"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "vibe知识分享：林则徐",
         "cover": {
-          "alt": "《全网最不缺素材之人》"
+          "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "vibe知识分享：林则徐",
         "cover": {
-          "alt": "挖矿回来发现兄弟已经建好冢了"
+          "alt": "小岛生存 活下去 欧皇模拟器 饥荒海难"
         }
       }
     }

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "辛苦给二哈减肥20多天，最后的结果竟是它还胖了！",
+        "title": "给二哈减肥这20多天，可真是没少费劲！",
         "cover": {
-          "alt": "二哈减肥20多天后的意外体重结果"
+          "alt": "给二哈减肥这20多天的费劲过程"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "减肥20多天却还是胖了！二哈这趟辛苦没换来瘦",
+        "title": "辛辛苦苦给二哈减肥20多天后，它居然还胖了！",
         "cover": {
-          "alt": "辛苦20多天却没瘦反胖的反差结果"
+          "alt": "二哈减肥20多天后体重反增"
         }
       }
     },
@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "辛苦帮二哈减肥好一阵子，结果它居然还胖了！"
+        "title": "辛苦给二哈减肥20多天，结果它还胖了！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "辛辛苦苦给二哈减肥20多天，没想到它反而更胖了！"
+        "title": "辛辛苦苦给二哈减了20多天肥，结果它还是胖了！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "二哈减肥20多天速览，辛辛苦苦，结果它还胖了！"
+        "title": "想先听结论，二哈减肥20多天，结果它还胖了！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "二哈减肥20多天过程拆解，辛辛苦苦，结果它还胖了！"
+        "title": "打算做足功课，细究二哈减肥20多天，结果它还胖了！"
       }
     },
     "conflict_weak": {

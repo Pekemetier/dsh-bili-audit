@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "（邪神必修课）怎样得到第一位教徒？",
+        "title": "（邪神必修课）你的第一位教徒会是谁？",
         "cover": {
-          "alt": "获得第一位教徒的方法问题"
+          "alt": "邪神必修课里第一位教徒是谁"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "（邪神必修课）你的第一位教徒该如何获得？",
+        "title": "靠（邪神必修课）怎样获得第一位教徒？",
         "cover": {
-          "alt": "把如何得到第一位教徒放在邪神必修课中心"
+          "alt": "靠邪神必修课获得第一位教徒的方法"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "（邪神必修课速览）怎样获得第一位教徒？"
+        "title": "闲看（邪神必修课）如何获得你的第一位教徒？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "（邪神必修课拆解）如何得到第一位教徒？"
+        "title": "细想（邪神必修课）如何获得你的第一位教徒？"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "（邪神必修课）怎样得到你的第一位教徒？",
         "cover": {
-          "alt": "有一只 芙宁娜 在草坪上【动画】"
+          "alt": "偏见还是现实？从《何以当归2》聊聊台湾年轻这一代"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "（邪神必修课）怎样得到你的第一位教徒？",
         "cover": {
-          "alt": "【EXO】EXO-KASE《Cream》Track Video"
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
         }
       }
     }

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "为了看日出，和张天琪废老命",
+        "title": "跟张天琪看日出真废老命",
         "cover": {
-          "alt": "为和张天琪看日出付出的体力"
+          "alt": "跟张天琪看日出累得废老命"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "张天琪和我的日出，看得废老命",
+        "title": "看日出把老命废了，张天琪同行",
         "cover": {
-          "alt": "把看日出废老命的疲惫结果作为封面锚点"
+          "alt": "看这场日出把老命都废了，张天琪同行"
         }
       }
     },
@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "陪张天琪看日出真的好累"
+        "title": "和张天琪看个日出会怎样"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "和张天琪看个日出废了半条命"
+        "title": "和张天琪看个日出，废老命了"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "和张天琪看日出废老命速览"
+        "title": "吃饭时刷张天琪看日出"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "张天琪看日出累趴原因拆解"
+        "title": "坐下来陪张天琪看日出"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "跟张天琪看日出累得够呛",
         "cover": {
-          "alt": "植2小球对决合集。"
+          "alt": "虚空已然蔓延这个服务器,而你闯入了这里"
         }
       }
     }

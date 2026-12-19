@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "瞬移秒杀，逆天！？",
+        "title": "这瞬移也太逆天！？",
         "cover": {
-          "alt": "把逆天评价放到瞬移秒杀之后"
+          "alt": "逆天瞬移"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "逆天！瞬移也能秒杀？",
+        "title": "瞬间就完成秒杀！？",
         "cover": {
-          "alt": "用逆天先定调，再追问瞬移也能秒杀"
+          "alt": "一瞬间完成秒杀"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "离谱瞬移秒杀速览！？"
+        "title": "刷到逆天瞬移秒杀！？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "离谱瞬移秒杀拆解！？"
+        "title": "紧盯逆天瞬移秒杀！？"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "逆天瞬移秒掉！？",
         "cover": {
-          "alt": "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】"
+          "alt": "大肥鱼不爽地看着你"
         }
       }
     }

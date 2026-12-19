@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "挖矿回来，发现兄弟已经建好冢了",
+        "title": "刚挖矿回来，就撞见兄弟建好的冢",
         "cover": {
-          "alt": "挖矿回来发现兄弟已建冢的经过"
+          "alt": "刚挖矿回来就撞见兄弟建好的冢"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "挖矿回来才发现，兄弟冢都建好了",
+        "title": "兄弟的冢都建好了，挖矿回来才知道",
         "cover": {
-          "alt": "把回来才发现兄弟连冢都建好的冲击作为封面锚点"
+          "alt": "挖矿回来才知道兄弟的冢都建好了"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "挖矿回来，速览兄弟建好冢的意外"
+        "title": "通勤刷挖矿回来兄弟建好冢了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "挖矿回来，细拆兄弟建好冢的反差"
+        "title": "坐下来看挖矿回来兄弟建好冢了"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "采矿回来发现兄弟已经建好坟了",
         "cover": {
-          "alt": "又又又又又又搬家了"
+          "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
         }
       }
     }

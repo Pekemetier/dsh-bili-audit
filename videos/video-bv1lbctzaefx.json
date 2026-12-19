@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【極·行迹】iG2026世界赛纪录片",
+        "title": "【極·行迹】iG的2026世界赛征程",
         "cover": {
-          "alt": "把iG与2026世界赛并列为纪录片主体"
+          "alt": "iG的2026世界赛征程"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【極·行迹】2026iG世界赛的纪录片",
+        "title": "【極·行迹】纪录片里的2026iG世界赛",
         "cover": {
-          "alt": "以2026iG世界赛纪录片作为封面档案锚点"
+          "alt": "纪录片里的2026iG世界赛"
         }
       }
     },
@@ -64,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "【極·行迹】2026世界赛影像纪录"
+        "title": "【極·行迹】iG的2026世界赛纪录片"
       }
     },
     "specificity_strong": {
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【極·行迹】2026 iG世界赛纪录片速览"
+        "title": "【極·行迹】通勤时刷2026iG世界赛"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【極·行迹】2026 iG世界赛纪录片拆解"
+        "title": "【極·行迹】坐下来细看2026iG世界赛"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【極·行迹】2026 iG世界赛纪录长片",
         "cover": {
-          "alt": "【假如丧尸病毒爆发】"
+          "alt": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "【極·行迹】2026 iG世界赛纪录长片",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
         }
       }
     }

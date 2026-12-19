@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "东京，可能是全球最适合图一乐的城市...",
+        "title": "东京到底算不算全球最图一乐的城市...",
         "cover": {
-          "alt": "东京作为图一乐城市的轻松定位"
+          "alt": "东京能否算全球最图一乐的城市"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "图一乐，东京可能是全球最合适的城市...",
+        "title": "全球最图一乐，东京可能真要排第一...",
         "cover": {
-          "alt": "把图一乐作为东京核心看点的角度"
+          "alt": "东京在全球图一乐城市中的排名"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "东京速览，可能是全球最图一乐的城市..."
+        "title": "通勤时刷东京，可能全球最图一乐城市..."
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "东京可能是全球最图一乐，逐层拆解..."
+        "title": "东京值得慢品，可能全球最图一乐城市..."
       }
     },
     "conflict_weak": {

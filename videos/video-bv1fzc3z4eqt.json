@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "假小子烁开口：「週末切りに行くか 」",
+        "title": "假小子烁开口问：「週末切りに行くか」",
         "cover": {
-          "alt": "把假小子烁开口说这句日语作为关注点"
+          "alt": "假小子烁发问周末安排"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "假小子烁发问：「週末切りに行くか 」",
+        "title": "假小子烁的邀约：「週末切りに行くか」",
         "cover": {
-          "alt": "以假小子烁发问这句周末邀约作为落点"
+          "alt": "假小子烁的周末邀请"
         }
       }
     },
@@ -64,29 +64,29 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "假小子烁：「週末有件事要问 」"
+        "title": "假小子烁：「週末に髪を切るか 」"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "假小子烁：「週末去剪头发好不好 」"
+        "title": "假小子烁：「週末に散髪しに行くか 」"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "假小子烁速览：「週末切りに行くか 」"
+        "title": "听见假小子烁问：「週末切りに行くか」"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "假小子烁拆解：「週末切りに行くか 」"
+        "title": "细想假小子烁问：「週末切りに行くか」"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "假小子烁：「週末に散髪するか 」",
         "cover": {
-          "alt": "每升一级，就切换我的世界版本！"
+          "alt": "【EXO】EXO-KASE《Cream》Track Video"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "假小子烁：「週末に散髪するか 」",
         "cover": {
-          "alt": "自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     }

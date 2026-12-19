@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【EXO】由EXO-KASE带来的《Cream》Track Video",
+        "title": "【EXO】EXO-KASE携《Cream》新歌正式登场",
         "cover": {
-          "alt": "EXO-KASE带来Cream Track Video的归属"
+          "alt": "EXO-KASE携新歌Cream正式登场"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【EXO】《Cream》Track Video由EXO-KASE正式公开",
+        "title": "【EXO】《Cream》Track Video上线，EXO-KASE出演",
         "cover": {
-          "alt": "把EXO-KASE正式公开Cream Track Video作为封面锚点"
+          "alt": "EXO-KASE出演的Cream Track Video"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【EXO】速览EXO-KASE《Cream》Track Video"
+        "title": "【EXO】通勤听EXO-KASE《Cream》Track Video"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【EXO】细拆EXO-KASE《Cream》Track Video"
+        "title": "【EXO】坐下来细看EXO-KASE《Cream》Track Video"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【EXO】EXO-KASE《Cream》音轨视频片段",
         "cover": {
-          "alt": "这可能是原版mc里最像后室的地方：越深入就越崩坏的维度"
+          "alt": "“神秘萝卜酸代言人回来了”第68集"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "【EXO】EXO-KASE《Cream》音轨视频片段",
         "cover": {
-          "alt": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
         }
       }
     }

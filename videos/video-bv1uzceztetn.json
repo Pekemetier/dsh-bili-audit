@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "升一级就换一个我的世界版本！",
+        "title": "每升一级，就切一次我的世界版本！",
         "cover": {
-          "alt": "升级就换我的世界版本的规则"
+          "alt": "每升一级就换一次我的世界版本"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "每升一级，我的世界就换一个版本！",
+        "title": "我的世界版本，跟着升级一路换！",
         "cover": {
-          "alt": "把每升一级切换一个版本的规则作为封面锚点"
+          "alt": "我的世界版本随着升级一路更换"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "每升一级，我的世界版本切换速览！"
+        "title": "通勤刷每升一级就切换我的世界版本！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "每升一级，细拆我的世界版本切换！"
+        "title": "认真看每升一级就切换我的世界版本！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "每升一级，就换一个我的世界版本！",
         "cover": {
-          "alt": "游乐王子，但是霍格沃茨交换生"
+          "alt": "是谁要看的成女合集"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "每升一级，就换一个我的世界版本！",
         "cover": {
-          "alt": "💓这样能满足你恋爱的条件吗💓"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     }

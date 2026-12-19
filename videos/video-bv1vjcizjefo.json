@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "握手够快才有肉干！",
+        "title": "握手快的人才能吃肉干！",
         "cover": {
-          "alt": "握手速度换肉干的条件"
+          "alt": "握手够快才能吃到肉干"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "谁先握手谁吃肉干！",
+        "title": "肉干只给握手最快的人！",
         "cover": {
-          "alt": "以谁先握手谁拿肉干为封面规则"
+          "alt": "肉干属于握手最快的人"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "握手快才吃肉干，速览！"
+        "title": "通勤刷握手快吃肉干！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "握手快才吃肉干，拆解！"
+        "title": "认真看谁握手快吃肉干！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "谁握手快谁拿肉干！",
         "cover": {
-          "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+          "alt": "当植物发射特殊子弹"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "谁握手快谁拿肉干！",
         "cover": {
-          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
+          "alt": "来看一个羊肉店老板，在上海静安区愚园路过【国际羊肉日】的快乐！#国际羊肉日#羊肉面#佬居羊肉面#上海美食#热气羊肉"
         }
       }
     }

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "“化学界只能有我，一个拉挖稀一个神”",
+        "title": "“拉挖稀和神”都在化学界，却只能留我一个",
         "cover": {
-          "alt": "用停顿把只能有我与一个拉挖稀一个神分开"
+          "alt": "拉挖稀和神都在化学界，却只能留我一个"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "“一个拉挖稀一个神，化学界只能有我”",
+        "title": "“化学界只能有我”，拉挖稀和神也得让位",
         "cover": {
-          "alt": "把拉挖稀与神的自称放到化学界之前"
+          "alt": "化学界只能有我，拉挖稀和神也得让位"
         }
       }
     },
@@ -64,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "“化学界里 有个拉挖稀和一个神”"
+        "title": "“化学界 只能有一个拉挖稀和一个神”"
       }
     },
     "specificity_strong": {
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "看“化学界只能有我 一个拉挖稀一个神”全貌"
+        "title": "通勤刷“化学界只能有我 一个拉挖稀一个神”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "看“化学界只能有我 一个拉挖稀一个神”拆解"
+        "title": "细想“化学界只能有我 一个拉挖稀一个神”"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "“化学界只容得下我 一个拉挖稀一个神”",
         "cover": {
-          "alt": "晚安，麻枝准"
+          "alt": "星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "“化学界只容得下我 一个拉挖稀一个神”",
         "cover": {
-          "alt": "大肥鱼不爽地看着你"
+          "alt": "自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事"
         }
       }
     }

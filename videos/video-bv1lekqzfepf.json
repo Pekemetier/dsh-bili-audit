@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "最后的晚餐就在放假前",
+        "title": "放假前这顿晚餐吃什么",
         "cover": {
-          "alt": "放假前最后晚餐的时间点"
+          "alt": "放假前的最后晚餐吃什么"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "放假前的最后一顿晚餐",
+        "title": "最后晚餐吃完就放假了",
         "cover": {
-          "alt": "把放假前最后一顿晚餐作为封面锚点"
+          "alt": "最后晚餐后就是假期"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "放假前最后晚餐速览"
+        "title": "通勤时刷放假前晚餐"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "放假前最后晚餐拆解"
+        "title": "坐下来细品放假前晚餐"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "放假前最后一顿晚餐",
         "cover": {
-          "alt": "第100次离家出走的大肥鱼"
+          "alt": "喵喵喵喵喵！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "放假前最后一顿晚餐",
         "cover": {
-          "alt": "《巫师 4》— 危世将至 | The Game Awards 2026 预告片"
+          "alt": "这可能是原版mc里最像后室的地方：越深入就越崩坏的维度"
         }
       }
     }

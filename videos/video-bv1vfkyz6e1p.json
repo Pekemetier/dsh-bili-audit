@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "又遇到新欢了！",
+        "title": "新欢又来了！",
         "cover": {
-          "alt": "又遇到新欢的相遇"
+          "alt": "又有一位新欢出现"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "新欢又出现了！",
+        "title": "怎么又是新欢！",
         "cover": {
-          "alt": "把新欢再次出现作为封面锚点"
+          "alt": "怎么又遇上一位新欢"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "再遇新欢速览！"
+        "title": "刷到又遇新欢！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "再遇新欢拆解！"
+        "title": "细想又遇新欢！"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "又碰新欢！",
         "cover": {
-          "alt": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
+          "alt": "大肥鱼不爽地看着你"
         }
       }
     }

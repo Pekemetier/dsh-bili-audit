@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "这声喵喵喵喵喵！",
+        "title": "喵呜～喵喵！",
         "cover": {
-          "alt": "把这串喵声作为标题唯一关注点"
+          "alt": "拖长音的柔软喵叫"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "听，喵喵喵喵喵！",
+        "title": "喵喵～喵喵喵喵！",
         "cover": {
-          "alt": "以侧耳听喵声的角度突出叫声"
+          "alt": "一声接一声的轻快喵叫"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "喵喵喵喵速览！"
+        "title": "路过听喵喵！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "喵喵喵喵拆解！"
+        "title": "认真听喵喵喵喵！"
       }
     },
     "conflict_weak": {

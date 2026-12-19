@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "现场翻车",
+        "title": "翻车的那一幕",
         "cover": {
-          "alt": "翻车现场的基本情况"
+          "alt": "翻车发生的那一幕"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "翻车就在现场",
+        "title": "实拍翻车现场",
         "cover": {
-          "alt": "把翻车就发生在现场作为封面锚点"
+          "alt": "实拍翻车那一刻的画面"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "现场翻车速览"
+        "title": "刷到翻车现场"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "现场翻车拆解"
+        "title": "看清翻车现场"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "翻车瞬间",
         "cover": {
-          "alt": "【EXO】EXO-KASE《Cream》Track Video"
+          "alt": "smelling like a teen"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "翻车瞬间",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
         }
       }
     }

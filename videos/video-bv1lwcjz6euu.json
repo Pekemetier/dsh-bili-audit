@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "迪拜软曲奇的风吹到我这了….",
+        "title": "迪拜软曲奇这股风，终于吹到我这儿….",
         "cover": {
-          "alt": "迪拜软曲奇风吹到我这的到达感"
+          "alt": "迪拜软曲奇这股风吹到我这儿"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "迪拜软曲奇的风到底还是吹到我这….",
+        "title": "我也被迪拜软曲奇的风吹到了….",
         "cover": {
-          "alt": "以迪拜软曲奇风潮吹到我这为封面锚点"
+          "alt": "我也被迪拜软曲奇的风吹到了"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "迪拜软曲奇的风吹到我这，尝鲜速览…."
+        "title": "通勤时刷迪拜软曲奇这股风…."
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "迪拜软曲奇的风吹到我这，口感细拆…."
+        "title": "坐下来细品迪拜软曲奇这股风…."
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "迪拜软曲奇这股风还是吹到了我这里…",
         "cover": {
-          "alt": "假小子烁：「週末切りに行くか 」"
+          "alt": "童年课桌战争来袭！《桌面前线》首支游戏PV展示"
         }
       }
     }

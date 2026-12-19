@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "妈妈的当又让我上了",
+        "title": "妈妈的圈套又得手了",
         "cover": {
-          "alt": "妈妈的当又一次落到我身上"
+          "alt": "妈妈设下的圈套再次得手"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "又栽在妈妈的当里",
+        "title": "我又被妈妈骗进套里",
         "cover": {
-          "alt": "再次栽进妈妈设的当里"
+          "alt": "我又被妈妈骗进了套"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "又上妈妈的当速览"
+        "title": "又上妈妈当，图个乐"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "又上妈妈的当拆解"
+        "title": "细想后还上妈妈的当"
       }
     },
     "conflict_weak": {

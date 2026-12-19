@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "被我约到的是【两只沈梦溪】",
+        "title": "一次约到【两只沈梦溪】",
         "cover": {
-          "alt": "把两只沈梦溪放在被约到的结果位置"
+          "alt": "一次约到两只沈梦溪"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "约到的正是【两只沈梦溪】",
+        "title": "我把【两只沈梦溪】全约到了",
         "cover": {
-          "alt": "以约到的对象正是两只沈梦溪为落点"
+          "alt": "把两只沈梦溪全部约到"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "我约到【两只沈梦溪】速览"
+        "title": "随手约到【两只沈梦溪】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "我约到【两只沈梦溪】拆解"
+        "title": "认真看约到的【两只沈梦溪】"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "我把【两只沈梦溪】约到了",
         "cover": {
-          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
+          "alt": "💓这样能满足你恋爱的条件吗💓"
         }
       }
     }

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "🍷酒酒酒鬼的『酒诡』🍷",
+        "title": "🍷『酒酒酒鬼』の酒诡篇🍷",
         "cover": {
-          "alt": "酒酒酒鬼与酒诡的称呼关系"
+          "alt": "酒酒酒鬼の酒诡篇"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "🍷『酒诡』说的是酒酒酒鬼🍷",
+        "title": "🍷酒酒酒鬼遇上『酒诡』🍷",
         "cover": {
-          "alt": "把酒诡指向酒酒酒鬼的解释作为封面锚点"
+          "alt": "酒酒酒鬼遇上酒诡"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼の酒诡』速览🍷"
+        "title": "🍷通勤刷『酒酒酒鬼』🍷"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼の酒诡』拆解🍷"
+        "title": "🍷坐下细品『酒酒酒鬼』🍷"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "🍷『酒酒酒鬼的诡酒』🍷",
         "cover": {
-          "alt": "千早爱音又来给你洗脑啦！！！"
+          "alt": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "🍷『酒酒酒鬼的诡酒』🍷",
         "cover": {
-          "alt": "刘备：我这一生都在往前走，却总是忍不住回头"
+          "alt": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
         }
       }
     }

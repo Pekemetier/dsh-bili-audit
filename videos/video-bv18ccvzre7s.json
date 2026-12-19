@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "清一色老串子 不演了",
+        "title": "原来一屋子全是老串子",
         "cover": {
-          "alt": "强调全员都是老串子的身份底色"
+          "alt": "一屋子全是老串子"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "全是一群老串子 不演了",
+        "title": "不演了，老串子们集体摊牌",
         "cover": {
-          "alt": "把清一色老串子视作不演了的群体背景"
+          "alt": "老串子们不演了集体摊牌"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "老串子不演了速览"
+        "title": "通勤时刷老串子不演了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老串子不演了拆解"
+        "title": "愿意细品老串子不演了"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "全是老串子了 不装了",
         "cover": {
-          "alt": "最强冰C冰神登场！6+5冰神战舰深渊实战！冰神一个战技2000万吓哭了！"
+          "alt": "赛车美少女！全新竞速二游《无限速》能不能火？"
         }
       }
     },

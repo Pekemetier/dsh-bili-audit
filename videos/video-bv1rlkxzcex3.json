@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "玩《B语言》猜词",
+        "title": "《B语言》猜词游戏",
         "cover": {
-          "alt": "B语言猜词的参与方式"
+          "alt": "B语言猜词游戏的玩法"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "《B语言》猜词玩法",
+        "title": "《B语言》词怎么猜",
         "cover": {
-          "alt": "把B语言猜词的玩法作为封面锚点"
+          "alt": "B语言的词到底该怎么猜"
         }
       }
     },
@@ -64,29 +64,29 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "《B语言》猜词"
+        "title": "《B语言猜词》…"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "猜词玩法《B语言》"
+        "title": "看《B语言猜词》"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "纵览《B语言猜词》"
+        "title": "通勤看《B语言》"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "拆透《B语言猜词》"
+        "title": "坐下来猜《B语言》"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "《B语言猜词游戏》",
         "cover": {
-          "alt": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
+          "alt": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "《B语言猜词游戏》",
         "cover": {
-          "alt": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈"
+          "alt": "🐕莫菲丝的入职测试？🥺"
         }
       }
     }

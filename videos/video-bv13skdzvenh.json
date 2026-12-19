@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "凌晨在凶宅拍照，最该留心的是自己身后！",
+        "title": "凌晨到凶宅拍照，取景之外还得顾着四周！",
         "cover": {
-          "alt": "凌晨凶宅拍照时的身后警示"
+          "alt": "凌晨在凶宅取景拍照"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "自己身后最要当心！凌晨在凶宅拍照时",
+        "title": "凶宅拍照时，真正该提防的是自己身后！",
         "cover": {
-          "alt": "把身后风险摆在第一位的凶宅拍照提醒"
+          "alt": "凶宅拍照时最该提防的身后"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "凌晨凶宅拍照速览，记得小心身后！"
+        "title": "凌晨随手拍凶宅，请小心自己身后！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "凌晨凶宅拍照细节拆解，请小心自己身后！"
+        "title": "凌晨认真拍凶宅，请格外小心身后！"
       }
     },
     "conflict_weak": {

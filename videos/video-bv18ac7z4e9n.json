@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "游乐王子，却成了霍格沃茨交换生"
+        "title": "游乐王子，但设定是霍格沃茨交换生"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "游乐王子，但他是霍格沃茨交换生",
+        "title": "游乐王子跑去霍格沃茨当交换生",
         "cover": {
-          "alt": "把游乐王子的霍格沃茨交换生身份摆到转折后"
+          "alt": "游乐王子当霍格沃茨交换生"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "霍格沃茨交换生，却是游乐王子",
+        "title": "霍格沃茨这次交换生，竟是游乐王子",
         "cover": {
-          "alt": "以霍格沃茨交换生身份落在游乐王子身上的反差"
+          "alt": "霍格沃茨这次迎来的交换生游乐王子"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "游乐王子，霍格沃茨交换生速览"
+        "title": "吃饭时看游乐王子当霍格沃茨交换生"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "游乐王子，霍格沃茨交换生设定拆解"
+        "title": "认真琢磨游乐王子当霍格沃茨交换生"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "游乐王子，却成了霍格沃茨交换生",
+        "title": "游乐王子，但设定是霍格沃茨交换生",
         "cover": {
           "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "游乐王子，却成了霍格沃茨交换生",
+        "title": "游乐王子，但设定是霍格沃茨交换生",
         "cover": {
           "alt": "vibe知识大赏：林则徐"
         }

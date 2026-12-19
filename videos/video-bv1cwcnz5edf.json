@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "你 到 底 是 有 几 个 妈 妈？！",
+        "title": "到 底 你 有 几 个 妈 妈 呀？！",
         "cover": {
-          "alt": "把到底是有几个妈妈的存在感作为追问重点"
+          "alt": "追问你到底有几个妈妈"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "几 个 妈 妈，你 到 底有 几 个？！",
+        "title": "几 个 妈 妈 到 底 怎 么 算 ？！",
         "cover": {
-          "alt": "用几个的重复把妈妈数量推到追问中心"
+          "alt": "追问几个妈妈到底怎么算"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "你 有 几 个 妈 妈 ？！快速概览"
+        "title": "通勤时猜你到底有几个妈妈？！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "你 有 几 个 妈 妈 ？！深度拆解"
+        "title": "认真细想你到底有几个妈妈？！"
       }
     },
     "conflict_weak": {

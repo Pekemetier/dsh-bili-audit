@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "《这个人，全网最不缺素材》",
+        "title": "《这位才是全网素材王》",
         "cover": {
-          "alt": "全网最不缺素材的人是谁"
+          "alt": "全网最不缺素材的那位"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "《全网最不缺素材的是这人》",
+        "title": "《全网缺素材，唯有他不缺》",
         "cover": {
-          "alt": "把最不缺素材之人作为封面身份谜题"
+          "alt": "全网都缺素材唯独他不缺"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "《全网最不缺素材之人速览》"
+        "title": "刷到《全网最不缺素材之人》"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "《全网最不缺素材之人拆解》"
+        "title": "细想《全网最不缺素材之人》"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "《全网素材最不缺的人》",
         "cover": {
-          "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+          "alt": "【極·行迹】2026iG世界赛纪录片"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "《全网素材最不缺的人》",
         "cover": {
-          "alt": "喵喵喵喵喵！"
+          "alt": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
         }
       }
     }

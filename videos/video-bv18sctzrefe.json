@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【绝区零/小动画】小挽昼的三等分",
+        "title": "【绝区零】小挽昼的三等分小动画",
         "cover": {
-          "alt": "把三等分看作小挽昼身上的状态"
+          "alt": "小挽昼的三等分小动画"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【绝区零/小动画】三等分，小挽昼",
+        "title": "【小动画】竟被三等分的小挽昼",
         "cover": {
-          "alt": "以三等分设定领起小挽昼"
+          "alt": "被三等分的小挽昼"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【绝区零/小动画】三等分小挽昼速览"
+        "title": "【绝区零/小动画】吃饭时看小挽昼"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【绝区零/小动画】三等分小挽昼拆解"
+        "title": "【绝区零/小动画】细品三等分的小挽昼"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【绝区零/小动画】小挽昼被三等分了",
         "cover": {
-          "alt": "【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！"
+          "alt": "为什么说黑铁的素材比片难找"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "【绝区零/小动画】小挽昼被三等分了",
         "cover": {
-          "alt": "藏狐：爱我就别投喂我……"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
         }
       }
     }

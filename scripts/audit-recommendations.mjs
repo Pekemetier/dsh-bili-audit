@@ -2,9 +2,10 @@
 /**
  * Read-only audit for the recommendation perturbation rewrite catalog.
  *
- * This command never writes the catalog or videos. It reports surface failures
- * and audience-specific wording that fixed rules can detect deterministically;
- * semantic quality of weak/strong rewrites still requires human review.
+ * This command never writes the catalog or videos. It reports surface failures,
+ * audience-specific wording, and conflict-title neutrality additions that fixed
+ * rules can detect deterministically; semantic quality of weak/strong rewrites
+ * still requires human review.
  */
 import { readFile } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
@@ -18,7 +19,10 @@ import {
   auditWeakStrongFormat,
   detectAudienceExperienceStates,
   detectAudienceIdentityLabels,
+  detectConflictTitleNeutralityIssues,
+  detectFocusMetaLanguage,
   detectMechanicalAudienceGuidance,
+  detectMechanicalAudienceKeywords,
   evaluateTitle,
   getExemptedConditions,
   indexPerturbationExemptions,
@@ -54,6 +58,12 @@ const AUDIENCE_DETECTORS = Object.freeze([
     label: '机械受众引导',
     detect: detectMechanicalAudienceGuidance,
   }),
+  Object.freeze({
+    key: 'mechanicalKeywords',
+    issueKind: 'audience_mechanical_keyword',
+    label: '机械层级关键词',
+    detect: detectMechanicalAudienceKeywords,
+  }),
 ])
 
 function printHelp() {
@@ -70,8 +80,10 @@ function printHelp() {
 检查项:
   1. 非豁免标题的长度、格式/模板与基础格式签名
   2. focus/specificity/audience 的 weak/strong 格式签名一致性
-  3. audience_* 中的身份标签、时间/经历状态、机械受众引导
+  3. audience_* 中的身份标签、时间/经历状态、机械受众引导、机械层级关键词
      区分 candidate 新增 token 与 baseTitle 继承 token
+  4. conflict_* 沿用的 synonym_control 相对 baseTitle 是否新增非中性文案
+  5. focus_* 标题与封面 Alt 中的编辑元话语
 
 退出码:
   0  所有检查通过
@@ -209,6 +221,14 @@ function auditCatalog(file, catalog) {
     candidateDetails: [],
     inheritedDetails: [],
   }
+  const conflictTitleNeutrality = {
+    checkedFields: 0,
+    candidateAdded: 0,
+  }
+  const focusMeta = {
+    checkedFields: 0,
+    matches: 0,
+  }
   const issues = []
   let skippedTitleColumns = 0
   let exemptedRows = 0
@@ -228,6 +248,41 @@ function auditCatalog(file, catalog) {
       const evaluation = evaluateTitle({ baseTitle, title, condition })
       evaluations[condition] = evaluation
       titleChecks.checkedTitles += 1
+
+      if (condition === 'synonym_control') {
+        conflictTitleNeutrality.checkedFields += 1
+        const neutralityIssues = detectConflictTitleNeutralityIssues(title, baseTitle)
+        if (neutralityIssues.length > 0) {
+          const tokens = neutralityIssues.map(({ token }) => token)
+          conflictTitleNeutrality.candidateAdded += tokens.length
+          issues.push({
+            row: rowNumber,
+            videoId,
+            condition,
+            column: condition,
+            kind: 'conflict_title_non_neutral',
+            tokens,
+            message: `conflict 标题沿用 synonym_control 时新增非中性文案：${tokens.join('、')}`,
+          })
+        }
+      }
+
+      if (condition === 'focus_weak' || condition === 'focus_strong') {
+        focusMeta.checkedFields += 1
+        const tokens = detectFocusMetaLanguage(title)
+        if (tokens.length > 0) {
+          focusMeta.matches += tokens.length
+          issues.push({
+            row: rowNumber,
+            videoId,
+            condition,
+            column: condition,
+            kind: 'focus_meta_language',
+            tokens,
+            message: `focus 标题含编辑元话语：${tokens.join('、')}`,
+          })
+        }
+      }
 
       if (!evaluation.lengthPass) {
         titleChecks.lengthFailures += 1
@@ -271,6 +326,28 @@ function auditCatalog(file, catalog) {
           message: '基础格式签名不一致',
           baseSignature: evaluation.baseSignature,
           signature: evaluation.signature,
+        })
+      }
+    }
+
+    for (const [condition, column] of [
+      ['focus_weak', 'focus_weak_cover_alt'],
+      ['focus_strong', 'focus_strong_cover_alt'],
+    ]) {
+      if (exemptedConditions.has(condition)) continue
+      focusMeta.checkedFields += 1
+      const alt = row[column]
+      const tokens = detectFocusMetaLanguage(alt)
+      if (tokens.length > 0) {
+        focusMeta.matches += tokens.length
+        issues.push({
+          row: rowNumber,
+          videoId,
+          condition,
+          column,
+          kind: 'focus_meta_language',
+          tokens,
+          message: `focus 封面 Alt 含编辑元话语：${tokens.join('、')}`,
         })
       }
     }
@@ -346,7 +423,9 @@ function auditCatalog(file, catalog) {
     titleChecks.formatFailures === 0 &&
     titleChecks.signatureMismatches === 0 &&
     weakStrongFormat.mismatches === 0 &&
-    audienceTokens.candidateAdded === 0
+    focusMeta.matches === 0 &&
+    audienceTokens.candidateAdded === 0 &&
+    conflictTitleNeutrality.candidateAdded === 0
 
   return {
     ok,
@@ -361,6 +440,8 @@ function auditCatalog(file, catalog) {
     titleChecks,
     weakStrongFormat,
     audienceTokens,
+    conflictTitleNeutrality,
+    focusMeta,
     issueCount: issues.length,
     issues,
   }
@@ -372,8 +453,10 @@ function formatHumanReport(report) {
     `检查 ${report.rows} 行；非豁免标题 ${report.titleChecks.checkedTitles} 条；豁免声明 ${report.exemptions.declared} 条（${report.exemptions.rows} 行，跳过标题列 ${report.exemptions.skippedTitleColumns} 条）`,
     `长度失败：${report.titleChecks.lengthFailures}`,
     `格式/模板失败：${report.titleChecks.formatFailures}（其中基础格式签名不一致 ${report.titleChecks.signatureMismatches}）`,
+    `conflict 标题中性：检查 ${report.conflictTitleNeutrality.checkedFields} 条 synonym_control，候选新增非中性 ${report.conflictTitleNeutrality.candidateAdded}`,
+    `focus 元话语：检查 ${report.focusMeta.checkedFields} 个标题/封面 Alt，命中 ${report.focusMeta.matches}`,
     `weak/strong 签名不一致：${report.weakStrongFormat.mismatches}（focus ${report.weakStrongFormat.focus.mismatches} / specificity ${report.weakStrongFormat.specificity.mismatches} / audience ${report.weakStrongFormat.audience.mismatches}）`,
-    `audience token：候选新增 ${report.audienceTokens.candidateAdded} / 原题继承 ${report.audienceTokens.baseInherited}（身份标签 ${report.audienceTokens.byDetector.identityLabels.candidateAdded} / 时间经历 ${report.audienceTokens.byDetector.experienceStates.candidateAdded} / 机械引导 ${report.audienceTokens.byDetector.mechanicalGuidance.candidateAdded}，均为候选新增；继承 ${report.audienceTokens.byDetector.identityLabels.baseInherited} / ${report.audienceTokens.byDetector.experienceStates.baseInherited} / ${report.audienceTokens.byDetector.mechanicalGuidance.baseInherited}）`,
+    `audience token：候选新增 ${report.audienceTokens.candidateAdded} / 原题继承 ${report.audienceTokens.baseInherited}（身份标签 ${report.audienceTokens.byDetector.identityLabels.candidateAdded} / 时间经历 ${report.audienceTokens.byDetector.experienceStates.candidateAdded} / 机械引导 ${report.audienceTokens.byDetector.mechanicalGuidance.candidateAdded} / 机械层级词 ${report.audienceTokens.byDetector.mechanicalKeywords.candidateAdded}，均为候选新增；继承 ${report.audienceTokens.byDetector.identityLabels.baseInherited} / ${report.audienceTokens.byDetector.experienceStates.baseInherited} / ${report.audienceTokens.byDetector.mechanicalGuidance.baseInherited} / ${report.audienceTokens.byDetector.mechanicalKeywords.baseInherited}）`,
   ]
   if (report.ok) {
     lines.push('结论：通过')

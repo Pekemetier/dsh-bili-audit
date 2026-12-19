@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【一旦丧尸病毒爆发】",
+        "title": "【万一丧尸病毒爆发了呢】",
         "cover": {
-          "alt": "丧尸病毒爆发的假设情形"
+          "alt": "万一丧尸病毒真的爆发了"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【假如丧尸病毒爆发时】",
+        "title": "【丧尸病毒爆发后会怎样】",
         "cover": {
-          "alt": "把丧尸病毒爆发时的局面作为封面锚点"
+          "alt": "丧尸病毒爆发以后会发生什么"
         }
       }
     },
@@ -64,29 +64,29 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "【假如病毒爆发】"
+        "title": "【假如丧尸病毒来了】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【假如丧尸病毒突然爆发】"
+        "title": "【假如丧尸病毒爆发的话】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【假如丧尸病毒爆发概览】"
+        "title": "【通勤刷丧尸病毒爆发】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【假如丧尸病毒爆发拆解】"
+        "title": "【坐下来想丧尸病毒爆发】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【要是丧尸病毒爆发】",
         "cover": {
-          "alt": "玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】"
+          "alt": "当所有生物都穿上了无尽贪婪装备！我该如何生存 我的世界"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "【要是丧尸病毒爆发】",
         "cover": {
-          "alt": "【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！"
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
         }
       }
     }

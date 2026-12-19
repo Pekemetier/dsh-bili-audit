@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "虚空已蔓延这个服务器，闯入这里的偏偏是你",
+        "title": "这个服务器早就被虚空蔓延了，而你还往里闯",
         "cover": {
-          "alt": "虚空蔓延服务器时闯入者出现的处境"
+          "alt": "已被虚空蔓延的服务器"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "闯入这里的你，正撞上蔓延这个服务器的虚空",
+        "title": "虚空蔓延的服务器里，偏偏闯进了你",
         "cover": {
-          "alt": "把闯入者放到蔓延虚空服务器中心的视角"
+          "alt": "闯入虚空蔓延服务器的你"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "虚空蔓延这个服务器,你闯入这里的前情速览"
+        "title": "通勤时看虚空蔓延服务器,而你闯入了这里"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "虚空蔓延这个服务器,你闯入这里的细节拆解"
+        "title": "做功课细想虚空蔓延服务器,而你闯入了这里"
       }
     },
     "conflict_weak": {

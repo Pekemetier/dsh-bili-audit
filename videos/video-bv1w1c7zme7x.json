@@ -27,17 +27,17 @@
   "perturbations": {
     "focus_weak": {
       "recommendation": {
-        "title": "【【这就是社会你珑姐】】",
+        "title": "【【社会你珑姐来了】】",
         "cover": {
-          "alt": "社会你珑姐这一身份的确认"
+          "alt": "社会你珑姐来了"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【【社会你珑姐就是这位】】",
+        "title": "【【这位就是社会你珑姐】】",
         "cover": {
-          "alt": "把这位社会你珑姐作为封面身份锚点"
+          "alt": "这位就是社会你珑姐"
         }
       }
     },
@@ -59,29 +59,29 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "【【你珑姐社会人啊】】"
+        "title": "【【社会你珑姐是谁】】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【【社会你珑姐本人】】"
+        "title": "【【这就是社会你珑姐】】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【【社 会 你 珑 姐概览】】"
+        "title": "【【通勤刷社会你珑姐】】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【【社 会 你 珑 姐拆解】】"
+        "title": "【【坐下来看社会你珑姐】】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【【社 会 你 珑 姐】】",
         "cover": {
-          "alt": "史上最难赢的游戏，连输200局！骑马加雷锤游龙击败外挂！"
+          "alt": "童年课桌战争来袭！《桌面前线》首支游戏PV展示"
         }
       }
     },
@@ -89,7 +89,7 @@
       "recommendation": {
         "title": "【【社 会 你 珑 姐】】",
         "cover": {
-          "alt": "和张天琪看个日出废老命了"
+          "alt": "东京，可能是全球最图一乐的城市..."
         }
       }
     }

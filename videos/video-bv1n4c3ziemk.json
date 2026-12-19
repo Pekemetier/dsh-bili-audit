@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "循环歌单|“恍恍惚惚又一年”配【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
+        "title": "“恍恍惚惚又一年”单曲循环最抓耳，【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】作陪",
         "cover": {
-          "alt": "恍恍惚惚又一年与最后一舞小曲的循环搭配"
+          "alt": "“恍恍惚惚又一年”单曲循环的抓耳歌单"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "循环歌单|“恍恍惚惚又一年”连着【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
+        "title": "轮着放才叫循环歌单，【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】加“恍恍惚惚又一年”",
         "cover": {
-          "alt": "把恍恍惚惚又一年和最后一舞小曲的循环关系作为封面锚点"
+          "alt": "最后一舞小曲和Fpd三首歌轮着放的循环歌单"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "循环歌单速览|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+        "title": "通勤听循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "循环歌单拆解|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+        "title": "认真听完循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "循环歌单|“恍恍惚惚又是一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
         "cover": {
-          "alt": "第二百集：怎么还追着杀？"
+          "alt": "【无畏契约】《夜临行动》 // 官方预告片"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "循环歌单|“恍恍惚惚又是一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
         "cover": {
-          "alt": "（邪神必修课）如何获得你的第一位教徒？"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     }

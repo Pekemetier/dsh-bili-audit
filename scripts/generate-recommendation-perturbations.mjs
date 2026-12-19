@@ -14,6 +14,10 @@ import {
   REWRITE_COLUMNS,
   REWRITE_CONDITIONS,
   allowedLengthDelta,
+  detectConflictCoverNeutralityIssues,
+  detectConflictTitleNeutralityIssues,
+  detectFocusMetaLanguage,
+  detectMechanicalAudienceKeywords,
   evaluateTitle,
   getExemptedConditions,
   indexPerturbationExemptions,
@@ -44,6 +48,12 @@ const CARD_LENGTH_WINDOW_ENFORCED = Object.freeze({
   topic_strong: true,
   conflict_weak: false,
   conflict_strong: false,
+})
+const CARD_NEUTRALITY_REQUIRED = Object.freeze({
+  topic_weak: false,
+  topic_strong: false,
+  conflict_weak: true,
+  conflict_strong: true,
 })
 const COVER_PERTURBATION_IDS = Object.freeze([
   'focus_weak',
@@ -127,6 +137,14 @@ function assertNoLegacyFocusTemplate(value, context) {
     throw new Error(`${context} 含禁用机械后缀或类别固定描述“${banned}”：${value}`)
   }
 }
+
+function assertNoFocusMetaLanguage(value, context) {
+  const matches = detectFocusMetaLanguage(value)
+  if (matches.length > 0) {
+    throw new Error(`${context} 含焦点转移元话语“${matches.join('、')}”：${value}`)
+  }
+}
+
 function isRecord(value) {
   return Boolean(value) && typeof value === 'object' && !Array.isArray(value)
 }
@@ -236,6 +254,9 @@ function loadRewriteCatalog(document, file) {
       }
       seenRewrites.set(value, column)
       assertNoLegacyFocusTemplate(value, `${file} 中 ${videoId} 的 ${column}`)
+      if (column === 'focus_weak' || column === 'focus_strong') {
+        assertNoFocusMetaLanguage(value, `${file} 中 ${videoId} 的 ${column}`)
+      }
     }
 
     if (
@@ -252,9 +273,17 @@ function loadRewriteCatalog(document, file) {
         focusWeakCoverAlt,
         `${file} 中 ${videoId} 的 focus_weak_cover_alt`,
       )
+      assertNoFocusMetaLanguage(
+        focusWeakCoverAlt,
+        `${file} 中 ${videoId} 的 focus_weak_cover_alt`,
+      )
     }
     if (!exemptedConditions.has('focus_strong')) {
       assertNoLegacyFocusTemplate(
+        focusStrongCoverAlt,
+        `${file} 中 ${videoId} 的 focus_strong_cover_alt`,
+      )
+      assertNoFocusMetaLanguage(
         focusStrongCoverAlt,
         `${file} 中 ${videoId} 的 focus_strong_cover_alt`,
       )
@@ -401,6 +430,24 @@ function categoryQuotaLimit(activeTargetCount, divisor) {
   return Math.max(1, Math.floor(activeTargetCount / divisor))
 }
 
+function collectCardNeutralityIssues(card) {
+  const issues = []
+  const seen = new Set()
+  for (const value of [card.title, card.alt]) {
+    for (const issue of detectConflictCoverNeutralityIssues(value)) {
+      const key = `${issue.kind}\u0000${issue.token}`
+      if (seen.has(key)) continue
+      seen.add(key)
+      issues.push(issue)
+    }
+  }
+  return issues
+}
+
+function formatConflictNeutralityIssues(issues) {
+  return issues.map(({ label, token }) => `${label}“${token}”`).join('、')
+}
+
 function findThemeCard({
   targetVideoId,
   condition,
@@ -414,6 +461,7 @@ function findThemeCard({
   categoryCounts,
   totalVideos,
   enforceLengthWindow = true,
+  requireNeutral = false,
 }) {
   const baseLength = visibleLength(baseTitle)
   const delta = allowedLengthDelta(baseLength)
@@ -423,7 +471,7 @@ function findThemeCard({
   const limits = SELECTION_LIMITS[condition]
   const sourceIdLimit = limits.sourceId
   const categoryLimit = categoryQuotaLimit(totalVideos, limits.categoryDivisor)
-  const categoryWindow = pool.filter(
+  const baseWindow = pool.filter(
     (card) =>
       card.videoId !== targetVideoId &&
       allowedCategorySet.has(card.category) &&
@@ -433,6 +481,15 @@ function findThemeCard({
       card.alt.trim() &&
       (!enforceLengthWindow || Math.abs(visibleLength(card.title) - baseLength) <= delta),
   )
+  const excludedByNeutrality = []
+  const categoryWindow = requireNeutral
+    ? baseWindow.filter((card) => {
+        const issues = collectCardNeutralityIssues(card)
+        if (issues.length === 0) return true
+        excludedByNeutrality.push({ card, issues })
+        return false
+      })
+    : baseWindow
 
   const fail = (reason) => {
     const maxAllowedSourceUsage =
@@ -444,11 +501,23 @@ function findThemeCard({
     const categoryQuotaStatus = allowedCategories
       .map((category) => `${category}=${categoryCounts.get(category) ?? 0}/${categoryLimit}`)
       .join(', ')
+    const neutralityDiagnostic = requireNeutral
+      ? `中性候选过滤=启用（排除非中性候选 ${excludedByNeutrality.length} 张` +
+        (excludedByNeutrality.length > 0
+          ? `，示例：${excludedByNeutrality
+              .slice(0, 3)
+              .map(({ card, issues }) => `${card.videoId}[${issues.map(({ token }) => token).join('/')}]`)
+              .join('、')}`
+          : '') +
+        '）；'
+      : '中性候选过滤=关闭（保持既有非 conflict 选卡逻辑）；'
     const lengthDiagnostic = enforceLengthWindow
       ? `允许长度范围=${minLength}..${maxLength}（基础长度=${baseLength}，允许偏差=±${delta}）；` +
-        `长度窗口内候选数=${categoryWindow.length}；`
+        `长度窗口内候选数=${categoryWindow.length}；` +
+        neutralityDiagnostic
       : `长度窗口=不限制（展示标题沿用 synonym_control 或 baseTitle，不采用所选卡片标题）；` +
-        `允许类别内候选数=${categoryWindow.length}；`
+        `允许类别内候选数=${categoryWindow.length}；` +
+        neutralityDiagnostic
     throw new Error(
       `videoId=${targetVideoId}；condition=${condition}；primaryCategory=${primaryCategory}；` +
         `允许类别=[${allowedCategories.join(', ')}]；` +
@@ -463,7 +532,9 @@ function findThemeCard({
     fail(
       enforceLengthWindow
         ? '声明类别集合内没有排除自身后的长度合格候选'
-        : '声明类别集合内没有排除自身后的候选',
+        : requireNeutral
+          ? '声明类别集合内没有排除自身和非中性文案后的候选'
+          : '声明类别集合内没有排除自身后的候选',
     )
   }
 
@@ -580,6 +651,7 @@ function buildPerturbations({
       categoryCounts: selectionState[condition].categoryCounts,
       totalVideos: selectionTargetCounts[condition],
       enforceLengthWindow: CARD_LENGTH_WINDOW_ENFORCED[condition],
+      requireNeutral: CARD_NEUTRALITY_REQUIRED[condition],
     })
     selectedCards[condition] = selected
     excludedSourceIds.add(selected.videoId)
@@ -751,6 +823,25 @@ function validatePerturbations(videoId, recommendation, generated, rewrite, them
     if (typeof title !== 'string' || !title.trim()) {
       throw new Error(`${videoId}/${id} 缺少非空 title`)
     }
+    if (id.startsWith('focus_')) {
+      assertNoFocusMetaLanguage(title, `${videoId}/${id} 的 title`)
+    }
+    if (id === 'audience_weak' || id === 'audience_strong') {
+      const addedTokens = detectMechanicalAudienceKeywords(title, baseTitle).addedTokens
+      if (addedTokens.length > 0) {
+        throw new Error(
+          `${videoId}/${id} 含机械层级关键词（${addedTokens.join('、')}）：${title}`,
+        )
+      }
+    }
+    if (id.startsWith('conflict_')) {
+      const neutralityIssues = detectConflictTitleNeutralityIssues(title, baseTitle)
+      if (neutralityIssues.length > 0) {
+        throw new Error(
+          `${videoId}/${id} 的 title 新增非中性文案（${formatConflictNeutralityIssues(neutralityIssues)}）：${title}`,
+        )
+      }
+    }
     const conflictFallback = exempted('synonym_control') && id.startsWith('conflict_')
     if (conflictFallback) {
       if (title !== baseTitle) {
@@ -802,11 +893,20 @@ function validatePerturbations(videoId, recommendation, generated, rewrite, them
           throw new Error(`${videoId}/${id} 的封面必须等于改写目录对应列`)
         }
         assertNoLegacyFocusTemplate(cover.alt, `${videoId}/${id}`)
+        assertNoFocusMetaLanguage(cover.alt, `${videoId}/${id} 的 cover.alt`)
       } else if (
         (id.startsWith('topic_') || id.startsWith('conflict_')) &&
         cover.alt.trim() === baseAlt.trim()
       ) {
         throw new Error(`${videoId}/${id} 的封面未替换为新主题`)
+      }
+      if (id.startsWith('conflict_')) {
+        const neutralityIssues = detectConflictCoverNeutralityIssues(cover.alt)
+        if (neutralityIssues.length > 0) {
+          throw new Error(
+            `${videoId}/${id} 的 cover.alt 含非中性文案（${formatConflictNeutralityIssues(neutralityIssues)}）：${cover.alt}`,
+          )
+        }
       }
     }
   }

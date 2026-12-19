@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【洛天依】原创曲鸦",
+        "title": "【洛天依】原创曲鸦开唱",
         "cover": {
-          "alt": "洛天依原创曲鸦的歌手归属"
+          "alt": "洛天依原创曲鸦开唱"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【洛天依原创曲】就听鸦",
+        "title": "【原创曲】洛天依唱鸦",
         "cover": {
-          "alt": "把洛天依原创曲鸦作为听歌识别锚点"
+          "alt": "洛天依演唱的原创曲鸦"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【洛天依原创曲速览】鸦"
+        "title": "【洛天依原创曲】闲听鸦"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【洛天依原创曲拆解】鸦"
+        "title": "【洛天依原创曲】静听鸦"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【洛天依原创新歌】鸦",
         "cover": {
-          "alt": "“化学界只能有我 一个拉挖稀一个神”"
+          "alt": "《向南》动画    happywan漫画分镜"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "【洛天依原创新歌】鸦",
         "cover": {
-          "alt": "萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】"
+          "alt": "【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
         }
       }
     }

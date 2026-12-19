@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "原地跑4.0现场版重磅首发"
+        "title": "原地跑4.0现场版首度震撼发布"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "现场版的原地跑4.0震撼首发",
+        "title": "原地跑4.0现场版终于首发",
         "cover": {
-          "alt": "把原地跑4.0现场版的重磅首发作为事件"
+          "alt": "原地跑4.0现场版首发消息"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "震撼首发的原地跑4.0现场版",
+        "title": "原地跑4.0现场版首发即震撼",
         "cover": {
-          "alt": "以震撼首发领起原地跑4.0现场版"
+          "alt": "原地跑4.0现场版的震撼首发"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "原地跑4.0震撼首发现场版速览"
+        "title": "通勤时听原地跑4.0首发"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "原地跑4.0震撼首发现场版拆解"
+        "title": "认真听原地跑4.0现场版首发"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "原地跑4.0现场版重磅首发",
+        "title": "原地跑4.0现场版首度震撼发布",
         "cover": {
           "alt": "“天下万般兵刃 唯有过往伤人最深”"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "原地跑4.0现场版重磅首发",
+        "title": "原地跑4.0现场版首度震撼发布",
         "cover": {
           "alt": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
         }

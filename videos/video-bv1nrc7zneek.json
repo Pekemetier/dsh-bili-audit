@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "面对人民英雄纪念碑，我不禁肃然起敬！",
+        "title": "人民英雄纪念碑前，敬意自然涌上心头！",
         "cover": {
-          "alt": "人民英雄纪念碑前的肃然起敬"
+          "alt": "人民英雄纪念碑前敬意涌上心头"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "站在人民英雄纪念碑前，这份肃然起敬油然而生！",
+        "title": "站在人民英雄纪念碑前，我止不住肃然起敬！",
         "cover": {
-          "alt": "把纪念碑前油然而生的敬意作为封面锚点"
+          "alt": "站在纪念碑前止不住肃然起敬"
         }
       }
     },
@@ -64,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "站在这座纪念碑前，心里满是敬意！"
+        "title": "站在人民英雄纪念碑前，心里满是敬意！"
       }
     },
     "specificity_strong": {
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "站在人民英雄纪念碑前，速览为何肃然起敬！"
+        "title": "路过时抬眼望纪念碑，不禁肃然起敬！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "站在人民英雄纪念碑前，细拆为何肃然起敬！"
+        "title": "静立人民英雄纪念碑前，肃然起敬！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "站在人民英雄纪念碑前，我忍不住肃然起敬！",
         "cover": {
-          "alt": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
+          "alt": "才...才没偷懒呢！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "站在人民英雄纪念碑前，我忍不住肃然起敬！",
         "cover": {
-          "alt": "《赛博朋克：Night City Stories》 | 官方预告"
+          "alt": "猜 猜 我 是 谁?【动画】"
         }
       }
     }

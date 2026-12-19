@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "在家背着我干什么？？？",
+        "title": "我不在家，你偷偷搞啥？？？",
         "cover": {
-          "alt": "把在家背着我的行为放进疑问中心"
+          "alt": "我不在家时你偷偷做的事"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "背着我到底在家干什么？？？",
+        "title": "背着我在家到底干了啥？？？",
         "cover": {
-          "alt": "追问背着我时到底在家干什么"
+          "alt": "背着我在家干的事"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "背着我在家干啥速览？？？"
+        "title": "吃饭猜背着我在家干啥？？？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "背着我在家干啥深挖？？？"
+        "title": "细想背着我在家干啥？？？"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "背着我你在家里干什么？？？",
         "cover": {
-          "alt": "打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛"
+          "alt": "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
         }
       }
     }

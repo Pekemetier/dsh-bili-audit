@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "大肥鱼正不爽地看着你",
+        "title": "大肥鱼一脸不爽地盯着你",
         "cover": {
-          "alt": "大肥鱼不爽看人的状态"
+          "alt": "一脸不爽盯着你的大肥鱼"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "大肥鱼不爽地盯着你",
+        "title": "大肥鱼盯上的目标就是你",
         "cover": {
-          "alt": "把大肥鱼不爽盯着你作为封面锚点"
+          "alt": "被大肥鱼盯上的目标就是你"
         }
       }
     },
@@ -64,29 +64,29 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "那条鱼不爽看你"
+        "title": "大肥鱼不爽地看着这边"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "大肥鱼满脸不爽盯着你"
+        "title": "不爽的大肥鱼看着你"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "瞥见大肥鱼不爽地看着你"
+        "title": "刷到大肥鱼不爽盯着你"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "端详大肥鱼不爽地看着你"
+        "title": "认真看大肥鱼不爽盯着你"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "大肥鱼不高兴地盯着你",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     },

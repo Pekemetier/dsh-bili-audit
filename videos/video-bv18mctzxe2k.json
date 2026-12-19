@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "审稿，本身就是场玄学仪式",
+        "title": "审稿这关，真像玄学仪式",
         "cover": {
-          "alt": "把审稿本身就是玄学仪式作为中心"
+          "alt": "像玄学仪式的审稿关"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "玄学仪式，说的就是审稿",
+        "title": "审稿，本质上就是玄学仪式",
         "cover": {
-          "alt": "以玄学仪式来指向审稿这件事"
+          "alt": "审稿本质就是玄学仪式"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "审稿，玄学仪式速览"
+        "title": "午休时看审稿玄学仪式"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "审稿，玄学仪式拆解"
+        "title": "坐下来细品审稿玄学仪式"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "审稿，像一场玄学仪式",
         "cover": {
-          "alt": "打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛"
+          "alt": "人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
         }
       }
     },

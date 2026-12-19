@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "这种文物，现实中真有吗...",
+        "title": "这种文物是什么来头...",
         "cover": {
-          "alt": "文物是否真实存在的疑问"
+          "alt": "这种文物到底是什么"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "这种文物现实里真存在吗...",
+        "title": "世上真的会有这种文物吗...",
         "cover": {
-          "alt": "把这种文物的现实存在性作为核验焦点"
+          "alt": "这种文物世上真的存在吗"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "这种文物真存在吗，速览..."
+        "title": "刷到这种文物真的存在吗..."
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "这种文物真存在吗，细拆..."
+        "title": "细想这种文物真的存在吗..."
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "这类文物真的存在吗...",
         "cover": {
-          "alt": "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "这类文物真的存在吗...",
         "cover": {
-          "alt": "《白银之城》1.0版本PV | 焚尽灰姑娘"
+          "alt": "67宿舍校园跑没跑完，这下惨了"
         }
       }
     }

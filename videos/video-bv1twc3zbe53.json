@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "当植物能发射特殊子弹",
+        "title": "植物发射特殊子弹的那刻",
         "cover": {
-          "alt": "植物能发射特殊子弹的设定"
+          "alt": "植物发射特殊子弹的那一刻"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "一旦植物发射特殊子弹",
+        "title": "特殊子弹从植物里射出",
         "cover": {
-          "alt": "把植物一旦射出特殊子弹的触发瞬间作为封面锚点"
+          "alt": "从植物里射出的特殊子弹"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "植物发射特殊子弹概览"
+        "title": "通勤刷植物发射子弹"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "植物发射特殊子弹拆解"
+        "title": "研究植物发射特殊子弹"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "当植物射出特殊子弹",
         "cover": {
-          "alt": "玲珑灭灯了，你现在开心了吧！"
+          "alt": "【绝区零/小动画】三等分的小挽昼"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "当植物射出特殊子弹",
         "cover": {
-          "alt": "审稿，是一场玄学仪式"
+          "alt": "💓这样能满足你恋爱的条件吗💓"
         }
       }
     }

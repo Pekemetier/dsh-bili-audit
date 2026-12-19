@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "第二百集：怎么还在追着杀？",
+        "title": "第二百集：到底为啥还追着杀？",
         "cover": {
-          "alt": "把第二百集仍追着杀的过程感放在问句里"
+          "alt": "第二百集为什么还追着杀"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "都第二百集了：怎么还追着杀？",
+        "title": "第二百集：这追杀还没完没了？",
         "cover": {
-          "alt": "突出追着杀延续到第200集的疑问"
+          "alt": "第二百集没有尽头的追杀"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "第二百集速览：怎么还追着杀？"
+        "title": "闲看第二百集：怎么还追着杀？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "第二百集拆解：怎么还追着杀？"
+        "title": "细想第二百集：怎么还追着杀？"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "第二百集：为何还在追着杀？",
         "cover": {
-          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     }

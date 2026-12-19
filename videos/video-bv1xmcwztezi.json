@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "用决斗给大家带来格调龙！【无余】",
+        "title": "靠决斗把格调龙带到大家面前！【无余】",
         "cover": {
-          "alt": "用决斗带来格调龙的玩法说明"
+          "alt": "靠决斗把格调龙带到大家面前"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "格调龙，用决斗给大家带来！【无余】",
+        "title": "格调龙亮相，用决斗带到大家眼前！【无余】",
         "cover": {
-          "alt": "把格调龙作为决斗呈现的核心结果"
+          "alt": "格调龙通过决斗亮相给大家"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "用决斗带大家速览格调龙！【无余】"
+        "title": "通勤刷决斗带来格调龙！【无余】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "用决斗带大家拆解格调龙！【无余】"
+        "title": "坐下来看用决斗带来格调龙！【无余】"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "用决斗 给大家展示格调龙！【无余】",
         "cover": {
-          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
+          "alt": "假如每过一天，你家附近就会出现一只怪物，第18天"
         }
       }
     }

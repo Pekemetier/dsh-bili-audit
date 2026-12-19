@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "猜 猜 看 我 是 谁?【动画】",
+        "title": "猜猜我是谁?去【动画】里找",
         "cover": {
-          "alt": "动画里猜身份的互动问题"
+          "alt": "去动画里猜猜我是谁"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "我 到 底 是 谁?猜猜【动画】",
+        "title": "找答案去【动画】，猜猜我是谁?",
         "cover": {
-          "alt": "以我是谁的身份谜底作为动画封面锚点"
+          "alt": "答案藏在动画里"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "猜 猜 我 是 谁?【动画速览】"
+        "title": "通勤时猜猜我是谁?【动画】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "猜 猜 我 是 谁?【动画拆解】"
+        "title": "坐下来猜猜我是谁?【动画】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "猜 一 猜 我 是 谁?【动画】",
         "cover": {
-          "alt": "【洛天依原创曲】鸦"
+          "alt": "朋友说巴克什盛产神人？"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "猜 一 猜 我 是 谁?【动画】",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "假如每过一天，你家附近就会出现一只怪物，第18天"
         }
       }
     }

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【卫戍金曲】先“拥抱部署”，再创造突袭",
+        "title": "【卫戍金曲】里一句“拥抱部署，创造突袭”",
         "cover": {
-          "alt": "先拥抱部署再创造突袭的两步关系"
+          "alt": "卫戍金曲里拥抱部署创造突袭这句"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【卫戍金曲】“拥抱部署”之后创造突袭",
+        "title": "【卫戍金曲】唱响“拥抱部署，创造突袭”",
         "cover": {
-          "alt": "把拥抱部署通向创造突袭的顺序作为封面锚点"
+          "alt": "卫戍金曲唱响拥抱部署创造突袭"
         }
       }
     },
@@ -64,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "【卫戍金曲】“拥抱和创造都很重要”"
+        "title": "【卫戍金曲】“拥抱与部署，创造与突袭”"
       }
     },
     "specificity_strong": {
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【卫戍金曲速览】“拥抱部署，创造突袭”"
+        "title": "【卫戍金曲】通勤听“拥抱部署，创造突袭”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【卫戍金曲拆解】“拥抱部署，创造突袭”"
+        "title": "【卫戍金曲】坐下细听“拥抱部署创造突袭”"
       }
     },
     "conflict_weak": {

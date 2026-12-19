@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "这谁忍得住不叫声妈妈？",
+        "title": "叫出这声妈妈，谁忍得住？",
         "cover": {
-          "alt": "忍不住叫妈妈的反应"
+          "alt": "忍不住叫出这声妈妈"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "这声妈妈谁忍得住不叫？",
+        "title": "什么画面让人忍不住叫妈？",
         "cover": {
-          "alt": "把谁能忍住不叫这声妈妈作为封面反问"
+          "alt": "让人忍不住叫妈妈的画面"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "叫声妈妈速览，谁忍得住？"
+        "title": "刷到这谁能忍住不叫妈？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "叫声妈妈细拆，谁忍得住？"
+        "title": "认真看谁忍得住不叫妈？"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "谁能忍住不喊声妈妈？",
         "cover": {
-          "alt": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
+          "alt": "为流萤打榜两年半，本以为要退休了...结果，下一个天亮！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "谁能忍住不喊声妈妈？",
         "cover": {
-          "alt": "篮球宿舍行大战校园行！"
+          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
         }
       }
     }

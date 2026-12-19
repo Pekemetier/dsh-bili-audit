@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "smelling of a teen",
+        "title": "a familiar teen smell",
         "cover": {
-          "alt": "闻起来像teen的直觉判断"
+          "alt": "a familiar teen-like smell"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "smelling only of a teen",
+        "title": "smells just like a teen",
         "cover": {
-          "alt": "把闻起来像teen这一嗅觉印象作为封面锚点"
+          "alt": "it smells just like a teen"
         }
       }
     },
@@ -64,22 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "some sort of teen smell"
+        "title": "smelling like some teen"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "the exact teen smell"
+        "title": "it smells like a teen"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "teen smell in brief"
+        "title": "teen smell on commute"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "teen smell, unpacked"
+        "title": "study the teen smell"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "smells like a teenager",
         "cover": {
-          "alt": "67宿舍校园跑没跑完，这下惨了"
+          "alt": "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
         }
       }
     }

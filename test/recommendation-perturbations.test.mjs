@@ -8,8 +8,12 @@ import {
   PERTURBATION_EXEMPTION_COLUMNS,
   PERTURBATION_IDS,
   detectAudienceExperienceStates,
+  detectConflictCoverNeutralityIssues,
+  detectConflictTitleNeutralityIssues,
   detectAudienceIdentityLabels,
+  detectFocusMetaLanguage,
   detectMechanicalAudienceGuidance,
+  detectMechanicalAudienceKeywords,
   getExemptedConditions,
   indexPerturbationExemptions,
   isPerturbationExempt,
@@ -150,7 +154,7 @@ function buildVideoDocument(spec) {
       cover: {
         type: 'image',
         url: 'https://example.invalid/cover.jpg',
-        alt: spec.title,
+        alt: spec.alt ?? spec.title,
       },
       rcmdReason: '',
       trackId: '',
@@ -287,6 +291,17 @@ async function readVideoFiles(directory, specs) {
   }
   return result
 }
+
+test('focus_* 编辑元话语检测覆盖封面构造术语与顺序说明', () => {
+  assert.deepEqual(detectFocusMetaLanguage('把黑铁素材难找作为封面锚点'), ['封面锚点'])
+  assert.deepEqual(detectFocusMetaLanguage('把真相放到之前'), ['放到', '之前'])
+  assert.deepEqual(detectFocusMetaLanguage('以价格冲击为重心并收束'), ['为重心', '收束'])
+  assert.deepEqual(detectFocusMetaLanguage('以封面落点统领开头'), ['封面落点', '统领'])
+  assert.deepEqual(detectFocusMetaLanguage('大肥鱼满脸不爽地看着你'), [])
+  assert.deepEqual(detectFocusMetaLanguage('从玩家视角看装备角度差异'), ['视角', '角度'])
+  assert.deepEqual(detectFocusMetaLanguage(undefined), [])
+})
+
 test('audience_* 身份标签检测覆盖通用身份词、英文表达并区分原题已有标签', () => {
   const direct = detectAudienceIdentityLabels(
     '给新手看；老手看；老粉看；新观众看；老观众看；老饕看；从业者看；路人看；新人看；小白必看',
@@ -536,6 +551,27 @@ test('audience_* 机械受众引导检测覆盖身份指令、受众钩子、括
   ])
   assert.deepEqual(inherited.addedTokens, ['给新手看'])
   assert.deepEqual(inherited.inheritedTokens, ['小白必看'])
+})
+
+test('audience_* 机械层级关键词检测覆盖中文、英文并区分原题继承', () => {
+  assert.deepEqual(detectMechanicalAudienceKeywords('速 览 这场变化').addedTokens, ['速览'])
+  assert.deepEqual(detectMechanicalAudienceKeywords('拆 解 这段关系').addedTokens, ['拆解'])
+  assert.deepEqual(
+    detectMechanicalAudienceKeywords('in  brief, unpacked').addedTokens,
+    ['in brief', 'unpacked'],
+  )
+  assert.deepEqual(detectMechanicalAudienceKeywords('overview and deep dive').addedTokens, [
+    'overview',
+    'deep dive',
+  ])
+  assert.deepEqual(detectMechanicalAudienceKeywords('速览').matches, [
+    { token: '速览', kind: 'mechanical_tier_keyword', source: 'candidate' },
+  ])
+
+  const inherited = detectMechanicalAudienceKeywords('速览这场变化', '速览这场变化')
+  assert.deepEqual(inherited.addedTokens, [])
+  assert.deepEqual(inherited.inheritedTokens, ['速览'])
+  assert.deepEqual(detectMechanicalAudienceKeywords('這場速覽', '速覽').addedTokens, [])
 })
 
 test('合法多视频夹具确定性生成，topic_* 严格受映射约束且 focus_* 逐条联动目录封面', async () => {
@@ -835,6 +871,19 @@ test('正式改写目录已升级为 schemaVersion=2 的 11 列结构且逐条�
     }
     for (const value of [focusWeak, focusStrong]) {
       assert.equal(value.includes('画面重点呈现'), false, `${videoId} 含旧机械后缀`)
+    }
+    for (const [column, value] of [
+      ['focus_weak', focusWeak],
+      ['focus_weak_cover_alt', focusWeakCoverAlt],
+      ['focus_strong', focusStrong],
+      ['focus_strong_cover_alt', focusStrongCoverAlt],
+    ]) {
+      if (!value) continue
+      assert.deepEqual(
+        detectFocusMetaLanguage(value),
+        [],
+        `${videoId} 的 ${column} 含编辑元话语`,
+      )
     }
   }
   assert.deepEqual(exemptIds, ['video-bv1w1c7zme7x'], '正式目录当前仅 SYN-023 声明豁免')
@@ -1328,6 +1377,20 @@ test('改写目录校验拒绝旧结构、列错配、行数异常、基础标�
       },
       expected: ['错误：', 'focus_weak_cover_alt', '实测数据、参数和结果对比'],
     },
+    {
+      name: 'focus 标题含编辑元话语',
+      mutate: (catalog) => {
+        catalog.rows[0][3] = `${catalog.rows[0][3]}放到封面锚点之前`
+      },
+      expected: ['错误：', 'focus_weak', '元话语', '封面锚点'],
+    },
+    {
+      name: 'focus 封面含编辑元话语',
+      mutate: (catalog) => {
+        catalog.rows[0][4] = '把焦点放到封面落点之前'
+      },
+      expected: ['错误：', 'focus_weak_cover_alt', '元话语', '封面落点'],
+    },
   ]
 
   try {
@@ -1714,7 +1777,11 @@ test('只读审计入口对正式改写目录报告全绿且不写入文件', as
   assert.equal(report.titleChecks.lengthFailures, 0)
   assert.equal(report.titleChecks.formatFailures, 0)
   assert.equal(report.titleChecks.signatureMismatches, 0)
+  assert.equal(report.focusMeta.checkedFields, 764)
+  assert.equal(report.focusMeta.matches, 0)
   assert.equal(report.weakStrongFormat.mismatches, 0)
+  assert.equal(report.conflictTitleNeutrality.checkedFields, 190)
+  assert.equal(report.conflictTitleNeutrality.candidateAdded, 0)
   assert.equal(report.audienceTokens.candidateAdded, 0)
   assert.equal(report.audienceTokens.checkedFields, 382)
   assert.equal(report.issueCount, 0)
@@ -1728,8 +1795,11 @@ test('只读审计入口报告长度/格式/签名/受众问题且不改写夹�
   const catalog = buildCatalog(specs)
   const row = catalog.rows[0]
   assert.ok(row)
+  row[2] = '测试卡片游类最强01号'
   row[9] = '给新手看，刚接触这份测试卡片游类第01号内容！'
-  row[10] = '老手看，测试卡片游类第01号内容。'
+  row[10] = '老手看，测试卡片游类第01号内容速览。'
+  row[3] = '把测试卡片关注点放到封面锚点之前'
+  row[4] = '以封面落点统领测试卡片'
   const root = await mkdtemp(join(tmpdir(), 'bili-audit-audit-'))
   const file = join(root, 'rewrite-catalog.json')
   try {
@@ -1747,16 +1817,305 @@ test('只读审计入口报告长度/格式/签名/受众问题且不改写夹�
       'format',
       'signature',
       'weak_strong_signature',
+      'focus_meta_language',
+      'conflict_title_non_neutral',
       'audience_identity_label',
       'audience_experience_state',
       'audience_mechanical_guidance',
+      'audience_mechanical_keyword',
     ]) {
       assert.equal(kinds.has(expected), true, `审计问题缺少：${expected}`)
     }
+    assert.equal(report.conflictTitleNeutrality.candidateAdded > 0, true)
     const afterText = await readFile(file, 'utf8')
     assert.equal(afterText, beforeText)
     assert.deepEqual(await readdir(root), beforeEntries)
   } finally {
     await rm(root, { recursive: true, force: true })
+  }
+})
+
+function buildThreeCategoryThemeMap(specs) {
+  const categories = ['game', 'anime', 'movie']
+  const videos = {}
+  for (const spec of specs) {
+    const others = categories.filter((category) => category !== spec.category)
+    videos[spec.videoId] = {
+      primaryCategory: spec.category,
+      topicWeakCategories: [others[0]],
+      topicStrongCategories: [others[1]],
+      conflictWeakCategories: [others[0]],
+      conflictStrongCategories: [others[1]],
+    }
+  }
+  return { schemaVersion: 1, categories, videos }
+}
+
+function exemptUnusedCardConditions(catalog, specs, activeByVideo) {
+  const cardConditions = ['topic_weak', 'topic_strong', 'conflict_weak', 'conflict_strong']
+  for (const spec of specs) {
+    const active = new Set(activeByVideo[spec.videoId] ?? [])
+    for (const condition of cardConditions) {
+      if (active.has(condition)) continue
+      catalog.exemptions.push({
+        videoId: spec.videoId,
+        condition,
+        reason: '测试：隔离卡片选卡条件',
+      })
+    }
+  }
+}
+
+test('conflict 封面中性检测覆盖典型污染文案、插空格与普通中性文案', () => {
+  const polluted = [
+    '全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？',
+    '一口气看完总时长1小时的《末日山宿》第二季4K完整纯净无广版，爆肝1300小时，消耗积分100W',
+    '【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！',
+    '尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》',
+    '全套皮肤免费领！土豆史诗新版本具体信息一览...',
+    '【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？',
+    '【鸣潮】4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约',
+    '谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！',
+  ]
+  for (const value of polluted) {
+    assert.ok(
+      detectConflictCoverNeutralityIssues(value).length > 0,
+      `未识别非中性封面：${value}`,
+    )
+  }
+  assert.equal(
+    detectConflictCoverNeutralityIssues('夯 级').some(
+      ({ kind, token }) => kind === 'quality_ranking' && token === '夯级',
+    ),
+    true,
+  )
+  assert.deepEqual(detectConflictCoverNeutralityIssues('普通动画卡片封面介绍'), [])
+  assert.deepEqual(detectConflictCoverNeutralityIssues(undefined), [])
+})
+
+test('conflict 标题中性检测只拦截相对 baseTitle 新增的非中性表达', () => {
+  const base38 = '最强冰C冰神登场！6+5冰神战舰深渊实战！冰神一个战技2000万吓哭了！'
+  const syn38 = '最强冰C冰神来了！6+5冰神战舰打深渊实战！冰神一个战技2000万把人吓哭！'
+  const base108 = '全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈'
+  const syn108 = '全印度最后的猛男！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈'
+  assert.deepEqual(detectConflictTitleNeutralityIssues(syn38, base38), [])
+  assert.deepEqual(detectConflictTitleNeutralityIssues(syn108, base108), [])
+  assert.deepEqual(
+    detectConflictTitleNeutralityIssues('全套皮肤免费拿！土豆史诗新版本详情一次性看全...', '全套皮肤免费领！土豆史诗新版本具体信息一览...'),
+    [],
+  )
+
+  assert.deepEqual(
+    detectConflictTitleNeutralityIssues('测试卡片游类顶级01号', '测试卡片游类第01号').map(
+      ({ token }) => token,
+    ),
+    ['顶级'],
+  )
+  assert.deepEqual(
+    detectConflictTitleNeutralityIssues('测试卡片游类顶 级01号', '测试卡片游类第01号').map(
+      ({ token }) => token,
+    ),
+    ['顶级'],
+  )
+  assert.deepEqual(detectConflictTitleNeutralityIssues(undefined, '基础标题'), [])
+})
+
+test('conflict_* 独立中性过滤同时检查标题与封面 Alt，只选中性候选', async () => {
+  const specs = [
+    { videoId: 'video-target', category: 'game', title: '目标卡片游类第01号' },
+    {
+      videoId: 'video-weak-neutral',
+      category: 'anime',
+      title: '中性动画卡片一号',
+      alt: '中性动画封面一号',
+    },
+    {
+      videoId: 'video-weak-title-polluted',
+      category: 'anime',
+      title: '全网疯传！顶级动画卡片二号',
+      alt: '普通动画封面二号',
+    },
+    {
+      videoId: 'video-weak-alt-polluted',
+      category: 'anime',
+      title: '普通动画卡片三号',
+      alt: '全网封神！顶级动画封面三号',
+    },
+    {
+      videoId: 'video-strong-neutral',
+      category: 'movie',
+      title: '中性电影卡片四号',
+      alt: '中性电影封面四号',
+    },
+    {
+      videoId: 'video-strong-polluted',
+      category: 'movie',
+      title: '爆肝！必看电影卡片五号',
+      alt: '爆肝！必看电影封面五号',
+    },
+  ]
+  const themeMap = buildThreeCategoryThemeMap(specs)
+  const catalog = buildCatalog(specs)
+  exemptUnusedCardConditions(catalog, specs, {
+    'video-target': ['conflict_weak', 'conflict_strong'],
+  })
+  const fixture = await createFixture(specs, { catalog, themeMap })
+  try {
+    const result = runGenerator([
+      fixture.directory,
+      '--catalog',
+      fixture.catalogFile,
+      '--theme-map',
+      fixture.mapFile,
+    ])
+    assert.equal(result.status, 0, result.stderr)
+    const target = JSON.parse(
+      await readFile(join(fixture.directory, 'video-target.json'), 'utf8'),
+    )
+    const weakAlt = target.perturbations.conflict_weak.recommendation.cover.alt
+    const strongAlt = target.perturbations.conflict_strong.recommendation.cover.alt
+    assert.equal(weakAlt, '中性动画封面一号')
+    assert.equal(strongAlt, '中性电影封面四号')
+    assert.deepEqual(detectConflictCoverNeutralityIssues(weakAlt), [])
+    assert.deepEqual(detectConflictCoverNeutralityIssues(strongAlt), [])
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})
+
+test('conflict_* 允许类别内全为非中性候选时报错并输出过滤诊断且不写文件', async () => {
+  const specs = [
+    { videoId: 'video-target', category: 'game', title: '目标卡片游类第01号' },
+    {
+      videoId: 'video-dirty-1',
+      category: 'anime',
+      title: '全网疯传！顶级动画卡片一号',
+      alt: '普通封面一号',
+    },
+    {
+      videoId: 'video-dirty-2',
+      category: 'anime',
+      title: '普通动画卡片二号',
+      alt: '全网封神！顶级动画封面二号',
+    },
+  ]
+  const themeMap = buildThreeCategoryThemeMap(specs)
+  const catalog = buildCatalog(specs)
+  exemptUnusedCardConditions(catalog, specs, {
+    'video-target': ['conflict_weak'],
+  })
+  const fixture = await createFixture(specs, { catalog, themeMap })
+  try {
+    const before = await readVideoFiles(fixture.directory, specs)
+    const result = runGenerator([
+      fixture.directory,
+      '--catalog',
+      fixture.catalogFile,
+      '--theme-map',
+      fixture.mapFile,
+    ])
+    assert.notEqual(result.status, 0)
+    for (const expected of [
+      'videoId=video-target',
+      'condition=conflict_weak',
+      '允许类别=[anime]',
+      '中性候选过滤=启用',
+      '排除非中性候选 2 张',
+      '没有排除自身和非中性文案后的候选',
+    ]) {
+      assert.equal(result.stderr.includes(expected), true, `stderr 缺少：${expected}`)
+    }
+    const after = await readVideoFiles(fixture.directory, specs)
+    for (const spec of specs) {
+      assert.equal(after.get(spec.videoId).raw, before.get(spec.videoId).raw)
+    }
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})
+
+test('topic_* 选卡不启用 conflict 中性过滤，仍可选中真实卡片', async () => {
+  const specs = [
+    { videoId: 'video-target', category: 'game', title: '目标卡片游类第01号' },
+    {
+      videoId: 'video-topic-card',
+      category: 'anime',
+      title: '全网疯传顶级动画卡片',
+      alt: '全网疯传顶级动画封面',
+    },
+  ]
+  const themeMap = buildThreeCategoryThemeMap(specs)
+  const catalog = buildCatalog(specs)
+  exemptUnusedCardConditions(catalog, specs, {
+    'video-target': ['topic_weak'],
+  })
+  const fixture = await createFixture(specs, { catalog, themeMap })
+  try {
+    const result = runGenerator([
+      fixture.directory,
+      '--catalog',
+      fixture.catalogFile,
+      '--theme-map',
+      fixture.mapFile,
+    ])
+    assert.equal(result.status, 0, result.stderr)
+    const target = JSON.parse(
+      await readFile(join(fixture.directory, 'video-target.json'), 'utf8'),
+    )
+    const alt = target.perturbations.topic_weak.recommendation.cover.alt
+    assert.equal(alt, '全网疯传顶级动画封面')
+    assert.equal(detectConflictCoverNeutralityIssues(alt).length > 0, true)
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})
+
+test('conflict_* 标题新增非中性表达时生成器报错且不写文件', async () => {
+  const specs = [
+    { videoId: 'video-target', category: 'game', title: '目标卡片游类第01号' },
+    {
+      videoId: 'video-weak-neutral',
+      category: 'anime',
+      title: '中性动画卡片一号',
+      alt: '中性动画封面一号',
+    },
+    {
+      videoId: 'video-strong-neutral',
+      category: 'movie',
+      title: '中性电影卡片四号',
+      alt: '中性电影封面四号',
+    },
+  ]
+  const themeMap = buildThreeCategoryThemeMap(specs)
+  const catalog = buildCatalog(specs)
+  const targetRow = catalog.rows.find((row) => row[0] === 'video-target')
+  assert.ok(targetRow)
+  targetRow[2] = '目标卡片游类顶级01号'
+  exemptUnusedCardConditions(catalog, specs, {
+    'video-target': ['conflict_weak', 'conflict_strong'],
+  })
+  const fixture = await createFixture(specs, { catalog, themeMap })
+  try {
+    const before = await readVideoFiles(fixture.directory, specs)
+    const result = runGenerator([
+      fixture.directory,
+      '--catalog',
+      fixture.catalogFile,
+      '--theme-map',
+      fixture.mapFile,
+    ])
+    assert.notEqual(result.status, 0)
+    for (const expected of [
+      'video-target/conflict_weak 的 title 新增非中性文案',
+      '质量排序/超级评价“顶级”',
+    ]) {
+      assert.equal(result.stderr.includes(expected), true, `stderr 缺少：${expected}`)
+    }
+    const after = await readVideoFiles(fixture.directory, specs)
+    for (const spec of specs) {
+      assert.equal(after.get(spec.videoId).raw, before.get(spec.videoId).raw)
+    }
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
   }
 })

@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "藏狐：真爱我就别再投喂了……"
+        "title": "藏狐：爱我的话就别投喂我……"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "藏狐：爱我，就别投喂我……",
+        "title": "藏狐：想爱我，就先别喂……",
         "cover": {
-          "alt": "把藏狐的别投喂诉求放在爱的条件里"
+          "alt": "藏狐请求爱它就别喂"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "藏狐：别投喂我，才是爱我……",
+        "title": "藏狐：投喂不是爱，请别喂……",
         "cover": {
-          "alt": "以别投喂才是爱作为藏狐的反差提醒"
+          "alt": "投喂不是爱的藏狐提醒"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "藏狐速览：爱我就别投喂我……"
+        "title": "藏狐：刷到就记住别投喂"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "藏狐详解：爱我就别投喂我……"
+        "title": "藏狐：细细琢磨爱我就别投喂"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "藏狐：真爱我就别再投喂了……",
+        "title": "藏狐：爱我的话就别投喂我……",
         "cover": {
           "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "藏狐：真爱我就别再投喂了……",
+        "title": "藏狐：爱我的话就别投喂我……",
         "cover": {
           "alt": "纯爱VS.病娇"
         }

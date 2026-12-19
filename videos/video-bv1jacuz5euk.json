@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "💓这些条件就够恋爱了吗💓",
+        "title": "💓你想要的恋爱条件是什么💓",
         "cover": {
-          "alt": "恋爱条件是否足够的疑问"
+          "alt": "你的恋爱条件是什么"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "💓这些条件真能满足恋爱吗💓",
+        "title": "💓这样到底够不够恋爱条件💓",
         "cover": {
-          "alt": "把满足恋爱的条件标准作为封面问题"
+          "alt": "这样够不够恋爱条件"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "💓速览这些恋爱条件，能满足吗💓"
+        "title": "刷到💓这样能满足你恋爱的条件吗💓"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "💓细拆这些恋爱条件，能接受吗💓"
+        "title": "细想💓这样能满足你恋爱的条件吗💓"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "💓这些能满足你的恋爱条件吗💓",
         "cover": {
-          "alt": "有一只 芙宁娜 在草坪上【动画】"
+          "alt": "《巫师 4》— 危世将至 | The Game Awards 2026 预告片"
         }
       }
     }

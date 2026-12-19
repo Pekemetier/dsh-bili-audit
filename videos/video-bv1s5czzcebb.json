@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "你的游戏出现了漏洞！这里的实体千万别信！【A Breach Happened[4]】",
+        "title": "你的游戏出现了漏洞！这里的实体一个都别信！【A Breach Happened[4]】",
         "cover": {
-          "alt": "游戏漏洞下别信这里实体的警告"
+          "alt": "游戏漏洞里每个实体都别相信"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "漏洞出现在你的游戏里！千万不要相信这里的实体！【A Breach Happened[4]】",
+        "title": "游戏【A Breach Happened[4]】出现漏洞！这里的实体全不可信！",
         "cover": {
-          "alt": "把游戏漏洞与别信此处实体的警示作为封面锚点"
+          "alt": "A Breach Happened游戏出现漏洞，实体全不可信"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "你的游戏出现漏洞，速览一下！不要相信这里的实体！【A Breach Happened[4]】"
+        "title": "通勤时刷你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "你的游戏出现漏洞！不要相信这里的实体，细拆异常现象！【A Breach Happened[4]】"
+        "title": "坐下来看你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
       }
     },
     "conflict_weak": {
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "你的游戏出漏洞了！不要相信这里的实体！【A Breach Happened[4]】",
         "cover": {
-          "alt": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
+          "alt": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
         }
       }
     }

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "喝完就去享福",
+        "title": "喝干这杯，去享福",
         "cover": {
-          "alt": "喝完享福的顺承动作"
+          "alt": "先把这杯喝干再去享福"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "享福从喝完开始",
+        "title": "奔着享福干了这杯",
         "cover": {
-          "alt": "以喝完开始享福为封面落点"
+          "alt": "为了享福才干了这杯"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "喝完享福速览"
+        "title": "饭后喝完享福"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "喝完享福拆解"
+        "title": "慢慢喝完这杯享福"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "喝完享清福去了",
         "cover": {
-          "alt": "【无畏契约】《夜临行动》 // 官方预告片"
+          "alt": "挖矿回来发现兄弟已经建好冢了"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "喝完享清福去了",
         "cover": {
-          "alt": "藏狐：爱我就别投喂我……"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     }

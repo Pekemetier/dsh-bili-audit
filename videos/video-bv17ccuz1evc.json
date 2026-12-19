@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "有一只芙宁娜，就在草坪上【动画】",
+        "title": "草坪上那只芙宁娜，原来是【动画】里的",
         "cover": {
-          "alt": "把芙宁娜出现在草坪上的场景作为关注点"
+          "alt": "草坪上的芙宁娜"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "草坪上的这一只芙宁娜【动画】",
+        "title": "这段【动画】的主角，是草坪上的芙宁娜",
         "cover": {
-          "alt": "以草坪上的这一只芙宁娜作为动画主角"
+          "alt": "【动画】里草坪上的芙宁娜"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "草坪上 芙宁娜 看点速览【动画】"
+        "title": "吃饭时刷草坪上的芙宁娜【动画】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "草坪上 芙宁娜 细节拆解【动画】"
+        "title": "愿意细看草坪上的芙宁娜【动画】"
       }
     },
     "conflict_weak": {

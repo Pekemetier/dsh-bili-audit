@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "纯爱对上病娇",
+        "title": "纯爱对病娇正面交锋",
         "cover": {
-          "alt": "纯爱与病娇的对立关系"
+          "alt": "纯爱与病娇正面交锋"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "病娇VS.纯爱谁强",
+        "title": "病娇和纯爱谁占上风",
         "cover": {
-          "alt": "把病娇与纯爱谁更强作为封面锚点"
+          "alt": "病娇和纯爱到底谁占上风"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "纯爱速览VS.病娇"
+        "title": "通勤刷纯爱对病娇"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "纯爱细拆VS.病娇"
+        "title": "坐下来看纯爱对病娇"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "纯爱VS病娇较量",
         "cover": {
-          "alt": "【电竞联播】地震级交易！中韩赛区转会信息汇总；LPL新赛制解析"
+          "alt": "循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "纯爱VS病娇较量",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "放假前最后的晚餐"
         }
       }
     }

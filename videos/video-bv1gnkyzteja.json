@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "吃播第一次拍摄",
+        "title": "吃播开拍",
         "cover": {
-          "alt": "把第一次拍摄吃播作为事件核心"
+          "alt": "吃播正式开拍"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "第一次的吃播拍摄",
+        "title": "头一回拍吃播",
         "cover": {
-          "alt": "以第一次的吃播拍摄流程作为关注点"
+          "alt": "头一回尝试拍吃播"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "吃播首拍速览"
+        "title": "随手拍段吃播"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "吃播首拍拆解"
+        "title": "认真拍这段吃播"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "头回拍吃播",
         "cover": {
-          "alt": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
+          "alt": "第100次离家出走的大肥鱼"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "头回拍吃播",
         "cover": {
-          "alt": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
+          "alt": "《鸣潮》4.0版本场景前瞻"
         }
       }
     }

@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "教你怎么做适合大家一块吃的美食"
+        "title": "教你怎樣做適合大家一塊吃的美食"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "教你做一道适合大家分享的美食",
+        "title": "大家一起来吃適合分享的美食",
         "cover": {
-          "alt": "适合大家同吃的一道美食做法"
+          "alt": "適合大家一起吃的美食"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "分享给一桌人的美食，教你怎么做",
+        "title": "手把手教你做適合分享的美食",
         "cover": {
-          "alt": "把分享给一桌人作为重点的美食教学"
+          "alt": "手把手教做適合分享的美食"
         }
       }
     },
@@ -74,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "適合大家一起吃的美食做法速览"
+        "title": "吃饭前学道适合聚餐的美食"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "適合大家一起吃的美食做法拆解"
+        "title": "愿意下厨细究聚餐美食做法"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "教你怎么做适合大家一块吃的美食",
+        "title": "教你怎樣做適合大家一塊吃的美食",
         "cover": {
           "alt": "我可以不远千里去见你 我想如果能见面的话 在乎的话 时间算什么 距离又算什么 只要你说能外出 凌晨的路我也去 天南地北我都去找你.#星际导航 #高德地图"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "教你怎么做适合大家一块吃的美食",
+        "title": "教你怎樣做適合大家一塊吃的美食",
         "cover": {
           "alt": "朋友说巴克什盛产神人？"
         }

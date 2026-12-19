@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "宿舍行篮球对上校园行！",
+        "title": "宿舍行与校园行的篮球对决！",
         "cover": {
-          "alt": "宿舍行与校园行的篮球对抗"
+          "alt": "宿舍行和校园行的篮球对决"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "宿舍行篮球正面大战校园行！",
+        "title": "宿舍行校园行，篮球谁更强！",
         "cover": {
-          "alt": "把宿舍行正面大战校园行的篮球对决作为封面锚点"
+          "alt": "宿舍行和校园行篮球到底谁更强"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "篮球宿舍行对决校园行速览！"
+        "title": "刷到篮球宿舍行大战校园行！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "篮球宿舍行对决校园行拆解！"
+        "title": "研究篮球宿舍行大战校园行！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "篮球宿舍行对决校园行！",
         "cover": {
-          "alt": "“神秘萝卜酸代言人回来了”第68集"
+          "alt": "冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "篮球宿舍行对决校园行！",
         "cover": {
-          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
+          "alt": "纯爱VS.病娇"
         }
       }
     }

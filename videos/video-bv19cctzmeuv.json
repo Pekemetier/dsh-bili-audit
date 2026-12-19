@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "才没偷懒呢，才没有！",
+        "title": "哼，才...才没偷懒呢！",
         "cover": {
-          "alt": "把才没偷懒的辩解语气作为关注点"
+          "alt": "带着哼声说自己没偷懒"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "才...才没偷懒真没有！",
+        "title": "才...才没偷懒，真的！",
         "cover": {
-          "alt": "围绕没偷懒这件事的连声否认"
+          "alt": "急着强调自己真的没偷懒"
         }
       }
     },
@@ -64,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "才...才没怎么偷懒呢！"
+        "title": "才...才没偷懒，猜吧！"
       }
     },
     "specificity_strong": {
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "才...才没偷懒，速览！"
+        "title": "吃饭时看才...没偷懒！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "才...才没偷懒，拆解！"
+        "title": "认真听才...才没偷懒！"
       }
     },
     "conflict_weak": {

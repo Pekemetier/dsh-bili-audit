@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【明日方舟】最吸引人的一年bgm：最佳榜单与介绍！",
+        "title": "【明日方舟】最佳bgm榜单：哪些曲子撑起最吸引人的一年！",
         "cover": {
-          "alt": "最吸引人的一年bgm与最佳榜单介绍"
+          "alt": "明日方舟最佳bgm榜单里撑起这一年的曲子"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【明日方舟】最吸引人的这一年：最佳bgm榜单与介绍全在这！",
+        "title": "【明日方舟】最吸引人的一年：bgm拉满回忆，榜单介绍听全！",
         "cover": {
-          "alt": "把最吸引人的一年bgm榜单整体作为封面锚点"
+          "alt": "明日方舟这一年bgm回忆与完整榜单介绍"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【明日方舟】最佳bgm榜单速览与介绍：最吸引人的一年！"
+        "title": "【明日方舟】通勤听最佳bgm榜单：最吸引人的一年！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【明日方舟】最佳bgm榜单拆解与介绍：最吸引人的一年！"
+        "title": "【明日方舟】坐下来细听最佳bgm榜单：最吸引人的一年！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "【明日方舟】最佳bgm榜单盘点：最吸引人的一年！",
         "cover": {
-          "alt": "是谁要看的成女合集"
+          "alt": "又遇新欢！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "【明日方舟】最佳bgm榜单盘点：最吸引人的一年！",
         "cover": {
-          "alt": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     }

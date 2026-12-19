@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "于谦：vibe知识大赏",
+        "title": "vibe知识大赏：本期于谦",
         "cover": {
-          "alt": "把于谦放在vibe知识大赏标题最前"
+          "alt": "vibe知识大赏本期于谦"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "于谦：这场vibe知识大赏",
+        "title": "于谦专场：vibe知识大赏",
         "cover": {
-          "alt": "以于谦作为这场vibe知识大赏的介绍对象"
+          "alt": "于谦专场vibe知识大赏"
         }
       }
     },
@@ -74,19 +74,19 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "vibe知识大赏：速览于谦"
+        "title": "vibe知识大赏：闲看于谦"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "vibe知识大赏：拆解于谦"
+        "title": "vibe知识大赏：静听于谦"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "vibe知识大赏：谈于谦",
         "cover": {
-          "alt": "大牙|| 27肖四史纲分析题精讲带背，一听你就会！"
+          "alt": "假如每过一天，你家附近就会出现一只怪物，第18天"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "vibe知识大赏：谈于谦",
         "cover": {
-          "alt": "你 到 底 有 几 个 妈 妈？！"
+          "alt": "为流萤打榜两年半，本以为要退休了...结果，下一个天亮！"
         }
       }
     }
