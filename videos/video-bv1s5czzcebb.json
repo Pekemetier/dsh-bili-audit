@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "你的游戏出现了故障！不要相信这里的实体！【A Breach Happened[4]】"
+        "title": "你的游戏出漏洞了！千万别相信这里的实体！【A Breach Happened[4]】"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "聊聊你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】",
+        "title": "你的游戏出现了漏洞！这里的实体千万别信！【A Breach Happened[4]】",
         "cover": {
-          "alt": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】；画面重点呈现实际试玩和玩法感受"
+          "alt": "游戏漏洞下别信这里实体的警告"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】",
+        "title": "漏洞出现在你的游戏里！千万不要相信这里的实体！【A Breach Happened[4]】",
         "cover": {
-          "alt": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把游戏漏洞与别信此处实体的警示作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "猎奇凶杀！诡异死法！20年前童年阴影侦探小游戏续作！《胡侦探屍家村惊魂》更新中",
+        "title": "【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？",
         "cover": {
-          "alt": "猎奇凶杀！诡异死法！20年前童年阴影侦探小游戏续作！《胡侦探屍家村惊魂》更新中"
+          "alt": "【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】",
+        "title": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈",
         "cover": {
-          "alt": "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
+          "alt": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大概：你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+        "title": "游戏里出现了问题！这里提醒别信那些实体！【A Breach Happened[4]】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲：你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+        "title": "你的游戏出现系统漏洞！这里每个实体都别相信！【A Breach Happened[4]】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手：你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+        "title": "刚进游戏就发现漏洞！新手别相信这里的实体！【A Breach Happened[4]】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶：你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+        "title": "玩过不少游戏也遇到漏洞！老手也别信这里的实体！【A Breach Happened[4]】"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "你的游戏出现了故障！不要相信这里的实体！【A Breach Happened[4]】",
+        "title": "你的游戏出漏洞了！千万别相信这里的实体！【A Breach Happened[4]】",
         "cover": {
-          "alt": "猎奇凶杀！诡异死法！20年前童年阴影侦探小游戏续作！《胡侦探屍家村惊魂》更新中"
+          "alt": "【全网最深】全方位深度解析《流浪地球3》“蚂蚁”预告！谁才是真正的“人类反抗军”？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "你的游戏出现了故障！不要相信这里的实体！【A Breach Happened[4]】",
+        "title": "你的游戏出漏洞了！千万别相信这里的实体！【A Breach Happened[4]】",
         "cover": {
-          "alt": "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
+          "alt": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈"
         }
       }
     }

@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "为亚裔表态，希望更多人关注到Jacky事件。"
+        "title": "替亚裔发声，盼望更多人关注Jacky事件。"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "梳理为亚裔发声，希望更多人关注到Jacky事件。",
+        "title": "希望更多人关注到Jacky事件，为亚裔发声。",
         "cover": {
-          "alt": "为亚裔发声，希望更多人关注到Jacky事件；画面重点呈现事件经过和基本信息"
+          "alt": "把更多人关注Jacky事件放到为亚裔发声之前"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "深读为亚裔发声，希望更多人关注到Jacky事件。",
+        "title": "为亚裔发声，重点在让更多人关注Jacky事件。",
         "cover": {
-          "alt": "为亚裔发声，希望更多人关注到Jacky事件；画面重点呈现背景、证据和影响"
+          "alt": "以让更多人关注Jacky事件作为为亚裔发声的重点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "同志，该增加磁场了！2027是______？",
+        "title": "（邪神必修课）如何获得你的第一位教徒？",
         "cover": {
-          "alt": "同志，该增加磁场了！2027是______？"
+          "alt": "（邪神必修课）如何获得你的第一位教徒？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "赛车美少女！全新竞速二游《无限速》能不能火？",
+        "title": "高中三年是我的社会化启蒙，学会相处学会沟通",
         "cover": {
-          "alt": "赛车美少女！全新竞速二游《无限速》能不能火？"
+          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说为亚裔发声，希望更多人关注到Jacky事件。"
+        "title": "为亚裔发声，有一件事需要大家持续留意。"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "深说为亚裔发声，希望更多人关注到Jacky事件。"
+        "title": "为亚裔发声，希望更多人持续关注Jacky事件。"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向为亚裔发声，希望更多人关注到Jacky事件。"
+        "title": "刚了解此事的人，请为亚裔发声并关注Jacky事件。"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向为亚裔发声，希望更多人关注到Jacky事件。"
+        "title": "一直关注亚裔议题的人，更该盯紧Jacky事件。"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "为亚裔表态，希望更多人关注到Jacky事件。",
+        "title": "替亚裔发声，盼望更多人关注Jacky事件。",
         "cover": {
-          "alt": "同志，该增加磁场了！2027是______？"
+          "alt": "（邪神必修课）如何获得你的第一位教徒？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "为亚裔表态，希望更多人关注到Jacky事件。",
+        "title": "替亚裔发声，盼望更多人关注Jacky事件。",
         "cover": {
-          "alt": "赛车美少女！全新竞速二游《无限速》能不能火？"
+          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
         }
       }
     }

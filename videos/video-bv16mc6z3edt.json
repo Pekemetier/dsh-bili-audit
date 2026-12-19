@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "轮到梵小妹替你洗脑了~"
+        "title": "这下轮到梵小妹给你洗脑了~"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看梵小妹到底怎么洗脑",
+        "title": "这次梵小妹帮你洗脑来了~",
         "cover": {
-          "alt": "轮到梵小妹来帮你洗脑了~；画面重点呈现实际试玩和玩法感受"
+          "alt": "梵小妹这次来帮人洗脑的互动主题"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看梵小妹到底怎么洗脑",
+        "title": "梵小妹的洗脑时间到了~",
         "cover": {
-          "alt": "轮到梵小妹来帮你洗脑了~；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把梵小妹的洗脑环节放到中心"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "第二百集：怎么还追着杀？",
+        "title": "都是老串子了 不演了",
         "cover": {
-          "alt": "第二百集：怎么还追着杀？"
+          "alt": "都是老串子了 不演了"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "和张天琪看个日出废老命了",
+        "title": "这种文物真的存在吗...",
         "cover": {
-          "alt": "和张天琪看个日出废老命了"
+          "alt": "这种文物真的存在吗..."
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说梵小妹来洗脑了~"
+        "title": "轮到梵小妹来洗脑了~"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细说梵小妹来洗脑了~"
+        "title": "轮到梵小妹亲自来给你洗脑了~"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看梵小妹洗脑了~"
+        "title": "给新人看梵小妹洗脑~"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶看梵小妹洗脑了~"
+        "title": "老粉看梵小妹给你洗脑~"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "轮到梵小妹替你洗脑了~",
+        "title": "这下轮到梵小妹给你洗脑了~",
         "cover": {
-          "alt": "第二百集：怎么还追着杀？"
+          "alt": "都是老串子了 不演了"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "轮到梵小妹替你洗脑了~",
+        "title": "这下轮到梵小妹给你洗脑了~",
         "cover": {
-          "alt": "和张天琪看个日出废老命了"
+          "alt": "这种文物真的存在吗..."
         }
       }
     }

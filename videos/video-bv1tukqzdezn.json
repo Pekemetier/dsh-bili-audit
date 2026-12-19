@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "和张天琪看个日出累得够呛了"
+        "title": "跟张天琪看日出累得够呛"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "和张天琪一起看日出实录",
+        "title": "为了看日出，和张天琪废老命",
         "cover": {
-          "alt": "和张天琪看个日出废老命了；画面重点呈现沿途体验和实际行程"
+          "alt": "为和张天琪看日出付出的体力"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "和张天琪一起看日出复盘",
+        "title": "张天琪和我的日出，看得废老命",
         "cover": {
-          "alt": "和张天琪看个日出废老命了；画面重点呈现路线安排、花费和避坑细节"
+          "alt": "把看日出废老命的疲惫结果作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼の酒诡』🍷",
+        "title": "教你如何做美食適合大家一起吃",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "第二百集：怎么还追着杀？",
+        "title": "朋友说巴克什盛产神人？",
         "cover": {
-          "alt": "第二百集：怎么还追着杀？"
+          "alt": "朋友说巴克什盛产神人？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "和张天琪看日出太累了"
+        "title": "陪张天琪看日出真的好累"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "和张天琪看日出全过程"
+        "title": "和张天琪看个日出废了半条命"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手和张天琪一起看日出"
+        "title": "第一次和张天琪看日出累坏"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手和张天琪一起看日出"
+        "title": "常看日出的我和张天琪也累趴"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "和张天琪看个日出累得够呛了",
+        "title": "跟张天琪看日出累得够呛",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "和张天琪看个日出累得够呛了",
+        "title": "跟张天琪看日出累得够呛",
         "cover": {
-          "alt": "第二百集：怎么还追着杀？"
+          "alt": "朋友说巴克什盛产神人？"
         }
       }
     }

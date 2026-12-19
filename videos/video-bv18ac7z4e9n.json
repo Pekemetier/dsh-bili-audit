@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "游乐王子，不过霍格沃茨交换生"
+        "title": "游乐王子，却成了霍格沃茨交换生"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看游乐王子，但是霍格沃茨交换生",
+        "title": "游乐王子，但他是霍格沃茨交换生",
         "cover": {
-          "alt": "游乐王子，但是霍格沃茨交换生；画面重点呈现内容概览和直观体验"
+          "alt": "把游乐王子的霍格沃茨交换生身份摆到转折后"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看游乐王子，但是霍格沃茨交换生",
+        "title": "霍格沃茨交换生，却是游乐王子",
         "cover": {
-          "alt": "游乐王子，但是霍格沃茨交换生；画面重点呈现关键细节和完整过程"
+          "alt": "以霍格沃茨交换生身份落在游乐王子身上的反差"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "玲珑灭灯了，你现在开心了吧！",
+        "title": "💓这样能满足你恋爱的条件吗💓",
         "cover": {
-          "alt": "玲珑灭灯了，你现在开心了吧！"
+          "alt": "💓这样能满足你恋爱的条件吗💓"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "挖矿回来发现兄弟已经建好冢了",
+        "title": "藏狐：爱我就别投喂我……",
         "cover": {
-          "alt": "挖矿回来发现兄弟已经建好冢了"
+          "alt": "藏狐：爱我就别投喂我……"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊游乐王子，但是霍格沃茨交换生"
+        "title": "游乐王子，但成了魔法学校交换生"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲游乐王子，但是霍格沃茨交换生"
+        "title": "游乐王子，却当上霍格沃茨的交换生"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手游乐王子，但是霍格沃茨交换生"
+        "title": "新人看游乐王子的霍格沃茨交换生"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶看游乐王子，霍格沃茨交换生"
+        "title": "老粉看游乐王子的霍格沃茨交换生"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "游乐王子，不过霍格沃茨交换生",
+        "title": "游乐王子，却成了霍格沃茨交换生",
         "cover": {
-          "alt": "玲珑灭灯了，你现在开心了吧！"
+          "alt": "💓这样能满足你恋爱的条件吗💓"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "游乐王子，不过霍格沃茨交换生",
+        "title": "游乐王子，却成了霍格沃茨交换生",
         "cover": {
-          "alt": "挖矿回来发现兄弟已经建好冢了"
+          "alt": "藏狐：爱我就别投喂我……"
         }
       }
     }

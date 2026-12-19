@@ -32,61 +32,61 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看植物发射特殊子弹",
+        "title": "当植物能发射特殊子弹",
         "cover": {
-          "alt": "当植物发射特殊子弹；画面重点呈现实际试玩和玩法感受"
+          "alt": "植物能发射特殊子弹的设定"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看植物发射子弹",
+        "title": "一旦植物发射特殊子弹",
         "cover": {
-          "alt": "当植物发射特殊子弹；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把植物一旦射出特殊子弹的触发瞬间作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "植2小球对决合集。",
+        "title": "背着我在家干什么？？？",
         "cover": {
-          "alt": "植2小球对决合集。"
+          "alt": "背着我在家干什么？？？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "谁握手快谁吃肉干！",
+        "title": "又上了妈妈的当",
         "cover": {
-          "alt": "谁握手快谁吃肉干！"
+          "alt": "又上了妈妈的当"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "植物为何发射子弹"
+        "title": "植物开火的时候"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "植物发射特殊子弹实录"
+        "title": "当植物发射出特殊弹药"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看植物发弹"
+        "title": "路人看植物发射子弹"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看植物发弹"
+        "title": "老手看植物特殊子弹"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "当植物射出特殊子弹",
         "cover": {
-          "alt": "植2小球对决合集。"
+          "alt": "背着我在家干什么？？？"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "当植物射出特殊子弹",
         "cover": {
-          "alt": "谁握手快谁吃肉干！"
+          "alt": "又上了妈妈的当"
         }
       }
     }

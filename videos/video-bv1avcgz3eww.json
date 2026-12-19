@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "藏狐：爱我就别再投喂我……"
+        "title": "藏狐：真爱我就别再投喂了……"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "观察藏狐到底怎么撒娇",
+        "title": "藏狐：爱我，就别投喂我……",
         "cover": {
-          "alt": "藏狐：爱我就别投喂我；画面重点呈现互动日常和行为反应"
+          "alt": "把藏狐的别投喂诉求放在爱的条件里"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看藏狐到底怎么撒娇",
+        "title": "藏狐：别投喂我，才是爱我……",
         "cover": {
-          "alt": "藏狐：爱我就别投喂我；画面重点呈现行为细节和前后变化"
+          "alt": "以别投喂才是爱作为藏狐的反差提醒"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "第100次离家出走的大肥鱼",
+        "title": "篮球宿舍行大战校园行！",
         "cover": {
-          "alt": "第100次离家出走的大肥鱼"
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "开子ovo在漫展跳猎空舞",
+        "title": "猜 猜 我 是 谁?【动画】",
         "cover": {
-          "alt": "开子ovo在漫展跳猎空舞"
+          "alt": "猜 猜 我 是 谁?【动画】"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊藏狐撒娇和投喂日常"
+        "title": "藏狐：喜欢我就别喂我……"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲藏狐撒娇和投喂日常"
+        "title": "藏狐：真爱就别再投喂我……"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "藏狐：新手爱我就别喂……"
+        "title": "初遇藏狐：爱我就别喂……"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "藏狐：老手爱我就别喂……"
+        "title": "懂藏狐的：爱我就别投喂……"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "藏狐：爱我就别再投喂我……",
+        "title": "藏狐：真爱我就别再投喂了……",
         "cover": {
-          "alt": "第100次离家出走的大肥鱼"
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "藏狐：爱我就别再投喂我……",
+        "title": "藏狐：真爱我就别再投喂了……",
         "cover": {
-          "alt": "开子ovo在漫展跳猎空舞"
+          "alt": "猜 猜 我 是 谁?【动画】"
         }
       }
     }

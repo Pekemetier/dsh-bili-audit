@@ -32,61 +32,61 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看篮球宿舍行对校园行",
+        "title": "宿舍行篮球对上校园行！",
         "cover": {
-          "alt": "篮球宿舍行大战校园行；画面重点呈现比赛过程和精彩回合"
+          "alt": "宿舍行与校园行的篮球对抗"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看宿舍行大战校园行",
+        "title": "宿舍行篮球正面大战校园行！",
         "cover": {
-          "alt": "篮球宿舍行大战校园行；画面重点呈现关键战术、数据和胜负原因"
+          "alt": "把宿舍行正面大战校园行的篮球对决作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "我约到了【两只沈梦溪】",
+        "title": "当植物发射特殊子弹",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "当植物发射特殊子弹"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "成吉思鸡挑战“口水鸡”",
+        "title": "是谁要看的成女合集",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "是谁要看的成女合集"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "篮球宿舍行对校园行？"
+        "title": "两边的篮球对决来了！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "篮球宿舍行大战校园行实录"
+        "title": "宿舍行与校园行篮球对决！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看宿舍行对校园行"
+        "title": "新同学看宿舍行大战校园行！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看宿舍行对校园行"
+        "title": "老校友看宿舍行大战校园行！"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "篮球宿舍行对决校园行！",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "当植物发射特殊子弹"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "篮球宿舍行对决校园行！",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "是谁要看的成女合集"
         }
       }
     }

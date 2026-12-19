@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "东京，可能是全世界最图一乐的城市..."
+        "title": "东京，或许是全世界最图一乐的城市..."
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "走走东京，可能是全球最图一乐的城市...",
+        "title": "东京，可能是全球最适合图一乐的城市...",
         "cover": {
-          "alt": "东京，可能是全球最图一乐的城市；画面重点呈现沿途体验和实际行程"
+          "alt": "东京作为图一乐城市的轻松定位"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "深游东京，可能是全球最图一乐的城市...",
+        "title": "图一乐，东京可能是全球最合适的城市...",
         "cover": {
-          "alt": "东京，可能是全球最图一乐的城市；画面重点呈现路线安排、花费和避坑细节"
+          "alt": "把图一乐作为东京核心看点的角度"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "网传多年的高端矿泉水到底有多好喝？",
+        "title": "高中三年是我的社会化启蒙，学会相处学会沟通",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "“化学界只能有我 一个拉挖稀一个神”",
+        "title": "地牢酒馆-37《遇袭的血族兄妹》",
         "cover": {
-          "alt": "“化学界只能有我 一个拉挖稀一个神”"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊东京，可能是全球最图一乐的城市..."
+        "title": "东京，可能是全球最会找乐子的城市..."
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊东京，可能是全球最图一乐的城市..."
+        "title": "东京，很可能是全球最会图一乐的城市..."
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向东京，可能是全球最图一乐的城市..."
+        "title": "初到东京，这里可能是最图一乐的城市..."
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向东京，可能是全球最图一乐的城市..."
+        "title": "熟悉东京的人，也认它是最图一乐的城市..."
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "东京，可能是全世界最图一乐的城市...",
+        "title": "东京，或许是全世界最图一乐的城市...",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "东京，可能是全世界最图一乐的城市...",
+        "title": "东京，或许是全世界最图一乐的城市...",
         "cover": {
-          "alt": "“化学界只能有我 一个拉挖稀一个神”"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
         }
       }
     }

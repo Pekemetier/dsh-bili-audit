@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "我约见了【两只沈梦溪】"
+        "title": "我把【两只沈梦溪】约到了"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看我和两只沈梦溪",
+        "title": "被我约到的是【两只沈梦溪】",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】；画面重点呈现实际试玩和玩法感受"
+          "alt": "把两只沈梦溪放在被约到的结果位置"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看我和两只沈梦溪",
+        "title": "约到的正是【两只沈梦溪】",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "以约到的对象正是两只沈梦溪为落点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "朋友说巴克什盛产神人？",
+        "title": "《全网最不缺素材之人》",
         "cover": {
-          "alt": "朋友说巴克什盛产神人？"
+          "alt": "《全网最不缺素材之人》"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼の酒诡』🍷",
+        "title": "第100次离家出走的大肥鱼",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+          "alt": "第100次离家出走的大肥鱼"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "我约到了两只沈梦溪"
+        "title": "我约到了【沈梦溪】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "我约到了【两只沈梦溪】啦"
+        "title": "我终于约到了【两只沈梦溪】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手约到两只沈梦溪"
+        "title": "带新人看【两只沈梦溪】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶约到两只沈梦溪"
+        "title": "老玩家约到【两只沈梦溪】"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "我约见了【两只沈梦溪】",
+        "title": "我把【两只沈梦溪】约到了",
         "cover": {
-          "alt": "朋友说巴克什盛产神人？"
+          "alt": "《全网最不缺素材之人》"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "我约见了【两只沈梦溪】",
+        "title": "我把【两只沈梦溪】约到了",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+          "alt": "第100次离家出走的大肥鱼"
         }
       }
     }

@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "小岛求生 活下去 欧皇模拟器 饥荒海难"
+        "title": "小岛求生 活下去 欧皇模拟器 饥荒海难版"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试玩小岛生存 活下去 欧皇模拟器 饥荒海难",
+        "title": "在饥荒海难里 小岛生存 活下去 欧皇模拟器",
         "cover": {
-          "alt": "小岛生存 活下去 欧皇模拟器 饥荒海难；画面重点呈现实际试玩和玩法感受"
+          "alt": "把饥荒海难作为小岛生存的设定入口"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "复盘小岛生存 活下去 欧皇模拟器 饥荒海难",
+        "title": "饥荒海难里的小岛生存 活下去 欧皇模拟器",
         "cover": {
-          "alt": "小岛生存 活下去 欧皇模拟器 饥荒海难；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "以饥荒海难里的小岛生存统领活下去与欧皇模拟器"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "灭霸和复联一起玩求生之路番外:美班内战",
+        "title": "还记得那个口哨声统治全球的夏天吗？🔥",
         "cover": {
-          "alt": "灭霸和复联一起玩求生之路番外:美班内战"
+          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "如何看待黑人“孩子”虐杀踩死华人厨师？",
+        "title": "同志，该增加磁场了！2027是______？",
         "cover": {
-          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
+          "alt": "同志，该增加磁场了！2027是______？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说小岛生存 活下去 欧皇模拟器 饥荒海难"
+        "title": "小岛生存挑战 在饥荒海难里努力活下去"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "深说小岛生存 活下去 欧皇模拟器 饥荒海难"
+        "title": "小岛生存 欧皇模拟器 饥荒海难里活下去"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向小岛生存 活下去 欧皇模拟器 饥荒海难"
+        "title": "刚玩小岛生存 欧皇模拟器 饥荒海难活下去"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向小岛生存 活下去 欧皇模拟器 饥荒海难"
+        "title": "小岛生存老手 欧皇模拟器 饥荒海难求活"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "小岛求生 活下去 欧皇模拟器 饥荒海难",
+        "title": "小岛求生 活下去 欧皇模拟器 饥荒海难版",
         "cover": {
-          "alt": "灭霸和复联一起玩求生之路番外:美班内战"
+          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "小岛求生 活下去 欧皇模拟器 饥荒海难",
+        "title": "小岛求生 活下去 欧皇模拟器 饥荒海难版",
         "cover": {
-          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
+          "alt": "同志，该增加磁场了！2027是______？"
         }
       }
     }

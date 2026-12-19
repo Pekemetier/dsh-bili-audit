@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "凌晨去给凶宅拍照时，请当心自己的身后！"
+        "title": "凌晨去凶宅拍照的时候，请留意自己背后！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "走进在凌晨给凶宅拍照时，请小心自己的身后！",
+        "title": "凌晨在凶宅拍照，最该留心的是自己身后！",
         "cover": {
-          "alt": "在凌晨给凶宅拍照时，请小心自己的身后；画面重点呈现故事氛围和情节走向"
+          "alt": "凌晨凶宅拍照时的身后警示"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "解析在凌晨给凶宅拍照时，请小心自己的身后！",
+        "title": "自己身后最要当心！凌晨在凶宅拍照时",
         "cover": {
-          "alt": "在凌晨给凶宅拍照时，请小心自己的身后；画面重点呈现线索、伏笔和关键设定"
+          "alt": "把身后风险摆在第一位的凶宅拍照提醒"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "（邪神必修课）如何获得你的第一位教徒？",
+        "title": "虚空已然蔓延这个服务器,而你闯入了这里",
         "cover": {
-          "alt": "（邪神必修课）如何获得你的第一位教徒？"
+          "alt": "虚空已然蔓延这个服务器,而你闯入了这里"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "如何看待黑人“孩子”虐杀踩死华人厨师？",
+        "title": "你 到 底 有 几 个 妈 妈？！",
         "cover": {
-          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊在凌晨给凶宅拍照时，请小心自己的身后！"
+        "title": "凌晨给旧宅拍照时，记得留心自己身后！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解在凌晨给凶宅拍照时，请小心自己的身后！"
+        "title": "凌晨在凶宅里拍照时，请格外小心自己身后！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向在凌晨给凶宅拍照时，请小心自己的身后！"
+        "title": "首次去凶宅拍照，记得小心自己身后！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向在凌晨给凶宅拍照时，请小心自己的身后！"
+        "title": "常拍凶宅的老手也请小心自己身后！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "凌晨去给凶宅拍照时，请当心自己的身后！",
+        "title": "凌晨去凶宅拍照的时候，请留意自己背后！",
         "cover": {
-          "alt": "（邪神必修课）如何获得你的第一位教徒？"
+          "alt": "虚空已然蔓延这个服务器,而你闯入了这里"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "凌晨去给凶宅拍照时，请当心自己的身后！",
+        "title": "凌晨去凶宅拍照的时候，请留意自己背后！",
         "cover": {
-          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     }

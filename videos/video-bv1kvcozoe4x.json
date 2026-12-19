@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "“ 硬 核 建 模 ”"
+        "title": "“ 夯 级 的 建 模 ”"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "“ 夯 级 建 模 ”上手",
+        "title": "“ 建 模 有 多 夯 ”",
         "cover": {
-          "alt": "“ 夯 级 建 模 ”；画面重点呈现内容概览和直观体验"
+          "alt": "建模水平有多强的疑问"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "“ 夯 级 建 模 ”实测",
+        "title": "“ 这 建 模 真 夯 ”",
         "cover": {
-          "alt": "“ 夯 级 建 模 ”；画面重点呈现关键细节和完整过程"
+          "alt": "把夯级建模的成色作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "背着我在家干什么？？？",
+        "title": "这种文物真的存在吗...",
         "cover": {
-          "alt": "背着我在家干什么？？？"
+          "alt": "这种文物真的存在吗..."
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "我约到了【两只沈梦溪】",
+        "title": "🍷『酒酒酒鬼の酒诡』🍷",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "“ 夯 级 建 模 ”浅谈"
+        "title": "“ 建 模 有 点 夯 ”"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "“ 夯 级 建 模 ”详解"
+        "title": "“这 个 建 模 很 夯”"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "“ 新 手 建 模 ”"
+        "title": "“刚 接 触 建 模”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "“ 进 阶 建 模 ”"
+        "title": "“熟 悉 建 模 后 看”"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "“ 硬 核 建 模 ”",
+        "title": "“ 夯 级 的 建 模 ”",
         "cover": {
-          "alt": "背着我在家干什么？？？"
+          "alt": "这种文物真的存在吗..."
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "“ 硬 核 建 模 ”",
+        "title": "“ 夯 级 的 建 模 ”",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     }

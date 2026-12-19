@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "史上最离谱，离谱又疯癫--3D版父与子【周余】"
+        "title": "史上最离谱，逆天又疯癫--3D版父与子【周余】"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试玩史上最逆天，离谱又疯癫--3D版父与子【周余】",
+        "title": "离谱又疯癫的3D版父与子，成了史上最逆天【周余】",
         "cover": {
-          "alt": "史上最逆天，离谱又疯癫--3D版父与子【周余】；画面重点呈现实际试玩和玩法感受"
+          "alt": "3D版父与子离谱疯癫的逆天程度"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "复盘史上最逆天，离谱又疯癫--3D版父与子【周余】",
+        "title": "3D版父与子能离谱疯癫到史上最逆天【周余】",
         "cover": {
-          "alt": "史上最逆天，离谱又疯癫--3D版父与子【周余】；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把3D父与子离谱到史上最逆天的程度作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "童年课桌战争来袭！《桌面前线》首支游戏PV展示",
+        "title": "穿着自己做的cos服去绝区零fes也能被当成官c？",
         "cover": {
-          "alt": "童年课桌战争来袭！《桌面前线》首支游戏PV展示"
+          "alt": "穿着自己做的cos服去绝区零fes也能被当成官c？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？",
+        "title": "万税爷开始为家族谋出路？准备做点“老钱”生意了",
         "cover": {
-          "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
+          "alt": "万税爷开始为家族谋出路？准备做点“老钱”生意了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说史上最逆天，离谱又疯癫--3D版父与子【周余】"
+        "title": "这段疯癫又离谱的3D版父与子【周余】来了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "深说史上最逆天，离谱又疯癫--3D版父与子【周余】"
+        "title": "史上最逆天、离谱又疯癫的3D版父与子【周余】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手向史上最逆天，离谱又疯癫--3D版父与子【周余】"
+        "title": "第一次看3D版父与子，逆天离谱又疯癫【周余】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手向史上最逆天，离谱又疯癫--3D版父与子【周余】"
+        "title": "老观众看3D版父与子，仍觉逆天离谱又疯癫【周余】"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "史上最离谱，离谱又疯癫--3D版父与子【周余】",
+        "title": "史上最离谱，逆天又疯癫--3D版父与子【周余】",
         "cover": {
-          "alt": "童年课桌战争来袭！《桌面前线》首支游戏PV展示"
+          "alt": "穿着自己做的cos服去绝区零fes也能被当成官c？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "史上最离谱，离谱又疯癫--3D版父与子【周余】",
+        "title": "史上最离谱，逆天又疯癫--3D版父与子【周余】",
         "cover": {
-          "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
+          "alt": "万税爷开始为家族谋出路？准备做点“老钱”生意了"
         }
       }
     }

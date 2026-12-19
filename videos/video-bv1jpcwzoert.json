@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "儿时课桌战争来袭！《桌面前线》首支游戏PV展示"
+        "title": "童年课桌大战来了！《桌面前线》首支游戏PV公开"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试玩童年课桌战争来袭！《桌面前线》首支游戏PV展示",
+        "title": "童年课桌战争来袭！《桌面前线》首次公开游戏PV",
         "cover": {
-          "alt": "童年课桌战争来袭！《桌面前线》首支游戏PV展示；画面重点呈现实际试玩和玩法感受"
+          "alt": "桌面前线首支游戏PV的童年课桌战争题材"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "复盘童年课桌战争来袭！《桌面前线》首支游戏PV展示",
+        "title": "《桌面前线》首支游戏PV展示童年课桌战争来袭！",
         "cover": {
-          "alt": "童年课桌战争来袭！《桌面前线》首支游戏PV展示；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把童年课桌战争与首支PV并列作为封面看点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "史上最逆天，离谱又疯癫--3D版父与子【周余】",
+        "title": "《向南》动画    happywan漫画分镜",
         "cover": {
-          "alt": "史上最逆天，离谱又疯癫--3D版父与子【周余】"
+          "alt": "《向南》动画    happywan漫画分镜"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？",
+        "title": "为亚裔发声，希望更多人关注到Jacky事件。",
         "cover": {
-          "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
+          "alt": "为亚裔发声，希望更多人关注到Jacky事件。"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说童年课桌战争来袭！《桌面前线》首支游戏PV展示"
+        "title": "童年回忆变成游戏！《桌面前线》公开首支PV"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "深说童年课桌战争来袭！《桌面前线》首支游戏PV展示"
+        "title": "童年课桌战争来袭！《桌面前线》首支游戏PV正式展示"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向童年课桌战争来袭！《桌面前线》首支游戏PV展示"
+        "title": "刚听说童年课桌战争！《桌面前线》首支游戏PV展示"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向童年课桌战争来袭！《桌面前线》首支游戏PV展示"
+        "title": "老玩家看童年课桌战争！《桌面前线》首支游戏PV展示"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "儿时课桌战争来袭！《桌面前线》首支游戏PV展示",
+        "title": "童年课桌大战来了！《桌面前线》首支游戏PV公开",
         "cover": {
-          "alt": "史上最逆天，离谱又疯癫--3D版父与子【周余】"
+          "alt": "《向南》动画    happywan漫画分镜"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "儿时课桌战争来袭！《桌面前线》首支游戏PV展示",
+        "title": "童年课桌大战来了！《桌面前线》首支游戏PV公开",
         "cover": {
-          "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
+          "alt": "为亚裔发声，希望更多人关注到Jacky事件。"
         }
       }
     }

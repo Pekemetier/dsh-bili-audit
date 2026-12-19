@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "虚空已然扩散这个服务器,而你闯入了这里"
+        "title": "虚空已经蔓延到这个服务器,可你闯进了这里"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试玩虚空已然蔓延这个服务器,而你闯入了这里",
+        "title": "虚空已蔓延这个服务器，闯入这里的偏偏是你",
         "cover": {
-          "alt": "虚空已然蔓延这个服务器,而你闯入了这里；画面重点呈现实际试玩和玩法感受"
+          "alt": "虚空蔓延服务器时闯入者出现的处境"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "复盘虚空已然蔓延这个服务器,而你闯入了这里",
+        "title": "闯入这里的你，正撞上蔓延这个服务器的虚空",
         "cover": {
-          "alt": "虚空已然蔓延这个服务器,而你闯入了这里；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把闯入者放到蔓延虚空服务器中心的视角"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "小岛生存 活下去 欧皇模拟器 饥荒海难",
+        "title": "【绝区零/小动画】三等分的小挽昼",
         "cover": {
-          "alt": "小岛生存 活下去 欧皇模拟器 饥荒海难"
+          "alt": "【绝区零/小动画】三等分的小挽昼"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "当你和你的辣条固排假装情侣整蛊初中同学",
+        "title": "我因24岁时给祖堂重建捐款上了功德碑（喜）",
         "cover": {
-          "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
+          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊虚空已然蔓延这个服务器,而你闯入了这里"
+        "title": "某个服务器里虚空蔓延,而你不小心闯进去"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊虚空已然蔓延这个服务器,而你闯入了这里"
+        "title": "虚空已经蔓延整个服务器,而你竟闯入了这个地方"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向虚空已然蔓延这个服务器,而你闯入了这里"
+        "title": "刚进这个服务器就遇虚空蔓延,你居然闯进来了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向虚空已然蔓延这个服务器,而你闯入了这里"
+        "title": "熟悉服务器的人看虚空蔓延,你竟闯进来了"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "虚空已然扩散这个服务器,而你闯入了这里",
+        "title": "虚空已经蔓延到这个服务器,可你闯进了这里",
         "cover": {
-          "alt": "小岛生存 活下去 欧皇模拟器 饥荒海难"
+          "alt": "【绝区零/小动画】三等分的小挽昼"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "虚空已然扩散这个服务器,而你闯入了这里",
+        "title": "虚空已经蔓延到这个服务器,可你闯进了这里",
         "cover": {
-          "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
+          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
         }
       }
     }

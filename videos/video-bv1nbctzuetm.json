@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【明日方舟】最好bgm榜单与介绍：最吸引人的一年！"
+        "title": "【明日方舟】最佳bgm榜单盘点：最吸引人的一年！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "聊聊【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！",
+        "title": "【明日方舟】最吸引人的一年bgm：最佳榜单与介绍！",
         "cover": {
-          "alt": "【明日方舟】最佳bgm榜单与介绍：最吸引人的一年；画面重点呈现实际试玩和玩法感受"
+          "alt": "最吸引人的一年bgm与最佳榜单介绍"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！",
+        "title": "【明日方舟】最吸引人的这一年：最佳bgm榜单与介绍全在这！",
         "cover": {
-          "alt": "【明日方舟】最佳bgm榜单与介绍：最吸引人的一年；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把最吸引人的一年bgm榜单整体作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "3年半……非星在我这里占格子，还是让这个叼毛拿着吧",
+        "title": "童年课桌战争来袭！《桌面前线》首支游戏PV展示",
         "cover": {
-          "alt": "3年半……非星在我这里占格子，还是让这个叼毛拿着吧"
+          "alt": "童年课桌战争来袭！《桌面前线》首支游戏PV展示"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜",
+        "title": "所以说...『车祸』『瘫痪』『咽癌』『死后世界』",
         "cover": {
-          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+          "alt": "所以说...『车祸』『瘫痪』『咽癌』『死后世界』"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大概：【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！"
+        "title": "【明日方舟】bgm榜单盘点：这一年有很多好歌！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲：【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！"
+        "title": "【明日方舟】最佳bgm榜单与盘点：最吸引人的一年！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手：【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！"
+        "title": "【明日方舟】刚听bgm榜单：最吸引人的一年！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶：【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！"
+        "title": "【明日方舟】老玩家盘点bgm：最吸引人的一年！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【明日方舟】最好bgm榜单与介绍：最吸引人的一年！",
+        "title": "【明日方舟】最佳bgm榜单盘点：最吸引人的一年！",
         "cover": {
-          "alt": "3年半……非星在我这里占格子，还是让这个叼毛拿着吧"
+          "alt": "童年课桌战争来袭！《桌面前线》首支游戏PV展示"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【明日方舟】最好bgm榜单与介绍：最吸引人的一年！",
+        "title": "【明日方舟】最佳bgm榜单盘点：最吸引人的一年！",
         "cover": {
-          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+          "alt": "所以说...『车祸』『瘫痪』『咽癌』『死后世界』"
         }
       }
     }

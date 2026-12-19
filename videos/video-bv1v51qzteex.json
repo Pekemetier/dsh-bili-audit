@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "《白银之城》1.0版本PV | 燃尽灰姑娘"
+        "title": "《白银之城》1.0版PV | 焚尽灰姑娘"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看《白银之城》1.0版本PV | 焚尽灰姑娘",
+        "title": "《白银之城》1.0版本PV | 灰姑娘被焚尽",
         "cover": {
-          "alt": "《白银之城》1.0版本PV | 焚尽灰姑娘；画面重点呈现整体观感和剧情表现"
+          "alt": "白银之城1.0 PV里灰姑娘被焚尽的命运"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细读《白银之城》1.0版本PV | 焚尽灰姑娘",
+        "title": "《白银之城》1.0版本PV | 焚尽的是灰姑娘",
         "cover": {
-          "alt": "《白银之城》1.0版本PV | 焚尽灰姑娘；画面重点呈现角色关系、分镜和叙事细节"
+          "alt": "把焚尽的对象正是灰姑娘作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "二游赛道的开年大作无限大，真有机会爆火吗？",
+        "title": "《灭霸：黄金宝藏》2026.【AI全民制作人】",
         "cover": {
-          "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+          "alt": "《灭霸：黄金宝藏》2026.【AI全民制作人】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "刘备：我这一生都在往前走，却总是忍不住回头",
+        "title": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？",
         "cover": {
-          "alt": "刘备：我这一生都在往前走，却总是忍不住回头"
+          "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊《白银之城》1.0版本PV | 焚尽灰姑娘"
+        "title": "《白银之城》新版本PV | 灰姑娘主题"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲《白银之城》1.0版本PV | 焚尽灰姑娘"
+        "title": "《白银之城》1.0版PV | 焚尽灰姑娘亮相"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向《白银之城》1.0版本PV | 焚尽灰姑娘"
+        "title": "小白看《白银之城》1.0版PV | 焚尽灰姑娘"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向《白银之城》1.0版本PV | 焚尽灰姑娘"
+        "title": "老玩家看《白银之城》1.0版PV | 焚尽灰姑娘"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "《白银之城》1.0版本PV | 燃尽灰姑娘",
+        "title": "《白银之城》1.0版PV | 焚尽灰姑娘",
         "cover": {
-          "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+          "alt": "《灭霸：黄金宝藏》2026.【AI全民制作人】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "《白银之城》1.0版本PV | 燃尽灰姑娘",
+        "title": "《白银之城》1.0版PV | 焚尽灰姑娘",
         "cover": {
-          "alt": "刘备：我这一生都在往前走，却总是忍不住回头"
+          "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
         }
       }
     }

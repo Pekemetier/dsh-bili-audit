@@ -27,30 +27,30 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "大型翻车现场"
+        "title": "翻车瞬间"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "围观翻车现场",
+        "title": "现场翻车",
         "cover": {
-          "alt": "翻车现场；画面重点呈现趣味看点和现场反应"
+          "alt": "翻车现场的基本情况"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "深挖翻车现场",
+        "title": "翻车就在现场",
         "cover": {
-          "alt": "翻车现场；画面重点呈现幕后信息和细节反应"
+          "alt": "把翻车就发生在现场作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "又遇新欢！",
+        "title": "晚安，麻枝准",
         "cover": {
-          "alt": "又遇新欢！"
+          "alt": "晚安，麻枝准"
         }
       }
     },
@@ -64,35 +64,35 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "翻车了？"
+        "title": "现场出状况"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "翻车全过程"
+        "title": "这次翻车现场"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手翻车现场"
+        "title": "新人翻车"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶翻车现场"
+        "title": "老手翻车"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "大型翻车现场",
+        "title": "翻车瞬间",
         "cover": {
-          "alt": "又遇新欢！"
+          "alt": "晚安，麻枝准"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "大型翻车现场",
+        "title": "翻车瞬间",
         "cover": {
           "alt": "第一次拍吃播"
         }

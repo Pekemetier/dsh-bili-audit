@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "挖矿回来发现兄弟已建好冢了"
+        "title": "采矿回来发现兄弟已经建好坟了"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试玩挖矿回来发现兄弟已经建好冢了",
+        "title": "挖矿回来，发现兄弟已经建好冢了",
         "cover": {
-          "alt": "挖矿回来发现兄弟已经建好冢了；画面重点呈现实际试玩和玩法感受"
+          "alt": "挖矿回来发现兄弟已建冢的经过"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "复盘挖矿回来发现兄弟已经建好冢了",
+        "title": "挖矿回来才发现，兄弟冢都建好了",
         "cover": {
-          "alt": "挖矿回来发现兄弟已经建好冢了；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把回来才发现兄弟连冢都建好的冲击作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "猜 猜 我 是 谁?【动画】",
+        "title": "有一只 芙宁娜 在草坪上【动画】",
         "cover": {
-          "alt": "猜 猜 我 是 谁?【动画】"
+          "alt": "有一只 芙宁娜 在草坪上【动画】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "教你如何做美食適合大家一起吃",
+        "title": "67宇宙动物园规则怪谈全集",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "67宇宙动物园规则怪谈全集"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊挖矿回来发现兄弟已经建好冢了"
+        "title": "回来发现兄弟已经建了个冢"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解挖矿回来发现兄弟已经建好冢了"
+        "title": "挖矿回来发现兄弟已经建好一座冢"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门挖矿回来发现兄弟已经建好冢了"
+        "title": "新人挖矿回来见兄弟建好冢"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶挖矿回来发现兄弟已经建好冢了"
+        "title": "老手挖矿回来见兄弟建好冢"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "挖矿回来发现兄弟已建好冢了",
+        "title": "采矿回来发现兄弟已经建好坟了",
         "cover": {
-          "alt": "猜 猜 我 是 谁?【动画】"
+          "alt": "有一只 芙宁娜 在草坪上【动画】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "挖矿回来发现兄弟已建好冢了",
+        "title": "采矿回来发现兄弟已经建好坟了",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "67宇宙动物园规则怪谈全集"
         }
       }
     }

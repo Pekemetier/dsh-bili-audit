@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "第一次做吃播"
+        "title": "头回拍吃播"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "第一次试拍吃播",
+        "title": "吃播第一次拍摄",
         "cover": {
-          "alt": "第一次拍吃播；画面重点呈现味道、口感和实际体验"
+          "alt": "把第一次拍摄吃播作为事件核心"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "第一次吃播复盘",
+        "title": "第一次的吃播拍摄",
         "cover": {
-          "alt": "第一次拍吃播；画面重点呈现食材、步骤和关键做法"
+          "alt": "以第一次的吃播拍摄流程作为关注点"
         }
       }
     },
@@ -64,27 +64,27 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "第一次吃播啥样"
+        "title": "准备拍点吃东西"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "第一次吃播全记录"
+        "title": "第一次开机拍吃播"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手拍吃播"
+        "title": "新人试拍吃播"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶拍吃播"
+        "title": "老手也来拍吃播"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "第一次做吃播",
+        "title": "头回拍吃播",
         "cover": {
           "alt": "又上了妈妈的当"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "第一次做吃播",
+        "title": "头回拍吃播",
         "cover": {
           "alt": "逆天瞬移秒杀！？"
         }

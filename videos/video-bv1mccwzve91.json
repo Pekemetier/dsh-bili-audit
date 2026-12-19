@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "玲珑灭灯了，你如今开心了吧！"
+        "title": "玲珑灯灭了，这下你该开心了吧！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "围观玲珑灭灯了，你现在开心了吧！",
+        "title": "玲珑灭灯，这下你开心了吧！",
         "cover": {
-          "alt": "玲珑灭灯了，你现在开心了吧；画面重点呈现趣味看点和现场反应"
+          "alt": "玲珑灭灯后的开心追问"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "深挖玲珑灭灯了，你现在开心了吧！",
+        "title": "玲珑灭灯了，你现在真的开心了吧！",
         "cover": {
-          "alt": "玲珑灭灯了，你现在开心了吧；画面重点呈现幕后信息和细节反应"
+          "alt": "把玲珑灭灯后对方是否真开心作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "💓这样能满足你恋爱的条件吗💓",
+        "title": "67宇宙动物园规则怪谈全集",
         "cover": {
-          "alt": "💓这样能满足你恋爱的条件吗💓"
+          "alt": "67宇宙动物园规则怪谈全集"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "教你如何做美食適合大家一起吃",
+        "title": "第100次离家出走的大肥鱼",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "第100次离家出走的大肥鱼"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊玲珑灭灯了，你现在开心了吧！"
+        "title": "玲珑那边出事了，你满意了吧！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲玲珑灭灯了，你现在开心了吧！"
+        "title": "玲珑把灯灭了，现在你该开心了吧！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初看玲珑灭灯了，你现在开心了吧！"
+        "title": "刚看玲珑灭灯，你现在开心了吧！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入玲珑灭灯了，你现在开心了吧！"
+        "title": "追熟玲珑的观众问，现在开心了吧！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "玲珑灭灯了，你如今开心了吧！",
+        "title": "玲珑灯灭了，这下你该开心了吧！",
         "cover": {
-          "alt": "💓这样能满足你恋爱的条件吗💓"
+          "alt": "67宇宙动物园规则怪谈全集"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "玲珑灭灯了，你如今开心了吧！",
+        "title": "玲珑灯灭了，这下你该开心了吧！",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "第100次离家出走的大肥鱼"
         }
       }
     }

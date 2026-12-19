@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "《鸣潮》4.0版本场景预览"
+        "title": "《鸣潮》4.0版场景抢先看"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "《鸣潮》4.0场景前瞻",
+        "title": "《鸣潮》4.0版本前瞻看场景",
         "cover": {
-          "alt": "《鸣潮》4.0版本场景前瞻；画面重点呈现实际试玩和玩法感受"
+          "alt": "鸣潮4.0版本前瞻里的场景"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "《鸣潮》4.0场景实测",
+        "title": "《鸣潮》4.0前瞻先看场景",
         "cover": {
-          "alt": "《鸣潮》4.0版本场景前瞻；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把4.0场景前瞻放在鸣潮封面主位"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "为什么说黑铁的素材比片难找",
+        "title": "🍷『酒酒酒鬼の酒诡』🍷",
         "cover": {
-          "alt": "为什么说黑铁的素材比片难找"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "教你如何做美食適合大家一起吃",
+        "title": "原地跑4.0现场版震撼首发",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "原地跑4.0现场版震撼首发"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "《鸣潮》新版本场景前瞻"
+        "title": "《鸣潮》4.0新版本有看点"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "《鸣潮》4.0场景细节前瞻"
+        "title": "《鸣潮》4.0版本前瞻场景来袭"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "《鸣潮》4.0新手前瞻"
+        "title": "刚看《鸣潮》4.0版本前瞻"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "《鸣潮》4.0进阶前瞻"
+        "title": "老玩家看《鸣潮》4.0场景前瞻"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "《鸣潮》4.0版本场景预览",
+        "title": "《鸣潮》4.0版场景抢先看",
         "cover": {
-          "alt": "为什么说黑铁的素材比片难找"
+          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "《鸣潮》4.0版本场景预览",
+        "title": "《鸣潮》4.0版场景抢先看",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "原地跑4.0现场版震撼首发"
         }
       }
     }

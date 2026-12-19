@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【绝区零/短动画】三等分的小挽昼"
+        "title": "【绝区零/小动画】小挽昼被三等分了"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试玩【绝区零/小动画】三等分的小挽昼",
+        "title": "【绝区零/小动画】小挽昼的三等分",
         "cover": {
-          "alt": "【绝区零/小动画】三等分的小挽昼；画面重点呈现实际试玩和玩法感受"
+          "alt": "把三等分看作小挽昼身上的状态"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "复盘【绝区零/小动画】三等分的小挽昼",
+        "title": "【绝区零/小动画】三等分，小挽昼",
         "cover": {
-          "alt": "【绝区零/小动画】三等分的小挽昼；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "以三等分设定领起小挽昼"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "有一只 芙宁娜 在草坪上【动画】",
+        "title": "【卫戍金曲】“拥抱部署，创造突袭”",
         "cover": {
-          "alt": "有一只 芙宁娜 在草坪上【动画】"
+          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "迪拜软曲奇的风还是吹到了我这….",
+        "title": "💓这样能满足你恋爱的条件吗💓",
         "cover": {
-          "alt": "迪拜软曲奇的风还是吹到了我这…."
+          "alt": "💓这样能满足你恋爱的条件吗💓"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说【绝区零/小动画】三等分的小挽昼"
+        "title": "【绝区零/小动画】被分三份的小挽昼"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "深说【绝区零/小动画】三等分的小挽昼"
+        "title": "【绝区零/小动画】分成三等份的小挽昼"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手【绝区零/小动画】三等分的小挽昼"
+        "title": "【绝区零/小动画】新手看三等分小挽昼"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "细看【绝区零/小动画】三等分的小挽昼"
+        "title": "【绝区零/小动画】老粉看三等分小挽昼"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【绝区零/短动画】三等分的小挽昼",
+        "title": "【绝区零/小动画】小挽昼被三等分了",
         "cover": {
-          "alt": "有一只 芙宁娜 在草坪上【动画】"
+          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【绝区零/短动画】三等分的小挽昼",
+        "title": "【绝区零/小动画】小挽昼被三等分了",
         "cover": {
-          "alt": "迪拜软曲奇的风还是吹到了我这…."
+          "alt": "💓这样能满足你恋爱的条件吗💓"
         }
       }
     }

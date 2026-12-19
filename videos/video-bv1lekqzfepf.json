@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "放假前最终的晚餐"
+        "title": "放假前最后一顿晚餐"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看放假前晚餐",
+        "title": "最后的晚餐就在放假前",
         "cover": {
-          "alt": "放假前最后的晚餐；画面重点呈现味道、口感和实际体验"
+          "alt": "放假前最后晚餐的时间点"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细品放假前晚餐",
+        "title": "放假前的最后一顿晚餐",
         "cover": {
-          "alt": "放假前最后的晚餐；画面重点呈现食材、步骤和关键做法"
+          "alt": "把放假前最后一顿晚餐作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "谁握手快谁吃肉干！",
+        "title": "大肥鱼不爽地看着你",
         "cover": {
-          "alt": "谁握手快谁吃肉干！"
+          "alt": "大肥鱼不爽地看着你"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "逆天瞬移秒杀！？",
+        "title": "当植物发射特殊子弹",
         "cover": {
-          "alt": "逆天瞬移秒杀！？"
+          "alt": "当植物发射特殊子弹"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "放假前晚餐吃啥"
+        "title": "放假前要吃顿好的"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "放假前晚餐全记录"
+        "title": "放假前这最后一顿晚餐"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看放假前晚餐"
+        "title": "第一次等放假前晚餐"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看放假前晚餐"
+        "title": "老员工盼放假前晚餐"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "放假前最终的晚餐",
+        "title": "放假前最后一顿晚餐",
         "cover": {
-          "alt": "谁握手快谁吃肉干！"
+          "alt": "大肥鱼不爽地看着你"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "放假前最终的晚餐",
+        "title": "放假前最后一顿晚餐",
         "cover": {
-          "alt": "逆天瞬移秒杀！？"
+          "alt": "当植物发射特殊子弹"
         }
       }
     }

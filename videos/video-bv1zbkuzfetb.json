@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "大肥鱼不高兴地看着你"
+        "title": "大肥鱼不高兴地盯着你"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看大肥鱼不爽",
+        "title": "大肥鱼正不爽地看着你",
         "cover": {
-          "alt": "大肥鱼不爽地看着你；画面重点呈现互动日常和行为反应"
+          "alt": "大肥鱼不爽看人的状态"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看大肥鱼不爽",
+        "title": "大肥鱼不爽地盯着你",
         "cover": {
-          "alt": "大肥鱼不爽地看着你；画面重点呈现行为细节和前后变化"
+          "alt": "把大肥鱼不爽盯着你作为封面锚点"
         }
       }
     },
@@ -56,35 +56,35 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "当植物发射特殊子弹",
+        "title": "纯爱VS.病娇",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "纯爱VS.病娇"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大肥鱼为啥不爽"
+        "title": "那条鱼不爽看你"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "大肥鱼不爽全过程"
+        "title": "大肥鱼满脸不爽盯着你"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看大肥鱼不爽"
+        "title": "菜鸟见大肥鱼不爽看你"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看大肥鱼不爽"
+        "title": "老粉见大肥鱼不爽看你"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "大肥鱼不高兴地看着你",
+        "title": "大肥鱼不高兴地盯着你",
         "cover": {
           "alt": "又又又又又又搬家了"
         }
@@ -92,9 +92,9 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "大肥鱼不高兴地看着你",
+        "title": "大肥鱼不高兴地盯着你",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "纯爱VS.病娇"
         }
       }
     }

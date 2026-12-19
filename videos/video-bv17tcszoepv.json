@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【IGN】《黄昏血族》发售日期预告 | TGA 2026"
+        "title": "【IGN】《黄昏血族》上市日期预告片 | TGA 2026"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "聊聊【IGN】《黄昏血族》发售日预告 | TGA 2026",
+        "title": "【IGN】《黄昏血族》TGA 2026释出发售日预告",
         "cover": {
-          "alt": "【IGN】《黄昏血族》发售日预告 | TGA 2026；画面重点呈现整体观感和观影体验"
+          "alt": "《黄昏血族》在TGA 2026公布发售日的预告节点"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看【IGN】《黄昏血族》发售日预告 | TGA 2026",
+        "title": "【IGN】TGA 2026释出《黄昏血族》发售日预告",
         "cover": {
-          "alt": "【IGN】《黄昏血族》发售日预告 | TGA 2026；画面重点呈现剧情细节、表演和主题表达"
+          "alt": "TGA 2026释出黄昏血族发售日预告的事件焦点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听",
+        "title": "三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸的？",
         "cover": {
-          "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+          "alt": "三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸的？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！",
+        "title": "【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！",
         "cover": {
-          "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
+          "alt": "【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大概：【IGN】《黄昏血族》发售日预告 | TGA 2026"
+        "title": "【IGN】《黄昏血族》新预告 | TGA 2026"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲：【IGN】《黄昏血族》发售日预告 | TGA 2026"
+        "title": "【IGN】《黄昏血族》发售日预告片 | TGA 2026"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手：【IGN】《黄昏血族》发售日预告 | TGA 2026"
+        "title": "【IGN】给新手看《黄昏血族》发售日预告 | TGA 2026"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶：【IGN】《黄昏血族》发售日预告 | TGA 2026"
+        "title": "【IGN】给老粉看《黄昏血族》发售日预告 | TGA 2026"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【IGN】《黄昏血族》发售日期预告 | TGA 2026",
+        "title": "【IGN】《黄昏血族》上市日期预告片 | TGA 2026",
         "cover": {
-          "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+          "alt": "三亿美元打造闻屁大作！《漫威金刚狼》是如何被一步步彻底搞砸的？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【IGN】《黄昏血族》发售日期预告 | TGA 2026",
+        "title": "【IGN】《黄昏血族》上市日期预告片 | TGA 2026",
         "cover": {
-          "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
+          "alt": "【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！"
         }
       }
     }

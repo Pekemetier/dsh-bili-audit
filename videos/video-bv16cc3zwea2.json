@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "开子ovo在展会跳猎空舞"
+        "title": "开子ovo在漫展跳起了猎空舞"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看开子在漫展跳猎空舞",
+        "title": "开子ovo在漫展跳起猎空舞",
         "cover": {
-          "alt": "开子ovo在漫展跳猎空舞；画面重点呈现实际试玩和玩法感受"
+          "alt": "开子ovo在漫展跳猎空舞的表演焦点"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看开子在漫展跳猎空舞",
+        "title": "漫展跳猎空舞的正是开子ovo",
         "cover": {
-          "alt": "开子ovo在漫展跳猎空舞；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "漫展跳猎空舞的人正是开子ovo"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "第二百集：怎么还追着杀？",
+        "title": "原地跑4.0现场版震撼首发",
         "cover": {
-          "alt": "第二百集：怎么还追着杀？"
+          "alt": "原地跑4.0现场版震撼首发"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "和张天琪看个日出废老命了",
+        "title": "“ 夯 级 建 模 ”",
         "cover": {
-          "alt": "和张天琪看个日出废老命了"
+          "alt": "“ 夯 级 建 模 ”"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说开子ovo在漫展跳猎空舞"
+        "title": "开子ovo在展会上跳舞"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "深说开子ovo在漫展跳猎空舞"
+        "title": "开子ovo在漫展上表演猎空舞"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看开子漫展跳猎空舞"
+        "title": "带新手看开子ovo跳猎空舞"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶看开子漫展跳猎空舞"
+        "title": "老手看开子ovo跳猎空舞"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "开子ovo在展会跳猎空舞",
+        "title": "开子ovo在漫展跳起了猎空舞",
         "cover": {
-          "alt": "第二百集：怎么还追着杀？"
+          "alt": "原地跑4.0现场版震撼首发"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "开子ovo在展会跳猎空舞",
+        "title": "开子ovo在漫展跳起了猎空舞",
         "cover": {
-          "alt": "和张天琪看个日出废老命了"
+          "alt": "“ 夯 级 建 模 ”"
         }
       }
     }

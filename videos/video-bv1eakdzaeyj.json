@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "人类的名字失去间隔，像肉块无意义地堆在一同"
+        "title": "人类姓名失去了间隔，如同肉块毫无意义地堆叠在一起"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看人类的名字失去间隔，像肉块无意义地堆在一起",
+        "title": "失去间隔的人类名字，像肉块一样无意义地堆在一起",
         "cover": {
-          "alt": "人类的名字失去间隔，像肉块无意义地堆在一起；画面重点呈现内容概览和直观体验"
+          "alt": "把人类名字失去间隔的状态放在比喻前"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看人类的名字失去间隔，像肉块无意义地堆在一起",
+        "title": "像肉块一样无意义堆在一起，人类的名字失去间隔",
         "cover": {
-          "alt": "人类的名字失去间隔，像肉块无意义地堆在一起；画面重点呈现关键细节和完整过程"
+          "alt": "以无意义堆成肉块的比喻先塑造名字失序"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "我因24岁时给祖堂重建捐款上了功德碑（喜）",
+        "title": "良子人设翻车，娟儿算盘落空，大胃带因何偷偷减肥？",
         "cover": {
-          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
+          "alt": "良子人设翻车，娟儿算盘落空，大胃带因何偷偷减肥？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "二游赛道的开年大作无限大，真有机会爆火吗？",
+        "title": "⚡“这才是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊人类的名字失去间隔，像肉块无意义地堆在一起"
+        "title": "名字失去间隔以后，有些东西变得很难分辨"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解人类的名字失去间隔，像肉块无意义地堆在一起"
+        "title": "人类名字失去间隔后，就像肉块毫无意义地堆在一起"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向人类的名字失去间隔，像肉块无意义地堆在一起"
+        "title": "刚读到这段文字，人类名字失去间隔，像肉块堆在一起"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向人类的名字失去间隔，像肉块无意义地堆在一起"
+        "title": "反复读过后会发现，名字失去间隔的人类像肉块堆叠"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "人类的名字失去间隔，像肉块无意义地堆在一同",
+        "title": "人类姓名失去了间隔，如同肉块毫无意义地堆叠在一起",
         "cover": {
-          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
+          "alt": "良子人设翻车，娟儿算盘落空，大胃带因何偷偷减肥？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "人类的名字失去间隔，像肉块无意义地堆在一同",
+        "title": "人类姓名失去了间隔，如同肉块毫无意义地堆叠在一起",
         "cover": {
-          "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
         }
       }
     }

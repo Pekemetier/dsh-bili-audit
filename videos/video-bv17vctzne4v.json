@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "穿着自制cos服去绝区零fes也会被当成官c？"
+        "title": "自己做了一套cos服去绝区零fes，也能被当成官c？"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "说说穿着自己做的cos服去绝区零fes也能被当成官c？",
+        "title": "自己做的cos服穿去绝区零fes，也能被当成官c？",
         "cover": {
-          "alt": "穿着自己做的cos服去绝区零fes也能被当成官c；画面重点呈现实际试玩和玩法感受"
+          "alt": "自制cos服在绝区零fes被认作官c的疑问"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看穿着自己做的cos服去绝区零fes也能被当成官c？",
+        "title": "绝区零fes上穿着自制cos服，真能被当成官c吗？",
         "cover": {
-          "alt": "穿着自己做的cos服去绝区零fes也能被当成官c；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "绝区零fes上自制cos服与官c身份的错位"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "用我的世界进入世界盒子的世界而不是我的世界的世界？",
+        "title": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）",
         "cover": {
-          "alt": "用我的世界进入世界盒子的世界而不是我的世界的世界？"
+          "alt": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜",
+        "title": "一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪",
         "cover": {
-          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+          "alt": "一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大概：穿着自己做的cos服去绝区零fes也能被当成官c？"
+        "title": "穿自制服装去绝区零fes也能被当成官c吗？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲：穿着自己做的cos服去绝区零fes也能被当成官c？"
+        "title": "穿着自己做的cos服去绝区零fes现场，也能被当成官c？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手：穿着自己做的cos服去绝区零fes也能被当成官c？"
+        "title": "刚入cos圈的人穿自制服去绝区零fes能被当成官c？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶：穿着自己做的cos服去绝区零fes也能被当成官c？"
+        "title": "老coser穿自制服去绝区零fes会被当成官c？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "穿着自制cos服去绝区零fes也会被当成官c？",
+        "title": "自己做了一套cos服去绝区零fes，也能被当成官c？",
         "cover": {
-          "alt": "用我的世界进入世界盒子的世界而不是我的世界的世界？"
+          "alt": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "穿着自制cos服去绝区零fes也会被当成官c？",
+        "title": "自己做了一套cos服去绝区零fes，也能被当成官c？",
         "cover": {
-          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+          "alt": "一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪"
         }
       }
     }

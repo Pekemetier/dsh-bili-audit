@@ -27,26 +27,34 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "喵喵喵喵喵呜！"
+        "title": "喵喵喵喵呜！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看猫在叫什么",
+        "title": "这声喵喵喵喵喵！",
         "cover": {
-          "alt": "喵喵喵喵喵；画面重点呈现内容概览和直观体验"
+          "alt": "把这串喵声作为标题唯一关注点"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细听猫在叫什么",
+        "title": "听，喵喵喵喵喵！",
         "cover": {
-          "alt": "喵喵喵喵喵；画面重点呈现关键细节和完整过程"
+          "alt": "以侧耳听喵声的角度突出叫声"
         }
       }
     },
     "topic_weak": {
+      "recommendation": {
+        "title": "放假前最后的晚餐",
+        "cover": {
+          "alt": "放假前最后的晚餐"
+        }
+      }
+    },
+    "topic_strong": {
       "recommendation": {
         "title": "“本该如此”",
         "cover": {
@@ -54,47 +62,39 @@
         }
       }
     },
-    "topic_strong": {
-      "recommendation": {
-        "title": "第一次拍吃播",
-        "cover": {
-          "alt": "第一次拍吃播"
-        }
-      }
-    },
     "specificity_weak": {
       "recommendation": {
-        "title": "猫到底在叫什么"
+        "title": "喵喵喵喵叫声！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细听这串喵"
+        "title": "喵喵喵喵连叫！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看猫叫"
+        "title": "一起喵喵喵喵喵！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手听猫叫"
+        "title": "再听喵喵喵喵！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "喵喵喵喵喵呜！",
+        "title": "喵喵喵喵呜！",
         "cover": {
-          "alt": "“本该如此”"
+          "alt": "放假前最后的晚餐"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "喵喵喵喵喵呜！",
+        "title": "喵喵喵喵呜！",
         "cover": {
-          "alt": "第一次拍吃播"
+          "alt": "“本该如此”"
         }
       }
     }

@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "因此说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+        "title": "于是说...“妄想”“感伤”“代偿”“联盟”（全篇）"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "聊聊所以说...“妄想”“感伤”“代偿”“联盟”（完整版）",
+        "title": "所以说...“妄想”“感伤”“代偿”再到“联盟”（完整版）",
         "cover": {
-          "alt": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）；画面重点呈现故事氛围和情节走向"
+          "alt": "妄想、感伤、代偿到联盟的词语线索"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看所以说...“妄想”“感伤”“代偿”“联盟”（完整版）",
+        "title": "所以说...从“妄想”“感伤”“代偿”一路到“联盟”（完整版）",
         "cover": {
-          "alt": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）；画面重点呈现线索、伏笔和关键设定"
+          "alt": "把四个关键词从妄想走到联盟的脉络作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "【IGN】《黄昏血族》发售日预告 | TGA 2026",
+        "title": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？",
         "cover": {
-          "alt": "【IGN】《黄昏血族》发售日预告 | TGA 2026"
+          "alt": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！",
+        "title": "【EXO】EXO-KASE《Cream》Track Video",
         "cover": {
-          "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
+          "alt": "【EXO】EXO-KASE《Cream》Track Video"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大概：所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+        "title": "所以说...“妄想”“感伤”“补偿”“联合”（全篇）"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲：所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+        "title": "所以说...“妄想”“感伤”“代偿”“联盟”（逐条说明）"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手：所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+        "title": "所以说...“妄想”“感伤”“代偿”“联盟”（写给刚接触的人）"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶：所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+        "title": "所以说...“妄想”“感伤”“代偿”“联盟”（给深聊的人）"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "因此说...“妄想”“感伤”“代偿”“联盟”（完整版）",
+        "title": "于是说...“妄想”“感伤”“代偿”“联盟”（全篇）",
         "cover": {
-          "alt": "【IGN】《黄昏血族》发售日预告 | TGA 2026"
+          "alt": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "因此说...“妄想”“感伤”“代偿”“联盟”（完整版）",
+        "title": "于是说...“妄想”“感伤”“代偿”“联盟”（全篇）",
         "cover": {
-          "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
+          "alt": "【EXO】EXO-KASE《Cream》Track Video"
         }
       }
     }

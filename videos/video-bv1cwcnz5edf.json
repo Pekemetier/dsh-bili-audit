@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "你 究 竟 有 几 个 妈 妈？！"
+        "title": "你 到 底 有 几 位 妈 妈 ？！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看你 到 底 有 几 个 妈 妈？！",
+        "title": "你 到 底 是 有 几 个 妈 妈？！",
         "cover": {
-          "alt": "你 到 底 有 几 个 妈 妈；画面重点呈现内容概览和直观体验"
+          "alt": "把到底是有几个妈妈的存在感作为追问重点"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看你 到 底 有 几 个 妈 妈？！",
+        "title": "几 个 妈 妈，你 到 底有 几 个？！",
         "cover": {
-          "alt": "你 到 底 有 几 个 妈 妈；画面重点呈现关键细节和完整过程"
+          "alt": "用几个的重复把妈妈数量推到追问中心"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "“天下万般兵刃 唯有过往伤人最深”",
+        "title": "东京，可能是全球最图一乐的城市...",
         "cover": {
-          "alt": "“天下万般兵刃 唯有过往伤人最深”"
+          "alt": "东京，可能是全球最图一乐的城市..."
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "【CS2】优雅 永不过时 #081",
+        "title": "还记得那个口哨声统治全球的夏天吗？🔥",
         "cover": {
-          "alt": "【CS2】优雅 永不过时 #081"
+          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊你 到 底 有 几 个 妈 妈？！"
+        "title": "你 家 到 底 有 几 位 妈 妈 ？！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊你 到 底 有 几 个 妈 妈？！"
+        "title": "快 说 ， 你 有 几 个 妈 妈 ？！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向你 到 底 有 几 个 妈 妈？！"
+        "title": "刚听到这题，你 有 几 个 妈 妈 ？！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向你 到 底 有 几 个 妈 妈？！"
+        "title": "熟悉后再看，你 有 几 个 妈 妈 ？！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "你 究 竟 有 几 个 妈 妈？！",
+        "title": "你 到 底 有 几 位 妈 妈 ？！",
         "cover": {
-          "alt": "“天下万般兵刃 唯有过往伤人最深”"
+          "alt": "东京，可能是全球最图一乐的城市..."
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "你 究 竟 有 几 个 妈 妈？！",
+        "title": "你 到 底 有 几 位 妈 妈 ？！",
         "cover": {
-          "alt": "【CS2】优雅 永不过时 #081"
+          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
         }
       }
     }

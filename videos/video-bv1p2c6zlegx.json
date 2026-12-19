@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "当你和你的辣条固排装作情侣整蛊初中同学"
+        "title": "当你和辣条固排假扮情侣去整蛊初中同学"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看当你和你的辣条固排假装情侣整蛊初中同学",
+        "title": "你和辣条固排假装情侣，整蛊初中同学",
         "cover": {
-          "alt": "当你和你的辣条固排假装情侣整蛊初中同学；画面重点呈现味道、口感和实际体验"
+          "alt": "和辣条固排假装情侣整蛊同学的关系"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看当你和你的辣条固排假装情侣整蛊初中同学",
+        "title": "你和辣条固排扮情侣，合起伙整蛊初中同学",
         "cover": {
-          "alt": "当你和你的辣条固排假装情侣整蛊初中同学；画面重点呈现食材、步骤和关键做法"
+          "alt": "把两人假装情侣合谋整蛊作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "如何看待黑人“孩子”虐杀踩死华人厨师？",
+        "title": "《白银之城》1.0版本PV | 焚尽灰姑娘",
         "cover": {
-          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
+          "alt": "《白银之城》1.0版本PV | 焚尽灰姑娘"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "虚空已然蔓延这个服务器,而你闯入了这里",
+        "title": "辛辛苦苦给二哈减了20多天肥，结果它还胖了！",
         "cover": {
-          "alt": "虚空已然蔓延这个服务器,而你闯入了这里"
+          "alt": "辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊当你和你的辣条固排假装情侣整蛊初中同学"
+        "title": "当你和固排假装情侣，结果闹出一场整蛊"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲当你和你的辣条固排假装情侣整蛊初中同学"
+        "title": "你与辣条固排假装情侣，整蛊初中同学时"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向当你和你的辣条固排假装情侣整蛊初中同学"
+        "title": "刚看你和辣条固排假情侣整蛊初中同学"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向当你和你的辣条固排假装情侣整蛊初中同学"
+        "title": "熟人都懂你和辣条固排整蛊初中同学"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "当你和你的辣条固排装作情侣整蛊初中同学",
+        "title": "当你和辣条固排假扮情侣去整蛊初中同学",
         "cover": {
-          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
+          "alt": "《白银之城》1.0版本PV | 焚尽灰姑娘"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "当你和你的辣条固排装作情侣整蛊初中同学",
+        "title": "当你和辣条固排假扮情侣去整蛊初中同学",
         "cover": {
-          "alt": "虚空已然蔓延这个服务器,而你闯入了这里"
+          "alt": "辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
         }
       }
     }

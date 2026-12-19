@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼的酒诡』🍷"
+        "title": "🍷『酒酒酒鬼的诡酒』🍷"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼の酒诡』细品",
+        "title": "🍷酒酒酒鬼的『酒诡』🍷",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷；画面重点呈现味道、口感和实际体验"
+          "alt": "酒酒酒鬼与酒诡的称呼关系"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼の酒诡』细看",
+        "title": "🍷『酒诡』说的是酒酒酒鬼🍷",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷；画面重点呈现食材、步骤和关键做法"
+          "alt": "把酒诡指向酒酒酒鬼的解释作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "成吉思鸡挑战“口水鸡”",
+        "title": "【假如丧尸病毒爆发】",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "【假如丧尸病毒爆发】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "我约到了【两只沈梦溪】",
+        "title": "篮球宿舍行大战校园行！",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼』那杯酒🍷"
+        "title": "🍷『酒鬼の那点酒事』🍷"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼的酒诡』全解🍷"
+        "title": "🍷『酒酒酒鬼の酒诡』来啦🍷"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼』新手看🍷"
+        "title": "🍷刚看『酒酒酒鬼の酒诡』🍷"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼』进阶看🍷"
+        "title": "🍷酒友看『酒酒酒鬼酒诡』🍷"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼的酒诡』🍷",
+        "title": "🍷『酒酒酒鬼的诡酒』🍷",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "【假如丧尸病毒爆发】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼的酒诡』🍷",
+        "title": "🍷『酒酒酒鬼的诡酒』🍷",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     }

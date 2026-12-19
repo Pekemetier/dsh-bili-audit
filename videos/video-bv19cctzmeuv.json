@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "才...才没摸鱼呢！"
+        "title": "才...才没有偷懒呢！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看：才没偷懒呢",
+        "title": "才没偷懒呢，才没有！",
         "cover": {
-          "alt": "才...才没偷懒呢；画面重点呈现内容概览和直观体验"
+          "alt": "把才没偷懒的辩解语气作为关注点"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看：才没偷懒呢",
+        "title": "才...才没偷懒真没有！",
         "cover": {
-          "alt": "才...才没偷懒呢；画面重点呈现关键细节和完整过程"
+          "alt": "围绕没偷懒这件事的连声否认"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "都是老串子了 不演了",
+        "title": "是谁要看的成女合集",
         "cover": {
-          "alt": "都是老串子了 不演了"
+          "alt": "是谁要看的成女合集"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "当植物发射特殊子弹",
+        "title": "审稿，是一场玄学仪式",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大概：才没偷懒呢"
+        "title": "才...才没怎么偷懒呢！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲：才没偷懒呢"
+        "title": "才...才一点没偷懒呢！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看：才没偷懒呢"
+        "title": "刚干活的看，才没偷懒呢！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶看：才没偷懒呢"
+        "title": "老员工才懂我没偷懒呢！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "才...才没摸鱼呢！",
+        "title": "才...才没有偷懒呢！",
         "cover": {
-          "alt": "都是老串子了 不演了"
+          "alt": "是谁要看的成女合集"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "才...才没摸鱼呢！",
+        "title": "才...才没有偷懒呢！",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     }

@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "这谁能憋住不叫声妈妈？"
+        "title": "谁能忍住不喊声妈妈？"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "谁能忍住不叫声妈妈",
+        "title": "这谁忍得住不叫声妈妈？",
         "cover": {
-          "alt": "这谁能忍住不叫声妈妈；画面重点呈现日常记录和真实感受"
+          "alt": "忍不住叫妈妈的反应"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看谁能忍住不叫妈妈",
+        "title": "这声妈妈谁忍得住不叫？",
         "cover": {
-          "alt": "这谁能忍住不叫声妈妈；画面重点呈现完整过程和关键变化"
+          "alt": "把谁能忍住不叫这声妈妈作为封面反问"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼の酒诡』🍷",
+        "title": "轮到梵小妹来帮你洗脑了~",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+          "alt": "轮到梵小妹来帮你洗脑了~"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "我约到了【两只沈梦溪】",
+        "title": "审稿，是一场玄学仪式",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说这谁能忍得住？"
+        "title": "这画面谁忍得住不叫妈妈？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细说这谁能忍得住？"
+        "title": "这场景谁能忍住不叫声妈妈？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手能忍住叫妈妈吗"
+        "title": "新观众能忍住不叫声妈妈？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手能忍住叫妈妈吗"
+        "title": "老观众也忍不住叫声妈妈？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "这谁能憋住不叫声妈妈？",
+        "title": "谁能忍住不喊声妈妈？",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+          "alt": "轮到梵小妹来帮你洗脑了~"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "这谁能憋住不叫声妈妈？",
+        "title": "谁能忍住不喊声妈妈？",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "审稿，是一场玄学仪式"
         }
       }
     }

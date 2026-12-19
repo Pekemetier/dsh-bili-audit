@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【无畏契约】《夜临行动》 // 官方预告影片"
+        "title": "【无畏契约】《夜临行动》 // 官方预告"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试玩【无畏契约】《夜临行动》 // 官方预告片",
+        "title": "【无畏契约】官方预告片 // 《夜临行动》",
         "cover": {
-          "alt": "【无畏契约】《夜临行动》 // 官方预告片；画面重点呈现实际试玩和玩法感受"
+          "alt": "无畏契约夜临行动的官方预告片"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "复盘【无畏契约】《夜临行动》 // 官方预告片",
+        "title": "【无畏契约】《夜临行动》官方预告片公开",
         "cover": {
-          "alt": "【无畏契约】《夜临行动》 // 官方预告片；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把夜临行动官方预告片公开作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "二游赛道的开年大作无限大，真有机会爆火吗？",
+        "title": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字",
         "cover": {
-          "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "高中三年是我的社会化启蒙，学会相处学会沟通",
+        "title": "我因24岁时给祖堂重建捐款上了功德碑（喜）",
         "cover": {
-          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊【无畏契约】《夜临行动》 // 官方预告片"
+        "title": "【无畏契约】新行动《夜临》官方预告片"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊【无畏契约】《夜临行动》 // 官方预告片"
+        "title": "【无畏契约】《夜临行动》官方预告片正式公开"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向【无畏契约】《夜临行动》 // 官方预告片"
+        "title": "【无畏契约】新手先看《夜临行动》预告"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向【无畏契约】《夜临行动》 // 官方预告片"
+        "title": "【无畏契约】老玩家细看《夜临行动》预告"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【无畏契约】《夜临行动》 // 官方预告影片",
+        "title": "【无畏契约】《夜临行动》 // 官方预告",
         "cover": {
-          "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【无畏契约】《夜临行动》 // 官方预告影片",
+        "title": "【无畏契约】《夜临行动》 // 官方预告",
         "cover": {
-          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
         }
       }
     }

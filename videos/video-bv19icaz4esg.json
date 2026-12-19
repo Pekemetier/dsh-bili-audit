@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "地牢酒馆-37《遭袭的血族兄妹》"
+        "title": "地牢酒馆-37《血族兄妹遇袭》"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "走进地牢酒馆-37《遇袭的血族兄妹》",
+        "title": "《地牢酒馆-37》遇袭的血族兄妹",
         "cover": {
-          "alt": "地牢酒馆-37《遇袭的血族兄妹》；画面重点呈现故事氛围和情节走向"
+          "alt": "把血族兄妹遇袭放在地牢酒馆第37期前"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "解析地牢酒馆-37《遇袭的血族兄妹》",
+        "title": "地牢酒馆-37《血族兄妹遇袭事件》",
         "cover": {
-          "alt": "地牢酒馆-37《遇袭的血族兄妹》；画面重点呈现线索、伏笔和关键设定"
+          "alt": "以血族兄妹遇袭事件作为本集看点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "有一只 芙宁娜 在草坪上【动画】",
+        "title": "游乐王子，但是霍格沃茨交换生",
         "cover": {
-          "alt": "有一只 芙宁娜 在草坪上【动画】"
+          "alt": "游乐王子，但是霍格沃茨交换生"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "迪拜软曲奇的风还是吹到了我这….",
+        "title": "67宿舍校园跑没跑完，这下惨了",
         "cover": {
-          "alt": "迪拜软曲奇的风还是吹到了我这…."
+          "alt": "67宿舍校园跑没跑完，这下惨了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊地牢酒馆-37《遇袭的血族兄妹》"
+        "title": "地牢酒馆-37《遇袭的兄妹》"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊地牢酒馆-37《遇袭的血族兄妹》"
+        "title": "地牢酒馆-37《遇袭的血族兄妹二人》"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手地牢酒馆-37《遇袭的血族兄妹》"
+        "title": "《血族兄妹遇袭》新手看地牢酒馆37"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "细看地牢酒馆-37《遇袭的血族兄妹》"
+        "title": "《血族兄妹遇袭》老玩家看地牢酒馆37"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "地牢酒馆-37《遭袭的血族兄妹》",
+        "title": "地牢酒馆-37《血族兄妹遇袭》",
         "cover": {
-          "alt": "有一只 芙宁娜 在草坪上【动画】"
+          "alt": "游乐王子，但是霍格沃茨交换生"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "地牢酒馆-37《遭袭的血族兄妹》",
+        "title": "地牢酒馆-37《血族兄妹遇袭》",
         "cover": {
-          "alt": "迪拜软曲奇的风还是吹到了我这…."
+          "alt": "67宿舍校园跑没跑完，这下惨了"
         }
       }
     }

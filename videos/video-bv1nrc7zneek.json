@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "站在人民英雄纪念碑前，我不禁心生敬意！"
+        "title": "站在人民英雄纪念碑前，我忍不住肃然起敬！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "梳理站在人民英雄纪念碑前，我不禁肃然起敬！",
+        "title": "面对人民英雄纪念碑，我不禁肃然起敬！",
         "cover": {
-          "alt": "站在人民英雄纪念碑前，我不禁肃然起敬；画面重点呈现事件经过和基本信息"
+          "alt": "人民英雄纪念碑前的肃然起敬"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "深读站在人民英雄纪念碑前，我不禁肃然起敬！",
+        "title": "站在人民英雄纪念碑前，这份肃然起敬油然而生！",
         "cover": {
-          "alt": "站在人民英雄纪念碑前，我不禁肃然起敬；画面重点呈现背景、证据和影响"
+          "alt": "把纪念碑前油然而生的敬意作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "“化学界只能有我 一个拉挖稀一个神”",
+        "title": "Super idol 又见面了🤣🫂",
         "cover": {
-          "alt": "“化学界只能有我 一个拉挖稀一个神”"
+          "alt": "Super idol 又见面了🤣🫂"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "当你和你的辣条固排假装情侣整蛊初中同学",
+        "title": "假小子烁：「週末切りに行くか 」",
         "cover": {
-          "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
+          "alt": "假小子烁：「週末切りに行くか 」"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊站在人民英雄纪念碑前，我不禁肃然起敬！"
+        "title": "站在这座纪念碑前，心里满是敬意！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲站在人民英雄纪念碑前，我不禁肃然起敬！"
+        "title": "站在人民英雄纪念碑前，我不由得肃然起敬！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向站在人民英雄纪念碑前，我不禁肃然起敬！"
+        "title": "第一次来到纪念碑前，我不禁肃然起敬！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向站在人民英雄纪念碑前，我不禁肃然起敬！"
+        "title": "每次回望人民英雄纪念碑，我都肃然起敬！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "站在人民英雄纪念碑前，我不禁心生敬意！",
+        "title": "站在人民英雄纪念碑前，我忍不住肃然起敬！",
         "cover": {
-          "alt": "“化学界只能有我 一个拉挖稀一个神”"
+          "alt": "Super idol 又见面了🤣🫂"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "站在人民英雄纪念碑前，我不禁心生敬意！",
+        "title": "站在人民英雄纪念碑前，我忍不住肃然起敬！",
         "cover": {
-          "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
+          "alt": "假小子烁：「週末切りに行くか 」"
         }
       }
     }

@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "《网上最不缺素材之人》"
+        "title": "《全网素材最不缺的人》"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "围观最不缺素材的人",
+        "title": "《这个人，全网最不缺素材》",
         "cover": {
-          "alt": "《全网最不缺素材之人》；画面重点呈现趣味看点和现场反应"
+          "alt": "全网最不缺素材的人是谁"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看最不缺素材的人",
+        "title": "《全网最不缺素材的是这人》",
         "cover": {
-          "alt": "《全网最不缺素材之人》；画面重点呈现幕后信息和细节反应"
+          "alt": "把最不缺素材之人作为封面身份谜题"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "朋友说巴克什盛产神人？",
+        "title": "【洛天依原创曲】鸦",
         "cover": {
-          "alt": "朋友说巴克什盛产神人？"
+          "alt": "【洛天依原创曲】鸦"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "成吉思鸡挑战“口水鸡”",
+        "title": "和张天琪看个日出废老命了",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "和张天琪看个日出废老命了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "《全网素材最多的人》"
+        "title": "《全网素材很多的人》"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "《全网素材最多之人》"
+        "title": "《全网最不缺素材的那人》"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看全网素材之王"
+        "title": "《刚看最不缺素材的人》"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看全网素材之王"
+        "title": "《看透全网素材大王》"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "《网上最不缺素材之人》",
+        "title": "《全网素材最不缺的人》",
         "cover": {
-          "alt": "朋友说巴克什盛产神人？"
+          "alt": "【洛天依原创曲】鸦"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "《网上最不缺素材之人》",
+        "title": "《全网素材最不缺的人》",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "和张天琪看个日出废老命了"
         }
       }
     }

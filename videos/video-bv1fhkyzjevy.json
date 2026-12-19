@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "离谱瞬移秒杀！？"
+        "title": "逆天瞬移直接秒杀！？"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看逆天瞬移秒杀",
+        "title": "瞬移秒杀，逆天！？",
         "cover": {
-          "alt": "逆天瞬移秒杀；画面重点呈现实际试玩和玩法感受"
+          "alt": "把逆天评价放到瞬移秒杀之后"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看瞬移秒杀",
+        "title": "逆天！瞬移也能秒杀？",
         "cover": {
-          "alt": "逆天瞬移秒杀；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "用逆天先定调，再追问瞬移也能秒杀"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "当植物发射特殊子弹",
+        "title": "《B语言猜词》",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "《B语言猜词》"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "放假前最后的晚餐",
+        "title": "又上了妈妈的当",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "又上了妈妈的当"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "这瞬移秒杀离谱吗"
+        "title": "瞬移后发生了什么！？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "逆天瞬移秒杀实录"
+        "title": "逆天瞬移瞬间秒杀！？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看瞬移秒杀"
+        "title": "刚看瞬移秒杀！？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看瞬移秒杀"
+        "title": "老玩家看瞬移秒杀！？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "离谱瞬移秒杀！？",
+        "title": "逆天瞬移直接秒杀！？",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "《B语言猜词》"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "离谱瞬移秒杀！？",
+        "title": "逆天瞬移直接秒杀！？",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "又上了妈妈的当"
         }
       }
     }

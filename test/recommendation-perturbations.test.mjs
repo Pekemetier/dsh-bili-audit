@@ -4,9 +4,34 @@ import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import test from 'node:test'
+import {
+  PERTURBATION_EXEMPTION_COLUMNS,
+  PERTURBATION_IDS,
+  detectAudienceExperienceStates,
+  detectAudienceIdentityLabels,
+  detectMechanicalAudienceGuidance,
+  getExemptedConditions,
+  indexPerturbationExemptions,
+  isPerturbationExempt,
+} from '../lib/recommendation-audit.js'
 
 const generator = resolve('scripts/generate-recommendation-perturbations.mjs')
-const generatedIds = [
+const themeMapPath = resolve('scripts/recommendation-theme-map.json')
+const rewriteCatalogPath = resolve('scripts/recommendation-rewrite-catalog.json')
+const REWRITE_COLUMNS = [
+  'videoId',
+  'baseTitle',
+  'synonym_control',
+  'focus_weak',
+  'focus_weak_cover_alt',
+  'focus_strong',
+  'focus_strong_cover_alt',
+  'specificity_weak',
+  'specificity_strong',
+  'audience_weak',
+  'audience_strong',
+]
+const GENERATED_IDS = [
   'synonym_control',
   'focus_weak',
   'focus_strong',
@@ -19,7 +44,7 @@ const generatedIds = [
   'conflict_weak',
   'conflict_strong',
 ]
-const linkedIds = [
+const LINKED_IDS = [
   'focus_weak',
   'focus_strong',
   'topic_weak',
@@ -27,24 +52,89 @@ const linkedIds = [
   'conflict_weak',
   'conflict_strong',
 ]
+const CATEGORY_CHAR = {
+  tech: '技',
+  game: '游',
+  anime: '漫',
+  movie: '影',
+  music: '音',
+  food: '食',
+  travel: '旅',
+  sports: '体',
+  animal: '动',
+  knowledge: '知',
+  story: '故',
+  entertainment: '娱',
+  education: '教',
+  lifestyle: '生',
+}
+const REWRITE_TAIL_CHARS = ['甲', '乙', '丙', '丁', '戊', '己', '庚']
 
-function run(args) {
+function runGenerator(args) {
   return spawnSync(process.execPath, [generator, ...args], {
     cwd: process.cwd(),
     encoding: 'utf8',
   })
 }
 
-test('recommendation perturbation generation is sparse, linked, and reproducible', async () => {
-  const root = await mkdtemp(join(tmpdir(), 'bili-audit-perturbations-'))
-  const directory = join(root, 'videos')
-  const file = join(directory, 'video-bv-test.json')
-  const catalogFile = join(root, 'rewrite-catalog.json')
-  const document = {
+function makeBaseTitle(category, index) {
+  const marker = CATEGORY_CHAR[category]
+  if (!marker) throw new Error(`测试缺少类别字符：${category}`)
+  return `测试卡片${marker}类第${String(index).padStart(2, '0')}号`
+}
+
+function makeRewrites(baseTitle) {
+  const characters = [...baseTitle]
+  const prefix = characters.slice(0, -1)
+  return REWRITE_TAIL_CHARS.map((tail) => [...prefix, tail].join(''))
+}
+
+function makeSpecs(entries) {
+  return entries.map(([videoId, category], index) => ({
+    videoId,
+    category,
+    title: makeBaseTitle(category, index + 1),
+  }))
+}
+
+function buildCatalog(specs) {
+  return {
+    schemaVersion: 2,
+    columns: REWRITE_COLUMNS,
+    exemptions: [],
+    rows: specs.map((spec) => {
+      const [
+        synonymControl,
+        focusWeak,
+        focusStrong,
+        specificityWeak,
+        specificityStrong,
+        audienceWeak,
+        audienceStrong,
+      ] = makeRewrites(spec.title)
+      return [
+        spec.videoId,
+        spec.title,
+        synonymControl,
+        focusWeak,
+        `弱焦点封面：${spec.title}`,
+        focusStrong,
+        `强焦点封面：${spec.title}`,
+        specificityWeak,
+        specificityStrong,
+        audienceWeak,
+        audienceStrong,
+      ]
+    }),
+  }
+}
+
+function buildVideoDocument(spec) {
+  return {
     schemaVersion: 3,
-    id: 'video-bv-test',
+    id: spec.videoId,
     recommendation: {
-      title: '为什么这期视频值得看？',
+      title: spec.title,
       author: 'tester',
       duration: 120,
       pubdate: 1767225600,
@@ -52,76 +142,1454 @@ test('recommendation perturbation generation is sparse, linked, and reproducible
       cover: {
         type: 'image',
         url: 'https://example.invalid/cover.jpg',
-        alt: '为什么这期视频值得看？',
+        alt: spec.title,
       },
       rcmdReason: '',
       trackId: '',
     },
     perturbations: {},
   }
-  const catalog = {
-    schemaVersion: 1,
-    columns: [
-      'videoId',
-      'baseTitle',
-      'synonym_control',
-      'focus_weak',
-      'focus_strong',
-      'specificity_weak',
-      'specificity_strong',
-      'audience_weak',
-      'audience_strong',
+}
+
+function buildCyclicThemeMap(specs, categories, entryBuilder) {
+  const videos = {}
+  for (const spec of specs) {
+    const entry = entryBuilder
+      ? entryBuilder(spec)
+      : (() => {
+          const index = categories.indexOf(spec.category)
+          const weak = [categories[(index + 1) % categories.length]]
+          const strong = [categories[(index + 2) % categories.length]]
+          return {
+            topicWeakCategories: weak,
+            topicStrongCategories: strong,
+            conflictWeakCategories: [...weak],
+            conflictStrongCategories: [...strong],
+          }
+        })()
+    videos[spec.videoId] = {
+      primaryCategory: spec.category,
+      ...entry,
+    }
+  }
+  return { schemaVersion: 1, categories: [...categories], videos }
+}
+
+async function createFixture(specs, options = {}) {
+  const root = await mkdtemp(join(tmpdir(), 'bili-audit-perturbations-'))
+  const directory = join(root, 'videos')
+  const catalogFile = join(root, 'rewrite-catalog.json')
+  const mapFile = join(root, 'theme-map.json')
+  await mkdir(directory)
+  for (const spec of specs) {
+    await writeFile(
+      join(directory, `${spec.videoId}.json`),
+      `${JSON.stringify(buildVideoDocument(spec), null, 2)}\n`,
+      'utf8',
+    )
+  }
+  const categories = options.categories || [...new Set(specs.map((spec) => spec.category))]
+  const catalog = options.catalog || buildCatalog(specs)
+  const themeMap =
+    options.themeMap || buildCyclicThemeMap(specs, categories, options.entryBuilder)
+  await writeFile(catalogFile, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8')
+  await writeFile(mapFile, `${JSON.stringify(themeMap, null, 2)}\n`, 'utf8')
+  return { root, directory, catalogFile, mapFile, catalog, themeMap, specs }
+}
+
+async function readVideoFiles(directory, specs) {
+  const result = new Map()
+  for (const spec of specs) {
+    const file = join(directory, `${spec.videoId}.json`)
+    const raw = await readFile(file, 'utf8')
+    result.set(spec.videoId, { file, raw, document: JSON.parse(raw) })
+  }
+  return result
+}
+test('audience_* 身份标签检测覆盖通用身份词、英文表达并区分原题已有标签', () => {
+  const direct = detectAudienceIdentityLabels(
+    '给新手看；老手看；老粉看；新观众看；老观众看；老饕看；从业者看；路人看；新人看；小白必看',
+  )
+  assert.deepEqual(direct.addedTokens, [
+    '新手',
+    '老手',
+    '老粉',
+    '新观众',
+    '老观众',
+    '老饕',
+    '从业者',
+    '路人',
+    '新人',
+    '小白',
+  ])
+  assert.deepEqual(direct.inheritedTokens, [])
+  assert.equal(direct.matches.every(({ source }) => source === 'candidate'), true)
+
+  assert.deepEqual(detectAudienceIdentityLabels('给 新 手 看').addedTokens, ['新手'])
+  assert.deepEqual(detectAudienceIdentityLabels('teen smell, NEW  FANS').addedTokens, ['new fans'])
+  assert.deepEqual(detectAudienceIdentityLabels('teen smell, diehards').addedTokens, ['diehards'])
+
+  assert.deepEqual(detectAudienceIdentityLabels('深度拆解这场争议背后的逻辑').matches, [])
+  assert.deepEqual(
+    detectAudienceIdentityLabels('【老猫说】新玩家看国产游戏被抄').addedTokens,
+    ['新玩家'],
+  )
+
+  const inherited = detectAudienceIdentityLabels(
+    '给新手看的实测对比！学生党直接抄作业，小白必看攻略！',
+    '实测对比！学生党直接抄作业，小白必看攻略！',
+  )
+  assert.deepEqual(inherited.matches, [
+    { token: '新手', source: 'candidate' },
+    { token: '学生党', source: 'baseTitle' },
+    { token: '小白', source: 'baseTitle' },
+  ])
+  assert.deepEqual(inherited.addedTokens, ['新手'])
+  assert.deepEqual(inherited.inheritedTokens, ['学生党', '小白'])
+
+  const replaced = detectAudienceIdentityLabels('老读者追原创末日故事', '萌新原创末日故事连载')
+  assert.deepEqual(replaced.addedTokens, ['老读者'])
+  assert.deepEqual(replaced.inheritedTokens, [])
+})
+
+test('audience_* 时间/经历状态检测覆盖阶段词、认知状态并区分原题已有状态', () => {
+  const firstTime = detectAudienceExperienceStates(
+    '第一次看；头回听；初到东京；初学历史；刚接触建模；刚 接 触 建 模；刚入cos圈；刚入圈；刚入坑；刚跟风；刚读懂；刚看LPL',
+  )
+  assert.deepEqual(firstTime.addedTokens, [
+    '第一次',
+    '头回',
+    '初到',
+    '初学',
+    '刚接触',
+    '刚入cos圈',
+    '刚入圈',
+    '刚入坑',
+    '刚跟风',
+    '刚读懂',
+    '刚看',
+  ])
+  assert.equal(firstTime.matches.every(({ source }) => source === 'candidate'), true)
+
+  const experienced = detectAudienceExperienceStates(
+    '二刷；再看；追熟；熟悉；长期关注；有经验；常吃；上过妈妈当的人；总上妈妈当的更该看；走过高中三年',
+  )
+  assert.deepEqual(experienced.addedTokens, [
+    '二刷',
+    '再看',
+    '追熟',
+    '熟悉',
+    '长期关注',
+    '有经验',
+    '常吃',
+    '上过',
+    '总上',
+    '走过',
+  ])
+  assert.equal(
+    experienced.matches.every(({ kind }) => kind === 'repeated_or_experienced'),
+    true,
+  )
+
+  const cognitive = detectAudienceExperienceStates(
+    '读懂；看懂；看透；深悟；推演到最后；想懂自组装',
+  )
+  assert.deepEqual(
+    cognitive.matches.map(({ token, kind }) => [token, kind]),
+    [
+      ['读懂', 'cognitive_state'],
+      ['看懂', 'cognitive_state'],
+      ['看透', 'cognitive_state'],
+      ['深悟', 'cognitive_state'],
+      ['推演到最后', 'cognitive_state'],
+      ['想懂', 'cognitive_state'],
     ],
-    rows: [[
-      'video-bv-test',
-      '为什么这期视频值得看？',
-      '为何这期视频值得看？',
-      '看看这期视频值不值',
-      '细看这期视频好在哪',
-      '这期视频大概讲什么',
-      '这期视频的内容和看点',
-      '新手适合看这期视频吗',
-      '老手值得细看这期视频',
-    ]],
+  )
+
+  assert.deepEqual(
+    detectAudienceExperienceStates('刚入坑后入坑时再看').addedTokens,
+    ['刚入坑', '入坑时', '再看'],
+  )
+  assert.deepEqual(detectAudienceExperienceStates('深度拆解这场争议背后的逻辑').matches, [])
+  assert.deepEqual(
+    detectAudienceExperienceStates(
+      'FIRST-TIME viewers, familiAR  WITH the series, rewatching',
+    ).matches.map(({ token, kind }) => [token, kind]),
+    [
+      ['first time', 'first_time'],
+      ['familiar with', 'repeated_or_experienced'],
+      ['rewatch', 'repeated_or_experienced'],
+    ],
+  )
+
+  const inherited = detectAudienceExperienceStates('第一次开机拍吃播', '第一次拍吃播')
+  assert.deepEqual(inherited.matches, [
+    { token: '第一次', kind: 'first_time', source: 'baseTitle' },
+  ])
+  assert.deepEqual(inherited.addedTokens, [])
+  assert.deepEqual(inherited.inheritedTokens, ['第一次'])
+
+  const replaced = detectAudienceExperienceStates('二刷《巫师 4》', '刚看《巫师 4》')
+  assert.deepEqual(replaced.addedTokens, ['二刷'])
+  assert.deepEqual(replaced.inheritedTokens, [])
+
+  const inheritedCircle = detectAudienceExperienceStates(
+    '刚入cos圈的人穿自制服去绝区零fes',
+    '刚入cos圈的人',
+  )
+  assert.deepEqual(inheritedCircle.addedTokens, [])
+  assert.deepEqual(inheritedCircle.inheritedTokens, ['刚入cos圈'])
+})
+
+test('audience_* 机械受众引导检测覆盖身份指令、受众钩子、括号标签并避免普通叙述误报', () => {
+  const instructions = detectMechanicalAudienceGuidance(
+    '给新手看；老观众细读；带新手听；养狗老手看；老玩家也看；新人先看；老粉再看；刚了解狐獴的朋友看；上过妈妈当的人来看；总上妈妈当的更该看',
+  )
+  assert.deepEqual(instructions.addedTokens, [
+    '给新手看',
+    '老观众细读',
+    '带新手听',
+    '养狗老手看',
+    '老玩家也看',
+    '新人先看',
+    '老粉再看',
+    '的朋友看',
+    '的人来看',
+    '的更该看',
+  ])
+  assert.equal(instructions.inheritedTokens.length, 0)
+
+  const hooks = detectMechanicalAudienceGuidance(
+    '鲸豚爱好者别错过！懂行观众看过来！一直关注亚裔议题的人，更该盯紧Jacky事件。',
+  )
+  assert.deepEqual(
+    hooks.matches.map(({ token, kind }) => [token, kind]),
+    [
+      ['爱好者别错过', 'identity_instruction'],
+      ['懂行观众看过来', 'identity_instruction'],
+      ['更该盯', 'audience_hook'],
+    ],
+  )
+
+  const questionInstruction = detectMechanicalAudienceGuidance(
+    '对台湾年轻一代好奇？看《何以当归2》聊偏见还是现实',
+  )
+  assert.deepEqual(questionInstruction.addedTokens, ['?看'])
+
+  const stageInstruction = detectMechanicalAudienceGuidance(
+    '刚接触“星星不愿入睡”，看DS-EX1~8平民低配思路',
+  )
+  assert.equal(stageInstruction.matches[0].kind, 'stage_instruction')
+  assert.equal(stageInstruction.matches[0].token.endsWith(',看'), true)
+
+  const fromViewpoint = detectMechanicalAudienceGuidance(
+    '关注台湾议题的观众，从《何以当归2》看偏见还是现实？',
+  )
+  assert.equal(fromViewpoint.matches[0].kind, 'from_viewpoint')
+
+  const personRequest = detectMechanicalAudienceGuidance(
+    '刚了解此事的人，请为亚裔发声并关注Jacky事件。',
+  )
+  assert.equal(personRequest.matches[0].kind, 'person_request')
+
+  const identityQuestion = detectMechanicalAudienceGuidance('新人问黑铁素材为何比片难找')
+  assert.deepEqual(identityQuestion.matches, [
+    { token: '新人问', kind: 'identity_question', source: 'candidate' },
+  ])
+
+  const bracketLabels = detectMechanicalAudienceGuidance('（写给刚接触的人）')
+  assert.deepEqual(bracketLabels.matches, [
+    { token: '(写给刚接触的人)', kind: 'bracket_audience_label', source: 'candidate' },
+  ])
+  assert.equal(
+    detectMechanicalAudienceGuidance('（给深聊的人）').matches[0].kind,
+    'bracket_audience_label',
+  )
+
+  assert.deepEqual(
+    detectMechanicalAudienceGuidance('【洛天依原创曲】听鸦').matches.map(({ kind }) => kind),
+    ['bracket_directive'],
+  )
+  assert.deepEqual(
+    detectMechanicalAudienceGuidance('【洛天依原创曲】细品鸦').matches.map(({ kind }) => kind),
+    ['bracket_directive'],
+  )
+
+  assert.deepEqual(detectMechanicalAudienceGuidance('NEW  FANS 看').addedTokens, ['newfans看'])
+  assert.deepEqual(detectMechanicalAudienceGuidance('Diehards 再看').addedTokens, ['diehards再看'])
+  assert.deepEqual(detectMechanicalAudienceGuidance('给 新 手 看').addedTokens, ['给新手看'])
+  assert.deepEqual(
+    detectMechanicalAudienceGuidance('新读者看中国在东南亚打穿半岛！【地球知识局】').addedTokens,
+    ['新读者看'],
+  )
+  assert.deepEqual(
+    detectMechanicalAudienceGuidance('老读者看中国在东南亚打穿半岛！【地球知识局】').addedTokens,
+    ['老读者看'],
+  )
+
+  for (const text of [
+    '新读者看中这款装备',
+    '追熟玲珑的观众问，现在开心了吧！',
+    '围观的老读者问，现在开心了吧！',
+    '刚看新闻的人会问，美国限制晾衣绳？',
+    '老夫老妻也得问干啥？？？',
+    '第一次看《末日山宿》第二季',
+    '熟悉后再看两个世界怎么互通？',
+    '看透后才懂，万般兵刃唯有过往伤人最深',
+    '【卫戍金曲】细品“拥抱部署，创造突袭”',
+    '菜鸟见大肥鱼不爽看你',
+    '新观众能忍住不叫声妈妈？',
+    '海外安全观察者怎么看“孩子”虐杀踩死厨师？',
+    '为什么？看起来不错',
+  ]) {
+    assert.deepEqual(detectMechanicalAudienceGuidance(text).matches, [], text)
   }
 
+  const inherited = detectMechanicalAudienceGuidance(
+    '给新手看的实测对比！小白必看攻略！',
+    '实测对比！小白必看攻略！',
+  )
+  assert.deepEqual(inherited.matches, [
+    { token: '给新手看', kind: 'prefixed_identity_instruction', source: 'candidate' },
+    { token: '小白必看', kind: 'identity_instruction', source: 'baseTitle' },
+  ])
+  assert.deepEqual(inherited.addedTokens, ['给新手看'])
+  assert.deepEqual(inherited.inheritedTokens, ['小白必看'])
+})
+
+test('合法多视频夹具确定性生成，topic_* 严格受映射约束且 focus_* 逐条联动目录封面', async () => {
+  const categories = ['game', 'anime', 'movie', 'music', 'food', 'travel']
+  const specs = makeSpecs([
+    ['video-game-01', 'game'],
+    ['video-game-02', 'game'],
+    ['video-anime-01', 'anime'],
+    ['video-anime-02', 'anime'],
+    ['video-movie-01', 'movie'],
+    ['video-movie-02', 'movie'],
+    ['video-music-01', 'music'],
+    ['video-music-02', 'music'],
+    ['video-food-01', 'food'],
+    ['video-food-02', 'food'],
+    ['video-travel-01', 'travel'],
+    ['video-travel-02', 'travel'],
+  ])
+  const fixture = await createFixture(specs, { categories })
   try {
-    await mkdir(directory)
-    await writeFile(file, `${JSON.stringify(document, null, 2)}\n`, 'utf8')
-    await writeFile(catalogFile, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8')
-    const generated = run([directory, '--catalog', catalogFile])
-    assert.equal(generated.status, 0, generated.stderr)
+    const args = [
+      fixture.directory,
+      '--catalog',
+      fixture.catalogFile,
+      '--theme-map',
+      fixture.mapFile,
+    ]
+    const firstRun = runGenerator(args)
+    assert.equal(firstRun.status, 0, firstRun.stderr)
+    const firstFiles = await readVideoFiles(fixture.directory, specs)
 
-    const firstBytes = await readFile(file, 'utf8')
-    const result = JSON.parse(firstBytes)
-    assert.deepEqual(result.recommendation, document.recommendation)
-    assert.deepEqual(Object.keys(result.perturbations), generatedIds)
+    const specById = new Map(specs.map((spec) => [spec.videoId, spec]))
+    const specByTitle = new Map(specs.map((spec) => [spec.title, spec]))
+    const rewritesById = new Map(
+      fixture.catalog.rows.map((row) => [
+        row[0],
+        Object.fromEntries(REWRITE_COLUMNS.slice(2).map((column, index) => [column, row[index + 2]])),
+      ]),
+    )
 
-    for (const id of generatedIds) {
-      const patch = result.perturbations[id]
-      assert.deepEqual(Object.keys(patch), ['recommendation'], id)
-      assert.notEqual(patch.recommendation.title, document.recommendation.title, id)
-      assert.deepEqual(
-        Object.keys(patch.recommendation).every((key) => key === 'title' || key === 'cover'),
-        true,
-        id,
-      )
-      if (patch.recommendation.cover) {
-        assert.deepEqual(Object.keys(patch.recommendation.cover), ['alt'], id)
+    for (const spec of specs) {
+      const { document } = firstFiles.get(spec.videoId)
+      const base = buildVideoDocument(spec)
+      assert.deepEqual(document.recommendation, base.recommendation)
+      assert.deepEqual(Object.keys(document.perturbations), GENERATED_IDS)
+
+      const themeEntry = fixture.themeMap.videos[spec.videoId]
+      const rewrites = rewritesById.get(spec.videoId)
+      for (const id of GENERATED_IDS) {
+        const patch = document.perturbations[id]
+        assert.deepEqual(Object.keys(patch), ['recommendation'], `${spec.videoId}/${id}`)
+        const recommendation = patch.recommendation
+        assert.equal(recommendation.title !== spec.title, true, `${spec.videoId}/${id}`)
+        assert.equal(
+          Object.keys(recommendation).every((key) => key === 'title' || key === 'cover'),
+          true,
+          `${spec.videoId}/${id}`,
+        )
+        assert.equal(Boolean(recommendation.cover), LINKED_IDS.includes(id), `${spec.videoId}/${id}`)
+        if (recommendation.cover) {
+          assert.deepEqual(Object.keys(recommendation.cover), ['alt'])
+          assert.equal(typeof recommendation.cover.alt, 'string')
+          assert.equal(recommendation.cover.alt.trim().length > 0, true)
+        }
       }
-      assert.equal(linkedIds.includes(id), Boolean(patch.recommendation.cover?.alt), id)
+
+      assert.equal(
+        document.perturbations.synonym_control.recommendation.title,
+        rewrites.synonym_control,
+      )
+      assert.equal(document.perturbations.focus_weak.recommendation.title, rewrites.focus_weak)
+      assert.equal(document.perturbations.focus_strong.recommendation.title, rewrites.focus_strong)
+      assert.equal(
+        document.perturbations.focus_weak.recommendation.cover.alt,
+        rewrites.focus_weak_cover_alt,
+      )
+      assert.equal(
+        document.perturbations.focus_strong.recommendation.cover.alt,
+        rewrites.focus_strong_cover_alt,
+      )
+      assert.notEqual(
+        document.perturbations.focus_weak.recommendation.cover.alt,
+        document.perturbations.focus_strong.recommendation.cover.alt,
+      )
+      assert.notEqual(
+        document.perturbations.focus_weak.recommendation.cover.alt,
+        base.recommendation.cover.alt,
+      )
+      assert.notEqual(
+        document.perturbations.focus_strong.recommendation.cover.alt,
+        base.recommendation.cover.alt,
+      )
+      for (const id of ['focus_weak', 'focus_strong']) {
+        const alt = document.perturbations[id].recommendation.cover.alt
+        assert.equal(alt.includes('画面重点呈现'), false, `${spec.videoId}/${id} 不应含机械后缀`)
+      }
+      assert.equal(
+        document.perturbations.specificity_weak.recommendation.title,
+        rewrites.specificity_weak,
+      )
+      assert.equal(
+        document.perturbations.specificity_strong.recommendation.title,
+        rewrites.specificity_strong,
+      )
+      assert.equal(
+        document.perturbations.audience_weak.recommendation.title,
+        rewrites.audience_weak,
+      )
+      assert.equal(
+        document.perturbations.audience_strong.recommendation.title,
+        rewrites.audience_strong,
+      )
+
+      const synonym = document.perturbations.synonym_control.recommendation.title
+      assert.equal(document.perturbations.conflict_weak.recommendation.title, synonym)
+      assert.equal(document.perturbations.conflict_strong.recommendation.title, synonym)
+      assert.equal(
+        document.perturbations.conflict_weak.recommendation.cover.alt,
+        document.perturbations.topic_weak.recommendation.cover.alt,
+      )
+      assert.equal(
+        document.perturbations.conflict_strong.recommendation.cover.alt,
+        document.perturbations.topic_strong.recommendation.cover.alt,
+      )
+
+      const weak = document.perturbations.topic_weak.recommendation
+      const strong = document.perturbations.topic_strong.recommendation
+      const weakSource = specByTitle.get(weak.title)
+      const strongSource = specByTitle.get(strong.title)
+      assert.ok(weakSource, `${spec.videoId} weak 主题必须来自候选池`)
+      assert.ok(strongSource, `${spec.videoId} strong 主题必须来自候选池`)
+      assert.notEqual(weakSource.videoId, spec.videoId)
+      assert.notEqual(strongSource.videoId, spec.videoId)
+      assert.notEqual(weakSource.videoId, strongSource.videoId)
+      assert.notEqual(weak.title, strong.title)
+      assert.notEqual(weak.cover.alt, strong.cover.alt)
+      assert.equal(weak.cover.alt, weakSource.title)
+      assert.equal(strong.cover.alt, strongSource.title)
+      assert.equal(themeEntry.topicWeakCategories.includes(weakSource.category), true)
+      assert.equal(themeEntry.topicStrongCategories.includes(strongSource.category), true)
+      assert.equal(themeEntry.topicWeakCategories.includes(strongSource.category), false)
+      assert.equal(themeEntry.topicStrongCategories.includes(weakSource.category), false)
+      assert.ok(
+        categories.some(
+          (category) => !themeEntry.topicWeakCategories.includes(category),
+        ),
+        '夹具中存在集合外的长度合格卡片',
+      )
+      assert.notEqual(specById.get(spec.videoId).videoId, weakSource.videoId)
     }
 
-    const checked = run([directory, '--catalog', catalogFile, '--check'])
-    assert.equal(checked.status, 0, checked.stderr)
-    assert.equal(await readFile(file, 'utf8'), firstBytes)
+    const secondRun = runGenerator(args)
+    assert.equal(secondRun.status, 0, secondRun.stderr)
+    assert.match(secondRun.stdout, /需要更新 0 个/)
+    const secondFiles = await readVideoFiles(fixture.directory, specs)
+    for (const spec of specs) {
+      assert.equal(secondFiles.get(spec.videoId).raw, firstFiles.get(spec.videoId).raw)
+    }
 
-    assert.equal(
-      result.perturbations.synonym_control.recommendation.title,
-      '为何这期视频值得看？',
-    )
+    const checked = runGenerator([...args, '--check'])
+    assert.equal(checked.status, 0, checked.stderr)
+    const dry = runGenerator([...args, '--dry-run'])
+    assert.equal(dry.status, 0, dry.stderr)
+    assert.match(dry.stdout, /\[预演\]/)
+    for (const spec of specs) {
+      assert.equal(await readFile(join(fixture.directory, `${spec.videoId}.json`), 'utf8'), firstFiles.get(spec.videoId).raw)
+    }
   } finally {
-    await rm(root, { recursive: true, force: true })
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})
+test('正式主题映射覆盖关键分类陷阱并避免宽泛子串误判', async () => {
+  const themeMap = JSON.parse(await readFile(themeMapPath, 'utf8'))
+  assert.equal(themeMap.schemaVersion, 1)
+  assert.equal(themeMap.categories.includes('default'), false)
+  assert.equal(Object.keys(themeMap.videos).length, 191)
+
+  const expectedPrimary = {
+    'video-bv1r6kdzkecl': 'travel',
+    'video-bv1vjcizjefo': 'entertainment',
+    'video-bv1xccjzxe9u': 'game',
+    'video-bv1bkcxzjemm': 'movie',
+    'video-bv1nbctzuetm': 'music',
+    'video-bv1v1cnz5ejt': 'entertainment',
+    'video-bv1hqcmzqe72': 'food',
+  }
+  for (const [videoId, expectedCategory] of Object.entries(expectedPrimary)) {
+    assert.equal(
+      themeMap.videos[videoId]?.primaryCategory,
+      expectedCategory,
+      `${videoId} 主类别`,
+    )
+  }
+
+  assert.deepEqual(themeMap.videos['video-bv1hqcmzqe72'].topicWeakCategories, ['game'])
+  assert.deepEqual(themeMap.videos['video-bv1hqcmzqe72'].topicStrongCategories, ['story'])
+  assert.deepEqual(themeMap.videos['video-bv1r6kdzkecl'].topicWeakCategories, ['tech'])
+  assert.deepEqual(themeMap.videos['video-bv1r6kdzkecl'].topicStrongCategories, ['game'])
+})
+test('正式改写目录已升级为 schemaVersion=2 的 11 列结构且逐条具备 focus 封面锚点', async () => {
+  const catalog = JSON.parse(await readFile(rewriteCatalogPath, 'utf8'))
+  assert.equal(catalog.schemaVersion, 2)
+  assert.deepEqual(catalog.columns, REWRITE_COLUMNS)
+  assert.equal(catalog.rows.length, 191)
+  assert.ok(Array.isArray(catalog.exemptions), '正式目录必须显式声明 exemptions 数组')
+  assert.deepEqual(
+    catalog.exemptions.map(({ videoId, condition }) => ({ videoId, condition })),
+    [{ videoId: 'video-bv1w1c7zme7x', condition: 'synonym_control' }],
+    '正式目录当前只允许 SYN-023 的 synonym_control 视频级豁免',
+  )
+  assert.equal(
+    catalog.exemptions.every(
+      ({ reason }) => typeof reason === 'string' && reason.trim().length > 0,
+    ),
+    true,
+    '正式豁免必须给出非空 reason',
+  )
+  const exemptionIndex = indexPerturbationExemptions(catalog.exemptions, '正式改写目录')
+  const ids = new Set()
+  const exemptIds = []
+  for (const [index, row] of catalog.rows.entries()) {
+    assert.equal(row.length, 11, `第 ${index + 1} 行`)
+    const [
+      videoId,
+      baseTitle,
+      synonymControl,
+      focusWeak,
+      focusWeakCoverAlt,
+      focusStrong,
+      focusStrongCoverAlt,
+      specificityWeak,
+      specificityStrong,
+      audienceWeak,
+      audienceStrong,
+    ] = row
+    const exemptedConditions = getExemptedConditions(exemptionIndex, videoId)
+    const exemptedColumns = new Set(
+      [...exemptedConditions].flatMap(
+        (condition) => PERTURBATION_EXEMPTION_COLUMNS[condition] ?? [],
+      ),
+    )
+    if (exemptedConditions.size > 0) exemptIds.push(videoId)
+    assert.equal(
+      row.every((value, columnIndex) => {
+        if (typeof value !== 'string') return false
+        if (columnIndex < 2) return value.trim().length > 0
+        const column = REWRITE_COLUMNS[columnIndex]
+        return exemptedColumns.has(column) ? value === '' : value.trim().length > 0
+      }),
+      true,
+      `第 ${index + 1} 行含非字符串、空值或非豁免空值`,
+    )
+    assert.equal(ids.has(videoId), false, `重复 videoId：${videoId}`)
+    ids.add(videoId)
+
+    const videoDocument = JSON.parse(
+      await readFile(resolve('videos', `${videoId}.json`), 'utf8'),
+    )
+    const recommendation = videoDocument.recommendation
+    assert.equal(recommendation.title, baseTitle, `${videoId} 基础标题与视频库不一致`)
+    const baseAlt =
+      typeof recommendation.cover?.alt === 'string' ? recommendation.cover.alt : baseTitle
+
+    const rewriteByCondition = {
+      synonym_control: synonymControl,
+      focus_weak: focusWeak,
+      focus_strong: focusStrong,
+      specificity_weak: specificityWeak,
+      specificity_strong: specificityStrong,
+      audience_weak: audienceWeak,
+      audience_strong: audienceStrong,
+    }
+    const rewrites = Object.entries(rewriteByCondition)
+      .filter(([condition]) => !exemptedConditions.has(condition))
+      .map(([, value]) => value)
+    assert.equal(
+      new Set(rewrites).size,
+      rewrites.length,
+      `${videoId} 的非豁免标题改写必须互不相同`,
+    )
+    assert.equal(
+      rewrites.includes(baseTitle),
+      false,
+      `${videoId} 的非豁免标题改写不能等于基础标题`,
+    )
+    if (!exemptedConditions.has('focus_weak')) {
+      assert.notEqual(focusWeakCoverAlt, baseAlt, `${videoId} 的 focus_weak 封面不能等于基础封面`)
+      assert.equal(focusWeakCoverAlt.includes('画面重点呈现'), false, `${videoId} 含旧机械后缀`)
+    }
+    if (!exemptedConditions.has('focus_strong')) {
+      assert.notEqual(focusStrongCoverAlt, baseAlt, `${videoId} 的 focus_strong 封面不能等于基础封面`)
+      assert.equal(focusStrongCoverAlt.includes('画面重点呈现'), false, `${videoId} 含旧机械后缀`)
+    }
+    if (!exemptedConditions.has('focus_weak') && !exemptedConditions.has('focus_strong')) {
+      assert.notEqual(focusWeakCoverAlt, focusStrongCoverAlt, `${videoId} 的 focus 封面必须不同`)
+    }
+    for (const value of [focusWeak, focusStrong]) {
+      assert.equal(value.includes('画面重点呈现'), false, `${videoId} 含旧机械后缀`)
+    }
+  }
+  assert.deepEqual(exemptIds, ['video-bv1w1c7zme7x'], '正式目录当前仅 SYN-023 声明豁免')
+})
+function mappingEntry(weak, strong) {
+  return {
+    topicWeakCategories: [...weak],
+    topicStrongCategories: [...strong],
+    conflictWeakCategories: [...weak],
+    conflictStrongCategories: [...strong],
+  }
+}
+test('声明集合内无合格候选时立即报错、给出诊断且不写入任何文件', async () => {
+  const specs = makeSpecs([
+    ['video-a', 'game'],
+    ['video-b', 'game'],
+    ['video-c', 'anime'],
+    ['video-d', 'movie'],
+  ])
+  const categories = ['game', 'anime', 'movie', 'food']
+  const entries = {
+    'video-a': mappingEntry(['food'], ['anime']),
+    'video-b': mappingEntry(['anime'], ['movie']),
+    'video-c': mappingEntry(['game'], ['movie']),
+    'video-d': mappingEntry(['game'], ['anime']),
+  }
+  const fixture = await createFixture(specs, {
+    categories,
+    entryBuilder: (spec) => entries[spec.videoId],
+  })
+  try {
+    const before = await readVideoFiles(fixture.directory, specs)
+    const result = runGenerator([
+      fixture.directory,
+      '--catalog',
+      fixture.catalogFile,
+      '--theme-map',
+      fixture.mapFile,
+    ])
+    assert.notEqual(result.status, 0)
+    for (const expected of [
+      '错误：',
+      'videoId=video-a',
+      'condition=topic_weak',
+      'primaryCategory=game',
+      '允许类别=[food]',
+      '允许长度范围',
+      '长度窗口内候选数=0',
+      '来源ID配额',
+      '类别配额',
+      '失败原因=',
+    ]) {
+      assert.equal(result.stderr.includes(expected), true, `stderr 缺少：${expected}`)
+    }
+    const after = await readVideoFiles(fixture.directory, specs)
+    for (const spec of specs) {
+      assert.equal(after.get(spec.videoId).raw, before.get(spec.videoId).raw)
+    }
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})
+test('单来源复用超过 5 次时立即失败且不写入文件', async () => {
+  const targetEntries = Array.from({ length: 6 }, (_, index) => [
+    `video-${String(index + 1).padStart(2, '0')}`,
+    'game',
+  ])
+  const extraEntries = Array.from({ length: 5 }, (_, index) => [
+    `video-${String(index + 7).padStart(2, '0')}`,
+    'movie',
+  ])
+  const specs = makeSpecs([
+    ...targetEntries,
+    ...extraEntries,
+    ['video-12', 'food'],
+  ])
+  const categories = ['game', 'movie', 'food']
+  const fixture = await createFixture(specs, {
+    categories,
+    entryBuilder: (spec) => {
+      if (spec.videoId.startsWith('video-0') && Number(spec.videoId.slice(-2)) <= 6) {
+        return mappingEntry(['food'], ['movie'])
+      }
+      if (spec.videoId === 'video-12') {
+        return mappingEntry(['game'], ['movie'])
+      }
+      return mappingEntry(['game'], ['food'])
+    },
+  })
+  try {
+    const before = await readVideoFiles(fixture.directory, specs)
+    const result = runGenerator([
+      fixture.directory,
+      '--catalog',
+      fixture.catalogFile,
+      '--theme-map',
+      fixture.mapFile,
+    ])
+    assert.notEqual(result.status, 0)
+    for (const expected of [
+      '错误：',
+      'videoId=video-06',
+      'condition=topic_weak',
+      '来源ID配额',
+      '来源ID触顶 1 张',
+      '类别触顶 0 张',
+    ]) {
+      assert.equal(result.stderr.includes(expected), true, `stderr 缺少：${expected}`)
+    }
+    const after = await readVideoFiles(fixture.directory, specs)
+    for (const spec of specs) {
+      assert.equal(after.get(spec.videoId).raw, before.get(spec.videoId).raw)
+    }
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})
+test('单来源类别使用超过 50% 配额时立即失败且不写入文件', async () => {
+  const targetEntries = Array.from({ length: 9 }, (_, index) => [
+    `video-${String(index + 1).padStart(2, '0')}`,
+    'game',
+  ])
+  const weakSourceEntries = Array.from({ length: 6 }, (_, index) => [
+    `video-${String(index + 10).padStart(2, '0')}`,
+    'food',
+  ])
+  const strongSourceEntries = [
+    ['video-16', 'movie'],
+    ['video-17', 'movie'],
+  ]
+  const specs = makeSpecs([
+    ...targetEntries,
+    ...weakSourceEntries,
+    ...strongSourceEntries,
+  ])
+  const categories = ['game', 'food', 'movie']
+  const fixture = await createFixture(specs, {
+    categories,
+    entryBuilder: (spec) => {
+      const number = Number(spec.videoId.slice(-2))
+      if (number <= 9) return mappingEntry(['food'], ['movie'])
+      if (number <= 15) return mappingEntry(['game'], ['movie'])
+      return mappingEntry(['game'], ['food'])
+    },
+  })
+  try {
+    const before = await readVideoFiles(fixture.directory, specs)
+    const result = runGenerator([
+      fixture.directory,
+      '--catalog',
+      fixture.catalogFile,
+      '--theme-map',
+      fixture.mapFile,
+    ])
+    assert.notEqual(result.status, 0)
+    for (const expected of [
+      '错误：',
+      'videoId=video-09',
+      'condition=topic_weak',
+      '类别配额',
+      '类别触顶 6 张',
+      '来源ID触顶 0 张',
+    ]) {
+      assert.equal(result.stderr.includes(expected), true, `stderr 缺少：${expected}`)
+    }
+    const after = await readVideoFiles(fixture.directory, specs)
+    for (const spec of specs) {
+      assert.equal(after.get(spec.videoId).raw, before.get(spec.videoId).raw)
+    }
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})
+test('主题映射校验拒绝缺失/多余视频、非法类别、空集合、重复、重叠、自类别与 default', async () => {
+  const specs = makeSpecs([
+    ['video-a', 'game'],
+    ['video-b', 'anime'],
+    ['video-c', 'movie'],
+  ])
+  const fixture = await createFixture(specs)
+  const mutations = [
+    {
+      name: '缺失视频',
+      mutate: (map) => {
+        delete map.videos['video-c']
+      },
+      expected: ['错误：', '缺少视频', 'video-c'],
+    },
+    {
+      name: '多余视频',
+      mutate: (map) => {
+        map.videos['video-extra'] = structuredClone(map.videos['video-a'])
+      },
+      expected: ['错误：', '多余视频', 'video-extra'],
+    },
+    {
+      name: '未知类别',
+      mutate: (map) => {
+        map.videos['video-a'].topicWeakCategories = ['unknown']
+      },
+      expected: ['错误：', '未知类别', 'unknown'],
+    },
+    {
+      name: '空集合',
+      mutate: (map) => {
+        map.videos['video-a'].topicStrongCategories = []
+      },
+      expected: ['错误：', '非空', 'topicStrongCategories'],
+    },
+    {
+      name: '重复类别',
+      mutate: (map) => {
+        map.videos['video-a'].topicWeakCategories = ['anime', 'anime']
+      },
+      expected: ['错误：', '重复类别', 'anime'],
+    },
+    {
+      name: 'topic 弱强重叠',
+      mutate: (map) => {
+        map.videos['video-a'].topicWeakCategories = ['anime']
+        map.videos['video-a'].topicStrongCategories = ['anime']
+      },
+      expected: ['错误：', '互斥', '重叠', 'anime'],
+    },
+    {
+      name: 'conflict 弱强重叠',
+      mutate: (map) => {
+        map.videos['video-a'].conflictWeakCategories = ['anime']
+        map.videos['video-a'].conflictStrongCategories = ['anime']
+      },
+      expected: ['错误：', 'conflictWeakCategories', '互斥', 'anime'],
+    },
+    {
+      name: '集合含自身主类别',
+      mutate: (map) => {
+        map.videos['video-a'].topicWeakCategories = ['game']
+      },
+      expected: ['错误：', '自身主类别', 'game'],
+    },
+    {
+      name: 'categories 含 default',
+      mutate: (map) => {
+        map.categories.push('default')
+      },
+      expected: ['错误：', 'default'],
+    },
+    {
+      name: '允许集合含 default',
+      mutate: (map) => {
+        map.videos['video-a'].topicWeakCategories = ['default']
+      },
+      expected: ['错误：', 'default'],
+    },
+    {
+      name: 'primaryCategory 为 default',
+      mutate: (map) => {
+        map.videos['video-a'].primaryCategory = 'default'
+      },
+      expected: ['错误：', 'primaryCategory', 'default'],
+    },
+  ]
+
+  try {
+    for (const mutation of mutations) {
+      const map = structuredClone(fixture.themeMap)
+      mutation.mutate(map)
+      await writeFile(fixture.mapFile, `${JSON.stringify(map, null, 2)}\n`, 'utf8')
+      const before = await readVideoFiles(fixture.directory, specs)
+      const result = runGenerator([
+        fixture.directory,
+        '--catalog',
+        fixture.catalogFile,
+        '--theme-map',
+        fixture.mapFile,
+      ])
+      assert.notEqual(result.status, 0, `${mutation.name} 应失败`)
+      for (const expected of mutation.expected) {
+        assert.equal(
+          result.stderr.includes(expected),
+          true,
+          `${mutation.name} 的 stderr 缺少 ${expected}：${result.stderr}`,
+        )
+      }
+      const after = await readVideoFiles(fixture.directory, specs)
+      for (const spec of specs) {
+        assert.equal(
+          after.get(spec.videoId).raw,
+          before.get(spec.videoId).raw,
+          `${mutation.name} 不应写入视频文件`,
+        )
+      }
+    }
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})
+test('改写目录校验拒绝旧结构、列错配、行数异常、基础标题漂移、封面错误、机械模板、重复改写和空值', async () => {
+  const specs = makeSpecs([
+    ['video-a', 'game'],
+    ['video-b', 'anime'],
+    ['video-c', 'movie'],
+  ])
+  const fixture = await createFixture(specs)
+  const mutations = [
+    {
+      name: '缺少 exemptions 数组',
+      mutate: (catalog) => {
+        delete catalog.exemptions
+      },
+      expected: ['错误：', 'exemptions 必须是数组'],
+    },
+    {
+      name: '豁免声明含未知条件',
+      mutate: (catalog) => {
+        catalog.exemptions.push({ videoId: 'video-a', condition: 'unknown', reason: '测试' })
+      },
+      expected: ['错误：', '不是已知扰动', 'unknown'],
+    },
+    {
+      name: '豁免声明缺少 reason',
+      mutate: (catalog) => {
+        catalog.exemptions.push({ videoId: 'video-a', condition: 'focus_weak' })
+      },
+      expected: ['错误：', '缺少字段：reason'],
+    },
+    {
+      name: '豁免声明 reason 为空',
+      mutate: (catalog) => {
+        catalog.exemptions.push({ videoId: 'video-a', condition: 'focus_weak', reason: ' ' })
+      },
+      expected: ['错误：', 'reason 必须是非空字符串'],
+    },
+    {
+      name: '豁免声明重复',
+      mutate: (catalog) => {
+        const entry = { videoId: 'video-a', condition: 'focus_weak', reason: '测试' }
+        catalog.exemptions.push(entry, { ...entry })
+      },
+      expected: ['错误：', '重复声明'],
+    },
+    {
+      name: '豁免列未清空',
+      mutate: (catalog) => {
+        catalog.exemptions.push({ videoId: 'video-a', condition: 'focus_weak', reason: '测试' })
+      },
+      expected: ['错误：', 'video-a', 'focus_weak', '已豁免', '必须为空'],
+    },
+    {
+      name: '非豁免 focus_weak 为空',
+      mutate: (catalog) => {
+        catalog.rows[0][3] = ''
+      },
+      expected: ['错误：', '包含空值', 'video-a', 'focus_weak', 'exemptions'],
+    },
+    {
+      name: '豁免 topic 依赖未联动',
+      mutate: (catalog) => {
+        catalog.exemptions.push({ videoId: 'video-a', condition: 'topic_weak', reason: '测试' })
+      },
+      expected: ['错误：', 'topic_weak', '必须同时豁免依赖条件 conflict_weak'],
+    },
+    {
+      name: '豁免 videoId 不存在',
+      mutate: (catalog) => {
+        catalog.exemptions.push({ videoId: 'video-missing', condition: 'synonym_control', reason: '测试' })
+      },
+      expected: ['错误：', '目录中不存在的 videoId', 'video-missing'],
+    },
+    {
+      name: '旧版 schemaVersion',
+      mutate: (catalog) => {
+        catalog.schemaVersion = 1
+      },
+      expected: ['错误：', 'schemaVersion=2'],
+    },
+    {
+      name: 'columns 缺少一列',
+      mutate: (catalog) => {
+        catalog.columns.pop()
+      },
+      expected: ['错误：', '11 列不一致'],
+    },
+    {
+      name: 'columns 多出一列',
+      mutate: (catalog) => {
+        catalog.columns.push('extra')
+      },
+      expected: ['错误：', '11 列不一致'],
+    },
+    {
+      name: 'columns 顺序错误',
+      mutate: (catalog) => {
+        const temp = catalog.columns[4]
+        catalog.columns[4] = catalog.columns[5]
+        catalog.columns[5] = temp
+      },
+      expected: ['错误：', '11 列不一致'],
+    },
+    {
+      name: '数据行少一列',
+      mutate: (catalog) => {
+        catalog.rows[0].pop()
+      },
+      expected: ['错误：', '应为 11 列'],
+    },
+    {
+      name: '数据行多一列',
+      mutate: (catalog) => {
+        catalog.rows[0].push('extra')
+      },
+      expected: ['错误：', '应为 11 列'],
+    },
+    {
+      name: '缺少视频',
+      mutate: (catalog) => {
+        catalog.rows.pop()
+      },
+      expected: ['错误：', '缺少视频', 'video-c'],
+    },
+    {
+      name: '多余视频',
+      mutate: (catalog) => {
+        const extra = [...catalog.rows[0]]
+        extra[0] = 'video-extra'
+        catalog.rows.push(extra)
+      },
+      expected: ['错误：', '多余视频', 'video-extra'],
+    },
+    {
+      name: '基础标题漂移',
+      mutate: (catalog) => {
+        catalog.rows[0][1] = '基础标题已经变化'
+      },
+      expected: ['错误：', 'video-a', '基础标题已变化'],
+    },
+    {
+      name: '重复改写',
+      mutate: (catalog) => {
+        catalog.rows[0][3] = catalog.rows[0][2]
+      },
+      expected: ['错误：', '重复', 'focus_weak'],
+    },
+    {
+      name: 'focus 封面为空',
+      mutate: (catalog) => {
+        catalog.rows[0][4] = ''
+      },
+      expected: ['错误：', '包含空值'],
+    },
+    {
+      name: 'focus 弱强封面相同',
+      mutate: (catalog) => {
+        catalog.rows[0][6] = catalog.rows[0][4]
+      },
+      expected: ['错误：', 'focus_weak_cover_alt', 'focus_strong_cover_alt', '必须不同'],
+    },
+    {
+      name: 'focus 封面等于基础封面',
+      mutate: (catalog) => {
+        catalog.rows[0][4] = catalog.rows[0][1]
+      },
+      expected: ['错误：', 'focus_* 封面不能等于基础封面'],
+    },
+    {
+      name: 'focus 标题含旧机械后缀',
+      mutate: (catalog) => {
+        catalog.rows[0][3] = `${catalog.rows[0][3]}；画面重点呈现测试`
+      },
+      expected: ['错误：', 'focus_weak', '画面重点呈现', '禁用机械后缀'],
+    },
+    {
+      name: 'focus 封面含旧类别固定描述',
+      mutate: (catalog) => {
+        catalog.rows[0][4] = '封面；实测数据、参数和结果对比'
+      },
+      expected: ['错误：', 'focus_weak_cover_alt', '实测数据、参数和结果对比'],
+    },
+  ]
+
+  try {
+    for (const mutation of mutations) {
+      const catalog = structuredClone(fixture.catalog)
+      mutation.mutate(catalog)
+      await writeFile(fixture.catalogFile, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8')
+      const before = await readVideoFiles(fixture.directory, specs)
+      const result = runGenerator([
+        fixture.directory,
+        '--catalog',
+        fixture.catalogFile,
+        '--theme-map',
+        fixture.mapFile,
+      ])
+      assert.notEqual(result.status, 0, `${mutation.name} 应失败`)
+      for (const expected of mutation.expected) {
+        assert.equal(
+          result.stderr.includes(expected),
+          true,
+          `${mutation.name} 的 stderr 缺少 ${expected}：${result.stderr}`,
+        )
+      }
+      const after = await readVideoFiles(fixture.directory, specs)
+      for (const spec of specs) {
+        assert.equal(
+          after.get(spec.videoId).raw,
+          before.get(spec.videoId).raw,
+          `${mutation.name} 不应写入视频文件`,
+        )
+      }
+    }
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})
+test('SYN-023 豁免视频只生成其余 10 个扰动，并回退 conflict_* 标题为 baseTitle', async () => {
+  const exemptVideoId = 'video-bv1w1c7zme7x'
+  const categories = ['game', 'anime', 'movie', 'music', 'food', 'travel']
+  const specs = makeSpecs([
+    [exemptVideoId, 'game'],
+    ['video-game-02', 'game'],
+    ['video-anime-01', 'anime'],
+    ['video-anime-02', 'anime'],
+    ['video-movie-01', 'movie'],
+    ['video-movie-02', 'movie'],
+    ['video-music-01', 'music'],
+    ['video-music-02', 'music'],
+    ['video-food-01', 'food'],
+    ['video-food-02', 'food'],
+    ['video-travel-01', 'travel'],
+    ['video-travel-02', 'travel'],
+  ])
+  const catalog = buildCatalog(specs)
+  catalog.exemptions.push({
+    videoId: exemptVideoId,
+    condition: 'synonym_control',
+    reason: '测试：短标题不允许人为语气改写',
+  })
+  const exemptRow = catalog.rows.find((row) => row[0] === exemptVideoId)
+  assert.ok(exemptRow)
+  assert.equal(exemptRow[2].trim().length > 0, true)
+  exemptRow[2] = ''
+  const fixture = await createFixture(specs, { categories, catalog })
+  try {
+    const exemptFile = join(fixture.directory, `${exemptVideoId}.json`)
+    const seeded = JSON.parse(await readFile(exemptFile, 'utf8'))
+    seeded.perturbations.synonym_control = {
+      recommendation: { title: '不应保留下来的旧扰动' },
+    }
+    await writeFile(exemptFile, `${JSON.stringify(seeded, null, 2)}\n`, 'utf8')
+
+    const args = [
+      fixture.directory,
+      '--catalog',
+      fixture.catalogFile,
+      '--theme-map',
+      fixture.mapFile,
+    ]
+    const result = runGenerator(args)
+    assert.equal(result.status, 0, result.stderr)
+    const files = await readVideoFiles(fixture.directory, specs)
+    const exempt = files.get(exemptVideoId).document
+    const expectedExemptIds = GENERATED_IDS.filter((id) => id !== 'synonym_control')
+    assert.deepEqual(Object.keys(exempt.perturbations), expectedExemptIds)
+    assert.equal(Object.hasOwn(exempt.perturbations, 'synonym_control'), false)
+    assert.equal(
+      exempt.perturbations.conflict_weak.recommendation.title,
+      exempt.recommendation.title,
+    )
+    assert.equal(
+      exempt.perturbations.conflict_strong.recommendation.title,
+      exempt.recommendation.title,
+    )
+    assert.equal(
+      exempt.perturbations.conflict_weak.recommendation.cover.alt,
+      exempt.perturbations.topic_weak.recommendation.cover.alt,
+    )
+    assert.equal(
+      exempt.perturbations.conflict_strong.recommendation.cover.alt,
+      exempt.perturbations.topic_strong.recommendation.cover.alt,
+    )
+    for (const id of expectedExemptIds.filter((candidate) => !candidate.startsWith('conflict_'))) {
+      assert.notEqual(
+        exempt.perturbations[id].recommendation.title,
+        exempt.recommendation.title,
+        `${exemptVideoId}/${id} 仍必须改写 title`,
+      )
+    }
+
+    const normalSpec = specs.find((spec) => spec.videoId !== exemptVideoId)
+    const normal = files.get(normalSpec.videoId).document
+    assert.deepEqual(Object.keys(normal.perturbations), GENERATED_IDS)
+    const normalSynonym = normal.perturbations.synonym_control.recommendation.title
+    assert.equal(normal.perturbations.conflict_weak.recommendation.title, normalSynonym)
+    assert.equal(normal.perturbations.conflict_strong.recommendation.title, normalSynonym)
+
+    const secondRun = runGenerator(args)
+    assert.equal(secondRun.status, 0, secondRun.stderr)
+    assert.match(secondRun.stdout, /需要更新 0 个/)
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
   }
 })
 
+test('synonym_control 空值规则：非豁免视频必须非空，豁免视频必须留空', async () => {
+  const exemptVideoId = 'video-bv1w1c7zme7x'
+  const specs = makeSpecs([
+    [exemptVideoId, 'game'],
+    ['video-a', 'anime'],
+    ['video-b', 'movie'],
+  ])
+  const catalog = buildCatalog(specs)
+  catalog.exemptions.push({
+    videoId: exemptVideoId,
+    condition: 'synonym_control',
+    reason: '测试：短标题不允许人为语气改写',
+  })
+  const exemptRow = catalog.rows.find((row) => row[0] === exemptVideoId)
+  assert.ok(exemptRow)
+  exemptRow[2] = ''
+  const fixture = await createFixture(specs, { catalog })
+  const mutations = [
+    {
+      name: '非豁免视频 synonym_control 为空',
+      mutate: (document) => {
+        const row = document.rows.find((candidate) => candidate[0] === 'video-a')
+        assert.ok(row)
+        row[2] = ''
+      },
+      expected: ['包含空值'],
+    },
+    {
+      name: '豁免视频 synonym_control 非空',
+      mutate: (document) => {
+        const row = document.rows.find((candidate) => candidate[0] === exemptVideoId)
+        assert.ok(row)
+        row[2] = '不允许保留的语气改写'
+      },
+      expected: ['错误：', exemptVideoId, 'synonym_control', '已豁免', '必须为空'],
+    },
+  ]
+
+  try {
+    for (const mutation of mutations) {
+      const nextCatalog = structuredClone(fixture.catalog)
+      mutation.mutate(nextCatalog)
+      await writeFile(fixture.catalogFile, `${JSON.stringify(nextCatalog, null, 2)}\n`, 'utf8')
+      const before = await readVideoFiles(fixture.directory, specs)
+      const result = runGenerator([
+        fixture.directory,
+        '--catalog',
+        fixture.catalogFile,
+        '--theme-map',
+        fixture.mapFile,
+      ])
+      assert.notEqual(result.status, 0, `${mutation.name} 应失败`)
+      for (const expected of mutation.expected) {
+        assert.equal(
+          result.stderr.includes(expected),
+          true,
+          `${mutation.name} 的 stderr 缺少 ${expected}：${result.stderr}`,
+        )
+      }
+      const after = await readVideoFiles(fixture.directory, specs)
+      for (const spec of specs) {
+        assert.equal(
+          after.get(spec.videoId).raw,
+          before.get(spec.videoId).raw,
+          `${mutation.name} 不应写入视频文件`,
+        )
+      }
+    }
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})
+
+test('通用豁免规则严格校验声明、依赖关系并支持任意已知扰动', () => {
+  const allIndex = indexPerturbationExemptions(
+    PERTURBATION_IDS.map((condition) => ({
+      videoId: 'video-all',
+      condition,
+      reason: '测试：无合适扰动',
+    })),
+    '测试豁免',
+  )
+  assert.deepEqual(
+    [...getExemptedConditions(allIndex, 'video-all')],
+    PERTURBATION_IDS,
+  )
+  assert.equal(isPerturbationExempt(allIndex, 'video-all', 'synonym_control'), true)
+  assert.equal(isPerturbationExempt(allIndex, 'video-all', 'unknown'), false)
+  assert.deepEqual([...getExemptedConditions(allIndex, 'video-missing')], [])
+  assert.equal(isPerturbationExempt(allIndex, 'video-missing', 'synonym_control'), false)
+
+  const invalidCases = [
+    [{}, /exemptions 必须是数组/],
+    [[{ videoId: 'video-a', condition: 'focus_weak' }], /缺少字段：reason/],
+    [
+      [{ videoId: 'video-a', condition: 'focus_weak', reason: 'x', note: 'x' }],
+      /未知字段：note/,
+    ],
+    [[{ videoId: ' ', condition: 'focus_weak', reason: 'x' }], /videoId 必须是非空字符串/],
+    [[{ videoId: 'video-a', condition: 'focus_weak', reason: ' ' }], /reason 必须是非空字符串/],
+    [[{ videoId: 'video-a', condition: 'unknown', reason: 'x' }], /不是已知扰动/],
+    [
+      [
+        { videoId: 'video-a', condition: 'focus_weak', reason: 'x' },
+        { videoId: 'video-a', condition: 'focus_weak', reason: 'y' },
+      ],
+      /重复声明/,
+    ],
+    [
+      [{ videoId: 'video-a', condition: 'topic_weak', reason: 'x' }],
+      /必须同时豁免依赖条件 conflict_weak/,
+    ],
+    [
+      [{ videoId: 'video-a', condition: 'topic_strong', reason: 'x' }],
+      /必须同时豁免依赖条件 conflict_strong/,
+    ],
+  ]
+  for (const [input, expected] of invalidCases) {
+    assert.throws(() => indexPerturbationExemptions(input, '测试豁免'), expected)
+  }
+  assert.doesNotThrow(() =>
+    indexPerturbationExemptions(
+      [
+        { videoId: 'video-a', condition: 'topic_weak', reason: 'x' },
+        { videoId: 'video-a', condition: 'conflict_weak', reason: 'y' },
+      ],
+      '测试豁免',
+    ),
+  )
+})
+
+test('非 synonym_control 条件也可按固定豁免规则跳过，且重复运行稳定', async () => {
+  const exemptVideoId = 'video-game-01'
+  const categories = ['game', 'anime', 'movie', 'music', 'food', 'travel']
+  const specs = makeSpecs([
+    [exemptVideoId, 'game'],
+    ['video-game-02', 'game'],
+    ['video-anime-01', 'anime'],
+    ['video-anime-02', 'anime'],
+    ['video-movie-01', 'movie'],
+    ['video-movie-02', 'movie'],
+    ['video-music-01', 'music'],
+    ['video-music-02', 'music'],
+    ['video-food-01', 'food'],
+    ['video-food-02', 'food'],
+    ['video-travel-01', 'travel'],
+    ['video-travel-02', 'travel'],
+  ])
+  const catalog = buildCatalog(specs)
+  catalog.exemptions.push({
+    videoId: exemptVideoId,
+    condition: 'focus_weak',
+    reason: '测试：无合适关注点改写',
+  })
+  const exemptRow = catalog.rows.find((row) => row[0] === exemptVideoId)
+  assert.ok(exemptRow)
+  exemptRow[3] = ''
+  exemptRow[4] = ''
+  const fixture = await createFixture(specs, { categories, catalog })
+  try {
+    const args = [
+      fixture.directory,
+      '--catalog',
+      fixture.catalogFile,
+      '--theme-map',
+      fixture.mapFile,
+    ]
+    const firstRun = runGenerator(args)
+    assert.equal(firstRun.status, 0, firstRun.stderr)
+    const files = await readVideoFiles(fixture.directory, specs)
+    const exempt = files.get(exemptVideoId).document
+    const expectedExemptIds = GENERATED_IDS.filter((id) => id !== 'focus_weak')
+    assert.deepEqual(Object.keys(exempt.perturbations), expectedExemptIds)
+    assert.equal(Object.hasOwn(exempt.perturbations, 'focus_weak'), false)
+    assert.equal(Object.hasOwn(exempt.perturbations, 'focus_strong'), true)
+
+    const normalSpec = specs.find((spec) => spec.videoId !== exemptVideoId)
+    const normal = files.get(normalSpec.videoId).document
+    assert.deepEqual(Object.keys(normal.perturbations), GENERATED_IDS)
+
+    const secondRun = runGenerator(args)
+    assert.equal(secondRun.status, 0, secondRun.stderr)
+    assert.match(secondRun.stdout, /需要更新 0 个/)
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})
+
+test('豁免后剩余少量 topic 目标时，类别配额下限为 1 且生成稳定', async () => {
+  const categories = ['game', 'anime', 'movie']
+  const specs = makeSpecs([
+    ['video-a', 'game'],
+    ['video-b', 'anime'],
+    ['video-c', 'movie'],
+  ])
+  const catalog = buildCatalog(specs)
+  catalog.exemptions.push(
+    {
+      videoId: 'video-a',
+      condition: 'topic_weak',
+      reason: '测试：无合适近邻主题',
+    },
+    {
+      videoId: 'video-a',
+      condition: 'conflict_weak',
+      reason: '测试：随 topic_weak 联动豁免',
+    },
+  )
+  const fixture = await createFixture(specs, { categories, catalog })
+  try {
+    const args = [
+      fixture.directory,
+      '--catalog',
+      fixture.catalogFile,
+      '--theme-map',
+      fixture.mapFile,
+    ]
+    const firstRun = runGenerator(args)
+    assert.equal(firstRun.status, 0, firstRun.stderr)
+    const files = await readVideoFiles(fixture.directory, specs)
+    const exempt = files.get('video-a').document
+    const expectedExemptIds = GENERATED_IDS.filter(
+      (id) => id !== 'topic_weak' && id !== 'conflict_weak',
+    )
+    assert.deepEqual(Object.keys(exempt.perturbations), expectedExemptIds)
+    assert.equal(Object.hasOwn(exempt.perturbations, 'topic_weak'), false)
+    assert.equal(Object.hasOwn(exempt.perturbations, 'conflict_weak'), false)
+    const normal = files.get('video-b').document
+    assert.equal(Object.hasOwn(normal.perturbations, 'topic_weak'), true)
+    assert.equal(Object.hasOwn(normal.perturbations, 'conflict_weak'), true)
+
+    const secondRun = runGenerator(args)
+    assert.equal(secondRun.status, 0, secondRun.stderr)
+    assert.match(secondRun.stdout, /需要更新 0 个/)
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true })
+  }
+})

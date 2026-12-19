@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "假小子烁：「周末要出门吗 」"
+        "title": "假小子烁：「週末に散髪するか 」"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看假小子烁：「週末切りに行くか 」",
+        "title": "假小子烁开口：「週末切りに行くか 」",
         "cover": {
-          "alt": "假小子烁：「週末切りに行くか 」；画面重点呈现内容概览和直观体验"
+          "alt": "把假小子烁开口说这句日语作为关注点"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看假小子烁：「週末切りに行くか 」",
+        "title": "假小子烁发问：「週末切りに行くか 」",
         "cover": {
-          "alt": "假小子烁：「週末切りに行くか 」；画面重点呈现关键细节和完整过程"
+          "alt": "以假小子烁发问这句周末邀约作为落点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "打不过就叫人，却不小心喊来了局长",
+        "title": "挖矿回来发现兄弟已经建好冢了",
         "cover": {
-          "alt": "打不过就叫人，却不小心喊来了局长"
+          "alt": "挖矿回来发现兄弟已经建好冢了"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "【绝区零/小动画】三等分的小挽昼",
+        "title": "教你如何做美食適合大家一起吃",
         "cover": {
-          "alt": "【绝区零/小动画】三等分的小挽昼"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊假小子烁：「週末切りに行くか 」"
+        "title": "假小子烁：「週末有件事要问 」"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解假小子烁：「週末切りに行くか 」"
+        "title": "假小子烁：「週末去剪头发好不好 」"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初看假小子烁：「週末切りに行くか 」"
+        "title": "刚看假小子烁：「週末剪发 」"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入假小子烁：「週末切りに行くか 」"
+        "title": "再看假小子烁：「週末去剪头发 」"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "假小子烁：「周末要出门吗 」",
+        "title": "假小子烁：「週末に散髪するか 」",
         "cover": {
-          "alt": "打不过就叫人，却不小心喊来了局长"
+          "alt": "挖矿回来发现兄弟已经建好冢了"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "假小子烁：「周末要出门吗 」",
+        "title": "假小子烁：「週末に散髪するか 」",
         "cover": {
-          "alt": "【绝区零/小动画】三等分的小挽昼"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     }

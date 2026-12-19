@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》Track 影像"
+        "title": "【EXO】EXO-KASE《Cream》音轨视频片段"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "听听【EXO】EXO-KASE《Cream》Track Video",
+        "title": "【EXO】由EXO-KASE带来的《Cream》Track Video",
         "cover": {
-          "alt": "【EXO】EXO-KASE《Cream》Track Video；画面重点呈现整体听感和情绪氛围"
+          "alt": "EXO-KASE带来Cream Track Video的归属"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细听【EXO】EXO-KASE《Cream》Track Video",
+        "title": "【EXO】《Cream》Track Video由EXO-KASE正式公开",
         "cover": {
-          "alt": "【EXO】EXO-KASE《Cream》Track Video；画面重点呈现编曲、演唱和声音细节"
+          "alt": "把EXO-KASE正式公开Cream Track Video作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单",
+        "title": "【老猫说】国产游戏被老外抄走，原作者反被骂了整整5年！",
         "cover": {
-          "alt": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
+          "alt": "【老猫说】国产游戏被老外抄走，原作者反被骂了整整5年！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？",
+        "title": "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】",
         "cover": {
-          "alt": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
+          "alt": "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大概：【EXO】EXO-KASE《Cream》Track Video"
+        "title": "【EXO】EXO-KASE《Cream》相关视频片段"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲：【EXO】EXO-KASE《Cream》Track Video"
+        "title": "【EXO】EXO-KASE《Cream》歌曲Track Video"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手：【EXO】EXO-KASE《Cream》Track Video"
+        "title": "【EXO】EXO-KASE《Cream》新粉先看视频"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶：【EXO】EXO-KASE《Cream》Track Video"
+        "title": "【EXO】EXO-KASE《Cream》老粉细看视频"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》Track 影像",
+        "title": "【EXO】EXO-KASE《Cream》音轨视频片段",
         "cover": {
-          "alt": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
+          "alt": "【老猫说】国产游戏被老外抄走，原作者反被骂了整整5年！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》Track 影像",
+        "title": "【EXO】EXO-KASE《Cream》音轨视频片段",
         "cover": {
-          "alt": "这是三角洲最强四级步枪M7大人的复合形态，你敢与他对视3秒吗？"
+          "alt": "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
         }
       }
     }

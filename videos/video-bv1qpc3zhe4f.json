@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "怎样看待黑人“孩子”虐杀踩死华人厨师？"
+        "title": "如何评价黑人“孩子”虐杀并踩死华人厨师？"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "学学看待黑人“孩子”虐杀踩死华人厨师？",
+        "title": "黑人“孩子”虐杀踩死华人厨师，该怎么看？",
         "cover": {
-          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师；画面重点呈现味道、口感和实际体验"
+          "alt": "黑人孩子虐杀华人厨师事件怎么看"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "详解看待黑人“孩子”虐杀踩死华人厨师？",
+        "title": "虐杀踩死华人厨师的黑人“孩子”，该如何看待？",
         "cover": {
-          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师；画面重点呈现食材、步骤和关键做法"
+          "alt": "把如何看待虐杀踩死华人厨师的黑人孩子作为封面追问"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "当你和你的辣条固排假装情侣整蛊初中同学",
+        "title": "如果丧尸病毒在中国爆发，会怎么样？",
         "cover": {
-          "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
+          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "灭霸和复联一起玩求生之路番外:美班内战",
+        "title": "【绝区零/小动画】三等分的小挽昼",
         "cover": {
-          "alt": "灭霸和复联一起玩求生之路番外:美班内战"
+          "alt": "【绝区零/小动画】三等分的小挽昼"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊如何看待黑人“孩子”虐杀踩死华人厨师？"
+        "title": "“孩子”涉华人厨师遇害，该怎么看？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解如何看待黑人“孩子”虐杀踩死华人厨师？"
+        "title": "黑人“孩子”虐杀并踩死华人厨师，责任怎么定？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向如何看待黑人“孩子”虐杀踩死华人厨师？"
+        "title": "路人看黑人“孩子”虐杀踩死华人厨师，怎么想？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向如何看待黑人“孩子”虐杀踩死华人厨师？"
+        "title": "海外安全观察者怎么看“孩子”虐杀踩死厨师？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "怎样看待黑人“孩子”虐杀踩死华人厨师？",
+        "title": "如何评价黑人“孩子”虐杀并踩死华人厨师？",
         "cover": {
-          "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
+          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "怎样看待黑人“孩子”虐杀踩死华人厨师？",
+        "title": "如何评价黑人“孩子”虐杀并踩死华人厨师？",
         "cover": {
-          "alt": "灭霸和复联一起玩求生之路番外:美班内战"
+          "alt": "【绝区零/小动画】三等分的小挽昼"
         }
       }
     }

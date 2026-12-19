@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "cos仿妆合集:圣诞老人"
+        "title": "圣诞老人仿妆:cos系列"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "围观圣诞老人cos仿妆",
+        "title": "cos仿妆:圣诞老人妆面",
         "cover": {
-          "alt": "cos仿妆系列:圣诞老人；画面重点呈现趣味看点和现场反应"
+          "alt": "圣诞老人仿妆的妆面落点"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看圣诞老人cos仿妆",
+        "title": "cos仿妆:这次主攻圣诞老人",
         "cover": {
-          "alt": "cos仿妆系列:圣诞老人；画面重点呈现幕后信息和细节反应"
+          "alt": "这一期主攻圣诞老人仿妆的角度"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "轮到梵小妹来帮你洗脑了~",
+        "title": "千早爱音又来给你洗脑啦！！！",
         "cover": {
-          "alt": "轮到梵小妹来帮你洗脑了~"
+          "alt": "千早爱音又来给你洗脑啦！！！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "这种文物真的存在吗...",
+        "title": "篮球宿舍行大战校园行！",
         "cover": {
-          "alt": "这种文物真的存在吗..."
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说cos仿妆系列:圣诞老人"
+        "title": "cos仿妆:圣诞老人"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细说cos仿妆系列:圣诞老人"
+        "title": "cos系列仿妆:圣诞老人妆"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手向cos圣诞仿妆"
+        "title": "刚学cos仿妆:圣诞老人"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向cos圣诞仿妆"
+        "title": "老练coser仿妆:圣诞老人"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "cos仿妆合集:圣诞老人",
+        "title": "圣诞老人仿妆:cos系列",
         "cover": {
-          "alt": "轮到梵小妹来帮你洗脑了~"
+          "alt": "千早爱音又来给你洗脑啦！！！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "cos仿妆合集:圣诞老人",
+        "title": "圣诞老人仿妆:cos系列",
         "cover": {
-          "alt": "这种文物真的存在吗..."
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     }

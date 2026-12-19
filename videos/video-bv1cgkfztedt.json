@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "赛车美少女！全新竞速二游《无限速》能否火？"
+        "title": "美少女赛车！全新竞速游戏《无限速》会不会火？"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试玩赛车美少女！全新竞速二游《无限速》能不能火？",
+        "title": "全新竞速二游《无限速》能不能火？赛车美少女！",
         "cover": {
-          "alt": "赛车美少女！全新竞速二游《无限速》能不能火；画面重点呈现实际试玩和玩法感受"
+          "alt": "把无限速能不能火放在赛车美少女之前"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "复盘赛车美少女！全新竞速二游《无限速》能不能火？",
+        "title": "《无限速》能不能火？赛车美少女与全新竞速二游！",
         "cover": {
-          "alt": "赛车美少女！全新竞速二游《无限速》能不能火；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "以无限速的爆火疑问统领赛车美少女与竞速二游定位"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "《向南》动画    happywan漫画分镜",
+        "title": "smelling like a teen",
         "cover": {
-          "alt": "《向南》动画    happywan漫画分镜"
+          "alt": "smelling like a teen"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "高中三年是我的社会化启蒙，学会相处学会沟通",
+        "title": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？",
         "cover": {
-          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+          "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说赛车美少女！全新竞速二游《无限速》能不能火？"
+        "title": "新出的赛车二游《无限速》！它能火起来吗？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "深说赛车美少女！全新竞速二游《无限速》能不能火？"
+        "title": "赛车美少女题材！全新竞速二游《无限速》能火吗？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向赛车美少女！全新竞速二游《无限速》能不能火？"
+        "title": "第一次看竞速二游！《无限速》的赛车美少女能火吗？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向赛车美少女！全新竞速二游《无限速》能不能火？"
+        "title": "老玩家聊竞速二游！《无限速》的赛车美少女能火吗？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "赛车美少女！全新竞速二游《无限速》能否火？",
+        "title": "美少女赛车！全新竞速游戏《无限速》会不会火？",
         "cover": {
-          "alt": "《向南》动画    happywan漫画分镜"
+          "alt": "smelling like a teen"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "赛车美少女！全新竞速二游《无限速》能否火？",
+        "title": "美少女赛车！全新竞速游戏《无限速》会不会火？",
         "cover": {
-          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+          "alt": "谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？"
         }
       }
     }

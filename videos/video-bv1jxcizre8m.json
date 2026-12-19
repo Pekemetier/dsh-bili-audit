@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "《向南》动画    happywan漫画镜头设计"
+        "title": "《向南》动画 happywan漫画分镜"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看《向南》动画    happywan漫画分镜",
+        "title": "《向南》动画的happywan漫画分镜",
         "cover": {
-          "alt": "《向南》动画    happywan漫画分镜；画面重点呈现整体观感和剧情表现"
+          "alt": "向南动画中的happywan漫画分镜"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细读《向南》动画    happywan漫画分镜",
+        "title": "《向南》动画对应happywan漫画分镜的看点",
         "cover": {
-          "alt": "《向南》动画    happywan漫画分镜；画面重点呈现角色关系、分镜和叙事细节"
+          "alt": "把动画与happywan漫画分镜的对应关系作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "清宵师尊修行碰到误闯梦州的爱弥斯和阿漂...",
+        "title": "⚡“这才是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "为亚裔发声，希望更多人关注到Jacky事件。",
+        "title": "在凌晨给凶宅拍照时，请小心自己的身后！",
         "cover": {
-          "alt": "为亚裔发声，希望更多人关注到Jacky事件。"
+          "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊《向南》动画    happywan漫画分镜"
+        "title": "《向南》动画和happywan漫画分镜"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解《向南》动画    happywan漫画分镜"
+        "title": "《向南》动画完整happywan漫画分镜"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手向《向南》动画    happywan漫画分镜"
+        "title": "刚看《向南》动画 happywan漫画分镜"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手向《向南》动画    happywan漫画分镜"
+        "title": "二刷《向南》动画 happywan漫画分镜"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "《向南》动画    happywan漫画镜头设计",
+        "title": "《向南》动画 happywan漫画分镜",
         "cover": {
-          "alt": "清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
+          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "《向南》动画    happywan漫画镜头设计",
+        "title": "《向南》动画 happywan漫画分镜",
         "cover": {
-          "alt": "为亚裔发声，希望更多人关注到Jacky事件。"
+          "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
         }
       }
     }

@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "辛辛苦苦给二哈减了20多天肥，结局它还胖了！"
+        "title": "辛辛苦苦帮二哈减肥20多天，结果它还胖了！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "观察辛辛苦苦给二哈减了20多天肥，结果它还胖了！",
+        "title": "辛苦给二哈减肥20多天，最后的结果竟是它还胖了！",
         "cover": {
-          "alt": "辛辛苦苦给二哈减了20多天肥，结果它还胖了；画面重点呈现互动日常和行为反应"
+          "alt": "二哈减肥20多天后的意外体重结果"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看辛辛苦苦给二哈减了20多天肥，结果它还胖了！",
+        "title": "减肥20多天却还是胖了！二哈这趟辛苦没换来瘦",
         "cover": {
-          "alt": "辛辛苦苦给二哈减了20多天肥，结果它还胖了；画面重点呈现行为细节和前后变化"
+          "alt": "辛苦20多天却没瘦反胖的反差结果"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！",
+        "title": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜",
         "cover": {
-          "alt": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
+          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "赛车美少女！全新竞速二游《无限速》能不能火？",
+        "title": "smelling like a teen",
         "cover": {
-          "alt": "赛车美少女！全新竞速二游《无限速》能不能火？"
+          "alt": "smelling like a teen"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
+        "title": "辛苦帮二哈减肥好一阵子，结果它居然还胖了！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
+        "title": "辛辛苦苦给二哈减肥20多天，没想到它反而更胖了！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手向辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
+        "title": "头回给二哈减肥20多天，结果它竟然还胖了！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手向辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
+        "title": "养狗老手看二哈减肥20多天，结果它反而胖了！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "辛辛苦苦给二哈减了20多天肥，结局它还胖了！",
+        "title": "辛辛苦苦帮二哈减肥20多天，结果它还胖了！",
         "cover": {
-          "alt": "狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！"
+          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "辛辛苦苦给二哈减了20多天肥，结局它还胖了！",
+        "title": "辛辛苦苦帮二哈减肥20多天，结果它还胖了！",
         "cover": {
-          "alt": "赛车美少女！全新竞速二游《无限速》能不能火？"
+          "alt": "smelling like a teen"
         }
       }
     }

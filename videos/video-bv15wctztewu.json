@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "教你怎样做美食適合大家一起吃"
+        "title": "教你怎么做适合大家一块吃的美食"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "学学如何做美食適合大家一起吃",
+        "title": "教你做一道适合大家分享的美食",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃；画面重点呈现味道、口感和实际体验"
+          "alt": "适合大家同吃的一道美食做法"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "拆解如何做美食適合大家一起吃",
+        "title": "分享给一桌人的美食，教你怎么做",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃；画面重点呈现食材、步骤和关键做法"
+          "alt": "把分享给一桌人作为重点的美食教学"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "MJ宇宙校园浣彩霞吃浣熊陷汤圆",
+        "title": "和张天琪看个日出废老命了",
         "cover": {
-          "alt": "MJ宇宙校园浣彩霞吃浣熊陷汤圆"
+          "alt": "和张天琪看个日出废老命了"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "挖矿回来发现兄弟已经建好冢了",
+        "title": "每升一级，就切换我的世界版本！",
         "cover": {
-          "alt": "挖矿回来发现兄弟已经建好冢了"
+          "alt": "每升一级，就切换我的世界版本！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊教你如何做美食適合大家一起吃"
+        "title": "教你做点大家都能吃的美食"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解教你如何做美食適合大家一起吃"
+        "title": "教你如何做适合大家分享的美食"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门教你如何做美食適合大家一起吃"
+        "title": "刚下厨也能做适合大家吃的美食"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶教你如何做美食適合大家一起吃"
+        "title": "会做饭的人来学适合大家吃的美食"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "教你怎样做美食適合大家一起吃",
+        "title": "教你怎么做适合大家一块吃的美食",
         "cover": {
-          "alt": "MJ宇宙校园浣彩霞吃浣熊陷汤圆"
+          "alt": "和张天琪看个日出废老命了"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "教你怎样做美食適合大家一起吃",
+        "title": "教你怎么做适合大家一块吃的美食",
         "cover": {
-          "alt": "挖矿回来发现兄弟已经建好冢了"
+          "alt": "每升一级，就切换我的世界版本！"
         }
       }
     }

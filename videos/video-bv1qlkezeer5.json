@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "刘备：我这一生都在往前走，却总是忍不住回首"
+        "title": "刘备：这一生始终向前走，却总忍不住回望"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "梳理刘备：我这一生都在往前走，却总是忍不住回头",
+        "title": "刘备：一生都在往前走，却总忍不住回头",
         "cover": {
-          "alt": "刘备：我这一生都在往前走，却总是忍不住回头；画面重点呈现事件经过和基本信息"
+          "alt": "刘备一生向前却忍不住回头的矛盾"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "深读刘备：我这一生都在往前走，却总是忍不住回头",
+        "title": "刘备：这一生不断往前走，却总忍不住回头张望",
         "cover": {
-          "alt": "刘备：我这一生都在往前走，却总是忍不住回头；画面重点呈现背景、证据和影响"
+          "alt": "把刘备不断前行仍回望的转折作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "高中三年是我的社会化启蒙，学会相处学会沟通",
+        "title": "当你和你的辣条固排假装情侣整蛊初中同学",
         "cover": {
-          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+          "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "二游赛道的开年大作无限大，真有机会爆火吗？",
+        "title": "小岛生存 活下去 欧皇模拟器 饥荒海难",
         "cover": {
-          "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+          "alt": "小岛生存 活下去 欧皇模拟器 饥荒海难"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说刘备：我这一生都在往前走，却总是忍不住回头"
+        "title": "刘备：这一生做过不少选择，也总在回望"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "深说刘备：我这一生都在往前走，却总是忍不住回头"
+        "title": "刘备：这一生不断向前赶路，却总忍不住回头"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向刘备：我这一生都在往前走，却总是忍不住回头"
+        "title": "刘备：初读他的人，会看到一路向前与回头"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向刘备：我这一生都在往前走，却总是忍不住回头"
+        "title": "刘备：真正读懂他的人，更明白向前与回头"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "刘备：我这一生都在往前走，却总是忍不住回首",
+        "title": "刘备：这一生始终向前走，却总忍不住回望",
         "cover": {
-          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+          "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "刘备：我这一生都在往前走，却总是忍不住回首",
+        "title": "刘备：这一生始终向前走，却总忍不住回望",
         "cover": {
-          "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+          "alt": "小岛生存 活下去 欧皇模拟器 饥荒海难"
         }
       }
     }

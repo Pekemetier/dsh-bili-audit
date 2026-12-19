@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【假如丧尸病毒暴发】"
+        "title": "【要是丧尸病毒爆发】"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【假如丧尸围城】",
+        "title": "【一旦丧尸病毒爆发】",
         "cover": {
-          "alt": "【假如丧尸病毒爆发】；画面重点呈现故事氛围和情节走向"
+          "alt": "丧尸病毒爆发的假设情形"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【细看丧尸病毒爆发】",
+        "title": "【假如丧尸病毒爆发时】",
         "cover": {
-          "alt": "【假如丧尸病毒爆发】；画面重点呈现线索、伏笔和关键设定"
+          "alt": "把丧尸病毒爆发时的局面作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "是谁要看的成女合集",
+        "title": "vibe知识大赏：于谦",
         "cover": {
-          "alt": "是谁要看的成女合集"
+          "alt": "vibe知识大赏：于谦"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "审稿，是一场玄学仪式",
+        "title": "【洛天依原创曲】鸦",
         "cover": {
-          "alt": "审稿，是一场玄学仪式"
+          "alt": "【洛天依原创曲】鸦"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "【丧尸病毒要是爆发】"
+        "title": "【假如病毒爆发】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【丧尸病毒爆发推演】"
+        "title": "【假如丧尸病毒突然爆发】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【新手看丧尸爆发】"
+        "title": "【新人看丧尸病毒爆发】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【老手看丧尸爆发】"
+        "title": "【老粉看丧尸病毒爆发】"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【假如丧尸病毒暴发】",
+        "title": "【要是丧尸病毒爆发】",
         "cover": {
-          "alt": "是谁要看的成女合集"
+          "alt": "vibe知识大赏：于谦"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【假如丧尸病毒暴发】",
+        "title": "【要是丧尸病毒爆发】",
         "cover": {
-          "alt": "审稿，是一场玄学仪式"
+          "alt": "【洛天依原创曲】鸦"
         }
       }
     }

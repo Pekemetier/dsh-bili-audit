@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "又中了妈妈的当"
+        "title": "又中了妈妈的圈套"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看妈妈的当",
+        "title": "妈妈的当又让我上了",
         "cover": {
-          "alt": "又上了妈妈的当；画面重点呈现日常记录和真实感受"
+          "alt": "妈妈的当又一次落到我身上"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看妈妈的当",
+        "title": "又栽在妈妈的当里",
         "cover": {
-          "alt": "又上了妈妈的当；画面重点呈现完整过程和关键变化"
+          "alt": "再次栽进妈妈设的当里"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "第一次拍吃播",
+        "title": "喵喵喵喵喵！",
         "cover": {
-          "alt": "第一次拍吃播"
+          "alt": "喵喵喵喵喵！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "《B语言猜词》",
+        "title": "纯爱VS.病娇",
         "cover": {
-          "alt": "《B语言猜词》"
+          "alt": "纯爱VS.病娇"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "又上了什么当"
+        "title": "又中了妈妈的招"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "真是上了妈妈的当"
+        "title": "又上了妈妈设的圈套"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看妈妈的当"
+        "title": "上过妈妈当的人来看"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶看妈妈的当"
+        "title": "总上妈妈当的更该看"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "又中了妈妈的当",
+        "title": "又中了妈妈的圈套",
         "cover": {
-          "alt": "第一次拍吃播"
+          "alt": "喵喵喵喵喵！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "又中了妈妈的当",
+        "title": "又中了妈妈的圈套",
         "cover": {
-          "alt": "《B语言猜词》"
+          "alt": "纯爱VS.病娇"
         }
       }
     }

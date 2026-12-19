@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "用决斗给大家送上格调龙!【无余】"
+        "title": "用决斗 给大家展示格调龙！【无余】"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试玩用决斗 给大家带来格调龙！【无余】",
+        "title": "用决斗给大家带来格调龙！【无余】",
         "cover": {
-          "alt": "用决斗 给大家带来格调龙！【无余】；画面重点呈现实际试玩和玩法感受"
+          "alt": "用决斗带来格调龙的玩法说明"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "复盘用决斗 给大家带来格调龙！【无余】",
+        "title": "格调龙，用决斗给大家带来！【无余】",
         "cover": {
-          "alt": "用决斗 给大家带来格调龙！【无余】；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把格调龙作为决斗呈现的核心结果"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "【CS2】优雅 永不过时 #081",
+        "title": "千早爱音又来给你洗脑啦！！！",
         "cover": {
-          "alt": "【CS2】优雅 永不过时 #081"
+          "alt": "千早爱音又来给你洗脑啦！！！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "网传多年的高端矿泉水到底有多好喝？",
+        "title": "（邪神必修课）如何获得你的第一位教徒？",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "（邪神必修课）如何获得你的第一位教徒？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊用决斗 给大家带来格调龙！【无余】"
+        "title": "用决斗带来一套龙卡组！【无余】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊用决斗 给大家带来格调龙！【无余】"
+        "title": "用决斗 给大家带来格调龙卡组！【无余】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向用决斗 给大家带来格调龙！【无余】"
+        "title": "新玩家用决斗认识格调龙！【无余】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向用决斗 给大家带来格调龙！【无余】"
+        "title": "老玩家用决斗玩格调龙！【无余】"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "用决斗给大家送上格调龙!【无余】",
+        "title": "用决斗 给大家展示格调龙！【无余】",
         "cover": {
-          "alt": "【CS2】优雅 永不过时 #081"
+          "alt": "千早爱音又来给你洗脑啦！！！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "用决斗给大家送上格调龙!【无余】",
+        "title": "用决斗 给大家展示格调龙！【无余】",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "（邪神必修课）如何获得你的第一位教徒？"
         }
       }
     }

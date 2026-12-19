@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【卫戍金曲】“拥抱部署，发动突袭”"
+        "title": "【卫戍金曲】“拥抱部署 创造突袭”"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "听听【卫戍金曲】“拥抱部署，创造突袭”",
+        "title": "【卫戍金曲】先“拥抱部署”，再创造突袭",
         "cover": {
-          "alt": "【卫戍金曲】“拥抱部署，创造突袭”；画面重点呈现整体听感和情绪氛围"
+          "alt": "先拥抱部署再创造突袭的两步关系"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细听【卫戍金曲】“拥抱部署，创造突袭”",
+        "title": "【卫戍金曲】“拥抱部署”之后创造突袭",
         "cover": {
-          "alt": "【卫戍金曲】“拥抱部署，创造突袭”；画面重点呈现编曲、演唱和声音细节"
+          "alt": "把拥抱部署通向创造突袭的顺序作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "Super idol 又见面了🤣🫂",
+        "title": "打不过就叫人，却不小心喊来了局长",
         "cover": {
-          "alt": "Super idol 又见面了🤣🫂"
+          "alt": "打不过就叫人，却不小心喊来了局长"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "网传多年的高端矿泉水到底有多好喝？",
+        "title": "灭霸和复联一起玩求生之路番外:美班内战",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "灭霸和复联一起玩求生之路番外:美班内战"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊【卫戍金曲】“拥抱部署，创造突袭”"
+        "title": "【卫戍金曲】“拥抱和创造都很重要”"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解【卫戍金曲】“拥抱部署，创造突袭”"
+        "title": "【卫戍金曲】“拥抱部署与创造突袭”"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向【卫戍金曲】“拥抱部署，创造突袭”"
+        "title": "【卫戍金曲】刚听“拥抱部署，创造突袭”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向【卫戍金曲】“拥抱部署，创造突袭”"
+        "title": "【卫戍金曲】细品“拥抱部署，创造突袭”"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【卫戍金曲】“拥抱部署，发动突袭”",
+        "title": "【卫戍金曲】“拥抱部署 创造突袭”",
         "cover": {
-          "alt": "Super idol 又见面了🤣🫂"
+          "alt": "打不过就叫人，却不小心喊来了局长"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【卫戍金曲】“拥抱部署，发动突袭”",
+        "title": "【卫戍金曲】“拥抱部署 创造突袭”",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "灭霸和复联一起玩求生之路番外:美班内战"
         }
       }
     }

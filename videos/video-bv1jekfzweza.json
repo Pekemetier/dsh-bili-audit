@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "如果丧尸病毒在中国爆发，会怎样样？"
+        "title": "假如丧尸病毒在国内暴发，会变成什么样？"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试想丧尸病毒在中国爆发，会怎么样？",
+        "title": "丧尸病毒若在中国爆发，后果会怎样？",
         "cover": {
-          "alt": "如果丧尸病毒在中国爆发，会怎么样；画面重点呈现故事氛围和情节走向"
+          "alt": "丧尸病毒在中国爆发的后果假设"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "推演丧尸病毒在中国爆发，会怎么样？",
+        "title": "一旦丧尸病毒在中国爆发，会带来什么后果？",
         "cover": {
-          "alt": "如果丧尸病毒在中国爆发，会怎么样；画面重点呈现线索、伏笔和关键设定"
+          "alt": "以中国爆发丧尸病毒后的局面作为封面设问"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "地牢酒馆-37《遇袭的血族兄妹》",
+        "title": "“天下万般兵刃 唯有过往伤人最深”",
         "cover": {
-          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
+          "alt": "“天下万般兵刃 唯有过往伤人最深”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "网传多年的高端矿泉水到底有多好喝？",
+        "title": "你 到 底 有 几 个 妈 妈？！",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊如果丧尸病毒在中国爆发，会怎么样？"
+        "title": "如果病毒突然传开，会带来什么后果？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊如果丧尸病毒在中国爆发，会怎么样？"
+        "title": "丧尸病毒若在中国全面爆发，社会会怎样？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向如果丧尸病毒在中国爆发，会怎么样？"
+        "title": "刚听这个假设，丧尸病毒在中国爆发会怎样？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向如果丧尸病毒在中国爆发，会怎么样？"
+        "title": "推演到最后，丧尸病毒在中国爆发会怎样？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "如果丧尸病毒在中国爆发，会怎样样？",
+        "title": "假如丧尸病毒在国内暴发，会变成什么样？",
         "cover": {
-          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
+          "alt": "“天下万般兵刃 唯有过往伤人最深”"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "如果丧尸病毒在中国爆发，会怎样样？",
+        "title": "假如丧尸病毒在国内暴发，会变成什么样？",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "你 到 底 有 几 个 妈 妈？！"
         }
       }
     }

@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "29楼惊现社交恐惧猫？一言不合就要跳楼！"
+        "title": "29楼出现社恐猫？一言不合就想跳楼！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "观察29楼惊现社恐猫？一言不合就要跳楼！",
+        "title": "29楼出现社恐猫？一言不合就要往下跳！",
         "cover": {
-          "alt": "29楼惊现社恐猫？一言不合就要跳楼；画面重点呈现互动日常和行为反应"
+          "alt": "29楼社恐猫要跳楼的情况"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看29楼惊现社恐猫？一言不合就要跳楼！",
+        "title": "社恐猫惊现29楼！一言不合就要往下跳？",
         "cover": {
-          "alt": "29楼惊现社恐猫？一言不合就要跳楼；画面重点呈现行为细节和前后变化"
+          "alt": "把社恐猫在29楼一言不合往下跳作为封面悬念"
         }
       }
     },
@@ -56,35 +56,35 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "“化学界只能有我 一个拉挖稀一个神”",
+        "title": "用决斗 给大家带来格调龙！【无余】",
         "cover": {
-          "alt": "“化学界只能有我 一个拉挖稀一个神”"
+          "alt": "用决斗 给大家带来格调龙！【无余】"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说29楼惊现社恐猫？一言不合就要跳楼！"
+        "title": "高楼上出现一只社恐猫？还想往下跳！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "深说29楼惊现社恐猫？一言不合就要跳楼！"
+        "title": "29楼惊现这只社恐猫？一言不合就要往下跳！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手向29楼惊现社恐猫？一言不合就要跳楼！"
+        "title": "新邻居看29楼社恐猫？一言不合就要跳楼！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手向29楼惊现社恐猫？一言不合就要跳楼！"
+        "title": "老住户看29楼社恐猫？一言不合就要跳楼！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "29楼惊现社交恐惧猫？一言不合就要跳楼！",
+        "title": "29楼出现社恐猫？一言不合就想跳楼！",
         "cover": {
           "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
@@ -92,9 +92,9 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "29楼惊现社交恐惧猫？一言不合就要跳楼！",
+        "title": "29楼出现社恐猫？一言不合就想跳楼！",
         "cover": {
-          "alt": "“化学界只能有我 一个拉挖稀一个神”"
+          "alt": "用决斗 给大家带来格调龙！【无余】"
         }
       }
     }

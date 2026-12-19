@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "第二百集：怎样还追着杀？"
+        "title": "第二百集：为何还在追着杀？"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "第二百集：看看怎么追着杀",
+        "title": "第二百集：怎么还在追着杀？",
         "cover": {
-          "alt": "第二百集：怎么还追着杀；画面重点呈现实际试玩和玩法感受"
+          "alt": "把第二百集仍追着杀的过程感放在问句里"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "第二百集：细看怎么追着杀",
+        "title": "都第二百集了：怎么还追着杀？",
         "cover": {
-          "alt": "第二百集：怎么还追着杀；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "突出追着杀延续到第200集的疑问"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "开子ovo在漫展跳猎空舞",
+        "title": "这谁能忍住不叫声妈妈？",
         "cover": {
-          "alt": "开子ovo在漫展跳猎空舞"
+          "alt": "这谁能忍住不叫声妈妈？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "和张天琪看个日出废老命了",
+        "title": "【假如丧尸病毒爆发】",
         "cover": {
-          "alt": "和张天琪看个日出废老命了"
+          "alt": "【假如丧尸病毒爆发】"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "第二百集：为何还追着杀"
+        "title": "第二百集：到底为什么追杀？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "第二百集：追着杀的缘由"
+        "title": "第二百集：为什么一直追着杀？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看第二百集怎么追杀"
+        "title": "刚看200集：怎么还追着杀？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶看第二百集怎么追杀"
+        "title": "追熟200集：怎么还追着杀？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "第二百集：怎样还追着杀？",
+        "title": "第二百集：为何还在追着杀？",
         "cover": {
-          "alt": "开子ovo在漫展跳猎空舞"
+          "alt": "这谁能忍住不叫声妈妈？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "第二百集：怎样还追着杀？",
+        "title": "第二百集：为何还在追着杀？",
         "cover": {
-          "alt": "和张天琪看个日出废老命了"
+          "alt": "【假如丧尸病毒爆发】"
         }
       }
     }

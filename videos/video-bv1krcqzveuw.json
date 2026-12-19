@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "⚡“这才是《AIZO》的原版音乐视频！”⚡"
+        "title": "⚡“这就是《AIZO》的原版MV！”⚡"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "听听⚡“这才是《AIZO》的原版MV！”⚡",
+        "title": "⚡“《AIZO》的这支才是原版MV！”⚡",
         "cover": {
-          "alt": "⚡“这才是《AIZO》的原版MV！”⚡；画面重点呈现整体听感和情绪氛围"
+          "alt": "AIZO原版MV的辨认焦点"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细听⚡“这才是《AIZO》的原版MV！”⚡",
+        "title": "⚡“《AIZO》原版MV正是这一支！”⚡",
         "cover": {
-          "alt": "⚡“这才是《AIZO》的原版MV！”⚡；画面重点呈现编曲、演唱和声音细节"
+          "alt": "以AIZO原版MV这一支作为封面识别点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "还记得那个口哨声统治全球的夏天吗？🔥",
+        "title": "【CS2】优雅 永不过时 #081",
         "cover": {
-          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
+          "alt": "【CS2】优雅 永不过时 #081"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "如何看待黑人“孩子”虐杀踩死华人厨师？",
+        "title": "如果丧尸病毒在中国爆发，会怎么样？",
         "cover": {
-          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
+          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊⚡“这才是《AIZO》的原版MV！”⚡"
+        "title": "⚡“这才是《AIZO》的MV！”⚡"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解⚡“这才是《AIZO》的原版MV！”⚡"
+        "title": "⚡“这才是《AIZO》真正的原版MV！”⚡"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向⚡“这才是《AIZO》的原版MV！”⚡"
+        "title": "⚡刚听“这才是《AIZO》的原版MV！”⚡"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向⚡“这才是《AIZO》的原版MV！”⚡"
+        "title": "⚡再听“这才是《AIZO》的原版MV！”⚡"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "⚡“这才是《AIZO》的原版音乐视频！”⚡",
+        "title": "⚡“这就是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "还记得那个口哨声统治全球的夏天吗？🔥"
+          "alt": "【CS2】优雅 永不过时 #081"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "⚡“这才是《AIZO》的原版音乐视频！”⚡",
+        "title": "⚡“这就是《AIZO》的原版MV！”⚡",
         "cover": {
-          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
+          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
         }
       }
     }

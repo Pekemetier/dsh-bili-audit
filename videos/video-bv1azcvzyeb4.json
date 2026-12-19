@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "vibe知识盛典：于谦"
+        "title": "vibe知识大赏：谈于谦"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "一起看看于谦知识大赏",
+        "title": "于谦：vibe知识大赏",
         "cover": {
-          "alt": "vibe知识大赏：于谦；画面重点呈现重点梳理和入门思路"
+          "alt": "把于谦放在vibe知识大赏标题最前"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看于谦的知识大赏",
+        "title": "于谦：这场vibe知识大赏",
         "cover": {
-          "alt": "vibe知识大赏：于谦；画面重点呈现方法拆解、例题和关键步骤"
+          "alt": "以于谦作为这场vibe知识大赏的介绍对象"
         }
       }
     },
@@ -56,35 +56,35 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "成吉思鸡挑战“口水鸡”",
+        "title": "《鸣潮》4.0版本场景前瞻",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "《鸣潮》4.0版本场景前瞻"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "于谦知识大赏快速概览"
+        "title": "vibe知识大赏：关于于谦"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "于谦知识大赏详细解读"
+        "title": "vibe知识大赏：细说于谦"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手向于谦知识大赏"
+        "title": "初识vibe知识大赏：于谦"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向于谦知识大赏"
+        "title": "vibe知识大赏：深聊于谦"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "vibe知识盛典：于谦",
+        "title": "vibe知识大赏：谈于谦",
         "cover": {
           "alt": "审稿，是一场玄学仪式"
         }
@@ -92,9 +92,9 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "vibe知识盛典：于谦",
+        "title": "vibe知识大赏：谈于谦",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "《鸣潮》4.0版本场景前瞻"
         }
       }
     }

@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "法官法庭宽慰凶手 总统怒斥禽兽  亚裔怒火终点燃"
+        "title": "法官在法庭安抚凶手 总统怒斥禽兽 亚裔怒火终被点燃"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "聊聊法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃",
+        "title": "亚裔怒火终点燃，法官法庭安抚凶手，总统怒斥禽兽",
         "cover": {
-          "alt": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃；画面重点呈现故事氛围和情节走向"
+          "alt": "把亚裔怒火终点燃放到法官与总统表态之前"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃",
+        "title": "亚裔怒火终点燃——法官法庭安抚凶手，总统怒斥禽兽",
         "cover": {
-          "alt": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃；画面重点呈现线索、伏笔和关键设定"
+          "alt": "以亚裔怒火为结论对照法官与总统的表态"
         }
       }
     },
@@ -56,35 +56,35 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜",
+        "title": "《向南》动画    happywan漫画分镜",
         "cover": {
-          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+          "alt": "《向南》动画    happywan漫画分镜"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大概：法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
+        "title": "法官安抚凶手引争议 总统发声 亚裔群体情绪激化"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲：法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
+        "title": "法官法庭安抚凶手 总统怒斥禽兽 亚裔怒火就此点燃"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手：法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
+        "title": "刚关注此事，法官安抚凶手 总统怒斥 亚裔怒火燃起"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶：法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
+        "title": "看懂这场争议后，法官安抚凶手 总统怒斥 亚裔怒火重燃"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "法官法庭宽慰凶手 总统怒斥禽兽  亚裔怒火终点燃",
+        "title": "法官在法庭安抚凶手 总统怒斥禽兽 亚裔怒火终被点燃",
         "cover": {
           "alt": "所以说...『车祸』『瘫痪』『咽癌』『死后世界』"
         }
@@ -92,9 +92,9 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "法官法庭宽慰凶手 总统怒斥禽兽  亚裔怒火终点燃",
+        "title": "法官在法庭安抚凶手 总统怒斥禽兽 亚裔怒火终被点燃",
         "cover": {
-          "alt": "吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+          "alt": "《向南》动画    happywan漫画分镜"
         }
       }
     }

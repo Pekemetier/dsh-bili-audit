@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "纯爱对阵病娇"
+        "title": "纯爱VS病娇较量"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "纯爱与病娇之争",
+        "title": "纯爱对上病娇",
         "cover": {
-          "alt": "纯爱VS.病娇；画面重点呈现整体观感和剧情表现"
+          "alt": "纯爱与病娇的对立关系"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看纯爱VS.病娇",
+        "title": "病娇VS.纯爱谁强",
         "cover": {
-          "alt": "纯爱VS.病娇；画面重点呈现角色关系、分镜和叙事细节"
+          "alt": "把病娇与纯爱谁更强作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "逆天瞬移秒杀！？",
+        "title": "“本该如此”",
         "cover": {
-          "alt": "逆天瞬移秒杀！？"
+          "alt": "“本该如此”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "放假前最后的晚餐",
+        "title": "大肥鱼不爽地看着你",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "大肥鱼不爽地看着你"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "纯爱还是病娇？"
+        "title": "纯爱还是病娇"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "纯爱VS.病娇全解"
+        "title": "纯爱VS病娇对决"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看纯爱病娇"
+        "title": "新人看纯爱与病娇"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看纯爱病娇"
+        "title": "老手看纯爱与病娇"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "纯爱对阵病娇",
+        "title": "纯爱VS病娇较量",
         "cover": {
-          "alt": "逆天瞬移秒杀！？"
+          "alt": "“本该如此”"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "纯爱对阵病娇",
+        "title": "纯爱VS病娇较量",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "大肥鱼不爽地看着你"
         }
       }
     }

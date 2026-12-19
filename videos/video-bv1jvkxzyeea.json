@@ -32,61 +32,61 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看猜 猜 我 是 谁?【动画】",
+        "title": "猜 猜 看 我 是 谁?【动画】",
         "cover": {
-          "alt": "猜 猜 我 是 谁?【动画】；画面重点呈现整体观感和剧情表现"
+          "alt": "动画里猜身份的互动问题"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细读猜 猜 我 是 谁?【动画】",
+        "title": "我 到 底 是 谁?猜猜【动画】",
         "cover": {
-          "alt": "猜 猜 我 是 谁?【动画】；画面重点呈现角色关系、分镜和叙事细节"
+          "alt": "以我是谁的身份谜底作为动画封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "千早爱音又来给你洗脑啦！！！",
+        "title": "玲珑灭灯了，你现在开心了吧！",
         "cover": {
-          "alt": "千早爱音又来给你洗脑啦！！！"
+          "alt": "玲珑灭灯了，你现在开心了吧！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "教你如何做美食適合大家一起吃",
+        "title": "vibe知识大赏：林则徐",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "vibe知识大赏：林则徐"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊猜 猜 我 是 谁?【动画】"
+        "title": "猜 我 是 谁?【动画】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊猜 猜 我 是 谁?【动画】"
+        "title": "猜猜我究竟是谁?【动画】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初看猜 猜 我 是 谁?【动画】"
+        "title": "刚看猜 猜 我 是 谁?【动画】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入猜 猜 我 是 谁?【动画】"
+        "title": "老粉看猜猜 我 是 谁?【动画】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "猜 猜 我 是 谁 呀?【动画】",
         "cover": {
-          "alt": "千早爱音又来给你洗脑啦！！！"
+          "alt": "玲珑灭灯了，你现在开心了吧！"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "猜 猜 我 是 谁 呀?【动画】",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "vibe知识大赏：林则徐"
         }
       }
     }

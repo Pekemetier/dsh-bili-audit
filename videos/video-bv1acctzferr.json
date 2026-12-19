@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "背着我在家做什么？？？"
+        "title": "背着我你在家里干什么？？？"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看背着我在家干啥",
+        "title": "在家背着我干什么？？？",
         "cover": {
-          "alt": "背着我在家干什么；画面重点呈现内容概览和直观体验"
+          "alt": "把在家背着我的行为放进疑问中心"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看背着我在家干啥",
+        "title": "背着我到底在家干什么？？？",
         "cover": {
-          "alt": "背着我在家干什么；画面重点呈现关键细节和完整过程"
+          "alt": "追问背着我时到底在家干什么"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "“ 夯 级 建 模 ”",
+        "title": "又又又又又又搬家了",
         "cover": {
-          "alt": "“ 夯 级 建 模 ”"
+          "alt": "又又又又又又搬家了"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "我约到了【两只沈梦溪】",
+        "title": "vibe知识大赏：于谦",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "vibe知识大赏：于谦"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "背着我到底在干啥呢？"
+        "title": "背着我做什么呢？？？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "背着我在家忙什么呢？"
+        "title": "背着我在家偷偷干啥？？？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手问背着我在家干啥"
+        "title": "刚到家问你干啥呢？？？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶看背着我在家干啥"
+        "title": "老夫老妻也得问干啥？？？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "背着我在家做什么？？？",
+        "title": "背着我你在家里干什么？？？",
         "cover": {
-          "alt": "“ 夯 级 建 模 ”"
+          "alt": "又又又又又又搬家了"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "背着我在家做什么？？？",
+        "title": "背着我你在家里干什么？？？",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "vibe知识大赏：于谦"
         }
       }
     }

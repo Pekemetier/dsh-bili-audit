@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "植2小球对抗合集。"
+        "title": "植2小球对决合辑。"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看植2小球对决",
+        "title": "植2的小球对决合集",
         "cover": {
-          "alt": "植2小球对决合集；画面重点呈现实际试玩和玩法感受"
+          "alt": "植2小球对决合集的收录内容"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看植2小球对决",
+        "title": "植2小球全部对决合集",
         "cover": {
-          "alt": "植2小球对决合集；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把植2全部小球对决合集作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "当植物发射特殊子弹",
+        "title": "才...才没偷懒呢！",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "才...才没偷懒呢！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "谁握手快谁吃肉干！",
+        "title": "又又又又又又搬家了",
         "cover": {
-          "alt": "谁握手快谁吃肉干！"
+          "alt": "又又又又又又搬家了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "植2小球对决概览。"
+        "title": "植物小球对决合集"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "植2小球对决全记录。"
+        "title": "植2小球对决高光合集"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看植2小球"
+        "title": "路人看植2小球对决"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看植2小球"
+        "title": "老手看植2小球对决"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "植2小球对抗合集。",
+        "title": "植2小球对决合辑。",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "才...才没偷懒呢！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "植2小球对抗合集。",
+        "title": "植2小球对决合辑。",
         "cover": {
-          "alt": "谁握手快谁吃肉干！"
+          "alt": "又又又又又又搬家了"
         }
       }
     }

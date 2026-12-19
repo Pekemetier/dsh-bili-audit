@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "审阅，是一场玄学仪式"
+        "title": "审稿，像一场玄学仪式"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "梳理审稿这场玄学",
+        "title": "审稿，本身就是场玄学仪式",
         "cover": {
-          "alt": "审稿，是一场玄学仪式；画面重点呈现重点梳理和入门思路"
+          "alt": "把审稿本身就是玄学仪式作为中心"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "拆解审稿这场玄学",
+        "title": "玄学仪式，说的就是审稿",
         "cover": {
-          "alt": "审稿，是一场玄学仪式；画面重点呈现方法拆解、例题和关键步骤"
+          "alt": "以玄学仪式来指向审稿这件事"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "vibe知识大赏：于谦",
+        "title": "vibe知识大赏：林则徐",
         "cover": {
-          "alt": "vibe知识大赏：于谦"
+          "alt": "vibe知识大赏：林则徐"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼の酒诡』🍷",
+        "title": "【洛天依原创曲】鸦",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+          "alt": "【洛天依原创曲】鸦"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊审稿这场玄学"
+        "title": "审稿，像一种说不清的仪式"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细说审稿为何玄学"
+        "title": "审稿，真是一场玄学仪式"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看审稿也玄学"
+        "title": "刚接触审稿看这玄学仪式"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看审稿也玄学"
+        "title": "老审稿人都懂这玄学仪式"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "审阅，是一场玄学仪式",
+        "title": "审稿，像一场玄学仪式",
         "cover": {
-          "alt": "vibe知识大赏：于谦"
+          "alt": "vibe知识大赏：林则徐"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "审阅，是一场玄学仪式",
+        "title": "审稿，像一场玄学仪式",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+          "alt": "【洛天依原创曲】鸦"
         }
       }
     }

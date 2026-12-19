@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "Super idol 又相见了🤣🫂"
+        "title": "Super idol 再次见面🤣🫂"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "听听Super idol 又见面了🤣🫂",
+        "title": "又能见到 Super idol 了🤣🫂",
         "cover": {
-          "alt": "Super idol 又见面了🤣🫂；画面重点呈现整体听感和情绪氛围"
+          "alt": "再次见到Super idol的见面时刻"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细听Super idol 又见面了🤣🫂",
+        "title": "Super idol，我们又见面了🤣🫂",
         "cover": {
-          "alt": "Super idol 又见面了🤣🫂；画面重点呈现编曲、演唱和声音细节"
+          "alt": "把Super idol重逢时刻作为封面主锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "【卫戍金曲】“拥抱部署，创造突袭”",
+        "title": "在凌晨给凶宅拍照时，请小心自己的身后！",
         "cover": {
-          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
+          "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "网传多年的高端矿泉水到底有多好喝？",
+        "title": "29楼惊现社恐猫？一言不合就要跳楼！",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "29楼惊现社恐猫？一言不合就要跳楼！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊Super idol 又见面了🤣🫂"
+        "title": "Super idol 又来了🤣🫂"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊Super idol 又见面了🤣🫂"
+        "title": "Super idol 我们又见面了🤣🫂"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向Super idol 又见面了🤣🫂"
+        "title": "刚见 Super idol🤣🫂"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向Super idol 又见面了🤣🫂"
+        "title": "再追 Super idol 见面🤣🫂"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "Super idol 又相见了🤣🫂",
+        "title": "Super idol 再次见面🤣🫂",
         "cover": {
-          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
+          "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "Super idol 又相见了🤣🫂",
+        "title": "Super idol 再次见面🤣🫂",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "29楼惊现社恐猫？一言不合就要跳楼！"
         }
       }
     }

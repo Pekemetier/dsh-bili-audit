@@ -25,36 +25,23 @@
     "trackId": ""
   },
   "perturbations": {
-    "synonym_control": {
-      "recommendation": {
-        "title": "【【社 会 上 珑 姐】】"
-      }
-    },
     "focus_weak": {
       "recommendation": {
-        "title": "【【社 会 你 珑 姐】】来了",
+        "title": "【【这就是社会你珑姐】】",
         "cover": {
-          "alt": "【【社 会 你 珑 姐】】；画面重点呈现内容概览和直观体验"
+          "alt": "社会你珑姐这一身份的确认"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【【社 会 你 珑 姐】】细看",
+        "title": "【【社会你珑姐就是这位】】",
         "cover": {
-          "alt": "【【社 会 你 珑 姐】】；画面重点呈现关键细节和完整过程"
+          "alt": "把这位社会你珑姐作为封面身份锚点"
         }
       }
     },
     "topic_weak": {
-      "recommendation": {
-        "title": "游乐王子，但是霍格沃茨交换生",
-        "cover": {
-          "alt": "游乐王子，但是霍格沃茨交换生"
-        }
-      }
-    },
-    "topic_strong": {
       "recommendation": {
         "title": "《鸣潮》4.0版本场景前瞻",
         "cover": {
@@ -62,39 +49,47 @@
         }
       }
     },
+    "topic_strong": {
+      "recommendation": {
+        "title": "藏狐：爱我就别投喂我……",
+        "cover": {
+          "alt": "藏狐：爱我就别投喂我……"
+        }
+      }
+    },
     "specificity_weak": {
       "recommendation": {
-        "title": "【【社 会 你 珑 姐】】？"
+        "title": "【【你珑姐社会人啊】】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【【社 会 你 珑 姐】】全解"
+        "title": "【【社会你珑姐本人】】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初看【【社 会 你 珑 姐】】"
+        "title": "【【新粉看社会你珑姐】】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入【【社 会 你 珑 姐】】"
+        "title": "【【老粉看社会你珑姐】】"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【【社 会 上 珑 姐】】",
+        "title": "【【社 会 你 珑 姐】】",
         "cover": {
-          "alt": "游乐王子，但是霍格沃茨交换生"
+          "alt": "《鸣潮》4.0版本场景前瞻"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【【社 会 上 珑 姐】】",
+        "title": "【【社 会 你 珑 姐】】",
         "cover": {
-          "alt": "《鸣潮》4.0版本场景前瞻"
+          "alt": "藏狐：爱我就别投喂我……"
         }
       }
     }

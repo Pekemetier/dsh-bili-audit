@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "朋友说巴克什盛产奇人？"
+        "title": "朋友讲巴克什遍地神人？"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "巴克什真盛产神人吗",
+        "title": "朋友口中的巴克什盛产神人？",
         "cover": {
-          "alt": "朋友说巴克什盛产神人；画面重点呈现趣味看点和现场反应"
+          "alt": "朋友口中巴克什盛产神人的说法"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看巴克什盛产神人",
+        "title": "巴克什盛产神人，朋友说的？",
         "cover": {
-          "alt": "朋友说巴克什盛产神人；画面重点呈现幕后信息和细节反应"
+          "alt": "把巴克什盛产神人是朋友所说作为封面疑问"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "《全网最不缺素材之人》",
+        "title": "cos仿妆系列:圣诞老人",
         "cover": {
-          "alt": "《全网最不缺素材之人》"
+          "alt": "cos仿妆系列:圣诞老人"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "成吉思鸡挑战“口水鸡”",
+        "title": "“ 夯 级 建 模 ”",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "“ 夯 级 建 模 ”"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "都说巴克什盛产神人？"
+        "title": "朋友说那里神人很多？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "巴克什神人名单来了"
+        "title": "朋友说巴克什这地盛产神人？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看巴克什盛产神人"
+        "title": "刚听巴克什盛产神人？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看巴克什盛产神人"
+        "title": "老玩家说巴克什盛产神人？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "朋友说巴克什盛产奇人？",
+        "title": "朋友讲巴克什遍地神人？",
         "cover": {
-          "alt": "《全网最不缺素材之人》"
+          "alt": "cos仿妆系列:圣诞老人"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "朋友说巴克什盛产奇人？",
+        "title": "朋友讲巴克什遍地神人？",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”"
+          "alt": "“ 夯 级 建 模 ”"
         }
       }
     }

@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "成吉思鸡尝试“口水鸡”"
+        "title": "成吉思鸡迎战“口水鸡”"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看成吉思鸡挑战口水鸡",
+        "title": "成吉思鸡叫阵“口水鸡”",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”；画面重点呈现味道、口感和实际体验"
+          "alt": "成吉思鸡向口水鸡叫阵的挑战关系"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看成吉思鸡斗口水鸡",
+        "title": "成吉思鸡点名要战“口水鸡”",
         "cover": {
-          "alt": "成吉思鸡挑战“口水鸡”；画面重点呈现食材、步骤和关键做法"
+          "alt": "把成吉思鸡点名口水鸡的挑战作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼の酒诡』🍷",
+        "title": "🐕莫菲丝的入职测试？🥺",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+          "alt": "🐕莫菲丝的入职测试？🥺"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "我约到了【两只沈梦溪】",
+        "title": "为什么说黑铁的素材比片难找",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "为什么说黑铁的素材比片难找"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说成吉思鸡挑战口水鸡"
+        "title": "这只鸡挑战“口水鸡”"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细说成吉思鸡挑战口水鸡"
+        "title": "成吉思鸡挑战这道“口水鸡”"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看成吉思鸡挑战"
+        "title": "路人看鸡挑战“口水鸡”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看成吉思鸡挑战"
+        "title": "老饕看鸡挑战“口水鸡”"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "成吉思鸡尝试“口水鸡”",
+        "title": "成吉思鸡迎战“口水鸡”",
         "cover": {
-          "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+          "alt": "🐕莫菲丝的入职测试？🥺"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "成吉思鸡尝试“口水鸡”",
+        "title": "成吉思鸡迎战“口水鸡”",
         "cover": {
-          "alt": "我约到了【两只沈梦溪】"
+          "alt": "为什么说黑铁的素材比片难找"
         }
       }
     }

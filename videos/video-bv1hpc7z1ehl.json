@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "这种文物确实存在吗..."
+        "title": "这种文物难道真的存在..."
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看这类文物真的存在吗",
+        "title": "这种文物，现实中真有吗...",
         "cover": {
-          "alt": "这种文物真的存在吗；画面重点呈现事件经过和基本信息"
+          "alt": "文物是否真实存在的疑问"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看这类文物真的存在吗",
+        "title": "这种文物现实里真存在吗...",
         "cover": {
-          "alt": "这种文物真的存在吗；画面重点呈现背景、证据和影响"
+          "alt": "把这种文物的现实存在性作为核验焦点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "vibe知识大赏：林则徐",
+        "title": "“ 夯 级 建 模 ”",
         "cover": {
-          "alt": "vibe知识大赏：林则徐"
+          "alt": "“ 夯 级 建 模 ”"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "轮到梵小妹来帮你洗脑了~",
+        "title": "🐕莫菲丝的入职测试？🥺",
         "cover": {
-          "alt": "轮到梵小妹来帮你洗脑了~"
+          "alt": "🐕莫菲丝的入职测试？🥺"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "这种文物真的存在吗？"
+        "title": "这种老物件真有吗..."
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "这种文物到底存不存在"
+        "title": "这种文物真的真实存在吗..."
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看这种文物存在吗"
+        "title": "这文物真存在吗，刚看见..."
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看这种文物存在吗"
+        "title": "考据后问这文物真存在吗..."
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "这种文物确实存在吗...",
+        "title": "这种文物难道真的存在...",
         "cover": {
-          "alt": "vibe知识大赏：林则徐"
+          "alt": "“ 夯 级 建 模 ”"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "这种文物确实存在吗...",
+        "title": "这种文物难道真的存在...",
         "cover": {
-          "alt": "轮到梵小妹来帮你洗脑了~"
+          "alt": "🐕莫菲丝的入职测试？🥺"
         }
       }
     }

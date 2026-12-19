@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "“天下万般兵器 唯有过往伤人最深”"
+        "title": "“世间万千兵刃 唯有往事伤人最深”"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看“天下万般兵刃 唯有过往伤人最深”",
+        "title": "“天下万般兵刃 最伤人的还是过往”",
         "cover": {
-          "alt": "“天下万般兵刃 唯有过往伤人最深”；画面重点呈现内容概览和直观体验"
+          "alt": "把最伤人的还是过往作为兵刃对比的结论"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看“天下万般兵刃 唯有过往伤人最深”",
+        "title": "“天下万般兵刃 伤人最深的唯有过往”",
         "cover": {
-          "alt": "“天下万般兵刃 唯有过往伤人最深”；画面重点呈现关键细节和完整过程"
+          "alt": "以伤人最深的唯有过往突出过往的排他性"
         }
       }
     },
@@ -56,35 +56,35 @@
     },
     "topic_strong": {
       "recommendation": {
-        "title": "【CS2】优雅 永不过时 #081",
+        "title": "迪拜软曲奇的风还是吹到了我这….",
         "cover": {
-          "alt": "【CS2】优雅 永不过时 #081"
+          "alt": "迪拜软曲奇的风还是吹到了我这…."
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊“天下万般兵刃 唯有过往伤人最深”"
+        "title": "“兵刃再锋利 有些往事却更让人受伤”"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲“天下万般兵刃 唯有过往伤人最深”"
+        "title": "“天下万般兵刃 都不及过往留下的伤最深”"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手向“天下万般兵刃 唯有过往伤人最深”"
+        "title": "“刚读懂这句，万般兵刃唯有过往伤人最深”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手向“天下万般兵刃 唯有过往伤人最深”"
+        "title": "“看透后才懂，万般兵刃唯有过往伤人最深”"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "“天下万般兵器 唯有过往伤人最深”",
+        "title": "“世间万千兵刃 唯有往事伤人最深”",
         "cover": {
           "alt": "你 到 底 有 几 个 妈 妈？！"
         }
@@ -92,9 +92,9 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "“天下万般兵器 唯有过往伤人最深”",
+        "title": "“世间万千兵刃 唯有往事伤人最深”",
         "cover": {
-          "alt": "【CS2】优雅 永不过时 #081"
+          "alt": "迪拜软曲奇的风还是吹到了我这…."
         }
       }
     }

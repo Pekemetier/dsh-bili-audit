@@ -32,61 +32,61 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看有一只 芙宁娜 在草坪上【动画】",
+        "title": "有一只芙宁娜，就在草坪上【动画】",
         "cover": {
-          "alt": "有一只 芙宁娜 在草坪上【动画】；画面重点呈现整体观感和剧情表现"
+          "alt": "把芙宁娜出现在草坪上的场景作为关注点"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细读有一只 芙宁娜 在草坪上【动画】",
+        "title": "草坪上的这一只芙宁娜【动画】",
         "cover": {
-          "alt": "有一只 芙宁娜 在草坪上【动画】；画面重点呈现角色关系、分镜和叙事细节"
+          "alt": "以草坪上的这一只芙宁娜作为动画主角"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "【绝区零/小动画】三等分的小挽昼",
+        "title": "MJ宇宙校园浣彩霞吃浣熊陷汤圆",
         "cover": {
-          "alt": "【绝区零/小动画】三等分的小挽昼"
+          "alt": "MJ宇宙校园浣彩霞吃浣熊陷汤圆"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "迪拜软曲奇的风还是吹到了我这….",
+        "title": "29楼惊现社恐猫？一言不合就要跳楼！",
         "cover": {
-          "alt": "迪拜软曲奇的风还是吹到了我这…."
+          "alt": "29楼惊现社恐猫？一言不合就要跳楼！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊有一只 芙宁娜 在草坪上【动画】"
+        "title": "有只 芙宁娜 在草地上【动画】"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊有一只 芙宁娜 在草坪上【动画】"
+        "title": "有只 芙宁娜 正在草坪上待着【动画】"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初看有一只 芙宁娜 在草坪上【动画】"
+        "title": "给新手看草坪上的 芙宁娜【动画】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入有一只 芙宁娜 在草坪上【动画】"
+        "title": "老观众看草坪上的 芙宁娜【动画】"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "草坪上有一只 芙宁娜【动画】",
         "cover": {
-          "alt": "【绝区零/小动画】三等分的小挽昼"
+          "alt": "MJ宇宙校园浣彩霞吃浣熊陷汤圆"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "草坪上有一只 芙宁娜【动画】",
         "cover": {
-          "alt": "迪拜软曲奇的风还是吹到了我这…."
+          "alt": "29楼惊现社恐猫？一言不合就要跳楼！"
         }
       }
     }

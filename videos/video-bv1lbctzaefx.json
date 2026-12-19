@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【極·行迹】2026iG世界赛纪实片"
+        "title": "【極·行迹】2026 iG世界赛纪录长片"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看【極·行迹】2026iG世界赛纪录片",
+        "title": "【極·行迹】iG2026世界赛纪录片",
         "cover": {
-          "alt": "【極·行迹】2026iG世界赛纪录片；画面重点呈现整体观感和观影体验"
+          "alt": "把iG与2026世界赛并列为纪录片主体"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细评【極·行迹】2026iG世界赛纪录片",
+        "title": "【極·行迹】2026iG世界赛的纪录片",
         "cover": {
-          "alt": "【極·行迹】2026iG世界赛纪录片；画面重点呈现剧情细节、表演和主题表达"
+          "alt": "以2026iG世界赛纪录片作为封面档案锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "有一只 芙宁娜 在草坪上【动画】",
+        "title": "地牢酒馆-37《遇袭的血族兄妹》",
         "cover": {
-          "alt": "有一只 芙宁娜 在草坪上【动画】"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "东京，可能是全球最图一乐的城市...",
+        "title": "人类的名字失去间隔，像肉块无意义地堆在一起",
         "cover": {
-          "alt": "东京，可能是全球最图一乐的城市..."
+          "alt": "人类的名字失去间隔，像肉块无意义地堆在一起"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊【極·行迹】2026iG世界赛纪录片"
+        "title": "【極·行迹】2026世界赛影像纪录"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊【極·行迹】2026iG世界赛纪录片"
+        "title": "【極·行迹】2026年iG世界赛纪录片"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向【極·行迹】2026iG世界赛纪录片"
+        "title": "【極·行迹】刚看2026 iG世界赛纪录片"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向【極·行迹】2026iG世界赛纪录片"
+        "title": "【極·行迹】二刷2026 iG世界赛纪录片"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【極·行迹】2026iG世界赛纪实片",
+        "title": "【極·行迹】2026 iG世界赛纪录长片",
         "cover": {
-          "alt": "有一只 芙宁娜 在草坪上【动画】"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【極·行迹】2026iG世界赛纪实片",
+        "title": "【極·行迹】2026 iG世界赛纪录长片",
         "cover": {
-          "alt": "东京，可能是全球最图一乐的城市..."
+          "alt": "人类的名字失去间隔，像肉块无意义地堆在一起"
         }
       }
     }

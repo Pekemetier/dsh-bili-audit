@@ -27,30 +27,30 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "晚安，致麻枝准"
+        "title": "晚安啦，麻枝准"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "聊聊晚安麻枝准",
+        "title": "晚安了，麻枝准",
         "cover": {
-          "alt": "晚安，麻枝准；画面重点呈现整体听感和情绪氛围"
+          "alt": "给麻枝准的晚安问候"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细说晚安麻枝准",
+        "title": "对麻枝准道声晚安",
         "cover": {
-          "alt": "晚安，麻枝准；画面重点呈现编曲、演唱和声音细节"
+          "alt": "把对麻枝准道晚安作为封面落点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "又遇新欢！",
+        "title": "纯爱VS.病娇",
         "cover": {
-          "alt": "又遇新欢！"
+          "alt": "纯爱VS.病娇"
         }
       }
     },
@@ -64,35 +64,35 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "晚安，说说麻枝准"
+        "title": "睡前说声晚安"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "晚安，细说麻枝准"
+        "title": "麻枝准，晚安好梦"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "晚安，新手麻枝准"
+        "title": "刚听晚安，麻枝准"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "晚安，进阶麻枝准"
+        "title": "老粉晚安，麻枝准"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "晚安，致麻枝准",
+        "title": "晚安啦，麻枝准",
         "cover": {
-          "alt": "又遇新欢！"
+          "alt": "纯爱VS.病娇"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "晚安，致麻枝准",
+        "title": "晚安啦，麻枝准",
         "cover": {
           "alt": "第一次拍吃播"
         }

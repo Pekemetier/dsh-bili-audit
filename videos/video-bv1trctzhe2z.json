@@ -32,61 +32,61 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看喝完享福",
+        "title": "喝完就去享福",
         "cover": {
-          "alt": "喝完享福去了；画面重点呈现内容概览和直观体验"
+          "alt": "喝完享福的顺承动作"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细品喝完享福",
+        "title": "享福从喝完开始",
         "cover": {
-          "alt": "喝完享福去了；画面重点呈现关键细节和完整过程"
+          "alt": "以喝完开始享福为封面落点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "“本该如此”",
+        "title": "又上了妈妈的当",
         "cover": {
-          "alt": "“本该如此”"
+          "alt": "又上了妈妈的当"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "第一次拍吃播",
+        "title": "喵喵喵喵喵！",
         "cover": {
-          "alt": "第一次拍吃播"
+          "alt": "喵喵喵喵喵！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "喝完到底享啥福"
+        "title": "喝完就去了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "喝完享福全过程"
+        "title": "喝完这杯去享福"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手也想享福"
+        "title": "年轻人喝完享福"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手也想享福"
+        "title": "老酒友喝完享福"
       }
     },
     "conflict_weak": {
       "recommendation": {
         "title": "喝完享清福去了",
         "cover": {
-          "alt": "“本该如此”"
+          "alt": "又上了妈妈的当"
         }
       }
     },
@@ -94,7 +94,7 @@
       "recommendation": {
         "title": "喝完享清福去了",
         "cover": {
-          "alt": "第一次拍吃播"
+          "alt": "喵喵喵喵喵！"
         }
       }
     }

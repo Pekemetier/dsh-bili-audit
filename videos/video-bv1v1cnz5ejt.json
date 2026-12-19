@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "赢不了就叫人，却不小心喊来了局长"
+        "title": "打不赢就搬救兵，却意外叫来了局长"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看打不过就叫人，却不小心喊来了局长",
+        "title": "打不过就喊人，谁知把局长叫来了",
         "cover": {
-          "alt": "打不过就叫人，却不小心喊来了局长；画面重点呈现内容概览和直观体验"
+          "alt": "打不过叫人却喊来局长的意外"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看打不过就叫人，却不小心喊来了局长",
+        "title": "本来只想打不过叫人，竟不小心喊来局长",
         "cover": {
-          "alt": "打不过就叫人，却不小心喊来了局长；画面重点呈现关键细节和完整过程"
+          "alt": "把本想叫人却喊来局长的反差作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "假小子烁：「週末切りに行くか 」",
+        "title": "“神秘萝卜酸代言人回来了”第68集",
         "cover": {
-          "alt": "假小子烁：「週末切りに行くか 」"
+          "alt": "“神秘萝卜酸代言人回来了”第68集"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "【绝区零/小动画】三等分的小挽昼",
+        "title": "教你如何做美食適合大家一起吃",
         "cover": {
-          "alt": "【绝区零/小动画】三等分的小挽昼"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊打不过就叫人，却不小心喊来了局长"
+        "title": "打不过叫人，结果来了个大人物"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解打不过就叫人，却不小心喊来了局长"
+        "title": "打不过就叫人，不小心把局长喊来了"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初看打不过就叫人，却不小心喊来了局长"
+        "title": "刚玩打不过叫人，竟喊来了局长"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入打不过就叫人，却不小心喊来了局长"
+        "title": "老玩家打不过叫人，竟喊来了局长"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "赢不了就叫人，却不小心喊来了局长",
+        "title": "打不赢就搬救兵，却意外叫来了局长",
         "cover": {
-          "alt": "假小子烁：「週末切りに行くか 」"
+          "alt": "“神秘萝卜酸代言人回来了”第68集"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "赢不了就叫人，却不小心喊来了局长",
+        "title": "打不赢就搬救兵，却意外叫来了局长",
         "cover": {
-          "alt": "【绝区零/小动画】三等分的小挽昼"
+          "alt": "教你如何做美食適合大家一起吃"
         }
       }
     }

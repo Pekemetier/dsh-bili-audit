@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "谁先握手谁吃肉干！"
+        "title": "谁握手更快谁拿肉干！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看谁握手快吃肉干",
+        "title": "握手够快才有肉干！",
         "cover": {
-          "alt": "谁握手快谁吃肉干；画面重点呈现味道、口感和实际体验"
+          "alt": "握手速度换肉干的条件"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看谁握手吃肉干",
+        "title": "谁先握手谁吃肉干！",
         "cover": {
-          "alt": "谁握手快谁吃肉干；画面重点呈现食材、步骤和关键做法"
+          "alt": "以谁先握手谁拿肉干为封面规则"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "又又又又又又搬家了",
+        "title": "朋友说巴克什盛产神人？",
         "cover": {
-          "alt": "又又又又又又搬家了"
+          "alt": "朋友说巴克什盛产神人？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "植2小球对决合集。",
+        "title": "🐕莫菲丝的入职测试？🥺",
         "cover": {
-          "alt": "植2小球对决合集。"
+          "alt": "🐕莫菲丝的入职测试？🥺"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "谁握手快有肉干？"
+        "title": "谁动作快谁就赢肉干！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "握得快才有肉干！"
+        "title": "谁握手够快就吃肉干！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看握手吃肉干"
+        "title": "新人比握手快抢肉干！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看握手吃肉干"
+        "title": "老手比握手快抢肉干！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "谁先握手谁吃肉干！",
+        "title": "谁握手更快谁拿肉干！",
         "cover": {
-          "alt": "又又又又又又搬家了"
+          "alt": "朋友说巴克什盛产神人？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "谁先握手谁吃肉干！",
+        "title": "谁握手更快谁拿肉干！",
         "cover": {
-          "alt": "植2小球对决合集。"
+          "alt": "🐕莫菲丝的入职测试？🥺"
         }
       }
     }

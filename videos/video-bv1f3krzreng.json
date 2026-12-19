@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "清宵师尊修行碰到误入梦州的爱弥斯和阿漂..."
+        "title": "清宵师尊修行时遇上误闯梦州的爱弥斯与阿漂..."
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看清宵师尊修行碰到误闯梦州的爱弥斯和阿漂...",
+        "title": "爱弥斯和阿漂误闯梦州，清宵师尊修行正好碰到...",
         "cover": {
-          "alt": "清宵师尊修行碰到误闯梦州的爱弥斯和阿漂；画面重点呈现整体观感和剧情表现"
+          "alt": "把误闯梦州的爱弥斯和阿漂放到清宵师尊修行前"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细读清宵师尊修行碰到误闯梦州的爱弥斯和阿漂...",
+        "title": "误闯梦州的爱弥斯和阿漂，让清宵师尊修行时碰上...",
         "cover": {
-          "alt": "清宵师尊修行碰到误闯梦州的爱弥斯和阿漂；画面重点呈现角色关系、分镜和叙事细节"
+          "alt": "以误闯梦州的来客为触发点重看清宵师尊的修行遭遇"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "《向南》动画    happywan漫画分镜",
+        "title": "用我的世界进入世界盒子的世界而不是我的世界的世界？",
         "cover": {
-          "alt": "《向南》动画    happywan漫画分镜"
+          "alt": "用我的世界进入世界盒子的世界而不是我的世界的世界？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "为亚裔发声，希望更多人关注到Jacky事件。",
+        "title": "偏见还是现实？从《何以当归2》聊聊台湾年轻这一代",
         "cover": {
-          "alt": "为亚裔发声，希望更多人关注到Jacky事件。"
+          "alt": "偏见还是现实？从《何以当归2》聊聊台湾年轻这一代"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
+        "title": "清宵师尊修行途中，遇到了两个误闯梦州的人..."
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
+        "title": "清宵师尊修行时，碰到误闯梦州的爱弥斯与阿漂..."
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学向清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
+        "title": "刚了解剧情，清宵师尊遇见误闯梦州的爱弥斯阿漂..."
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深入向清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
+        "title": "追熟后再看清宵师尊与误闯梦州的爱弥斯阿漂..."
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "清宵师尊修行碰到误入梦州的爱弥斯和阿漂...",
+        "title": "清宵师尊修行时遇上误闯梦州的爱弥斯与阿漂...",
         "cover": {
-          "alt": "《向南》动画    happywan漫画分镜"
+          "alt": "用我的世界进入世界盒子的世界而不是我的世界的世界？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "清宵师尊修行碰到误入梦州的爱弥斯和阿漂...",
+        "title": "清宵师尊修行时遇上误闯梦州的爱弥斯与阿漂...",
         "cover": {
-          "alt": "为亚裔发声，希望更多人关注到Jacky事件。"
+          "alt": "偏见还是现实？从《何以当归2》聊聊台湾年轻这一代"
         }
       }
     }

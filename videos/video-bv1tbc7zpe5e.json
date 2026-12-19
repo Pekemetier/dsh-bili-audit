@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "smells like a teen"
+        "title": "smells like a teenager"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看smelling like a teen",
+        "title": "smelling of a teen",
         "cover": {
-          "alt": "smelling like a teen；画面重点呈现内容概览和直观体验"
+          "alt": "闻起来像teen的直觉判断"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看smelling like a teen",
+        "title": "smelling only of a teen",
         "cover": {
-          "alt": "smelling like a teen；画面重点呈现关键细节和完整过程"
+          "alt": "把闻起来像teen这一嗅觉印象作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "我因24岁时给祖堂重建捐款上了功德碑（喜）",
+        "title": "【極·行迹】2026iG世界赛纪录片",
         "cover": {
-          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
+          "alt": "【極·行迹】2026iG世界赛纪录片"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "【无畏契约】《夜临行动》 // 官方预告片",
+        "title": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字",
         "cover": {
-          "alt": "【无畏契约】《夜临行动》 // 官方预告片"
+          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "粗聊smelling like a teen"
+        "title": "some sort of teen smell"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "详聊smelling like a teen"
+        "title": "the exact teen smell"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向smelling like a teen"
+        "title": "teen smell, new fans"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向smelling like a teen"
+        "title": "teen smell, diehards"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "smells like a teen",
+        "title": "smells like a teenager",
         "cover": {
-          "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
+          "alt": "【極·行迹】2026iG世界赛纪录片"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "smells like a teen",
+        "title": "smells like a teenager",
         "cover": {
-          "alt": "【无畏契约】《夜临行动》 // 官方预告片"
+          "alt": "兄弟们，给我发明的这些钻头起一个响亮霸气的名字"
         }
       }
     }

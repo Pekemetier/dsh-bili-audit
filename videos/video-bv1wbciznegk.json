@@ -27,30 +27,30 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "又双叒叕搬家了"
+        "title": "又又又又又搬家了"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "又双叒叕搬家啦",
+        "title": "又又又又又又搬一次家",
         "cover": {
-          "alt": "又又又又又又搬家了；画面重点呈现日常记录和真实感受"
+          "alt": "又又又又又六次搬家的重复感"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "又双叒叕搬家实录",
+        "title": "又又又又又又把家搬了",
         "cover": {
-          "alt": "又又又又又又搬家了；画面重点呈现完整过程和关键变化"
+          "alt": "以反复把家搬走为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "谁握手快谁吃肉干！",
+        "title": "放假前最后的晚餐",
         "cover": {
-          "alt": "谁握手快谁吃肉干！"
+          "alt": "放假前最后的晚餐"
         }
       }
     },
@@ -64,35 +64,35 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "又又又又搬家了"
+        "title": "又要换个地方住了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "又双叒叕搬家全记录"
+        "title": "又又又又又又搬家换住处"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看又搬家了"
+        "title": "新人又又又又搬家了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看又搬家了"
+        "title": "老住户又又又又搬家了"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "又双叒叕搬家了",
+        "title": "又又又又又搬家了",
         "cover": {
-          "alt": "谁握手快谁吃肉干！"
+          "alt": "放假前最后的晚餐"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "又双叒叕搬家了",
+        "title": "又又又又又搬家了",
         "cover": {
           "alt": "植2小球对决合集。"
         }

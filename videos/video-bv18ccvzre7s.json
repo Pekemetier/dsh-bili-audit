@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "全是老串子了 不演了"
+        "title": "全是老串子了 不装了"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看老串子不演了",
+        "title": "清一色老串子 不演了",
         "cover": {
-          "alt": "都是老串子了 不演了；画面重点呈现内容概览和直观体验"
+          "alt": "强调全员都是老串子的身份底色"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看老串子不演了",
+        "title": "全是一群老串子 不演了",
         "cover": {
-          "alt": "都是老串子了 不演了；画面重点呈现关键细节和完整过程"
+          "alt": "把清一色老串子视作不演了的群体背景"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "才...才没偷懒呢！",
+        "title": "第二百集：怎么还追着杀？",
         "cover": {
-          "alt": "才...才没偷懒呢！"
+          "alt": "第二百集：怎么还追着杀？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "当植物发射特殊子弹",
+        "title": "成吉思鸡挑战“口水鸡”",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊老串子不演了"
+        "title": "都是熟人了 干脆不演了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲老串子不演了"
+        "title": "全是老串子 这回真不演了"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看老串子不演了"
+        "title": "刚懂梗的看老串子不演了"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶看老串子不演了"
+        "title": "老观众都懂 老串子不演了"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "全是老串子了 不演了",
+        "title": "全是老串子了 不装了",
         "cover": {
-          "alt": "才...才没偷懒呢！"
+          "alt": "第二百集：怎么还追着杀？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "全是老串子了 不演了",
+        "title": "全是老串子了 不装了",
         "cover": {
-          "alt": "当植物发射特殊子弹"
+          "alt": "成吉思鸡挑战“口水鸡”"
         }
       }
     }

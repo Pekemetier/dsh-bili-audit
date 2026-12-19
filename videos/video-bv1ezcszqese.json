@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【CS2】雅致 永不过时 #081"
+        "title": "【CS2】优雅从不过时 #081"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试玩【CS2】优雅 永不过时 #081",
+        "title": "【CS2】#081的优雅永不过时",
         "cover": {
-          "alt": "【CS2】优雅 永不过时 #081；画面重点呈现实际试玩和玩法感受"
+          "alt": "把081编号与优雅永不过时连成一体"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "复盘【CS2】优雅 永不过时 #081",
+        "title": "【CS2】第081期的优雅永不过时",
         "cover": {
-          "alt": "【CS2】优雅 永不过时 #081；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "以第081期的优雅作为本集核心标签"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "用决斗 给大家带来格调龙！【无余】",
+        "title": "猜 猜 我 是 谁?【动画】",
         "cover": {
-          "alt": "用决斗 给大家带来格调龙！【无余】"
+          "alt": "猜 猜 我 是 谁?【动画】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "网传多年的高端矿泉水到底有多好喝？",
+        "title": "如何看待黑人“孩子”虐杀踩死华人厨师？",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊【CS2】优雅 永不过时 #081"
+        "title": "【CS2】总有人喜欢这份优雅 #081"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲【CS2】优雅 永不过时 #081"
+        "title": "【CS2】优雅感永不过时 #081"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向【CS2】优雅 永不过时 #081"
+        "title": "【CS2】刚看优雅为何永不过时 #081"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向【CS2】优雅 永不过时 #081"
+        "title": "【CS2】老玩家看优雅永不过时 #081"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【CS2】雅致 永不过时 #081",
+        "title": "【CS2】优雅从不过时 #081",
         "cover": {
-          "alt": "用决斗 给大家带来格调龙！【无余】"
+          "alt": "猜 猜 我 是 谁?【动画】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【CS2】雅致 永不过时 #081",
+        "title": "【CS2】优雅从不过时 #081",
         "cover": {
-          "alt": "网传多年的高端矿泉水到底有多好喝？"
+          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
         }
       }
     }

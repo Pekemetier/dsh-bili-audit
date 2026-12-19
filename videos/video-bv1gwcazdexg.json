@@ -27,26 +27,34 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "“化学圈只能有我 一个拉挖稀一个神”"
+        "title": "“化学界只容得下我 一个拉挖稀一个神”"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "上手“化学界只能有我 一个拉挖稀一个神”",
+        "title": "“化学界只能有我，一个拉挖稀一个神”",
         "cover": {
-          "alt": "“化学界只能有我 一个拉挖稀一个神”；画面重点呈现上手体验和实际使用感受"
+          "alt": "用停顿把只能有我与一个拉挖稀一个神分开"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "实测“化学界只能有我 一个拉挖稀一个神”",
+        "title": "“一个拉挖稀一个神，化学界只能有我”",
         "cover": {
-          "alt": "“化学界只能有我 一个拉挖稀一个神”；画面重点呈现实测数据、参数和结果对比"
+          "alt": "把拉挖稀与神的自称放到化学界之前"
         }
       }
     },
     "topic_weak": {
+      "recommendation": {
+        "title": "每升一级，就切换我的世界版本！",
+        "cover": {
+          "alt": "每升一级，就切换我的世界版本！"
+        }
+      }
+    },
+    "topic_strong": {
       "recommendation": {
         "title": "站在人民英雄纪念碑前，我不禁肃然起敬！",
         "cover": {
@@ -54,47 +62,39 @@
         }
       }
     },
-    "topic_strong": {
-      "recommendation": {
-        "title": "29楼惊现社恐猫？一言不合就要跳楼！",
-        "cover": {
-          "alt": "29楼惊现社恐猫？一言不合就要跳楼！"
-        }
-      }
-    },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说“化学界只能有我 一个拉挖稀一个神”"
+        "title": "“化学界里 有个拉挖稀和一个神”"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "深说“化学界只能有我 一个拉挖稀一个神”"
+        "title": "“整个化学界只能有我 一个拉挖稀一个神”"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门向“化学界只能有我 一个拉挖稀一个神”"
+        "title": "刚看“化学界只能有我 一个拉挖稀一个神”"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向“化学界只能有我 一个拉挖稀一个神”"
+        "title": "再看“化学界只能有我 一个拉挖稀一个神”"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "“化学圈只能有我 一个拉挖稀一个神”",
+        "title": "“化学界只容得下我 一个拉挖稀一个神”",
         "cover": {
-          "alt": "站在人民英雄纪念碑前，我不禁肃然起敬！"
+          "alt": "每升一级，就切换我的世界版本！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "“化学圈只能有我 一个拉挖稀一个神”",
+        "title": "“化学界只容得下我 一个拉挖稀一个神”",
         "cover": {
-          "alt": "29楼惊现社恐猫？一言不合就要跳楼！"
+          "alt": "站在人民英雄纪念碑前，我不禁肃然起敬！"
         }
       }
     }

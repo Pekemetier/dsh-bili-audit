@@ -27,30 +27,30 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "再遇新欢！"
+        "title": "又碰新欢！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "又遇新欢啦！",
+        "title": "又遇到新欢了！",
         "cover": {
-          "alt": "又遇新欢；画面重点呈现趣味看点和现场反应"
+          "alt": "又遇到新欢的相遇"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "又遇新欢实录！",
+        "title": "新欢又出现了！",
         "cover": {
-          "alt": "又遇新欢；画面重点呈现幕后信息和细节反应"
+          "alt": "把新欢再次出现作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "翻车现场",
+        "title": "晚安，麻枝准",
         "cover": {
-          "alt": "翻车现场"
+          "alt": "晚安，麻枝准"
         }
       }
     },
@@ -64,35 +64,35 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "又遇新欢？"
+        "title": "又有新欢！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "又遇哪位新欢！"
+        "title": "又遇这位新欢！"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "又遇新欢入门！"
+        "title": "新人又遇新欢！"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "又遇新欢进阶！"
+        "title": "老友又遇新欢！"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "再遇新欢！",
+        "title": "又碰新欢！",
         "cover": {
-          "alt": "翻车现场"
+          "alt": "晚安，麻枝准"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "再遇新欢！",
+        "title": "又碰新欢！",
         "cover": {
           "alt": "第一次拍吃播"
         }

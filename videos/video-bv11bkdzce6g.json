@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "67宇宙动物园规则怪谈完整版"
+        "title": "67宇宙动物园中的规则怪谈全集"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "走进67宇宙动物园怪谈",
+        "title": "67宇宙动物园规则怪谈全收录",
         "cover": {
-          "alt": "67宇宙动物园规则怪谈全集；画面重点呈现故事氛围和情节走向"
+          "alt": "67宇宙动物园里的规则怪谈完整篇目"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "解析67宇宙动物园怪谈",
+        "title": "规则怪谈全集收录67宇宙动物园",
         "cover": {
-          "alt": "67宇宙动物园规则怪谈全集；画面重点呈现线索、伏笔和关键设定"
+          "alt": "以规则怪谈全集为重心看67宇宙动物园"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "千早爱音又来给你洗脑啦！！！",
+        "title": "【【社 会 你 珑 姐】】",
         "cover": {
-          "alt": "千早爱音又来给你洗脑啦！！！"
+          "alt": "【【社 会 你 珑 姐】】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "教你如何做美食適合大家一起吃",
+        "title": "挖矿回来发现兄弟已经建好冢了",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "挖矿回来发现兄弟已经建好冢了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊67宇宙动物园怪谈"
+        "title": "67宇宙动物园里的那些怪谈"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲67宇宙动物园怪谈全集"
+        "title": "67宇宙动物园的规则怪谈全集"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手向67宇宙动物园怪谈"
+        "title": "给新手看67宇宙动物园怪谈"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶向67宇宙动物园怪谈"
+        "title": "老观众细读67动物园规则怪谈"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "67宇宙动物园规则怪谈完整版",
+        "title": "67宇宙动物园中的规则怪谈全集",
         "cover": {
-          "alt": "千早爱音又来给你洗脑啦！！！"
+          "alt": "【【社 会 你 珑 姐】】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "67宇宙动物园规则怪谈完整版",
+        "title": "67宇宙动物园中的规则怪谈全集",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "挖矿回来发现兄弟已经建好冢了"
         }
       }
     }

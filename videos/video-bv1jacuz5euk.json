@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "💓这样能达到你恋爱的条件吗💓"
+        "title": "💓这些能满足你的恋爱条件吗💓"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "围观💓这样能满足你恋爱的条件吗💓",
+        "title": "💓这些条件就够恋爱了吗💓",
         "cover": {
-          "alt": "💓这样能满足你恋爱的条件吗💓；画面重点呈现趣味看点和现场反应"
+          "alt": "恋爱条件是否足够的疑问"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "深挖💓这样能满足你恋爱的条件吗💓",
+        "title": "💓这些条件真能满足恋爱吗💓",
         "cover": {
-          "alt": "💓这样能满足你恋爱的条件吗💓；画面重点呈现幕后信息和细节反应"
+          "alt": "把满足恋爱的条件标准作为封面问题"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "玲珑灭灯了，你现在开心了吧！",
+        "title": "藏狐：爱我就别投喂我……",
         "cover": {
-          "alt": "玲珑灭灯了，你现在开心了吧！"
+          "alt": "藏狐：爱我就别投喂我……"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "教你如何做美食適合大家一起吃",
+        "title": "千早爱音又来给你洗脑啦！！！",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "千早爱音又来给你洗脑啦！！！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊💓这样能满足你恋爱的条件吗💓"
+        "title": "💓这些条件真的算恋爱吗💓"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲💓这样能满足你恋爱的条件吗💓"
+        "title": "💓这样的条件能满足你恋爱要求吗💓"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手💓这样能满足你恋爱的条件吗💓"
+        "title": "💓刚恋爱的人，这样满足条件吗💓"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "细看💓这样能满足你恋爱的条件吗💓"
+        "title": "💓恋爱老手看，这样条件能接受吗💓"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "💓这样能达到你恋爱的条件吗💓",
+        "title": "💓这些能满足你的恋爱条件吗💓",
         "cover": {
-          "alt": "玲珑灭灯了，你现在开心了吧！"
+          "alt": "藏狐：爱我就别投喂我……"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "💓这样能达到你恋爱的条件吗💓",
+        "title": "💓这些能满足你的恋爱条件吗💓",
         "cover": {
-          "alt": "教你如何做美食適合大家一起吃"
+          "alt": "千早爱音又来给你洗脑啦！！！"
         }
       }
     }

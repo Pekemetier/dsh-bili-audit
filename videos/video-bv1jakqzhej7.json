@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "（邪神必修课）怎样获得你的第一位教徒？"
+        "title": "（邪神必修课）怎样得到你的第一位教徒？"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "走进（邪神必修课）如何获得你的第一位教徒？",
+        "title": "（邪神必修课）怎样得到第一位教徒？",
         "cover": {
-          "alt": "（邪神必修课）如何获得你的第一位教徒；画面重点呈现故事氛围和情节走向"
+          "alt": "获得第一位教徒的方法问题"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "解析（邪神必修课）如何获得你的第一位教徒？",
+        "title": "（邪神必修课）你的第一位教徒该如何获得？",
         "cover": {
-          "alt": "（邪神必修课）如何获得你的第一位教徒；画面重点呈现线索、伏笔和关键设定"
+          "alt": "把如何得到第一位教徒放在邪神必修课中心"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "在凌晨给凶宅拍照时，请小心自己的身后！",
+        "title": "如何看待黑人“孩子”虐杀踩死华人厨师？",
         "cover": {
-          "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
+          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "当你和你的辣条固排假装情侣整蛊初中同学",
+        "title": "【卫戍金曲】“拥抱部署，创造突袭”",
         "cover": {
-          "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
+          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "聊聊（邪神必修课）如何获得你的第一位教徒？"
+        "title": "（邪神必修课）怎样才能拥有教徒？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "细讲（邪神必修课）如何获得你的第一位教徒？"
+        "title": "（邪神必修课）如何得到属于自己的第一位教徒？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手向（邪神必修课）如何获得你的第一位教徒？"
+        "title": "刚听（邪神必修课），怎样获得第一位教徒？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手向（邪神必修课）如何获得你的第一位教徒？"
+        "title": "学完（邪神必修课）再问，如何得到第一位教徒？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "（邪神必修课）怎样获得你的第一位教徒？",
+        "title": "（邪神必修课）怎样得到你的第一位教徒？",
         "cover": {
-          "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
+          "alt": "如何看待黑人“孩子”虐杀踩死华人厨师？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "（邪神必修课）怎样获得你的第一位教徒？",
+        "title": "（邪神必修课）怎样得到你的第一位教徒？",
         "cover": {
-          "alt": "当你和你的辣条固排假装情侣整蛊初中同学"
+          "alt": "【卫戍金曲】“拥抱部署，创造突袭”"
         }
       }
     }

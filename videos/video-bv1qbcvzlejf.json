@@ -27,34 +27,26 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "是谁想看的成女合集"
+        "title": "谁点的成女合集"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "围观是谁要看的成女合集",
+        "title": "谁要看这集成女合集",
         "cover": {
-          "alt": "是谁要看的成女合集；画面重点呈现整体观感和剧情表现"
+          "alt": "成女合集被谁要看的问题"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看是谁要看的成女合集",
+        "title": "到底是谁要看成女合集",
         "cover": {
-          "alt": "是谁要看的成女合集；画面重点呈现角色关系、分镜和叙事细节"
+          "alt": "把是谁要看成女合集作为封面追问"
         }
       }
     },
     "topic_weak": {
-      "recommendation": {
-        "title": "植2小球对决合集。",
-        "cover": {
-          "alt": "植2小球对决合集。"
-        }
-      }
-    },
-    "topic_strong": {
       "recommendation": {
         "title": "谁握手快谁吃肉干！",
         "cover": {
@@ -62,39 +54,47 @@
         }
       }
     },
+    "topic_strong": {
+      "recommendation": {
+        "title": "又又又又又又搬家了",
+        "cover": {
+          "alt": "又又又又又又搬家了"
+        }
+      }
+    },
     "specificity_weak": {
       "recommendation": {
-        "title": "是谁点的成女合集"
+        "title": "大家想看的合集"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "是谁要看的成女全合集"
+        "title": "这份成女合集请查收"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看成女合集"
+        "title": "给新人看的成女合集"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看成女合集"
+        "title": "老粉收藏的成女合集"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "是谁想看的成女合集",
+        "title": "谁点的成女合集",
         "cover": {
-          "alt": "植2小球对决合集。"
+          "alt": "谁握手快谁吃肉干！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "是谁想看的成女合集",
+        "title": "谁点的成女合集",
         "cover": {
-          "alt": "谁握手快谁吃肉干！"
+          "alt": "又又又又又又搬家了"
         }
       }
     }

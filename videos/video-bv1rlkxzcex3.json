@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "《B语言猜谜》"
+        "title": "《B语言猜词游戏》"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "《B语言猜猜》",
+        "title": "玩《B语言》猜词",
         "cover": {
-          "alt": "《B语言猜词》；画面重点呈现重点梳理和入门思路"
+          "alt": "B语言猜词的参与方式"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "《B语言猜词游戏》",
+        "title": "《B语言》猜词玩法",
         "cover": {
-          "alt": "《B语言猜词》；画面重点呈现方法拆解、例题和关键步骤"
+          "alt": "把B语言猜词的玩法作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "一道典型题的三种解",
+        "title": "逆天瞬移秒杀！？",
         "cover": {
-          "alt": "黑板上的题目与解题步骤"
+          "alt": "逆天瞬移秒杀！？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "放假前最后的晚餐",
+        "title": "喵喵喵喵喵！",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "喵喵喵喵喵！"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "《B语言猜啥》"
+        "title": "《B语言》猜词"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "《B语言猜词详解》"
+        "title": "猜词玩法《B语言》"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "《新手B语言猜词》"
+        "title": "初玩《B语言猜词》"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "《进阶B语言猜词》"
+        "title": "高手玩《B语言》"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "《B语言猜谜》",
+        "title": "《B语言猜词游戏》",
         "cover": {
-          "alt": "黑板上的题目与解题步骤"
+          "alt": "逆天瞬移秒杀！？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "《B语言猜谜》",
+        "title": "《B语言猜词游戏》",
         "cover": {
-          "alt": "放假前最后的晚餐"
+          "alt": "喵喵喵喵喵！"
         }
       }
     }

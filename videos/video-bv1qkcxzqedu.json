@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "还记得那个口哨声统治全世界的夏天吗？🔥"
+        "title": "还记得口哨声风靡全球的那个夏天吗？🔥"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "听听还记得那个口哨声统治全球的夏天吗？🔥",
+        "title": "还记得那个夏天吗？口哨声统治全球🔥",
         "cover": {
-          "alt": "还记得那个口哨声统治全球的夏天吗？🔥；画面重点呈现整体听感和情绪氛围"
+          "alt": "口哨声统治全球的那个夏天回忆"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细听还记得那个口哨声统治全球的夏天吗？🔥",
+        "title": "还记得当年口哨声统治全球吗？那个夏天🔥",
         "cover": {
-          "alt": "还记得那个口哨声统治全球的夏天吗？🔥；画面重点呈现编曲、演唱和声音细节"
+          "alt": "把当年口哨声统治全球的夏天作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "⚡“这才是《AIZO》的原版MV！”⚡",
+        "title": "当你以为一起都结束时.....",
         "cover": {
-          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
+          "alt": "当你以为一起都结束时....."
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "东京，可能是全球最图一乐的城市...",
+        "title": "67宿舍校园跑没跑完，这下惨了",
         "cover": {
-          "alt": "东京，可能是全球最图一乐的城市..."
+          "alt": "67宿舍校园跑没跑完，这下惨了"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "浅说还记得那个口哨声统治全球的夏天吗？🔥"
+        "title": "还记得那个爆火旋律的夏天吗？🔥"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "深说还记得那个口哨声统治全球的夏天吗？🔥"
+        "title": "还记得口哨声席卷全球的那个夏天吗？🔥"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手向还记得那个口哨声统治全球的夏天吗？🔥"
+        "title": "还记得入坑时那个口哨声夏天吗？🔥"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手向还记得那个口哨声统治全球的夏天吗？🔥"
+        "title": "听过无数遍口哨声，还记得那年夏天吗？🔥"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "还记得那个口哨声统治全世界的夏天吗？🔥",
+        "title": "还记得口哨声风靡全球的那个夏天吗？🔥",
         "cover": {
-          "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
+          "alt": "当你以为一起都结束时....."
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "还记得那个口哨声统治全世界的夏天吗？🔥",
+        "title": "还记得口哨声风靡全球的那个夏天吗？🔥",
         "cover": {
-          "alt": "东京，可能是全球最图一乐的城市..."
+          "alt": "67宿舍校园跑没跑完，这下惨了"
         }
       }
     }

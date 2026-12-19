@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "当你以为一同都结束时....."
+        "title": "当你以为一切都已结束时....."
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看看当你以为一起都结束时.....",
+        "title": "你以为一起都结束时.....",
         "cover": {
-          "alt": "当你以为一起都结束时；画面重点呈现内容概览和直观体验"
+          "alt": "以为事情都结束的瞬间"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看当你以为一起都结束时.....",
+        "title": "就在你以为一起都结束时.....",
         "cover": {
-          "alt": "当你以为一起都结束时；画面重点呈现关键细节和完整过程"
+          "alt": "把以为一切结束的转折瞬间作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "67宿舍校园跑没跑完，这下惨了",
+        "title": "如果丧尸病毒在中国爆发，会怎么样？",
         "cover": {
-          "alt": "67宿舍校园跑没跑完，这下惨了"
+          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "如果明日方舟有狙击1v1锦标赛",
+        "title": "网传多年的高端矿泉水到底有多好喝？",
         "cover": {
-          "alt": "如果明日方舟有狙击1v1锦标赛"
+          "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊当你以为一起都结束时....."
+        "title": "当一切看似结束时....."
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解当你以为一起都结束时....."
+        "title": "一切结束时，其实还有转折....."
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "入门当你以为一起都结束时....."
+        "title": "刚看结束，其实才开头....."
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "进阶当你以为一起都结束时....."
+        "title": "追熟才懂，结束也是新开始....."
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "当你以为一同都结束时.....",
+        "title": "当你以为一切都已结束时.....",
         "cover": {
-          "alt": "67宿舍校园跑没跑完，这下惨了"
+          "alt": "如果丧尸病毒在中国爆发，会怎么样？"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "当你以为一同都结束时.....",
+        "title": "当你以为一切都已结束时.....",
         "cover": {
-          "alt": "如果明日方舟有狙击1v1锦标赛"
+          "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
       }
     }

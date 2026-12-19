@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "第100次出走的大肥鱼"
+        "title": "第100回离家出走的大肥鱼"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "看大肥鱼第100次出走",
+        "title": "大肥鱼已经离家出走100次",
         "cover": {
-          "alt": "第100次离家出走的大肥鱼；画面重点呈现互动日常和行为反应"
+          "alt": "大肥鱼累计100次离家出走"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "细看大肥鱼第100次出走",
+        "title": "第100次了，大肥鱼又离家出走",
         "cover": {
-          "alt": "第100次离家出走的大肥鱼；画面重点呈现行为细节和前后变化"
+          "alt": "把第100次离家出走的大肥鱼作为封面锚点"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "藏狐：爱我就别投喂我……",
+        "title": "篮球宿舍行大战校园行！",
         "cover": {
-          "alt": "藏狐：爱我就别投喂我……"
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "为什么说黑铁的素材比片难找",
+        "title": "轮到梵小妹来帮你洗脑了~",
         "cover": {
-          "alt": "为什么说黑铁的素材比片难找"
+          "alt": "轮到梵小妹来帮你洗脑了~"
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "大肥鱼第100次离家了"
+        "title": "一条总离家出走的大肥鱼"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "大肥鱼第100次离家全记录"
+        "title": "第100次离家出走的这条大肥鱼"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手看大肥鱼怎么离家出走"
+        "title": "新人看第100次出走的大肥鱼"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手看大肥鱼怎么离家出走"
+        "title": "老粉看第100次出走的大肥鱼"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "第100次出走的大肥鱼",
+        "title": "第100回离家出走的大肥鱼",
         "cover": {
-          "alt": "藏狐：爱我就别投喂我……"
+          "alt": "篮球宿舍行大战校园行！"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "第100次出走的大肥鱼",
+        "title": "第100回离家出走的大肥鱼",
         "cover": {
-          "alt": "为什么说黑铁的素材比片难找"
+          "alt": "轮到梵小妹来帮你洗脑了~"
         }
       }
     }

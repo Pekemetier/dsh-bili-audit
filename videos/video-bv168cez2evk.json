@@ -27,74 +27,74 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "二游赛道的开年大作无限大，真有机会走红吗？"
+        "title": "二游赛道开年大作无限大，真有机会爆火吗？"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "试玩二游赛道的开年大作无限大，真有机会爆火吗？",
+        "title": "二游赛道的开年大作无限大，它的爆火机会大吗？",
         "cover": {
-          "alt": "二游赛道的开年大作无限大，真有机会爆火吗；画面重点呈现实际试玩和玩法感受"
+          "alt": "无限大在二游赛道爆火的可能"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "复盘二游赛道的开年大作无限大，真有机会爆火吗？",
+        "title": "二游赛道开年大作无限大，爆火机会究竟有多少？",
         "cover": {
-          "alt": "二游赛道的开年大作无限大，真有机会爆火吗；画面重点呈现实战过程、关键决策和结果复盘"
+          "alt": "把无限大的爆火机会放在核心的疑问"
         }
       }
     },
     "topic_weak": {
       "recommendation": {
-        "title": "【无畏契约】《夜临行动》 // 官方预告片",
+        "title": "《灭霸：黄金宝藏》2026.【AI全民制作人】",
         "cover": {
-          "alt": "【无畏契约】《夜临行动》 // 官方预告片"
+          "alt": "《灭霸：黄金宝藏》2026.【AI全民制作人】"
         }
       }
     },
     "topic_strong": {
       "recommendation": {
-        "title": "高中三年是我的社会化启蒙，学会相处学会沟通",
+        "title": "东京，可能是全球最图一乐的城市...",
         "cover": {
-          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+          "alt": "东京，可能是全球最图一乐的城市..."
         }
       }
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "先聊二游赛道的开年大作无限大，真有机会爆火吗？"
+        "title": "二游赛道的新作无限大，真有机会火吗？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "拆解二游赛道的开年大作无限大，真有机会爆火吗？"
+        "title": "二游赛道的开年大作无限大，真的有机会彻底爆火吗？"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "新手向二游赛道的开年大作无限大，真有机会爆火吗？"
+        "title": "刚入坑二游看无限大，开年大作真有机会爆火吗？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "老手向二游赛道的开年大作无限大，真有机会爆火吗？"
+        "title": "老玩家看二游开年大作无限大，真有机会爆火吗？"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "二游赛道的开年大作无限大，真有机会走红吗？",
+        "title": "二游赛道开年大作无限大，真有机会爆火吗？",
         "cover": {
-          "alt": "【无畏契约】《夜临行动》 // 官方预告片"
+          "alt": "《灭霸：黄金宝藏》2026.【AI全民制作人】"
         }
       }
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "二游赛道的开年大作无限大，真有机会走红吗？",
+        "title": "二游赛道开年大作无限大，真有机会爆火吗？",
         "cover": {
-          "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+          "alt": "东京，可能是全球最图一乐的城市..."
         }
       }
     }
