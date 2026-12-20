@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "【卫戍金曲】“拥抱与部署，创造与突袭”"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "【卫戍金曲】“拥抱部署与创造突袭”"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "【卫戍金曲】入门篇“拥抱部署，创造突袭”"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "【卫戍金曲】进阶篇“拥抱部署，创造突袭”"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "【卫戍金曲】“拥抱部署 创造突袭”",

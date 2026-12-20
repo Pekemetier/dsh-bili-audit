@@ -72,16 +72,6 @@
         "title": "兄弟们，给我发明的这些钻头起个响亮霸气的名字"
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "兄弟们，给我发明的这些钻头起个响亮霸气的入门级名字"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "兄弟们，给我发明的这些钻头起个响亮霸气的专业级名字"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "兄弟们，帮我给发明的这些钻头取个响亮霸气的名字",

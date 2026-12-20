@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "【电竞联播】中韩赛区转会消息汇总；LPL赛制变化解析！"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "【电竞联播】地震级交易！中韩两大赛区转会信息汇总；LPL新赛制解析"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "【电竞联播】初识地震级交易！中韩赛区转会信息汇总；LPL新赛制解析"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "【电竞联播】深析地震级交易！中韩赛区转会信息汇总；LPL新赛制解析"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "【电竞联播】重磅交易！中韩赛区转会动态汇总；LPL新赛制解读",

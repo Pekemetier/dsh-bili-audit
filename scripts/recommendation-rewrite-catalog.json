@@ -175,9 +175,2184 @@
       "reason": "SEM-FOC-032：基础标题“翻车现场”只有一个现场状态，无法在不新增“实拍”等基础不可见信息的前提下区分关注点，豁免 focus_strong"
     },
     {
+      "videoId": "video-bv1ztcfz9e5c",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只构成“善心→意外神通→老人可惨”的单一连续事件链，拆出两个关注点只能重排语序或改写因果，无法形成两个保真的实质关注点，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1ztcfz9e5c",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只构成“善心→意外神通→老人可惨”的单一连续事件链，拆出两个关注点只能重排语序或改写因果，无法形成两个保真的实质关注点，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1tukqzdezn",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题“和张天琪看个日出废老命了”仅 12 个字，张天琪、看日出与废老命共同构成唯一事件，聚焦任一项都会丢失核心实体或结果，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1tukqzdezn",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题“和张天琪看个日出废老命了”仅 12 个字，张天琪、看日出与废老命共同构成唯一事件，聚焦任一项都会丢失核心实体或结果，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1jxcizre8m",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只并列《向南》动画与 happywan 漫画分镜两个标签，未提供来源、评价或结果；强凑两档只能新增“出自/撑起画面”等无据结论，或仅重排标签，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1jxcizre8m",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只并列《向南》动画与 happywan 漫画分镜两个标签，未提供来源、评价或结果；强凑两档只能新增“出自/撑起画面”等无据结论，或仅重排标签，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1kbkdzqely",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只并列引语、两首曲名与“循环歌单”，没有可区分的主次、用途或评价；拆成两个关注点只能重排或新增“抓耳/主打”等无据判断，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1kbkdzqely",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只并列引语、两首曲名与“循环歌单”，没有可区分的主次、用途或评价；拆成两个关注点只能重排或新增“抓耳/主打”等无据判断，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1pkc7zse9w",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题除 emoji 外只给出“莫菲丝的入职测试”这一项 8 字信息；强档“被难住”会新增结果，两档只能换语气或重排，无法形成两个保真关注点，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1pkc7zse9w",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题除 emoji 外只给出“莫菲丝的入职测试”这一项 8 字信息；强档“被难住”会新增结果，两档只能换语气或重排，无法形成两个保真关注点，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1zpccztehs",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 44 字内同时承载尺码、性教育剧、全网封神、治愈恋爱脑与一口气看完五项信息，±6 字窗口迫使两档复述全部信息；任何两档都只能重排语序，无法形成实质关注点梯度，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1zpccztehs",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 44 字内同时承载尺码、性教育剧、全网封神、治愈恋爱脑与一口气看完五项信息，±6 字窗口迫使两档复述全部信息；任何两档都只能重排语序，无法形成实质关注点梯度，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1irkxzeeez",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 17 字且只陈述“Super idol 又见面了”这一单一事件，emoji 不能无据断言为笑或抱；没有第二个可见关注点或可保真改写轴，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1irkxzeeez",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 17 字且只陈述“Super idol 又见面了”这一单一事件，emoji 不能无据断言为笑或抱；没有第二个可见关注点或可保真改写轴，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1ymchzbeab",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只提出“网传多年的高端矿泉水到底有多好喝”一个口感问题，没有第二项可见关注点或强度轴；改写只能转向传闻可靠性或降格是非问句，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1ymchzbeab",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只提出“网传多年的高端矿泉水到底有多好喝”一个口感问题，没有第二项可见关注点或强度轴；改写只能转向传闻可靠性或降格是非问句，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1m9cjzpegw",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题的硬汉、狗断肋骨与开挂电影抽象是同一组夸张评价，未给出两个可拆分且保真的关注轴；两档只能重排或新增“有多猛”等无据结论，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1m9cjzpegw",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题的硬汉、狗断肋骨与开挂电影抽象是同一组夸张评价，未给出两个可拆分且保真的关注轴；两档只能重排或新增“有多猛”等无据结论，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1lbctzaefx",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 18 字且只列出栏目、年份、赛事与纪录片类型，没有两个实质关注点；弱强档只能在纪录片、征程与世界赛之间同义重排，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1lbctzaefx",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 18 字且只列出栏目、年份、赛事与纪录片类型，没有两个实质关注点；弱强档只能在纪录片、征程与世界赛之间同义重排，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1hpc7z1ehl",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 12 字且只提出“这种文物真的存在吗”这一项真伪问题，没有可拆分的来历或证据信息；两档只能在真实性问法间换词，无法形成关注点梯度，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1hpc7z1ehl",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 12 字且只提出“这种文物真的存在吗”这一项真伪问题，没有可拆分的来历或证据信息；两档只能在真实性问法间换词，无法形成关注点梯度，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1jpcwzoert",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只陈述童年课桌战争题材与《桌面前线》首支游戏 PV 展示这一发布事件，未提供玩法、来源或评价；两档只能重排，解释性关注点会新增“搬进游戏”等无据判断，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1jpcwzoert",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只陈述童年课桌战争题材与《桌面前线》首支游戏 PV 展示这一发布事件，未提供玩法、来源或评价；两档只能重排，解释性关注点会新增“搬进游戏”等无据判断，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv13nkxzze2a",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题“又上了妈妈的当”仅 7 字，只陈述一个受骗事件；没有第二实体、结果或评价可形成独立关注点，主动被动改写也不构成关注点转移，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv13nkxzze2a",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题“又上了妈妈的当”仅 7 字，只陈述一个受骗事件；没有第二实体、结果或评价可形成独立关注点，主动被动改写也不构成关注点转移，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv13skdzvenh",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只给出“凌晨在凶宅拍照时当心身后”这一条整体警告，“凌晨”是场景条件而非独立的时间选择议题；拆成时间与身后会改变原意并新增无据理由，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv13skdzvenh",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只给出“凌晨在凶宅拍照时当心身后”这一条整体警告，“凌晨”是场景条件而非独立的时间选择议题；拆成时间与身后会改变原意并新增无据理由，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv15ekqzfehn",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只提出“东京可能是全球最图一乐城市”这一项带模态的排名判断，没有可拆分的第二关注点或强度轴；弱强档只能重排同一判断或改成另一个同义问句，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv15ekqzfehn",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只提出“东京可能是全球最图一乐城市”这一项带模态的排名判断，没有可拆分的第二关注点或强度轴；弱强档只能重排同一判断或改成另一个同义问句，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv168cez2evk",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只提出“无限大作为二游开年大作能否爆火”这一项预测问题，没有第二项可见事实或可拆分的关注轴；“站稳”会替换原结论，两档只能重排同一问句，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv168cez2evk",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只提出“无限大作为二游开年大作能否爆火”这一项预测问题，没有第二项可见事实或可拆分的关注轴；“站稳”会替换原结论，两档只能重排同一问句，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv16cc3zwea2",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题“开子ovo在漫展跳猎空舞”仅 12 字，只包含一个主体、场景与动作；没有第二关注点，强档新增“主角”等身份判断会破坏事实保真，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv16cc3zwea2",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题“开子ovo在漫展跳猎空舞”仅 12 字，只包含一个主体、场景与动作；没有第二关注点，强档新增“主角”等身份判断会破坏事实保真，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv16mc6z3edt",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题“轮到梵小妹来帮你洗脑了~”仅 12 字，只陈述梵小妹进行洗脑这一单一事件；没有可拆分的第二关注点，“接棒/这次”等增量均为无据信息，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv16mc6z3edt",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题“轮到梵小妹来帮你洗脑了~”仅 12 字，只陈述梵小妹进行洗脑这一单一事件；没有可拆分的第二关注点，“接棒/这次”等增量均为无据信息，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv16uknzeeha",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题在 41 字内同时包含邓亚萍、陈梦、魔王聚首、乒乓球输赢话题、节目集数与视频播客形式，±6 字窗口迫使两档保留全部信息；人物与话题只能靠重排切换领句，无法形成实质关注点梯度，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv16uknzeeha",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题在 41 字内同时包含邓亚萍、陈梦、魔王聚首、乒乓球输赢话题、节目集数与视频播客形式，±6 字窗口迫使两档保留全部信息；人物与话题只能靠重排切换领句，无法形成实质关注点梯度，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv17ccuz1evc",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 16 字且只描述“草坪上有一只芙宁娜”的动画画面，没有第二实体、动作或评价；弱强档只能换语序或新增“主角/原来是”等无据框架，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv17ccuz1evc",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 16 字且只描述“草坪上有一只芙宁娜”的动画画面，没有第二实体、动作或评价；弱强档只能换语序或新增“主角/原来是”等无据框架，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1a1ctzteur",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 77 字已密集包含双12、显示器推荐、全价位需求、爆肝实测、学生党与小白攻略、电竞和收藏提示，±6 字窗口迫使两档保留几乎全部信息；切换实测与选购重点只能重排，强造梯度则会新增覆盖范围或选择效果等无据结论，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1a1ctzteur",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 77 字已密集包含双12、显示器推荐、全价位需求、爆肝实测、学生党与小白攻略、电竞和收藏提示，±6 字窗口迫使两档保留几乎全部信息；切换实测与选购重点只能重排，强造梯度则会新增覆盖范围或选择效果等无据结论，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1avcgz3eww",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 12 字，只有藏狐与“爱我就别投喂我”这一句单一请求；没有第二实体、原因或结果可形成独立关注点，两档只能更换句序或同义措辞，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1avcgz3eww",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 12 字，只有藏狐与“爱我就别投喂我”这一句单一请求；没有第二实体、原因或结果可形成独立关注点，两档只能更换句序或同义措辞，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1btcizxe6d",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只陈述“每过一天出现一只怪物，到第18天”的单一假想进程，第18天是同一设定的时间端点而非独立关注轴；隔离任一要素都会丢失端点或改写设定，重排也不能形成实质梯度，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1btcizxe6d",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只陈述“每过一天出现一只怪物，到第18天”的单一假想进程，第18天是同一设定的时间端点而非独立关注轴；隔离任一要素都会丢失端点或改写设定，重排也不能形成实质梯度，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1f3krzreng",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只陈述清宵师尊修行时撞见误闯梦州的爱弥斯和阿漂这一场相遇，人物互换主宾只是同事件句序重排；没有第二事件、结果或评价可作为独立关注点，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1f3krzreng",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只陈述清宵师尊修行时撞见误闯梦州的爱弥斯和阿漂这一场相遇，人物互换主宾只是同事件句序重排；没有第二事件、结果或评价可作为独立关注点，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1fhkyzjevy",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 8 字且只表达“逆天瞬移秒杀”这一组评价与动作结果；拆出瞬移或秒杀都会丢失核心动作或结果，弱强档只能重排或把瞬移改成语义不同的时间副词，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1fhkyzjevy",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 8 字且只表达“逆天瞬移秒杀”这一组评价与动作结果；拆出瞬移或秒杀都会丢失核心动作或结果，弱强档只能重排或把瞬移改成语义不同的时间副词，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1gacjzne9g",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只并列长白山四季隐居与豪吃炭烤乳猪两段彼此独立的事实，没有主次、因果或程度轴；固定长度窗口下两档必须同时保留两段，任何“添头/主角”式强弱梯度都会新增无据主次评价，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1gacjzne9g",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只并列长白山四季隐居与豪吃炭烤乳猪两段彼此独立的事实，没有主次、因果或程度轴；固定长度窗口下两档必须同时保留两段，任何“添头/主角”式强弱梯度都会新增无据主次评价，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1gukyzeerw",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 15 字且只陈述“MJ宇宙校园里浣彩霞吃浣熊馅汤圆”这一单一事件，地点、人物与食物共同构成唯一画面；删去汤圆会丢失核心事件，两档只能重排或新增“端给”等动作，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1gukyzeerw",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 15 字且只陈述“MJ宇宙校园里浣彩霞吃浣熊馅汤圆”这一单一事件，地点、人物与食物共同构成唯一画面；删去汤圆会丢失核心事件，两档只能重排或新增“端给”等动作，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1h4kazae7m",
+      "condition": "focus_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只并列作品名、年份和【AI全民制作人】标签，没有动作、角色分工或因果信息可供拆分；迁移标签只是重排，解释“带来”或“为何交给”都会新增基础卡不可见的命题，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1h4kazae7m",
+      "condition": "focus_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只并列作品名、年份和【AI全民制作人】标签，没有动作、角色分工或因果信息可供拆分；迁移标签只是重排，解释“带来”或“为何交给”都会新增基础卡不可见的命题，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1hhcazwerz",
+      "condition": "focus_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 46 字已把游戏、限时活动、完整活动专名与介绍 PV 压在同一个公告内，±6 字及括号格式约束迫使两档保留全部专名；没有第二个关注轴，“即将开启/首曝”属于新增活动状态，豁免 focus_weak"
+    },
+    {
+      "videoId": "video-bv1hhcazwerz",
+      "condition": "focus_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 46 字已把游戏、限时活动、完整活动专名与介绍 PV 压在同一个公告内，±6 字及括号格式约束迫使两档保留全部专名；没有第二个关注轴，“即将开启/首曝”属于新增活动状态，豁免 focus_strong"
+    },
+    {
+      "videoId": "video-bv1hpc7z1ehl",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 12 字，只提出“这种文物真的存在吗”一个真伪问题，且弱强长度窗口为 ±2；两档只能在“文物/老物件”“真的/真实”间换词，强档若补来历或证据会新增不可见事实，无法形成信息量梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1hpc7z1ehl",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 12 字，只提出“这种文物真的存在吗”一个真伪问题，且弱强长度窗口为 ±2；两档只能在“文物/老物件”“真的/真实”间换词，强档若补来历或证据会新增不可见事实，无法形成信息量梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1jycxzzern",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 13 字，已把游戏名《鸣潮》、版本号 4.0、场景与“前瞻”发布性质全部交代，且括号格式锁定；±2 字窗口内弱档删“场景/4.0”会丢核心信息，强档只能补“来袭/有看点”等空泛词，无法形成具体性梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1jycxzzern",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 13 字，已把游戏名《鸣潮》、版本号 4.0、场景与“前瞻”发布性质全部交代，且括号格式锁定；±2 字窗口内弱档删“场景/4.0”会丢核心信息，强档只能补“来袭/有看点”等空泛词，无法形成具体性梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1n4c3ziemk",
+      "condition": "specificity_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 47 字，由“循环歌单”、完整引语“恍恍惚惚又一年”及两组【】曲目/版本标识构成，引号与括号格式锁定；±6 字内弱档无法泛化引语或删曲目而不丢核心实体，强档加“完整收录”等属于基础不可见事实，无法形成信息量梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1n4c3ziemk",
+      "condition": "specificity_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 47 字，由“循环歌单”、完整引语“恍恍惚惚又一年”及两组【】曲目/版本标识构成，引号与括号格式锁定；±6 字内弱档无法泛化引语或删曲目而不丢核心实体，强档加“完整收录”等属于基础不可见事实，无法形成信息量梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1pkc7zse9w",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题除 emoji 外仅“莫菲丝的入职测试？”8 字，只有入职测试这一项待解信息，长度窗口 ±2；两档只能在“测试/考验”间换词或加“成绩”等基础未提供的结果，无法形成两档保真信息梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1pkc7zse9w",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题除 emoji 外仅“莫菲丝的入职测试？”8 字，只有入职测试这一项待解信息，长度窗口 ±2；两档只能在“测试/考验”间换词或加“成绩”等基础未提供的结果，无法形成两档保真信息梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1qkcxzqedu",
+      "condition": "specificity_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只给出“口哨声统治全球的夏天”这一条回忆线索，问句与 emoji 格式锁定；±3 字内两档只能在“口哨声/爆火旋律”“统治/席卷”间改写，删去口哨声会失真，补具体年份、歌曲名或热度数据又无基础依据，无法形成具体性梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1qkcxzqedu",
+      "condition": "specificity_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只给出“口哨声统治全球的夏天”这一条回忆线索，问句与 emoji 格式锁定；±3 字内两档只能在“口哨声/爆火旋律”“统治/席卷”间改写，删去口哨声会失真，补具体年份、歌曲名或热度数据又无基础依据，无法形成具体性梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1qvcjzveps",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅“本该如此”6 字，2 个引号把完整短句锁定为核心内容；±2 字窗口内弱档只能截断引语，强档只能加“这事”等指代词或同义重排，没有可增减的可见信息，无法形成两档梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1qvcjzveps",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅“本该如此”6 字，2 个引号把完整短句锁定为核心内容；±2 字窗口内弱档只能截断引语，强档只能加“这事”等指代词或同义重排，没有可增减的可见信息，无法形成两档梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1r6kdzkecl",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 76 字，已写满“不远千里/如果能见面/在乎/时间距离/能外出/凌晨/天南地北”的连续条件与两个话题标签；±6 字空间被 #星际导航 #高德地图 锁死，弱档删条件会改变意愿与逻辑关系，强档仅能重排或改标点，无法增加基础可见信息，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1r6kdzkecl",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 76 字，已写满“不远千里/如果能见面/在乎/时间距离/能外出/凌晨/天南地北”的连续条件与两个话题标签；±6 字空间被 #星际导航 #高德地图 锁死，弱档删条件会改变意愿与逻辑关系，强档仅能重排或改标点，无法增加基础可见信息，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1s5czzcebb",
+      "condition": "specificity_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 42 字，两句警示与【A Breach Happened[4]】的括号/感叹号格式均已固定；“漏洞”与“实体”是核心设定，±6 字内弱档泛化为“问题”会丢设定，强档补“系统”或具体实体行为属基础未提供事实，无法形成信息量梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1s5czzcebb",
+      "condition": "specificity_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 42 字，两句警示与【A Breach Happened[4]】的括号/感叹号格式均已固定；“漏洞”与“实体”是核心设定，±6 字内弱档泛化为“问题”会丢设定，强档补“系统”或具体实体行为属基础未提供事实，无法形成信息量梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1v51qzteex",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 21 字，已经把《白银之城》、1.0 版本、PV 与“焚尽灰姑娘”全部写明，±3 字窗口下弱档删版本号或“焚尽”会丢核心限定，强档补“亮相”只是恢复发布动词而非新增可见细节，无法形成具体性梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1v51qzteex",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 21 字，已经把《白银之城》、1.0 版本、PV 与“焚尽灰姑娘”全部写明，±3 字窗口下弱档删版本号或“焚尽”会丢核心限定，强档补“亮相”只是恢复发布动词而非新增可见细节，无法形成具体性梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1ymchzbeab",
+      "condition": "specificity_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只提出“高端矿泉水到底有多好喝”这一项口感程度问题；“高端/网传多年”是唯一限定，±3 字内弱档降为是非问句会改变提问焦点，强档补价格、产地或检测信息都无基础依据，无法形成两档保真信息梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1ymchzbeab",
+      "condition": "specificity_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题只提出“高端矿泉水到底有多好喝”这一项口感程度问题；“高端/网传多年”是唯一限定，±3 字内弱档降为是非问句会改变提问焦点，强档补价格、产地或检测信息都无基础依据，无法形成两档保真信息梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1yfkezbeu6",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 4 字“翻车现场”，只有事件状态这一项信息，±2 字窗口可用空间极窄；弱档换成“现场出状况”会丢“翻车”的具体含义，强档补“这次”只是指代强化，无法形成信息量梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1yfkezbeu6",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 4 字“翻车现场”，只有事件状态这一项信息，±2 字窗口可用空间极窄；弱档换成“现场出状况”会丢“翻车”的具体含义，强档补“这次”只是指代强化，无法形成信息量梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1mvc7zsekz",
+      "condition": "specificity_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 17 字，由【卫戍金曲】栏目名和引语口号“拥抱部署，创造突袭”构成，1 组方括号与 2 个引号锁定核心格式；±3 字内两档只能改动口号连接词或标点，既不能删口号，也不能新增背景事实，无法形成信息量梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1mvc7zsekz",
+      "condition": "specificity_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 17 字，由【卫戍金曲】栏目名和引语口号“拥抱部署，创造突袭”构成，1 组方括号与 2 个引号锁定核心格式；±3 字内两档只能改动口号连接词或标点，既不能删口号，也不能新增背景事实，无法形成信息量梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1jpcwzoert",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 23 字，已完整给出“童年课桌战争”题材、《桌面前线》名称及“首支游戏 PV 展示”这一发布事实；±3 字内弱档改“来袭/来了”、强档换语序，删“首支/PV”会丢核心限定，补玩法或平台又无基础依据，无法形成信息量梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1jpcwzoert",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 23 字，已完整给出“童年课桌战争”题材、《桌面前线》名称及“首支游戏 PV 展示”这一发布事实；±3 字内弱档改“来袭/来了”、强档换语序，删“首支/PV”会丢核心限定，补玩法或平台又无基础依据，无法形成信息量梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1lwcjz6euu",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 16 字，核心只有“迪拜软曲奇”这一实体和“风还是吹到了我这”的玩梗句式，末尾省略号也属固定语气；±2 字内两档只能增删“还是/这股”等虚词，无法在不新增事实的情况下形成信息量梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1lwcjz6euu",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 16 字，核心只有“迪拜软曲奇”这一实体和“风还是吹到了我这”的玩梗句式，末尾省略号也属固定语气；±2 字内两档只能增删“还是/这股”等虚词，无法在不新增事实的情况下形成信息量梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1ndcwzbeay",
+      "condition": "specificity_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 32 字，核心为完整专名《赛博朋克：Night City Stories》与竖线后的“官方预告”，书名号、冒号及竖线属锁定格式；±5 字内弱档删“官方”会改变来源，强档仅能调换顺序，新增日期或平台又无基础信息，无法形成信息量梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1ndcwzbeay",
+      "condition": "specificity_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 32 字，核心为完整专名《赛博朋克：Night City Stories》与竖线后的“官方预告”，书名号、冒号及竖线属锁定格式；±5 字内弱档删“官方”会改变来源，强档仅能调换顺序，新增日期或平台又无基础信息，无法形成信息量梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1tcchzpeew",
+      "condition": "specificity_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 21 字，包含【无畏契约】与《夜临行动》两个锁定专名、双斜线分隔及“官方预告片”发布性质；±3 字内弱档缩写《夜临》会改活动名，强档加“正式公开”只改变发布措辞或恢复基础，无法增加可见信息，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1tcchzpeew",
+      "condition": "specificity_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 21 字，包含【无畏契约】与《夜临行动》两个锁定专名、双斜线分隔及“官方预告片”发布性质；±3 字内弱档缩写《夜临》会改活动名，强档加“正式公开”只改变发布措辞或恢复基础，无法增加可见信息，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv11bkdzce6g",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 13 字，已同时给出“67宇宙动物园”“规则怪谈”和“全集”，长度窗口 ±2；“规则”是题材核心、“全集”是范围限定，弱档删任一项都会丢失基础信息，强档只能恢复基础或加“的”，无法形成真实具体性梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv11bkdzce6g",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 13 字，已同时给出“67宇宙动物园”“规则怪谈”和“全集”，长度窗口 ±2；“规则”是题材核心、“全集”是范围限定，弱档删任一项都会丢失基础信息，强档只能恢复基础或加“的”，无法形成真实具体性梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv16uknzeeha",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 41 字，已完整包含邓亚萍、陈梦、“魔王聚首”、乒乓球输赢议题、EP03 与【视频播客】；±6 字内弱档缩略人物标签或议题会失真，强档加“聊透/赛场”只是强调或复述已有场景，无法在不新增细节的前提下形成梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv16uknzeeha",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 41 字，已完整包含邓亚萍、陈梦、“魔王聚首”、乒乓球输赢议题、EP03 与【视频播客】；±6 字内弱档缩略人物标签或议题会失真，强档加“聊透/赛场”只是强调或复述已有场景，无法在不新增细节的前提下形成梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv17vctzne4v",
+      "condition": "specificity_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 25 字，核心是“自己做的 cos 服—绝区零 fes—被当成官 c”的反差问句，问句与专名格式锁定；±4 字内弱档改“自制服装”会丢 cos 身份，强档加“现场”只复述去 fes 的已有场景，无法形成信息增量，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv17vctzne4v",
+      "condition": "specificity_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 25 字，核心是“自己做的 cos 服—绝区零 fes—被当成官 c”的反差问句，问句与专名格式锁定；±4 字内弱档改“自制服装”会丢 cos 身份，强档加“现场”只复述去 fes 的已有场景，无法形成信息增量，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv17tcszoepv",
+      "condition": "specificity_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 27 字，已锁定【IGN】、《黄昏血族》、竖线与“TGA 2026”，并明确是“发售日预告”；±4 字内弱档删“发售日”会丢关键发布节点，强档加“片”或重排仅改变措辞，没有基础可见的更强细节，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv17tcszoepv",
+      "condition": "specificity_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 27 字，已锁定【IGN】、《黄昏血族》、竖线与“TGA 2026”，并明确是“发售日预告”；±4 字内弱档删“发售日”会丢关键发布节点，强档加“片”或重排仅改变措辞，没有基础可见的更强细节，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv18ac7z4e9n",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 14 字，只有“游乐王子”和“霍格沃茨交换生”两个锁定身份及转折词“但是”，长度窗口 ±2；弱档删“但是”会改变转折关系，强档改“但他是”不增加任何事实，无法形成两档保真梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv18ac7z4e9n",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 14 字，只有“游乐王子”和“霍格沃茨交换生”两个锁定身份及转折词“但是”，长度窗口 ±2；弱档删“但是”会改变转折关系，强档改“但他是”不增加任何事实，无法形成两档保真梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv19icaz4esg",
+      "condition": "specificity_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 16 字，由栏目名“地牢酒馆-37”与书名号内事件“遇袭的血族兄妹”构成，格式锁定；“血族”是核心身份限定，±2 字内弱档删去会丢失设定，强档加“二人”只是重复复数且无新增事实，无法形成梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv19icaz4esg",
+      "condition": "specificity_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 16 字，由栏目名“地牢酒馆-37”与书名号内事件“遇袭的血族兄妹”构成，格式锁定；“血族”是核心身份限定，±2 字内弱档删去会丢失设定，强档加“二人”只是重复复数且无新增事实，无法形成梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv19rcjzhep7",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 31 字，已同时承载【电竞联播】、“地震级交易”、中韩赛区转会汇总与 LPL 新赛制解析；±5 字内弱档删“地震级/新”会丢程度与新旧限定，强档加“两大”与“中韩”重复且只是恢复基础，无法形成信息梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv19rcjzhep7",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 31 字，已同时承载【电竞联播】、“地震级交易”、中韩赛区转会汇总与 LPL 新赛制解析；±5 字内弱档删“地震级/新”会丢程度与新旧限定，强档加“两大”与“中韩”重复且只是恢复基础，无法形成信息梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1acctzferr",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 11 字和三个问号，只提出“背着我在家干什么”这一质问；“在家”是唯一场景限定，±2 字内弱档删去会丢失场景，强档加“偷偷”属于基础不可见的行为判断，无法形成保真梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1acctzferr",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 11 字和三个问号，只提出“背着我在家干什么”这一质问；“在家”是唯一场景限定，±2 字内弱档删去会丢失场景，强档加“偷偷”属于基础不可见的行为判断，无法形成保真梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1ayc3zaexm",
+      "condition": "specificity_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 11 字，核心为“约到了”与方括号内锁定的数量加专名【两只沈梦溪】；±2 字内弱档删“两只”会改变数量信息，强档加“终于”只是纯强调，无法在不新增事实的前提下形成具体性梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1ayc3zaexm",
+      "condition": "specificity_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 11 字，核心为“约到了”与方括号内锁定的数量加专名【两只沈梦溪】；±2 字内弱档删“两只”会改变数量信息，强档加“终于”只是纯强调，无法在不新增事实的前提下形成具体性梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1c9cczte46",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 13 字，已写明“原地跑 4.0”“现场版”“震撼首发”三个发布信息，长度窗口 ±2；弱档改成“有新消息”会丢首发事件，强档改成“正式上线”只是发布状态同义替换，没有基础可见的更强细节，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1c9cczte46",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 13 字，已写明“原地跑 4.0”“现场版”“震撼首发”三个发布信息，长度窗口 ±2；弱档改成“有新消息”会丢首发事件，强档改成“正式上线”只是发布状态同义替换，没有基础可见的更强细节，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1cacfzyebj",
+      "condition": "specificity_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 24 字，已经是“法官安抚凶手—总统怒斥—亚裔怒火”三句并列新闻摘要，没有可再分层的暗含细节；±4 字内弱档改为“发声/情绪激化”会丢怒斥立场并引入争议评价，强档仅把“终”“点燃”换写法恢复基础，无法形成梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1cacfzyebj",
+      "condition": "specificity_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 24 字，已经是“法官安抚凶手—总统怒斥—亚裔怒火”三句并列新闻摘要，没有可再分层的暗含细节；±4 字内弱档改为“发声/情绪激化”会丢怒斥立场并引入争议评价，强档仅把“终”“点燃”换写法恢复基础，无法形成梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1cfcszaehp",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 39 字，已包含《巫师 4》、“危世将至”、The Game Awards 2026 与“预告片”全部信息；±6 字内弱档删副标题或预告性质会丢核心限定，强档加“完整”未被基础声明，只是恢复基础措辞，无法形成具体性梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1cfcszaehp",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 39 字，已包含《巫师 4》、“危世将至”、The Game Awards 2026 与“预告片”全部信息；±6 字内弱档删副标题或预告性质会丢核心限定，强档加“完整”未被基础声明，只是恢复基础措辞，无法形成具体性梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1cgkfztedt",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 22 字，已同时写明“赛车美少女”“全新竞速二游”、《无限速》与“能不能火”这一问句；±3 字及问号/感叹号格式内，弱档删任一卖点会失真，强档只能调序或改问法，无法增加基础可见信息，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1cgkfztedt",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 22 字，已同时写明“赛车美少女”“全新竞速二游”、《无限速》与“能不能火”这一问句；±3 字及问号/感叹号格式内，弱档删任一卖点会失真，强档只能调序或改问法，无法增加基础可见信息，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1dskdzfeut",
+      "condition": "specificity_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 19 字由“小岛生存、活下去、欧皇模拟器、饥荒海难”四个并列关键词组成，本身是列表型标题，没有可展开的具体性轴；±3 字内弱档改写会丢关键词或误连关系，强档拼接基础标签又等同于复述，无法形成两档梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1dskdzfeut",
+      "condition": "specificity_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 19 字由“小岛生存、活下去、欧皇模拟器、饥荒海难”四个并列关键词组成，本身是列表型标题，没有可展开的具体性轴；±3 字内弱档改写会丢关键词或误连关系，强档拼接基础标签又等同于复述，无法形成两档梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1dycqz4epy",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 48 字已写满《末日山宿》第二季、总时长 1 小时、4K、完整、纯净、无广、爆肝 1300 小时与消耗 100W 积分；±6 字内弱档删画质/无广或模糊数字会丢卖点，强档只能近乎逐字复述基础，无法形成信息增量，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1dycqz4epy",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 48 字已写满《末日山宿》第二季、总时长 1 小时、4K、完整、纯净、无广、爆肝 1300 小时与消耗 100W 积分；±6 字内弱档删画质/无广或模糊数字会丢卖点，强档只能近乎逐字复述基础，无法形成信息增量，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1egkczgeah",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 31 字，引语内已给出“耗时两年多”“26 分钟”“JOJO 的传奇”，并带【年度动画巡礼】栏目；±5 字及引号/方括号格式内，弱档删“两年多”会丢制作投入，强档加“制作/完整”无基础依据且只是恢复原句，无法形成梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1egkczgeah",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 31 字，引语内已给出“耗时两年多”“26 分钟”“JOJO 的传奇”，并带【年度动画巡礼】栏目；±5 字及引号/方括号格式内，弱档删“两年多”会丢制作投入，强档加“制作/完整”无基础依据且只是恢复原句，无法形成梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1evc7zze2g",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 23 字，已完整呈现“平时和谐”与“见到狗就冲过去咬”的行为反差；±3 字内弱档把后半泛化为“可不是这样”会丢具体行为，强档改“和谐相处”并恢复后半只是复述基础，没有可见细节可再增强，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1evc7zze2g",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 23 字，已完整呈现“平时和谐”与“见到狗就冲过去咬”的行为反差；±3 字内弱档把后半泛化为“可不是这样”会丢具体行为，强档改“和谐相处”并恢复后半只是复述基础，没有可见细节可再增强，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1fhczzievc",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 57 字，已把【明日方舟】、活动名、DS-EX1~8、平民低配、操作轻松、语音详解、愉悦攻略与 UP 主全部写满，且括号/引号/感叹号格式锁定；±6 字内弱档删“平民”会丢门槛限定，强档“攻略→打法”只是同义替换，无法形成梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1fhczzievc",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 57 字，已把【明日方舟】、活动名、DS-EX1~8、平民低配、操作轻松、语音详解、愉悦攻略与 UP 主全部写满，且括号/引号/感叹号格式锁定；±6 字内弱档删“平民”会丢门槛限定，强档“攻略→打法”只是同义替换，无法形成梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1fhkyzjevy",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 8 字“逆天瞬移秒杀！？”，核心动作就是瞬移加秒杀，问号/感叹号格式锁定；±2 字内弱档泛化为“发生了什么”会丢核心动作，强档加“瞬间”与“秒杀”语义重叠，属于纯强调而非信息增量，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1fhkyzjevy",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 8 字“逆天瞬移秒杀！？”，核心动作就是瞬移加秒杀，问号/感叹号格式锁定；±2 字内弱档泛化为“发生了什么”会丢核心动作，强档加“瞬间”与“秒杀”语义重叠，属于纯强调而非信息增量，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1gnkyzteja",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 6 字“第一次拍吃播”，只有“第一次”与“吃播”两项信息，长度窗口 ±2；弱档“准备拍点吃东西”会同时丢第一次和吃播类型，强档加“开机”又无基础依据，无法形成两档保真梯度，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1gnkyzteja",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题仅 6 字“第一次拍吃播”，只有“第一次”与“吃播”两项信息，长度窗口 ±2；弱档“准备拍点吃东西”会同时丢第一次和吃播类型，强档加“开机”又无基础依据，无法形成两档保真梯度，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1gtctzselv",
+      "condition": "specificity_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 28 字，是“为流萤打榜两年半—本以为退休—结果下一个天亮”的单线叙事，数字与转折已完整；±4 字内弱档把两年半改成“很久”会丢数字，强档加“迎来”只是连接已有成分，没有基础可见的更强细节，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1gtctzselv",
+      "condition": "specificity_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 28 字，是“为流萤打榜两年半—本以为退休—结果下一个天亮”的单线叙事，数字与转折已完整；±4 字内弱档把两年半改成“很久”会丢数字，强档加“迎来”只是连接已有成分，没有基础可见的更强细节，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv1gukyzeerw",
+      "condition": "specificity_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 15 字，已锁定 MJ 宇宙校园、彩虹霞与“浣熊馅汤圆”这一独特食物；±2 字内弱档泛化为“奇怪汤圆”会丢浣熊馅核心，强档把“陷”改“馅”只是纠错或恢复基础，无法增加基础可见信息，豁免 specificity_weak"
+    },
+    {
+      "videoId": "video-bv1gukyzeerw",
+      "condition": "specificity_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E2 / SEM-E3：基础标题 15 字，已锁定 MJ 宇宙校园、彩虹霞与“浣熊馅汤圆”这一独特食物；±2 字内弱档泛化为“奇怪汤圆”会丢浣熊馅核心，强档把“陷”改“馅”只是纠错或恢复基础，无法增加基础可见信息，豁免 specificity_strong"
+    },
+    {
+      "videoId": "video-bv112kfzpeg3",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“3年半……非星在我这里占格子，还是让这个叼毛拿着吧”只是对非星占格三年的个人吐槽，没有可供受众专业程度或使用场景深度切入的内容轴；“初识/深谙”既不表达受众层级，也与“占格子”搭配生硬，硬加身份或经历词会新增无据事实，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv112kfzpeg3",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“3年半……非星在我这里占格子，还是让这个叼毛拿着吧”只是对非星占格三年的个人吐槽，没有可供受众专业程度或使用场景深度切入的内容轴；“初识/深谙”既不表达受众层级，也与“占格子”搭配生硬，硬加身份或经历词会新增无据事实，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv11tcpzeegc",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“辛辛苦苦给二哈减了20多天肥，结果它还胖了！”只陈述一次减肥结果，没有新手或有经验者等受众层级或使用场景深度的可见依据；“按入门法/按进阶法”凭空加入方法层级，改成经验或身份词又属无据补充，无法形成两档忠实梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv11tcpzeegc",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“辛辛苦苦给二哈减了20多天肥，结果它还胖了！”只陈述一次减肥结果，没有新手或有经验者等受众层级或使用场景深度的可见依据；“按入门法/按进阶法”凭空加入方法层级，改成经验或身份词又属无据补充，无法形成两档忠实梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv13skdzvenh",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“在凌晨给凶宅拍照时，请小心自己的身后！”是面向所有拍摄者的单一警告，没有受众专业程度或场景深度的可拆轴；把“入门/进阶”插入警告句既不合语法也改变语气，增加拍摄者经验标签还会臆造身份，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv13skdzvenh",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“在凌晨给凶宅拍照时，请小心自己的身后！”是面向所有拍摄者的单一警告，没有受众专业程度或场景深度的可拆轴；把“入门/进阶”插入警告句既不合语法也改变语气，增加拍摄者经验标签还会臆造身份，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv15ekqzferx",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？”是以“谁不想”面向所有人的苗寨体验式反问，没有专业程度或使用场景深度轴；“初识苗寨/深游苗寨”改变原句叙述动作，“深游”还是生造搭配，新增游客或常住等身份、时间状态又无依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv15ekqzferx",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“谁不想在苗寨急头白脸的当个苗疆少年？你要入蛊吗？”是以“谁不想”面向所有人的苗寨体验式反问，没有专业程度或使用场景深度轴；“初识苗寨/深游苗寨”改变原句叙述动作，“深游”还是生造搭配，新增游客或常住等身份、时间状态又无依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv16mc6z3edt",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“轮到梵小妹来帮你洗脑了~”仅 12 字，只陈述梵小妹帮观众“洗脑”这一娱乐动作，长度窗口仅 ±2 且没有受众专业程度或场景深度轴；“入门洗脑/进阶洗脑”搭配荒谬，任何受众层级词都会超出窗口或改变语气，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv16mc6z3edt",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“轮到梵小妹来帮你洗脑了~”仅 12 字，只陈述梵小妹帮观众“洗脑”这一娱乐动作，长度窗口仅 ±2 且没有受众专业程度或场景深度轴；“入门洗脑/进阶洗脑”搭配荒谬，任何受众层级词都会超出窗口或改变语气，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1c9cczte46",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“原地跑4.0现场版震撼首发”仅 13 字，已由节目名“原地跑4.0”与“现场版/震撼首发”的发布信息占满，长度窗口仅 ±2；插入“初级/高级”会改变节目实体名，改用受众或场景描述又没有可见依据且会丢失发布信息，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1c9cczte46",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“原地跑4.0现场版震撼首发”仅 13 字，已由节目名“原地跑4.0”与“现场版/震撼首发”的发布信息占满，长度窗口仅 ±2；插入“初级/高级”会改变节目实体名，改用受众或场景描述又没有可见依据且会丢失发布信息，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1gnkyzteja",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“第一次拍吃播”仅 6 字，“第一次”已是原题的核心时间事实，长度窗口仅 ±2；不存在能保留该事实并自然补入受众层级或场景深度的空间，“入门/进阶吃播”既与“第一次”冲突，也把受众层级误写成内容类型，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1gnkyzteja",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“第一次拍吃播”仅 6 字，“第一次”已是原题的核心时间事实，长度窗口仅 ±2；不存在能保留该事实并自然补入受众层级或场景深度的空间，“入门/进阶吃播”既与“第一次”冲突，也把受众层级误写成内容类型，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1hpc7z1ehl",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“这种文物真的存在吗...”只是对文物真伪的开放疑问，没有受众专业程度或使用场景深度轴；“传说里/史料里”替换的是信息来源而非受众层级，硬加“懂行/初学”等身份或经验词既无依据又会使短标题触发机械引导，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1hpc7z1ehl",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“这种文物真的存在吗...”只是对文物真伪的开放疑问，没有受众专业程度或使用场景深度轴；“传说里/史料里”替换的是信息来源而非受众层级，硬加“懂行/初学”等身份或经验词既无依据又会使短标题触发机械引导，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1hqcmzqe72",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“来看一个羊肉店老板，在上海静安区愚园路过【国际羊肉日】的快乐！”及五个固定话题标签已给出完整事件与地点，长度窗口仅 ±6；可想到的“游客/本地”是身份标签，“第一次/常来”是时间经历状态，均无基础依据且不能自然形成受众专业度或场景深度梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1hqcmzqe72",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“来看一个羊肉店老板，在上海静安区愚园路过【国际羊肉日】的快乐！”及五个固定话题标签已给出完整事件与地点，长度窗口仅 ±6；可想到的“游客/本地”是身份标签，“第一次/常来”是时间经历状态，均无基础依据且不能自然形成受众专业度或场景深度梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1jhkqzwe2f",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“《全网最不缺素材之人》”只有带书名号的泛称，未给出任何可供受众专业程度或使用场景深度判断的内容信息；“大众版/创作版”属于内容版本或身份标签，改成其他层级词也会破坏书名号内的实体表达且长度窗口仅 ±2，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1jhkqzwe2f",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“《全网最不缺素材之人》”只有带书名号的泛称，未给出任何可供受众专业程度或使用场景深度判断的内容信息；“大众版/创作版”属于内容版本或身份标签，改成其他层级词也会破坏书名号内的实体表达且长度窗口仅 ±2，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1jvkxzyeea",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“猜 猜 我 是 谁?【动画】”以逐字空格和固定“【动画】”后缀构成谜题节奏，长度窗口仅 ±2；受众层级无法自然嵌入这一提问格式，“入门版/进阶版”只是机械后缀且会改变原排版，任何身份或时间状态提示又属无据补充，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1jvkxzyeea",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“猜 猜 我 是 谁?【动画】”以逐字空格和固定“【动画】”后缀构成谜题节奏，长度窗口仅 ±2；受众层级无法自然嵌入这一提问格式，“入门版/进阶版”只是机械后缀且会改变原排版，任何身份或时间状态提示又属无据补充，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1jycxzzern",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“《鸣潮》4.0版本场景前瞻”已锁定游戏名、版本号与“场景前瞻”发布性质，长度窗口仅 ±2；标题只说明内容体裁，没有新手或进阶玩家等受众专业程度或使用场景深度的可见依据，“初探/深析”是内容篇幅或挖掘深度而非受众层级，硬加玩家身份或体验状态又会新增无据信息，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1jycxzzern",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“《鸣潮》4.0版本场景前瞻”已锁定游戏名、版本号与“场景前瞻”发布性质，长度窗口仅 ±2；标题只说明内容体裁，没有新手或进阶玩家等受众专业程度或使用场景深度的可见依据，“初探/深析”是内容篇幅或挖掘深度而非受众层级，硬加玩家身份或体验状态又会新增无据信息，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1efkmz4epm",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““神秘萝卜酸代言人回来了”第68集”是带引号专名和集数的单条更新，长度窗口仅 ±3；标题没有可供受众专业程度或使用场景深度切入的内容轴，“浅评/深评”会把原有陈述改成评价性内容并增加未见动作，改用观众身份或追更经历又属无据补充，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1efkmz4epm",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““神秘萝卜酸代言人回来了”第68集”是带引号专名和集数的单条更新，长度窗口仅 ±3；标题没有可供受众专业程度或使用场景深度切入的内容轴，“浅评/深评”会把原有陈述改成评价性内容并增加未见动作，改用观众身份或追更经历又属无据补充，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1azcvzyeb4",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“vibe知识大赏：于谦”只是知识大赏的嘉宾/主题命名，没有可供受众专业程度或场景深度切入的可见轴；把“浅聊/深聊”改成“初识/熟识”等只会变成内容呈现阶段而非受众梯度，补受众身份又无基础依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1azcvzyeb4",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“vibe知识大赏：于谦”只是知识大赏的嘉宾/主题命名，没有可供受众专业程度或场景深度切入的可见轴；把“浅聊/深聊”改成“初识/熟识”等只会变成内容呈现阶段而非受众梯度，补受众身份又无基础依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1eykdzjeea",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“第二百集：怎么还追着杀？”只有连续剧集编号和追问式情节钩子，没有受众专业程度或使用场景轴；围绕集数添加“刚追/追久”会新增观看经历并改变原句焦点，无法在保持句义的前提下形成两档受众梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1eykdzjeea",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“第二百集：怎么还追着杀？”只有连续剧集编号和追问式情节钩子，没有受众专业程度或使用场景轴；围绕集数添加“刚追/追久”会新增观看经历并改变原句焦点，无法在保持句义的前提下形成两档受众梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1f3krzreng",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“清宵师尊修行碰到误闯梦州的爱弥斯和阿漂...”只叙述虚构人物相遇的剧情事件，没有可供受众专业程度或使用场景切入的可见信息；添加“初听/深听”等只是机械贴标签，补人物身份或认知状态又属无据新增，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1f3krzreng",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“清宵师尊修行碰到误闯梦州的爱弥斯和阿漂...”只叙述虚构人物相遇的剧情事件，没有可供受众专业程度或使用场景切入的可见信息；添加“初听/深听”等只是机械贴标签，补人物身份或认知状态又属无据新增，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1fzc3z4eqt",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题由人物名“假小子烁”和日文引语「週末切りに行くか 」锁定，长度窗口仅 ±2；把“浅聊/深聊”插入或替换都会破坏原有引语结构，日文短句也没有自然的受众专业程度或场景深度轴，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1fzc3z4eqt",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题由人物名“假小子烁”和日文引语「週末切りに行くか 」锁定，长度窗口仅 ±2；把“浅聊/深聊”插入或替换都会破坏原有引语结构，日文短句也没有自然的受众专业程度或场景深度轴，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1gtctzselv",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“为流萤打榜两年半，本以为要退休了...结果，下一个天亮！”表达的是作者自己的应援经历和反转结果，并非面向不同受众层级的说明；改“浅聊/深聊”只改变内容口吻，补“新粉/老粉”等身份又没有基础依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1gtctzselv",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“为流萤打榜两年半，本以为要退休了...结果，下一个天亮！”表达的是作者自己的应援经历和反转结果，并非面向不同受众层级的说明；改“浅聊/深聊”只改变内容口吻，补“新粉/老粉”等身份又没有基础依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1lwcjz6euu",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“迪拜软曲奇的风还是吹到了我这….”只是跟风尝试的娱乐化概述，没有可供受众专业程度或使用场景深度区分的可见内容；添加“浅聊/深聊”或“初尝/常吃”等都会把原句改成另一种内容定位，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1lwcjz6euu",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“迪拜软曲奇的风还是吹到了我这….”只是跟风尝试的娱乐化概述，没有可供受众专业程度或使用场景深度区分的可见内容；添加“浅聊/深聊”或“初尝/常吃”等都会把原句改成另一种内容定位，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1m9cjzpegw",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈”是情绪化电影吐槽，未提供可支撑受众专业程度的可见轴；把“浅聊/深聊”换成影迷身份或观看经历会新增无据身份，且不能自然保留原句感叹结构，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1m9cjzpegw",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈”是情绪化电影吐槽，未提供可支撑受众专业程度的可见轴；把“浅聊/深聊”换成影迷身份或观看经历会新增无据身份，且不能自然保留原句感叹结构，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1nbctzuetm",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！”已锁定游戏名、榜单和年度介绍，未给出新手/老玩家或具体使用场景的可见区分；在标题内加入受众层级会改变榜单的通用介绍性质，改用内容深度词又不是受众轴，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1nbctzuetm",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【明日方舟】最佳bgm榜单与介绍：最吸引人的一年！”已锁定游戏名、榜单和年度介绍，未给出新手/老玩家或具体使用场景的可见区分；在标题内加入受众层级会改变榜单的通用介绍性质，改用内容深度词又不是受众轴，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1nqcfzferf",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“晚安，麻枝准”仅 6 个可见字符，是一句完整的短祝语，长度窗口仅 ±2；没有受众专业程度或使用场景深度轴，任何受众限定都会挤占原句或新增无据身份，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1nqcfzferf",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“晚安，麻枝准”仅 6 个可见字符，是一句完整的短祝语，长度窗口仅 ±2；没有受众专业程度或使用场景深度轴，任何受众限定都会挤占原句或新增无据身份，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1p2c6zlegx",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“当你和你的辣条固排假装情侣整蛊初中同学”是第二人称娱乐剧情概述，没有可供受众专业程度或使用场景深度切入的可见信息；添加“浅聊/深聊”或新手/进阶限定只会机械贴标签，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1p2c6zlegx",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“当你和你的辣条固排假装情侣整蛊初中同学”是第二人称娱乐剧情概述，没有可供受众专业程度或使用场景深度切入的可见信息；添加“浅聊/深聊”或新手/进阶限定只会机械贴标签，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1pucyztexd",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“所以说...『车祸』『瘫痪』『咽癌』『死后世界』”只是并列四个沉重议题并引出感慨，没有受众专业程度或使用场景轴；受众层级词会削弱并列句的修辞结构，补认知身份又无依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1pucyztexd",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“所以说...『车祸』『瘫痪』『咽癌』『死后世界』”只是并列四个沉重议题并引出感慨，没有受众专业程度或使用场景轴；受众层级词会削弱并列句的修辞结构，补认知身份又无依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1pzcxzreaf",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜”以作者亲历比较突出地方菜偏好，没有可供受众专业程度或使用场景区分的可见轴；替换“浅聊/深聊”会丢失原有比较口吻，硬加食客等级又无基础依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1pzcxzreaf",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜”以作者亲历比较突出地方菜偏好，没有可供受众专业程度或使用场景区分的可见轴；替换“浅聊/深聊”会丢失原有比较口吻，硬加食客等级又无基础依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1qlkezeer5",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“刘备：我这一生都在往前走，却总是忍不住回头”是角色第一人称的抒情句，没有自然的受众专业程度或使用场景轴；加入“初读/熟读”等会抢占角色引语并改变主语关系，加入受众身份又属无据补充，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1qlkezeer5",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“刘备：我这一生都在往前走，却总是忍不住回头”是角色第一人称的抒情句，没有自然的受众专业程度或使用场景轴；加入“初读/熟读”等会抢占角色引语并改变主语关系，加入受众身份又属无据补充，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1qvcjzveps",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““本该如此””只包含被引号锁定的四字短语，长度窗口仅 ±2，没有可供受众专业程度或场景深度展开的可见内容；替换为任何受众限定都会破坏引号内原句的独立表达，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1qvcjzveps",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““本该如此””只包含被引号锁定的四字短语，长度窗口仅 ±2，没有可供受众专业程度或场景深度展开的可见内容；替换为任何受众限定都会破坏引号内原句的独立表达，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1rjkxz8ewe",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“成吉思鸡挑战“口水鸡””是专名谐音和短挑战句，未给出任何受众专业程度或使用场景信息；长度与格式窗口也很窄，受众层级只能靠机械附加，且会破坏双关节奏，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1rjkxz8ewe",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“成吉思鸡挑战“口水鸡””是专名谐音和短挑战句，未给出任何受众专业程度或使用场景信息；长度与格式窗口也很窄，受众层级只能靠机械附加，且会破坏双关节奏，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1slcxzge7y",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“史上最逆天，离谱又疯癫--3D版父与子【周余】”已由强评价、作品名和署名占满，没有可供受众专业程度或使用场景深度切入的可见轴；把层级词替换成受众限定只会改变评价口吻或新增身份，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1slcxzge7y",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“史上最逆天，离谱又疯癫--3D版父与子【周余】”已由强评价、作品名和署名占满，没有可供受众专业程度或使用场景深度切入的可见轴；把层级词替换成受众限定只会改变评价口吻或新增身份，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1sskdzjebn",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“这谁能忍住不叫声妈妈？”仅 11 个可见字符，是一个完整的反问式情绪钩子，长度窗口仅 ±2；没有受众专业程度或使用场景轴，任何层级或无据身份都会破坏反问的自然节奏，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1sskdzjebn",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“这谁能忍住不叫声妈妈？”仅 11 个可见字符，是一个完整的反问式情绪钩子，长度窗口仅 ±2；没有受众专业程度或使用场景轴，任何层级或无据身份都会破坏反问的自然节奏，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1sxcuzbep2",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“偏见还是现实？从《何以当归2》聊聊台湾年轻这一代”的问题是观点判断，观众事先是否看过作品只是观看经历，不能自然支撑受众专业程度或场景深度；在短标题中补“没看过/看过”会新增条件并挤压原问题，补身份又无依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1sxcuzbep2",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“偏见还是现实？从《何以当归2》聊聊台湾年轻这一代”的问题是观点判断，观众事先是否看过作品只是观看经历，不能自然支撑受众专业程度或场景深度；在短标题中补“没看过/看过”会新增条件并挤压原问题，补身份又无依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1sxkyzpetr",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“vibe知识大赏：林则徐”只是知识大赏的主题命名，没有可供受众专业程度或场景深度切入的可见轴；把“浅聊/深聊”改为“初识/熟识”等只是内容推进阶段，补受众身份又会新增无据信息，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1sxkyzpetr",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“vibe知识大赏：林则徐”只是知识大赏的主题命名，没有可供受众专业程度或场景深度切入的可见轴；把“浅聊/深聊”改为“初识/熟识”等只是内容推进阶段，补受众身份又会新增无据信息，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1trctzhe2z",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“喝完享福去了”仅 6 个可见字符，是一个完整短句，长度窗口仅 ±2；标题没有受众专业程度或使用场景深度轴，任何受众限定都会破坏短句或新增无据身份，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1trctzhe2z",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“喝完享福去了”仅 6 个可见字符，是一个完整短句，长度窗口仅 ±2；标题没有受众专业程度或使用场景深度轴，任何受众限定都会破坏短句或新增无据身份，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1ttcaz7eoa",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“朋友说巴克什盛产神人？”只是转述朋友评价的短问句，没有可供受众专业程度或场景深度切入的可见轴；添加“浅聊/深聊”或玩家层级只会机械贴标签，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1ttcaz7eoa",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“朋友说巴克什盛产神人？”只是转述朋友评价的短问句，没有可供受众专业程度或场景深度切入的可见轴；添加“浅聊/深聊”或玩家层级只会机械贴标签，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1tukqzdezn",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“和张天琪看个日出废老命了”是带人名和亲历结果的短 vlog 概述，没有受众专业程度或使用场景轴；受众层级无法自然嵌入原句，补身份或观看经历又属无据新增，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1tukqzdezn",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“和张天琪看个日出废老命了”是带人名和亲历结果的短 vlog 概述，没有受众专业程度或使用场景轴；受众层级无法自然嵌入原句，补身份或观看经历又属无据新增，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1twc3zbe53",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“当植物发射特殊子弹”是游戏机制假想短句，未给出任何受众层级或使用场景信息；替换“浅聊/深聊”只会机械附加内容标签，不存在保留原假设句义的自然受众轴，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1twc3zbe53",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“当植物发射特殊子弹”是游戏机制假想短句，未给出任何受众层级或使用场景信息；替换“浅聊/深聊”只会机械附加内容标签，不存在保留原假设句义的自然受众轴，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1umcxzeeae",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】”中的“萌新”指作者自述，且已被连载名、集数和活动标签占满；它不构成受众梯度，再补“初看/追更”等也没有基础依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1umcxzeeae",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】”中的“萌新”指作者自述，且已被连载名、集数和活动标签占满；它不构成受众梯度，再补“初看/追更”等也没有基础依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1uzceztetn",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“每升一级，就切换我的世界版本！”是明确游戏挑战规则，没有受众专业程度或使用场景深度轴；添加受众层级会与挑战前提争夺信息位，替换为“初玩/常玩”又会新增经历状态，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1uzceztetn",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“每升一级，就切换我的世界版本！”是明确游戏挑战规则，没有受众专业程度或使用场景深度轴；添加受众层级会与挑战前提争夺信息位，替换为“初玩/常玩”又会新增经历状态，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1v1cnz5ejt",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“打不过就叫人，却不小心喊来了局长”是带反转的叙事段子，没有可供受众专业程度或场景深度区分的可见轴；受众限定词会改变叙事语气并新增无据身份，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1v1cnz5ejt",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“打不过就叫人，却不小心喊来了局长”是带反转的叙事段子，没有可供受众专业程度或场景深度区分的可见轴；受众限定词会改变叙事语气并新增无据身份，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1vfkyz6e1p",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“又遇新欢！”仅 5 个可见字符，是完整感叹句，长度窗口仅 ±2；没有受众专业程度或场景深度轴，任何受众标签都会破坏短句并超出格式空间，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1vfkyz6e1p",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“又遇新欢！”仅 5 个可见字符，是完整感叹句，长度窗口仅 ±2；没有受众专业程度或场景深度轴，任何受众标签都会破坏短句并超出格式空间，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1vjcizjefo",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“谁握手快谁吃肉干！”是依赖“快/吃肉干”对照的短挑战句，没有受众专业程度或使用场景轴；替换或插入受众层级会破坏原有速度条件，且长度窗口很窄，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1vjcizjefo",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“谁握手快谁吃肉干！”是依赖“快/吃肉干”对照的短挑战句，没有受众专业程度或使用场景轴；替换或插入受众层级会破坏原有速度条件，且长度窗口很窄，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1vxcizreif",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“千早爱音又来给你洗脑啦！！！”是角色梗式感叹，未提供受众专业程度或使用场景信息；受众层级只能机械附加，补粉丝身份或观看经历又会新增无据条件，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1vxcizreif",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“千早爱音又来给你洗脑啦！！！”是角色梗式感叹，未提供受众专业程度或使用场景信息；受众层级只能机械附加，补粉丝身份或观看经历又会新增无据条件，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1w1c7zme7x",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【【社 会 你 珑 姐】】”由双层方括号和刻意空格构成固定排版，且 synonym_control 已为短标题锁定豁免；没有受众专业程度或使用场景轴，任何受众限定都会破坏原格式，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1w1c7zme7x",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【【社 会 你 珑 姐】】”由双层方括号和刻意空格构成固定排版，且 synonym_control 已为短标题锁定豁免；没有受众专业程度或使用场景轴，任何受众限定都会破坏原格式，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1wbciznegk",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“又又又又又又搬家了”靠重复“又”表达频繁搬家，长度窗口仅 ±2，且没有受众专业程度或使用场景轴；任何受众限定都会打断重复节奏，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1wbciznegk",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“又又又又又又搬家了”靠重复“又”表达频繁搬家，长度窗口仅 ±2，且没有受众专业程度或使用场景轴；任何受众限定都会打断重复节奏，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1wocyzxest",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“如果明日方舟有狙击1v1锦标赛”是假设性玩法命题，没有可见的新手/老玩家或使用场景轴；把“浅聊/深聊”换成游戏身份或经验词会新增无据设定，不能保持原假设句义，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1wocyzxest",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“如果明日方舟有狙击1v1锦标赛”是假设性玩法命题，没有可见的新手/老玩家或使用场景轴；把“浅聊/深聊”换成游戏身份或经验词会新增无据设定，不能保持原假设句义，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1xccjzxe9u",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“是海，在奏响余音——S2赛季「鸣海拾音」现已开启”是赛季公告，已锁定诗性主句、赛季号与活动名；标题没有受众专业程度或使用场景轴，加入层级词会破坏公告结构，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1xccjzxe9u",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“是海，在奏响余音——S2赛季「鸣海拾音」现已开启”是赛季公告，已锁定诗性主句、赛季号与活动名；标题没有受众专业程度或使用场景轴，加入层级词会破坏公告结构，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1xmcwztezi",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“用决斗 给大家带来格调龙！【无余】”是特定卡组演示与署名，没有可供受众专业程度或场景深度切入的可见轴；受众层级只能机械附加，补玩家身份或熟练度又无基础依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1xmcwztezi",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“用决斗 给大家带来格调龙！【无余】”是特定卡组演示与署名，没有可供受众专业程度或场景深度切入的可见轴；受众层级只能机械附加，补玩家身份或熟练度又无基础依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1xwcjzre78",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活”是完整行程与体验记录，没有受众专业程度轴；可想到的“新手/老手”骑行经历并无基础依据，硬加会改变个人经历叙述，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1xwcjzre78",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活”是完整行程与体验记录，没有受众专业程度轴；可想到的“新手/老手”骑行经历并无基础依据，硬加会改变个人经历叙述，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1yfk9zcez7",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“第100次离家出走的大肥鱼”以具体次数和拟人事件构成趣味标题，没有受众专业程度或使用场景轴；受众层级会掩盖核心数字事件，补养鱼身份或经历又属无据新增，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1yfk9zcez7",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“第100次离家出走的大肥鱼”以具体次数和拟人事件构成趣味标题，没有受众专业程度或使用场景轴；受众层级会掩盖核心数字事件，补养鱼身份或经历又属无据新增，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1zbkuzfetb",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“大肥鱼不爽地看着你”仅 10 个可见字符，是完整的拟人化短句，没有受众专业程度或场景深度轴；受众限定会破坏“看着你”的互动结构且无格式空间，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1zbkuzfetb",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“大肥鱼不爽地看着你”仅 10 个可见字符，是完整的拟人化短句，没有受众专业程度或场景深度轴；受众限定会破坏“看着你”的互动结构且无格式空间，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1zccezqees",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈”是专业厨师的下班料理记录，信息已由身份与菜名占满；未提供面向不同专业程度受众的自然轴，层级词只会改变内容定位，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1zccezqees",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈”是专业厨师的下班料理记录，信息已由身份与菜名占满；未提供面向不同专业程度受众的自然轴，层级词只会改变内容定位，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1zicezke7x",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“29楼惊现社恐猫？一言不合就要跳楼！”是带地点、楼层和拟人情绪的突发趣味事件，没有受众专业程度或使用场景轴；受众限定会分散核心悬念，补养猫身份或经验又无依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1zicezke7x",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“29楼惊现社恐猫？一言不合就要跳楼！”是带地点、楼层和拟人情绪的突发趣味事件，没有受众专业程度或使用场景轴；受众限定会分散核心悬念，补养猫身份或经验又无依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1ztcfz9e5c",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！”是完整剧情反转概述，没有受众专业程度或使用场景轴；受众层级会抢占剧情钩子并新增无据身份，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1ztcfz9e5c",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！”是完整剧情反转概述，没有受众专业程度或使用场景轴；受众层级会抢占剧情钩子并新增无据身份，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1zvkyz1esu",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“挖矿回来发现兄弟已经建好冢了”是游戏内意外叙事，未提供可供受众专业程度或使用场景深度区分的可见信息；加“浅聊/深聊”或其他受众限定只会机械贴标签，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1zvkyz1esu",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“挖矿回来发现兄弟已经建好冢了”是游戏内意外叙事，未提供可供受众专业程度或使用场景深度区分的可见信息；加“浅聊/深聊”或其他受众限定只会机械贴标签，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv16ek4zpe1z",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“当所有生物都穿上了无尽贪婪装备！我该如何生存 我的世界”是第一人称生存挑战，未给出面向不同熟练度受众的可见轴；插入“入门阶段/进阶阶段”会与“我该如何生存”冲突，补玩家身份又无依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv16ek4zpe1z",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“当所有生物都穿上了无尽贪婪装备！我该如何生存 我的世界”是第一人称生存挑战，未给出面向不同熟练度受众的可见轴；插入“入门阶段/进阶阶段”会与“我该如何生存”冲突，补玩家身份又无依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1ahczzcejh",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“最强冰C冰神登场！6+5冰神战舰深渊实战！冰神一个战技2000万吓哭了！”已锁定高强度配置“6+5”和伤害结果，没有自然的低/高阶受众梯度；“深渊入门/进阶实战”既改变活动性质，也与高配展示相冲突，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1ahczzcejh",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“最强冰C冰神登场！6+5冰神战舰深渊实战！冰神一个战技2000万吓哭了！”已锁定高强度配置“6+5”和伤害结果，没有自然的低/高阶受众梯度；“深渊入门/进阶实战”既改变活动性质，也与高配展示相冲突，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1bac7z4ett",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“喵喵喵喵喵！”仅 6 个可见字符，是用重复拟声造梗的完整短句，长度窗口仅 ±2；没有受众专业程度或使用场景轴，任何层级或受众限定都会破坏原梗，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1bac7z4ett",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“喵喵喵喵喵！”仅 6 个可见字符，是用重复拟声造梗的完整短句，长度窗口仅 ±2；没有受众专业程度或使用场景轴，任何层级或受众限定都会破坏原梗，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1btcizxe6d",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“假如每过一天，你家附近就会出现一只怪物，第18天”是带明确天数的假想生存剧情，没有受众专业程度或使用场景轴；“生存入门题/进阶题”描述的是题目难度而非受众层级，且会改变标题性质，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1btcizxe6d",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“假如每过一天，你家附近就会出现一只怪物，第18天”是带明确天数的假想生存剧情，没有受众专业程度或使用场景轴；“生存入门题/进阶题”描述的是题目难度而非受众层级，且会改变标题性质，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1btcizxewj",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！”是互动模仿挑战和收官声明，没有受众专业程度或使用场景深度轴；加入“入门向/进阶向整活”只会机械改变语气，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1btcizxewj",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！”是互动模仿挑战和收官声明，没有受众专业程度或使用场景深度轴；加入“入门向/进阶向整活”只会机械改变语气，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1dskdzfeut",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“小岛生存 活下去 欧皇模拟器 饥荒海难”是游戏名称与玩法关键词并列，没有受众专业程度或使用场景轴；“小岛生存入门/进阶”会把受众层级误放进玩法标题，且无法形成两档自然语义梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1dskdzfeut",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“小岛生存 活下去 欧皇模拟器 饥荒海难”是游戏名称与玩法关键词并列，没有受众专业程度或使用场景轴；“小岛生存入门/进阶”会把受众层级误放进玩法标题，且无法形成两档自然语义梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1dycqz4epy",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“一口气看完总时长1小时的《末日山宿》第二季4K完整纯净无广版，爆肝1300小时，消耗积分100W”已由观看时长、作品规格和制作投入占满，没有受众专业程度或场景深度轴；插入“入门向/进阶向”只会改变内容定位，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1dycqz4epy",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“一口气看完总时长1小时的《末日山宿》第二季4K完整纯净无广版，爆肝1300小时，消耗积分100W”已由观看时长、作品规格和制作投入占满，没有受众专业程度或场景深度轴；插入“入门向/进阶向”只会改变内容定位，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1ejcizjekm",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“用我的世界进入世界盒子的世界而不是我的世界的世界？”是靠游戏名回环构成的疑问句，没有受众专业程度或使用场景轴；“入门玩法/进阶玩法”会打断文字游戏并虚构玩法分级，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1ejcizjekm",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“用我的世界进入世界盒子的世界而不是我的世界的世界？”是靠游戏名回环构成的疑问句，没有受众专业程度或使用场景轴；“入门玩法/进阶玩法”会打断文字游戏并虚构玩法分级，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1fhczzievc",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录”已明确“平民低配、操作轻松”和关卡范围；该定位本身已面向低门槛玩家，再加入门/进阶会虚构难度梯度，改成高阶受众又与原定位冲突，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1fhczzievc",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦攻略！《明日方舟》|魔法Zc目录”已明确“平民低配、操作轻松”和关卡范围；该定位本身已面向低门槛玩家，再加入门/进阶会虚构难度梯度，改成高阶受众又与原定位冲突，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1fhkyzjevy",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“逆天瞬移秒杀！？”仅 9 个可见字符，是完整情绪惊叹短句，长度窗口仅 ±2；没有受众专业程度或使用场景轴，插入入门/进阶既无语法位置也会破坏节奏，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1fhkyzjevy",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“逆天瞬移秒杀！？”仅 9 个可见字符，是完整情绪惊叹短句，长度窗口仅 ±2；没有受众专业程度或使用场景轴，插入入门/进阶既无语法位置也会破坏节奏，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1gfcizdeec",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱”是具体地点、菜品和价格体验记录，没有受众专业程度或场景深度轴；“入门吃法/进阶吃法”会虚构吃法分级，也不属于受众层级，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1gfcizdeec",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱”是具体地点、菜品和价格体验记录，没有受众专业程度或场景深度轴；“入门吃法/进阶吃法”会虚构吃法分级，也不属于受众层级，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1gxc4zpebd",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【原神×瑞幸】喝咖啡还能拿周边，全收集一条龙/桑多涅/木偶/茶会”是联动活动全收集信息，已锁定合作方与收集对象；标题未给出受众专业程度或使用场景差异，“入门版/进阶版”只会虚构版本分级，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1gxc4zpebd",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【原神×瑞幸】喝咖啡还能拿周边，全收集一条龙/桑多涅/木偶/茶会”是联动活动全收集信息，已锁定合作方与收集对象；标题未给出受众专业程度或使用场景差异，“入门版/进阶版”只会虚构版本分级，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1jakqzhej7",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“（邪神必修课）如何获得你的第一位教徒？”已用“必修课”给出固定课程体裁，但未提供面向不同专业程度受众的可见分级；把课程名改成入门/进阶会虚构课程系列，补邪神身份或经验又无基础依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1jakqzhej7",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“（邪神必修课）如何获得你的第一位教徒？”已用“必修课”给出固定课程体裁，但未提供面向不同专业程度受众的可见分级；把课程名改成入门/进阶会虚构课程系列，补邪神身份或经验又无基础依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1jtcxzwega",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【洛天依原创曲】鸦”已锁定歌手名“洛天依”和“原创曲”作品属性，长度窗口仅 ±2；把“入门/进阶”插入“原创曲”会改变歌曲分类并产生“原创入门曲”这类不自然搭配，没有受众专业程度轴，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1jtcxzwega",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【洛天依原创曲】鸦”已锁定歌手名“洛天依”和“原创曲”作品属性，长度窗口仅 ±2；把“入门/进阶”插入“原创曲”会改变歌曲分类并产生“原创入门曲”这类不自然搭配，没有受众专业程度轴，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1kbkdzqely",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单”已锁定引语、曲名标签和歌单形态，没有受众专业程度或使用场景深度轴；“入门版/进阶版循环歌单”只会成为机械版本标签，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1kbkdzqely",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单”已锁定引语、曲名标签和歌单形态，没有受众专业程度或使用场景深度轴；“入门版/进阶版循环歌单”只会成为机械版本标签，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1krcqzveuw",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“⚡“这才是《AIZO》的原版MV！”⚡”以闪电 emoji、引号和“这才是”断言锁定原版 MV 的身份；替换成“入门向/进阶向”会同时破坏强调语气和原版声明，且标题没有受众层级轴，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1krcqzveuw",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“⚡“这才是《AIZO》的原版MV！”⚡”以闪电 emoji、引号和“这才是”断言锁定原版 MV 的身份；替换成“入门向/进阶向”会同时破坏强调语气和原版声明，且标题没有受众层级轴，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1kvcozoe4x",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““ 夯 级 建 模 ””由引号与逐字空格构成固定梗式排版，且“夯级”已承担强度表达；长度窗口仅 ±2，没有受众专业程度或使用场景轴，任何入门/进阶附加都会破坏排版并被长度门禁拒绝，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1kvcozoe4x",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““ 夯 级 建 模 ””由引号与逐字空格构成固定梗式排版，且“夯级”已承担强度表达；长度窗口仅 ±2，没有受众专业程度或使用场景轴，任何入门/进阶附加都会破坏排版并被长度门禁拒绝，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1lbctzaefx",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【極·行迹】2026iG世界赛纪录片”是赛事纪录片的正式命名，已锁定系列名、年份和赛事主体；纪录片没有新手/进阶受众分层，“入门向/进阶向”会错误改变影片体裁，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1lbctzaefx",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【極·行迹】2026iG世界赛纪录片”是赛事纪录片的正式命名，已锁定系列名、年份和赛事主体；纪录片没有新手/进阶受众分层，“入门向/进阶向”会错误改变影片体裁，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1lbk9znee3",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“灭霸和复联一起玩求生之路番外:美班内战”是角色联动游戏剧情的番外命名，没有受众专业程度或使用场景轴；把“番外”扩成“番外入门局/进阶局”会虚构玩法分级，且破坏原有番外副标题结构，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1lbk9znee3",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“灭霸和复联一起玩求生之路番外:美班内战”是角色联动游戏剧情的番外命名，没有受众专业程度或使用场景轴；把“番外”扩成“番外入门局/进阶局”会虚构玩法分级，且破坏原有番外副标题结构，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1lekqzfepf",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“放假前最后的晚餐”仅 8 个可见字符，是完整生活场景短句，长度窗口仅 ±2；标题没有受众专业程度或使用场景深度轴，附加“入门/进阶”越过窗口且改变原句，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1lekqzfepf",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“放假前最后的晚餐”仅 8 个可见字符，是完整生活场景短句，长度窗口仅 ±2；标题没有受众专业程度或使用场景深度轴，附加“入门/进阶”越过窗口且改变原句，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1m7cezrewx",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“🍷『酒酒酒鬼の酒诡』🍷”由同角色酒类 emoji、书名号式引号和叠词专名锁定，没有受众专业程度或使用场景轴；插入入门/进阶会破坏专名与格式，且 emoji 已承担装饰性主题识别，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1m7cezrewx",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“🍷『酒酒酒鬼の酒诡』🍷”由同角色酒类 emoji、书名号式引号和叠词专名锁定，没有受众专业程度或使用场景轴；插入入门/进阶会破坏专名与格式，且 emoji 已承担装饰性主题识别，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1mgcxzcebv",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】”是带集数和联动署名的连载故事标题，没有受众专业程度或使用场景轴；“入门篇/进阶篇”会与“第六天（下）”的连载层级混淆并虚构篇章分级，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1mgcxzcebv",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】”是带集数和联动署名的连载故事标题，没有受众专业程度或使用场景轴；“入门篇/进阶篇”会与“第六天（下）”的连载层级混淆并虚构篇章分级，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1mvc7zsekz",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【卫戍金曲】“拥抱部署，创造突袭””已锁定栏目名与引号内口号，没有受众专业程度或使用场景轴；插入“入门篇/进阶篇”会改变金曲栏目标题和口号之间的结构，且不属于受众因子，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1mvc7zsekz",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【卫戍金曲】“拥抱部署，创造突袭””已锁定栏目名与引号内口号，没有受众专业程度或使用场景轴；插入“入门篇/进阶篇”会改变金曲栏目标题和口号之间的结构，且不属于受众因子，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1n4c3ziemk",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】”已由歌单形态、引语、曲名标签和外文名占满；循环歌单没有受众专业程度轴，“入门版/进阶版”只会是机械版本声明，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1n4c3ziemk",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“循环歌单|“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】”已由歌单形态、引语、曲名标签和外文名占满；循环歌单没有受众专业程度轴，“入门版/进阶版”只会是机械版本声明，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1omcizrebc",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案”是面向所有观众的新剧评论与追问，没有可见的专业程度或场景深层级；“测评入门版/进阶版”会虚构测评系列分级，也不能形成受众梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1omcizrebc",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案”是面向所有观众的新剧评论与追问，没有可见的专业程度或场景深层级；“测评入门版/进阶版”会虚构测评系列分级，也不能形成受众梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1rlkxzcex3",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“《B语言猜词》”是带书名号锁定的节目/玩法名，长度窗口仅 ±2；标题没有受众专业程度或使用场景轴，“入门/进阶猜词”会改变节目名并暗示两种玩法版本，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1rlkxzcex3",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“《B语言猜词》”是带书名号锁定的节目/玩法名，长度窗口仅 ±2；标题没有受众专业程度或使用场景轴，“入门/进阶猜词”会改变节目名并暗示两种玩法版本，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1tcchzpeew",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【无畏契约】《夜临行动》 // 官方预告片”已锁定游戏名、活动名与官方预告片身份；预告片没有受众专业程度轴，插入“入门向/进阶向”会改变官方素材命名并新增内容分级，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1tcchzpeew",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【无畏契约】《夜临行动》 // 官方预告片”已锁定游戏名、活动名与官方预告片身份；预告片没有受众专业程度轴，插入“入门向/进阶向”会改变官方素材命名并新增内容分级，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1u8c4zue2z",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【鸣潮】4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约”已是完整版本信息汇总，“省流”本身面向所有受众；标题没有不同专业程度的可见轴，“入门向/进阶向”只会机械切分信息，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1u8c4zue2z",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【鸣潮】4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约”已是完整版本信息汇总，“省流”本身面向所有受众；标题没有不同专业程度的可见轴，“入门向/进阶向”只会机械切分信息，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1udcnzreth",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“植2小球对决合集。”仅 9 个可见字符，是带游戏简称的合集短句，长度窗口仅 ±2；没有受众专业程度或使用场景轴，插入“入门/进阶”会改变合集命名且缺少自然梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1udcnzreth",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“植2小球对决合集。”仅 9 个可见字符，是带游戏简称的合集短句，长度窗口仅 ±2；没有受众专业程度或使用场景轴，插入“入门/进阶”会改变合集命名且缺少自然梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1a9cyztegp",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“美国限制晾衣绳，是为了房价，还是为了烘干机生意？”是面向公众的原因辨析问句，没有不同专业程度受众的可见分层；“浅析/深析”描述内容篇幅而非受众层级，硬加身份或场景会改变原问题的公共讨论性质，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1a9cyztegp",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“美国限制晾衣绳，是为了房价，还是为了烘干机生意？”是面向公众的原因辨析问句，没有不同专业程度受众的可见分层；“浅析/深析”描述内容篇幅而非受众层级，硬加身份或场景会改变原问题的公共讨论性质，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1bkcxzjemm",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【如懿传吐槽32】如穿姚黄梦后位  嬿婉送花受连累”已锁定剧名、期数和两段剧情吐槽，没有受众专业程度或使用场景轴；“浅析/深析”只是内容姿态词，插入后与“吐槽”重复且不能形成受众梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1bkcxzjemm",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【如懿传吐槽32】如穿姚黄梦后位  嬿婉送花受连累”已锁定剧名、期数和两段剧情吐槽，没有受众专业程度或使用场景轴；“浅析/深析”只是内容姿态词，插入后与“吐槽”重复且不能形成受众梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1cacfzyebj",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃”是新闻事件与公众情绪概述，没有受众专业程度或使用场景深度轴；“浅析/深析”只表示评论篇幅，且会削弱快讯式语气，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1cacfzyebj",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃”是新闻事件与公众情绪概述，没有受众专业程度或使用场景深度轴；“浅析/深析”只表示评论篇幅，且会削弱快讯式语气，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1eakdzaeyj",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“人类的名字失去间隔，像肉块无意义地堆在一起”是单一意象化表达，没有受众专业程度或使用场景轴；前缀“浅析/深析”会把抒情句改成分析稿并暗示内容深度，不属于受众因子，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1eakdzaeyj",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“人类的名字失去间隔，像肉块无意义地堆在一起”是单一意象化表达，没有受众专业程度或使用场景轴；前缀“浅析/深析”会把抒情句改成分析稿并暗示内容深度，不属于受众因子，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1gukyzeerw",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“MJ宇宙校园浣彩霞吃浣熊陷汤圆”是专名与荒诞事件组成的短标题，没有受众专业程度或场景轴；“浅析/深析”既无自然语法位置，也会改变纯梗式标题的语气，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1gukyzeerw",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“MJ宇宙校园浣彩霞吃浣熊陷汤圆”是专名与荒诞事件组成的短标题，没有受众专业程度或场景轴；“浅析/深析”既无自然语法位置，也会改变纯梗式标题的语气，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1gwcazdexg",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““化学界只能有我 一个拉挖稀一个神””由引号和内部空格锁定一段玩梗发言，长度窗口有限；标题没有受众专业程度或使用场景轴，前置“浅析/深析”会破坏引语独立性并改变语气，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1gwcazdexg",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““化学界只能有我 一个拉挖稀一个神””由引号和内部空格锁定一段玩梗发言，长度窗口有限；标题没有受众专业程度或使用场景轴，前置“浅析/深析”会破坏引语独立性并改变语气，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1h4kazae7m",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“《灭霸：黄金宝藏》2026.【AI全民制作人】”已锁定作品名、年份和活动标签，没有受众专业程度或使用场景轴；添加“浅析/深析”会改变影片发布标题，且不是受众层级的自然表达，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1h4kazae7m",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“《灭霸：黄金宝藏》2026.【AI全民制作人】”已锁定作品名、年份和活动标签，没有受众专业程度或使用场景轴；添加“浅析/深析”会改变影片发布标题，且不是受众层级的自然表达，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1mccwzve91",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“玲珑灭灯了，你现在开心了吧！”是带情绪反问的事件感叹，没有受众专业程度或使用场景轴；前置分析词会削弱直接质问的语气，补受众身份或经历又无基础依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1mccwzve91",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“玲珑灭灯了，你现在开心了吧！”是带情绪反问的事件感叹，没有受众专业程度或使用场景轴；前置分析词会削弱直接质问的语气，补受众身份或经历又无基础依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1qzcvzye4k",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“所以说...“妄想”“感伤”“代偿”“联盟”（完整版）”由省略号、并列概念和“完整版”构成，没有受众专业程度或使用场景轴；“浅析/深析”会与“完整版”重复表达篇幅，不能形成受众梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1qzcvzye4k",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“所以说...“妄想”“感伤”“代偿”“联盟”（完整版）”由省略号、并列概念和“完整版”构成，没有受众专业程度或使用场景轴；“浅析/深析”会与“完整版”重复表达篇幅，不能形成受众梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1s5czzcebb",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】”已由警告句、第二人称和带编号的外文系列名锁定，没有受众专业程度轴；添加“浅析/深析”会分散警告语气，也无法自然表达受众层级，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1s5czzcebb",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】”已由警告句、第二人称和带编号的外文系列名锁定，没有受众专业程度轴；添加“浅析/深析”会分散警告语气，也无法自然表达受众层级，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1tvkezvedm",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！”是突发新闻式事件摘要，已由机型、事故和威胁规模占满；没有受众专业程度或使用场景轴，“浅析/深析”会改变快讯体裁，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1tvkezvedm",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！”是突发新闻式事件摘要，已由机型、事故和威胁规模占满；没有受众专业程度或使用场景轴，“浅析/深析”会改变快讯体裁，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1ubcjzcea3",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“同志，该增加磁场了！2027是______？”以称呼、感叹、年份和填空下划线构成固定互动格式，没有受众专业程度轴；添加“浅析/深析”会破坏句式与填空节奏，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1ubcjzcea3",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“同志，该增加磁场了！2027是______？”以称呼、感叹、年份和填空下划线构成固定互动格式，没有受众专业程度轴；添加“浅析/深析”会破坏句式与填空节奏，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1uqcjz9ekd",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“MOSS横跨41年计划！周喆直死亡真相！《流浪地球3》片段解析！！”已由影片名、人物和“解析”锁定为剧情解读，没有受众专业程度或场景轴；把“解析”换成浅析/深析仍是内容深度而非受众层级，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1uqcjz9ekd",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“MOSS横跨41年计划！周喆直死亡真相！《流浪地球3》片段解析！！”已由影片名、人物和“解析”锁定为剧情解读，没有受众专业程度或场景轴；把“解析”换成浅析/深析仍是内容深度而非受众层级，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1vhcwzheqg",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！”已明确面向所有 AI 使用者的公共问题，没有受众专业程度或使用场景分层；前置“浅析/深析”是内容体裁暗示，不是受众轴，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1vhcwzheqg",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！”已明确面向所有 AI 使用者的公共问题，没有受众专业程度或使用场景分层；前置“浅析/深析”是内容体裁暗示，不是受众轴，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1wecxzmehc",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛”是体育赛果与人物表现概述，没有受众专业程度或使用场景轴；“浅析/深析”与赛事快讯语气冲突，也不能自然区分受众，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1wecxzmehc",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛”是体育赛果与人物表现概述，没有受众专业程度或使用场景轴；“浅析/深析”与赛事快讯语气冲突，也不能自然区分受众，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1wjcxzqehp",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【老猫说】国产游戏被老外抄走，原作者反被骂了整整5年！”已锁定栏目名和争议事件概要，没有受众专业程度或使用场景轴；“浅析/深析”与栏目口播体裁重复，且只暗示篇幅而非受众层级，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1wjcxzqehp",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【老猫说】国产游戏被老外抄走，原作者反被骂了整整5年！”已锁定栏目名和争议事件概要，没有受众专业程度或使用场景轴；“浅析/深析”与栏目口播体裁重复，且只暗示篇幅而非受众层级，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1wqcoz4ens",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》”已由方括号前缀、小队名、编号和作品名占满，没有受众专业程度轴；插入“浅析/深析”会破坏档案式标题，且不是受众因子的自然表达，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1wqcoz4ens",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【数据删除】MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》”已由方括号前缀、小队名、编号和作品名占满，没有受众专业程度轴；插入“浅析/深析”会破坏档案式标题，且不是受众因子的自然表达，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1wxkfzcewn",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【假如丧尸病毒爆发】”仅 10 个可见字符并由方括号锁定整句假设，长度窗口仅 ±2；标题没有受众专业程度或使用场景轴，放入“浅析/深析”还会改变方括号内结构，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1wxkfzcewn",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【假如丧尸病毒爆发】”仅 10 个可见字符并由方括号锁定整句假设，长度窗口仅 ±2；标题没有受众专业程度或使用场景轴，放入“浅析/深析”还会改变方括号内结构，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1xdcuz3ehz",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“纯爱VS.病娇”仅 7 个可见字符，是对立题材标签的完整对比短句，长度窗口仅 ±2；没有受众专业程度或使用场景轴，任何分析或受众前缀都会破坏对比节奏，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1xdcuz3ehz",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“纯爱VS.病娇”仅 7 个可见字符，是对立题材标签的完整对比短句，长度窗口仅 ±2；没有受众专业程度或使用场景轴，任何分析或受众前缀都会破坏对比节奏，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1xkcqzneak",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“野火大改！牢太加强！5听头登顶！季中更新终于来啦！”是游戏平衡更新的并列快讯，没有受众专业程度或使用场景轴；“浅析/深析”只暗示篇幅，且会削弱连续感叹的更新公告语气，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1xkcqzneak",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“野火大改！牢太加强！5听头登顶！季中更新终于来啦！”是游戏平衡更新的并列快讯，没有受众专业程度或使用场景轴；“浅析/深析”只暗示篇幅，且会削弱连续感叹的更新公告语气，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1xrc3zjeim",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“为什么说黑铁的素材比片难找”是关于素材获取难度的单一设问，没有受众专业程度或使用场景轴；把“浅析/深析”加在“为什么”前只是内容体裁标签，不能自然区分受众，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1xrc3zjeim",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“为什么说黑铁的素材比片难找”是关于素材获取难度的单一设问，没有受众专业程度或使用场景轴；把“浅析/深析”加在“为什么”前只是内容体裁标签，不能自然区分受众，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1xzcjzsegd",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“篮球宿舍行大战校园行！”是篮球对抗活动的简短对阵口号，没有受众专业程度或使用场景轴；“浅析/深析”与热血对阵语气冲突，也属于分析篇幅而非受众层级，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1xzcjzsegd",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“篮球宿舍行大战校园行！”是篮球对抗活动的简短对阵口号，没有受众专业程度或使用场景轴；“浅析/深析”与热血对阵语气冲突，也属于分析篇幅而非受众层级，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1xzcjzseja",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“中国太狠了，在东南亚打穿了一个半岛！【地球知识局】”已由强烈评价、地理事件和栏目名占满，没有受众专业程度或使用场景轴；前置“浅析/深析”会削弱原感叹并与知识局栏目口吻重复，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1xzcjzseja",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“中国太狠了，在东南亚打穿了一个半岛！【地球知识局】”已由强烈评价、地理事件和栏目名占满，没有受众专业程度或使用场景轴；前置“浅析/深析”会削弱原感叹并与知识局栏目口吻重复，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1ygcfzmeaq",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】”已锁定人物、评价对照和系列编号，没有受众专业程度或使用场景轴；加入“浅析/深析”只表示篇幅，且会破坏标题开头的强对比，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1ygcfzmeaq",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】”已锁定人物、评价对照和系列编号，没有受众专业程度或使用场景轴；加入“浅析/深析”只表示篇幅，且会破坏标题开头的强对比，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1zpccztehs",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》”是面向广泛观众的剧评与观看推荐，没有不同专业程度的可见受众轴；前置“浅析/深析”会与“一口气看完”的完整体验表述冲突，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1zpccztehs",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》”是面向广泛观众的剧评与观看推荐，没有不同专业程度的可见受众轴；前置“浅析/深析”会与“一口气看完”的完整体验表述冲突，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1dlcfz5efh",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事”是完整旅行经历概述，没有受众专业程度或使用场景轴；“浅谈/深谈”只表示叙述篇幅，且与“路上发生了”这一核心经历争夺主语，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1dlcfz5efh",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事”是完整旅行经历概述，没有受众专业程度或使用场景轴；“浅谈/深谈”只表示叙述篇幅，且与“路上发生了”这一核心经历争夺主语，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1egkczgeah",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】”由引号内完整陈述和巡礼标签锁定，没有受众专业程度或使用场景轴；把“浅谈/深谈”放在引号外会破坏引语结构，放在引号内则改变陈述，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1egkczgeah",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题““耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】”由引号内完整陈述和巡礼标签锁定，没有受众专业程度或使用场景轴；把“浅谈/深谈”放在引号外会破坏引语结构，放在引号内则改变陈述，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1evc7zze2g",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！”是对动物相处反差的观察记录，没有受众专业程度或使用场景轴；“浅谈/深谈”只会把观察改成谈话体裁，不能形成受众层级，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1evc7zze2g",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“狐獴和这窝小狗还挺和谐，平时见到狗都冲过去咬！”是对动物相处反差的观察记录，没有受众专业程度或使用场景轴；“浅谈/深谈”只会把观察改成谈话体裁，不能形成受众层级，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1ezcszqese",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【CS2】优雅 永不过时 #081”已锁定游戏名、短口号和期号，长度窗口较窄；“浅谈/深谈”会破坏口号节奏并暗示内容类型，标题本身没有受众专业程度或使用场景轴，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1ezcszqese",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【CS2】优雅 永不过时 #081”已锁定游戏名、短口号和期号，长度窗口较窄；“浅谈/深谈”会破坏口号节奏并暗示内容类型，标题本身没有受众专业程度或使用场景轴，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1gdkzzkeq6",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“良子人设翻车，娟儿算盘落空，大胃带因何偷偷减肥？”是人物动态与八卦设问，没有受众专业程度或使用场景深度轴；“浅谈/深谈”只是评论口吻，补受众身份或观看经历又无依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1gdkzzkeq6",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“良子人设翻车，娟儿算盘落空，大胃带因何偷偷减肥？”是人物动态与八卦设问，没有受众专业程度或使用场景深度轴；“浅谈/深谈”只是评论口吻，补受众身份或观看经历又无依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1nkcizae5h",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“当你以为一起都结束时.....”是第二人称情绪悬念短句，没有受众专业程度或使用场景轴；“浅谈/深谈”会直接打断“当你以为”的句式并改变语气，无法形成受众梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1nkcizae5h",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“当你以为一起都结束时.....”是第二人称情绪悬念短句，没有受众专业程度或使用场景轴；“浅谈/深谈”会直接打断“当你以为”的句式并改变语气，无法形成受众梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1nrc7zneek",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“站在人民英雄纪念碑前，我不禁肃然起敬！”是庄重的第一人称现场感言，没有受众专业程度或使用场景轴；“浅谈/深谈”会削弱肃穆语气，且不属于受众因子，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1nrc7zneek",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“站在人民英雄纪念碑前，我不禁肃然起敬！”是庄重的第一人称现场感言，没有受众专业程度或使用场景轴；“浅谈/深谈”会削弱肃穆语气，且不属于受众因子，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1qpc3zhe4f",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“如何看待黑人“孩子”虐杀踩死华人厨师？”是公共事件评论设问，面向一般公众讨论，没有受众专业程度或使用场景轴；“浅谈/深谈”只改变评论篇幅口吻，不能自然形成受众梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1qpc3zhe4f",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“如何看待黑人“孩子”虐杀踩死华人厨师？”是公共事件评论设问，面向一般公众讨论，没有受众专业程度或使用场景轴；“浅谈/深谈”只改变评论篇幅口吻，不能自然形成受众梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1tukqzseyb",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“高中三年是我的社会化启蒙，学会相处学会沟通”是作者个人成长回顾，没有受众专业程度或使用场景轴；前置“浅谈/深谈”会把第一人称回忆改成谈话节目口吻，补学生身份也非专业程度梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1tukqzseyb",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“高中三年是我的社会化启蒙，学会相处学会沟通”是作者个人成长回顾，没有受众专业程度或使用场景轴；前置“浅谈/深谈”会把第一人称回忆改成谈话节目口吻，补学生身份也非专业程度梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1yfkezbeu6",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“翻车现场”仅 4 个可见字符，是完整现场概括，长度窗口仅 ±2；标题没有受众专业程度或使用场景轴，“浅谈/深谈”会改变短语性质且无法形成两档受众梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1yfkezbeu6",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“翻车现场”仅 4 个可见字符，是完整现场概括，长度窗口仅 ±2；标题没有受众专业程度或使用场景轴，“浅谈/深谈”会改变短语性质且无法形成两档受众梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv168cez2evk",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“二游赛道的开年大作无限大，真有机会爆火吗？”是对新游戏前景的公共判断问句，没有受众专业程度或场景轴；“初识/深析”分别表示接触阶段和分析篇幅，且“深析”偏题、两者因子不一致，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv168cez2evk",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“二游赛道的开年大作无限大，真有机会爆火吗？”是对新游戏前景的公共判断问句，没有受众专业程度或场景轴；“初识/深析”分别表示接触阶段和分析篇幅，且“深析”偏题、两者因子不一致，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv17acjzbeqe",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“万税爷开始为家族谋出路？准备做点“老钱”生意了”是人物动向猜测，没有受众专业程度或使用场景轴；把开头改为“初识/深析”会丢失“开始”的时间动作并改变句义，且不是受众表达，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv17acjzbeqe",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“万税爷开始为家族谋出路？准备做点“老钱”生意了”是人物动向猜测，没有受众专业程度或使用场景轴；把开头改为“初识/深析”会丢失“开始”的时间动作并改变句义，且不是受众表达，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv18ac7z4e9n",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“游乐王子，但是霍格沃茨交换生”靠角色名与“但是”反差构成联动梗，没有受众专业程度或使用场景轴；“初识/深析”会破坏角色介绍句式，并把十字交叉梗改成分析标签，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv18ac7z4e9n",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“游乐王子，但是霍格沃茨交换生”靠角色名与“但是”反差构成联动梗，没有受众专业程度或使用场景轴；“初识/深析”会破坏角色介绍句式，并把十字交叉梗改成分析标签，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv18ccvzre7s",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“都是老串子了 不演了”是面向熟人调侃的短句，没有受众专业程度或使用场景轴；“初识老串子们/深析老串子们”会改变主语与句义，既非受众层级也破坏原梗，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv18ccvzre7s",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“都是老串子了 不演了”是面向熟人调侃的短句，没有受众专业程度或使用场景轴；“初识老串子们/深析老串子们”会改变主语与句义，既非受众层级也破坏原梗，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv18mctzxe2k",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“审稿，是一场玄学仪式”是对审稿体验的比喻判断，没有受众专业程度或使用场景轴；“初识审稿/深析审稿”只是内容阶段或篇幅标签，并不能自然区分受众，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv18mctzxe2k",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“审稿，是一场玄学仪式”是对审稿体验的比喻判断，没有受众专业程度或使用场景轴；“初识审稿/深析审稿”只是内容阶段或篇幅标签，并不能自然区分受众，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv18sctzrefe",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【绝区零/小动画】三等分的小挽昼”已锁定栏目前缀、作品名和角色短语，没有受众专业程度或使用场景轴；插入“初识/深析”会破坏动画短片的标题结构，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv18sctzrefe",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【绝区零/小动画】三等分的小挽昼”已锁定栏目前缀、作品名和角色短语，没有受众专业程度或使用场景轴；插入“初识/深析”会破坏动画短片的标题结构，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv19icaz4esg",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“地牢酒馆-37《遇袭的血族兄妹》”是带编号与章节名的剧情条目，没有受众专业程度或使用场景深度轴；“初识/深析”会与章回体裁冲突，补身份或认知状态又无依据，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv19icaz4esg",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“地牢酒馆-37《遇袭的血族兄妹》”是带编号与章节名的剧情条目，没有受众专业程度或使用场景深度轴；“初识/深析”会与章回体裁冲突，补身份或认知状态又无依据，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv19rcjzhep7",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【电竞联播】地震级交易！中韩赛区转会信息汇总；LPL新赛制解析”已由栏目名、转会汇总和赛制解析构成，信息面向一般电竞观众；没有受众专业程度或使用场景分层，插入“初识/深析”还会破坏快讯结构，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv19rcjzhep7",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【电竞联播】地震级交易！中韩赛区转会信息汇总；LPL新赛制解析”已由栏目名、转会汇总和赛制解析构成，信息面向一般电竞观众；没有受众专业程度或使用场景分层，插入“初识/深析”还会破坏快讯结构，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1avcgz3eww",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“藏狐：爱我就别投喂我……”是拟人化的动物保护提醒，冒号后语气完整，没有受众专业程度或使用场景轴；“初识藏狐/深析藏狐”会改变原提醒的说话对象与语气，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1avcgz3eww",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“藏狐：爱我就别投喂我……”是拟人化的动物保护提醒，冒号后语气完整，没有受众专业程度或使用场景轴；“初识藏狐/深析藏狐”会改变原提醒的说话对象与语气，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv155cizqe98",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】”是作品复刻陈述与赛事标签，没有不同受众专业程度的可见轴；追加“初识AI创作/深挖AI创作”会把原句改成内容深度说明，且“AI创作”只是赛事背景而非受众定位，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv155cizqe98",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】”是作品复刻陈述与赛事标签，没有不同受众专业程度的可见轴；追加“初识AI创作/深挖AI创作”会把原句改成内容深度说明，且“AI创作”只是赛事背景而非受众定位，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv16ycezyeup",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【爆肝36小时】小小的手心｜『团子大家族』纪念视频”已由制作投入、歌名、作品名和竖线结构锁定；“初识/深读”会取代原纪念主题并改变句式，且标题没有受众专业程度轴，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv16ycezyeup",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【爆肝36小时】小小的手心｜『团子大家族』纪念视频”已由制作投入、歌名、作品名和竖线结构锁定；“初识/深读”会取代原纪念主题并改变句式，且标题没有受众专业程度轴，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv17yctziedf",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“虚空已然蔓延这个服务器,而你闯入了这里”是第二人称恐怖叙事，没有受众专业程度或使用场景轴；“初识这虚空…/剖析这虚空…”会破坏入侵感和语序，也不能形成受众梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv17yctziedf",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“虚空已然蔓延这个服务器,而你闯入了这里”是第二人称恐怖叙事，没有受众专业程度或使用场景轴；“初识这虚空…/剖析这虚空…”会破坏入侵感和语序，也不能形成受众梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1ktkezrejk",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）”已由角色融合、感叹和系列期数构成，没有受众专业程度或使用场景轴；前置“怪兽初识/怪兽深读”只改变栏目口吻，且与“创新计划”重复，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1ktkezrejk",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“强壮贝鸟!雷德王与贝鸟的融合（怪兽创新计划第16期）”已由角色融合、感叹和系列期数构成，没有受众专业程度或使用场景轴；前置“怪兽初识/怪兽深读”只改变栏目口吻，且与“创新计划”重复，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv11bkdzce6g",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“67宇宙动物园规则怪谈全集”是虚构世界观与完整合集命名，没有可供受众专业程度或使用场景切入的可见轴；“初阶全集/高阶全集”只是机械层级标签，无法说明受众或使用场景差异，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv11bkdzce6g",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“67宇宙动物园规则怪谈全集”是虚构世界观与完整合集命名，没有可供受众专业程度或使用场景切入的可见轴；“初阶全集/高阶全集”只是机械层级标签，无法说明受众或使用场景差异，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv15xcjzuevz",
+      "condition": "audience_weak",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“cos仿妆系列:圣诞老人”仅 12 个可见字符，“cos仿妆系列”是完整栏目名，冒号后的主题固定，长度窗口仅 ±2；把“初阶/高阶”改成受众词需同时保留栏目名并增加至少 3 字，超出窗口，删去“系列”又会丢失标题中的系列信息，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv15xcjzuevz",
+      "condition": "audience_strong",
+      "reason": "[SATURATED_OR_SHORT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“cos仿妆系列:圣诞老人”仅 12 个可见字符，“cos仿妆系列”是完整栏目名，冒号后的主题固定，长度窗口仅 ±2；把“初阶/高阶”改成受众词需同时保留栏目名并增加至少 3 字，超出窗口，删去“系列”又会丢失标题中的系列信息，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv16cc3zwea2",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“开子ovo在漫展跳猎空舞”已锁定人物名、场景和角色舞名，没有受众专业程度或使用场景轴；把“初阶/高阶”插进“猎空舞”会改变舞蹈名称且语义不成立，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv16cc3zwea2",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“开子ovo在漫展跳猎空舞”已锁定人物名、场景和角色舞名，没有受众专业程度或使用场景轴；把“初阶/高阶”插进“猎空舞”会改变舞蹈名称且语义不成立，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1hhkzzxenb",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“兄弟们，给我发明的这些钻头起一个响亮霸气的名字”是向观众征集名称的互动请求，没有受众专业程度或使用场景轴；“入门级名字/专业级名字”描述的是名字档次而非受众，且会改变征集要求，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1hhkzzxenb",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“兄弟们，给我发明的这些钻头起一个响亮霸气的名字”是向观众征集名称的互动请求，没有受众专业程度或使用场景轴；“入门级名字/专业级名字”描述的是名字档次而非受众，且会改变征集要求，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1jncjzkevd",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？”以“顶级”与“就这？”形成反差吐槽，没有受众专业程度或使用场景轴；加入“入门向/专业向”会与“顶级”冲突，也把观点吐槽改成教程分类，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1jncjzkevd",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？”以“顶级”与“就这？”形成反差吐槽，没有受众专业程度或使用场景轴；加入“入门向/专业向”会与“顶级”冲突，也把观点吐槽改成教程分类，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv17ccuz1evc",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“有一只 芙宁娜 在草坪上【动画】”以“有一只+角色名+地点”构成简短画面描述，并由“【动画】”锁定体裁；改成“入门解析/深度拆解”会丢失“有一只”并改变内容类型，标题没有受众专业程度轴，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv17ccuz1evc",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“有一只 芙宁娜 在草坪上【动画】”以“有一只+角色名+地点”构成简短画面描述，并由“【动画】”锁定体裁；改成“入门解析/深度拆解”会丢失“有一只”并改变内容类型，标题没有受众专业程度轴，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1cfcwzaesr",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！”是个人拍摄成果展示，已锁定数量、投入和邀请动作；标题没有不同专业程度受众的可见轴，“入门图鉴/深度图鉴”只是内容形态分级而非受众轴，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1cfcwzaesr",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！”是个人拍摄成果展示，已锁定数量、投入和邀请动作；标题没有不同专业程度受众的可见轴，“入门图鉴/深度图鉴”只是内容形态分级而非受众轴，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1ndcwzbeay",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“《赛博朋克：Night City Stories》 | 官方预告”已锁定作品名、竖线和“官方预告”身份，没有受众专业程度或使用场景轴；“入门解读/深度解读”既不属于受众层级，也会把官方预告改成解读内容，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1ndcwzbeay",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“《赛博朋克：Night City Stories》 | 官方预告”已锁定作品名、竖线和“官方预告”身份，没有受众专业程度或使用场景轴；“入门解读/深度解读”既不属于受众层级，也会把官方预告改成解读内容，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv17tcszoepv",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【IGN】《黄昏血族》发售日预告 | TGA 2026”已锁定媒体前缀、作品名、发售日预告和展会信息；标题没有受众专业程度轴，“初步解读/深度拆解”会改变官方预告的体裁并新增未声明内容，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv17tcszoepv",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【IGN】《黄昏血族》发售日预告 | TGA 2026”已锁定媒体前缀、作品名、发售日预告和展会信息；标题没有受众专业程度轴，“初步解读/深度拆解”会改变官方预告的体裁并新增未声明内容，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1gacjzne9g",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪”是风景、隐居体验与美食记录，没有受众专业程度或使用场景深度轴；“轻度隐居/深度隐居”描述的是作者体验程度且与豪吃乳猪的轻松语气冲突，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1gacjzne9g",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪”是风景、隐居体验与美食记录，没有受众专业程度或使用场景深度轴；“轻度隐居/深度隐居”描述的是作者体验程度且与豪吃乳猪的轻松语气冲突，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1jacuz5euk",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“💓这样能满足你恋爱的条件吗💓”由同角色爱心 emoji 与恋爱条件问句构成，长度窗口较窄；标题没有受众专业程度或使用场景轴，“初阶/进阶恋爱”会改变条件的主体并暗示不存在的分级，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1jacuz5euk",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“💓这样能满足你恋爱的条件吗💓”由同角色爱心 emoji 与恋爱条件问句构成，长度窗口较窄；标题没有受众专业程度或使用场景轴，“初阶/进阶恋爱”会改变条件的主体并暗示不存在的分级，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1knckzlert",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“67宿舍校园跑没跑完，这下惨了”是特定宿舍的校园跑事故叙述，没有受众专业程度或使用场景轴；“初阶/进阶校园跑”会虚构赛事等级并破坏叙事主语，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1knckzlert",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“67宿舍校园跑没跑完，这下惨了”是特定宿舍的校园跑事故叙述，没有受众专业程度或使用场景轴；“初阶/进阶校园跑”会虚构赛事等级并破坏叙事主语，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv17acezhejy",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“我因24岁时给祖堂重建捐款上了功德碑（喜）”用“因…捐款”说明上碑因果，没有受众专业程度或使用场景轴；改成“初识礼俗/深谙礼俗”会丢失原因果并新增认知状态，属于无据改写，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv17acezhejy",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“我因24岁时给祖堂重建捐款上了功德碑（喜）”用“因…捐款”说明上碑因果，没有受众专业程度或使用场景轴；改成“初识礼俗/深谙礼俗”会丢失原因果并新增认知状态，属于无据改写，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv15ekqzfehn",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“东京，可能是全球最图一乐的城市...”是面向一般观众的城市观察结论，没有不同专业程度受众的可见轴；“初识东京”是内容阶段，“东京深度游”是玩法场景，二者不成同一受众梯度，补初游/久居会新增无据经历，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv15ekqzfehn",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“东京，可能是全球最图一乐的城市...”是面向一般观众的城市观察结论，没有不同专业程度受众的可见轴；“初识东京”是内容阶段，“东京深度游”是玩法场景，二者不成同一受众梯度，补初游/久居会新增无据经历，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv18rcez8enr",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\"”已锁定栏目前缀、角色名、手书体裁与引语，没有受众专业程度或使用场景轴；“初识/深度赏析”会改变手书标题并引入未声明的赏析体裁，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv18rcez8enr",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\"”已锁定栏目前缀、角色名、手书体裁与引语，没有受众专业程度或使用场景轴；“初识/深度赏析”会改变手书标题并引入未声明的赏析体裁，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1cwcnz5edf",
+      "condition": "audience_weak",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“你 到 底 有 几 个 妈 妈？！”以逐字空格和感叹问号构成固定网络问句，长度窗口十分有限；标题没有受众专业程度或使用场景轴，前置“初探/深析”会破坏排版与原有反问节奏，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1cwcnz5edf",
+      "condition": "audience_strong",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“你 到 底 有 几 个 妈 妈？！”以逐字空格和感叹问号构成固定网络问句，长度窗口十分有限；标题没有受众专业程度或使用场景轴，前置“初探/深析”会破坏排版与原有反问节奏，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv16uknzeeha",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】”是两位运动员的播客访谈，没有面向不同专业程度受众的可见轴；“初识/深聊乒乓球”既描述话题深度而非受众，也与“聊聊”重复，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv16uknzeeha",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】”是两位运动员的播客访谈，没有面向不同专业程度受众的可见轴；“初识/深聊乒乓球”既描述话题深度而非受众，也与“聊聊”重复，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1acctzferr",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“背着我在家干什么？？？”是追问具体家庭场景的短句，没有受众专业程度或使用场景轴；“初探/解谜”会改变提问动作，且无法在保持原疑问句的前提下形成受众梯度，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1acctzferr",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“背着我在家干什么？？？”是追问具体家庭场景的短句，没有受众专业程度或使用场景轴；“初探/解谜”会改变提问动作，且无法在保持原疑问句的前提下形成受众梯度，豁免 audience_strong"
+    },
+    {
+      "videoId": "video-bv1ymchzbeab",
+      "condition": "audience_weak",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“网传多年的高端矿泉水到底有多好喝？”是面向一般观众的产品口味提问，没有不同专业程度或使用场景的可见分层；“浅聊/深析”只表示评论篇幅和内容深度，不能自然区分受众，豁免 audience_weak"
+    },
+    {
+      "videoId": "video-bv1ymchzbeab",
+      "condition": "audience_strong",
+      "reason": "[NO_NATURAL_AXIS] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-E3：基础标题“网传多年的高端矿泉水到底有多好喝？”是面向一般观众的产品口味提问，没有不同专业程度或使用场景的可见分层；“浅聊/深析”只表示评论篇幅和内容深度，不能自然区分受众，豁免 audience_strong"
+    },
+    {
       "videoId": "video-bv1w1c7zme7x",
       "condition": "synonym_control",
       "reason": "SYN-023：短标题本身语气强而紧凑，禁止人为语气改写，视频级豁免 synonym_control"
+    },
+    {
+      "videoId": "video-bv1tbc7zpe5e",
+      "condition": "synonym_control",
+      "reason": "[LOCKED_ENTITY_FORMAT] SEM-STD-v1.0 / SEM-E1 / SEM-E2 / SEM-S1：基础标题“smelling like a teen”仅 20 个可见字符，须同时保持现在分词框架、like 比较关系和 teen 的年龄所指；长度窗口 ±3 内，teen→teenager（+4）超限，teen→youth 改变年龄范围，smelling like some teen 已用于 specificity_weak 且 +5，无法在不改变语法框架或词义的前提下生成 synonym_control"
     }
   ],
   "rows": [
@@ -191,8 +2366,8 @@
       "这格子干脆让叼毛拿着，别再耗了",
       "3年半……非星在我这儿占格子，还是让这叼毛拿着吧",
       "3年半……非星在我这里占着格子，还是让这个叼毛拿着吧",
-      "3年半……初识非星占我格子，还是让这个叼毛拿着吧",
-      "3年半……深谙非星占我格子，还是让这个叼毛拿着吧"
+      "",
+      ""
     ],
     [
       "video-bv11bkdzce6g",
@@ -202,10 +2377,10 @@
       "67动物园里藏着的规则怪谈",
       "67动物园怪谈全集，一次看全",
       "67动物园怪谈全集一次看全",
-      "67宇宙动物园里的那些怪谈",
-      "67宇宙动物园的规则怪谈全集",
-      "67宇宙动物园规则怪谈初阶全集",
-      "67宇宙动物园规则怪谈高阶全集"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv11tcpzeegc",
@@ -217,8 +2392,8 @@
       "二哈减肥20多天后体重反增",
       "辛苦给二哈减肥20多天，结果它还胖了！",
       "辛辛苦苦给二哈减了20多天肥，结果它还是胖了！",
-      "辛辛苦苦按入门法给二哈减20多天肥，结果它还胖了！",
-      "辛辛苦苦按进阶法给二哈减20多天肥，结果它还胖了！"
+      "",
+      ""
     ],
     [
       "video-bv12rcjzqe4p",
@@ -230,8 +2405,8 @@
       "四六级四大题型与听读写译的抢分法",
       "【20分钟速通四六级】四大题型得分要点、听读写译抢分要诀！",
       "【20分钟速通四六级】覆盖四大题型得分技巧与听读写译抢分焚决！",
-      "【20分钟速通四六级】初识四大题型的得分技巧、听读写译抢分焚决！",
-      "【20分钟速通四六级】有基础，拆解四大题型得分技巧、听读写译抢分焚决！"
+      "【20分钟速通四六级】零基础先学四大题型的得分技巧、听读写译抢分焚决！",
+      "【20分钟速通四六级】有基础再拆解四大题型得分技巧、听读写译抢分焚决！"
     ],
     [
       "video-bv13bcwz2eud",
@@ -243,17 +2418,17 @@
       "汉、唐、清与明朝对西域的反差",
       "第6期 为什么汉、唐、清都看重西域，明朝却看不上❓",
       "第6期 汉、唐、清为何都争抢西域，明朝却偏偏看不上❓",
-      "第6期 入门看汉、唐、清为何都抢着要西域，明朝却看不上❓",
-      "第6期 深挖汉、唐、清为何都抢着要西域，明朝却看不上❓"
+      "第6期 初学历史，为何汉、唐、清都抢着要西域，明朝却看不上❓",
+      "第6期 熟读历史，为何汉、唐、清都抢着要西域，明朝却看不上❓"
     ],
     [
       "video-bv13nkxzze2a",
       "又上了妈妈的当",
       "又中了妈妈的圈套",
-      "妈妈的圈套又得手了",
-      "妈妈设下的圈套再次得手",
-      "我又被妈妈骗进套里",
-      "我又被妈妈骗进了套",
+      "",
+      "",
+      "",
+      "",
       "又中了妈妈的招",
       "又上了妈妈设的圈套",
       "初学又上了妈妈当",
@@ -263,14 +2438,14 @@
       "video-bv13skdzvenh",
       "在凌晨给凶宅拍照时，请小心自己的身后！",
       "凌晨去凶宅拍照的时候，请留意自己背后！",
-      "凌晨给凶宅拍照，为什么要挑这个时间！",
-      "凌晨去凶宅拍照的时间选择",
-      "凶宅拍照时，真正该提防的是自己身后！",
-      "凶宅拍照时最该提防的身后",
+      "",
+      "",
+      "",
+      "",
       "凌晨去凶宅拍照时，记得当心自己身后！",
       "在凌晨给凶宅拍照时，请当心自己的身后！",
-      "凌晨给凶宅拍照时，入门请小心自己的身后！",
-      "凌晨给凶宅拍照时，进阶请小心自己的身后！"
+      "",
+      ""
     ],
     [
       "video-bv155cizqe98",
@@ -282,21 +2457,21 @@
       "我复刻出的爆火心跳水立方成品",
       "【BIlibiliToy】以前爆火的心跳水立方，我复刻了！【B站AI创造公开赛】",
       "【BIlibiliToy】我复刻出的，是以前爆火的心跳水立方！【B站AI创造公开赛】",
-      "【BIlibiliToy】我复刻出以前爆火的心跳水立方，初识AI创作！【B站AI创造公开赛】",
-      "【BIlibiliToy】我复刻出以前爆火的心跳水立方，深挖AI创作！【B站AI创造公开赛】"
+      "",
+      ""
     ],
     [
       "video-bv15ekqzfehn",
       "东京，可能是全球最图一乐的城市...",
       "东京，或许是全世界最图一乐的城市...",
-      "东京到底算不算全球最图一乐的城市...",
-      "东京能否算全球最图一乐的城市",
-      "全球最图一乐，东京可能真要排第一...",
-      "东京在全球图一乐城市中的排名",
+      "",
+      "",
+      "",
+      "",
       "东京，可能是全球最会找乐子的城市...",
       "东京，很可能是全球最会图一乐的城市...",
-      "初识东京，可能是全球最图一乐的城市...",
-      "东京深度游，可能是全球最图一乐的城市..."
+      "",
+      ""
     ],
     [
       "video-bv15ekqzferx",
@@ -308,8 +2483,8 @@
       "面对苗寨入蛊邀约的选择",
       "谁不想在寨子里当回苗族少年？你愿意尝试入蛊吗？",
       "谁不想在苗寨急头白脸地当苗疆少年？你准备好入蛊了吗？",
-      "谁不想初识苗寨，急头白脸当个苗疆少年？你要入蛊吗？",
-      "谁不想深游苗寨，急头白脸当个苗疆少年？你要入蛊吗？"
+      "",
+      ""
     ],
     [
       "video-bv15wctztewu",
@@ -321,8 +2496,8 @@
       "手把手教做適合分享的美食",
       "教你做点大家都能吃的美食",
       "教你如何做适合大家分享的美食",
-      "教你入门做美食適合大家一起吃",
-      "教你进阶做美食適合大家一起吃"
+      "零基础教你做適合大家一起吃的美食",
+      "有基础教你做適合大家一起吃的美食"
     ],
     [
       "video-bv15xcjzuevz",
@@ -334,34 +2509,34 @@
       "圣诞老人妆面的cos仿妆成品",
       "cos仿妆:圣诞老人",
       "cos系列仿妆:圣诞老人妆",
-      "cos仿妆初阶:圣诞老人",
-      "cos仿妆高阶:圣诞老人"
+      "",
+      ""
     ],
     [
       "video-bv168cez2evk",
       "二游赛道的开年大作无限大，真有机会爆火吗？",
       "二游赛道开年大作无限大，真有机会爆火吗？",
-      "二游赛道迎来开年大作，无限大能不能站稳？",
-      "无限大的二游开年大作品牌位置",
-      "二游赛道开年就看无限大，它真能爆火吗？",
-      "无限大在二游开年爆火的机会",
+      "",
+      "",
+      "",
+      "",
       "二游赛道的开年大作无限大，有机会爆火吗？",
       "二游赛道的开年大作无限大，它真有机会爆火吗？",
-      "初识二游赛道开年大作无限大，真有机会爆火吗？",
-      "深析二游赛道开年大作无限大，真有机会爆火吗？"
+      "",
+      ""
     ],
     [
       "video-bv16cc3zwea2",
       "开子ovo在漫展跳猎空舞",
       "开子ovo在漫展跳起了猎空舞",
-      "猎空舞被开子ovo搬上漫展",
-      "开子ovo把猎空舞搬上漫展",
-      "猎空舞主角，竟是开子ovo",
-      "猎空舞主角竟是开子ovo",
+      "",
+      "",
+      "",
+      "",
       "漫展上，开子ovo跳猎空舞",
       "开子ovo在漫展上跳猎空舞",
-      "开子ovo在漫展跳初阶猎空舞",
-      "开子ovo在漫展跳高阶猎空舞"
+      "",
+      ""
     ],
     [
       "video-bv16ek4zpe1z",
@@ -373,34 +2548,34 @@
       "我的世界里面对无尽贪婪生物的生存挑战",
       "当所有生物都穿上无尽贪婪装备！我该怎么生存 我的世界",
       "当所有生物都穿上了无尽贪婪装备！我该如何在我的世界生存",
-      "当所有生物都穿上了无尽贪婪装备！入门阶段我该如何生存 我的世界",
-      "当所有生物都穿上了无尽贪婪装备！进阶阶段我该如何生存 我的世界"
+      "",
+      ""
     ],
     [
       "video-bv16mc6z3edt",
       "轮到梵小妹来帮你洗脑了~",
       "轮到梵小妹来给你洗脑了~",
-      "轮到梵小妹接棒，来给你洗脑~",
-      "接棒给你洗脑的梵小妹",
-      "洗脑时间到，这次让梵小妹来~",
-      "轮到梵小妹的洗脑时间",
+      "",
+      "",
+      "",
+      "",
       "轮到梵小妹帮你洗脑了~",
       "轮到梵小妹来帮你洗脑啦~",
-      "轮到梵小妹帮你入门洗脑了~",
-      "轮到梵小妹帮你进阶洗脑了~"
+      "",
+      ""
     ],
     [
       "video-bv16uknzeeha",
       "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】",
       "邓亚萍对话陈梦：魔王聚首，谈谈乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】",
-      "邓亚萍对话陈梦：两位乒乓魔王终于聚首，聊聊冠军下半场EP03 | 【视频播客】",
-      "邓亚萍与陈梦两位乒乓魔王聚首对谈",
-      "乒乓球的输赢时刻：邓亚萍与陈梦魔王聚首，冠军下半场EP03一次聊透 | 【视频播客】",
-      "乒乓球输赢时刻邓亚萍陈梦一次聊透",
-      "邓亚萍对话陈梦：两位乒坛名将谈输赢时刻 | 冠军下半场EP03【视频播客】",
-      "邓亚萍对话陈梦：魔王聚首，聊透乒乓球赛场输赢时刻 | 冠军下半场EP03【视频播客】",
-      "邓亚萍对话陈梦：魔王聚首，初识乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】",
-      "邓亚萍对话陈梦：魔王聚首，深聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv16ycezyeup",
@@ -412,8 +2587,8 @@
       "用小小的手心为团子大家族留下的纪念",
       "【爆肝36小时】小小的手心｜纪念『团子大家族』",
       "【爆肝36小时】小小的手心｜给『团子大家族』的纪念视频",
-      "【爆肝36小时】初识小小的手心｜『团子大家族』纪念视频",
-      "【爆肝36小时】深读小小的手心｜『团子大家族』纪念视频"
+      "",
+      ""
     ],
     [
       "video-bv17acezhejy",
@@ -425,8 +2600,8 @@
       "祖堂重建捐款后名字上了功德碑",
       "我24岁给祖堂重建捐款，上了功德碑（喜）",
       "我24岁时因给祖堂重建捐款，上了功德碑（喜）",
-      "我24岁初识礼俗，为祖堂重建捐款上功德碑（喜）",
-      "我24岁深谙礼俗，为祖堂重建捐款上功德碑（喜）"
+      "",
+      ""
     ],
     [
       "video-bv17acjzbeqe",
@@ -438,21 +2613,21 @@
       "万税爷准备尝试的老钱生意",
       "万税爷为家族谋出路？准备做点“老钱”生意了",
       "万税爷开始替家族谋出路？准备做点“老钱”生意了",
-      "初识万税爷为家族谋出路？准备做点“老钱”生意了",
-      "深析万税爷为家族谋出路？准备做点“老钱”生意了"
+      "",
+      ""
     ],
     [
       "video-bv17ccuz1evc",
       "有一只 芙宁娜 在草坪上【动画】",
       "草坪上有一只 芙宁娜【动画】",
-      "草坪上那只芙宁娜，原来是【动画】里的",
-      "草坪上的芙宁娜",
-      "这段【动画】的主角，是草坪上的芙宁娜",
-      "【动画】里草坪上的芙宁娜",
+      "",
+      "",
+      "",
+      "",
       "有只 芙宁娜 在草地上【动画】",
       "有只 芙宁娜 正在草坪上待着【动画】",
-      "草坪上的芙宁娜入门解析【动画】",
-      "草坪上的芙宁娜深度拆解【动画】"
+      "",
+      ""
     ],
     [
       "video-bv17tcszoepv",
@@ -462,10 +2637,10 @@
       "黄昏血族新预告亮相TGA 2026",
       "【IGN】TGA 2026 | 《黄昏血族》发售日预告",
       "TGA 2026公布黄昏血族发售日预告",
-      "【IGN】《黄昏血族》新预告 | TGA 2026",
-      "【IGN】《黄昏血族》发售日预告片 | TGA 2026",
-      "【IGN】《黄昏血族》发售日预告初步解读 | TGA 2026",
-      "【IGN】《黄昏血族》发售日预告深度拆解 | TGA 2026"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv17vctzne4v",
@@ -475,8 +2650,8 @@
       "自己做的cos服穿去绝区零fes",
       "绝区零fes上，自制cos服竟也能被当成官c？",
       "绝区零fes上被当成官c的自制cos服",
-      "穿自制服装去绝区零fes也能被当成官c吗？",
-      "穿着自己做的cos服去绝区零fes现场，也能被当成官c？",
+      "",
+      "",
       "零基础自制cos服去绝区零fes也能被当成官c？",
       "有基础自制cos服去绝区零fes也能被当成官c？"
     ],
@@ -490,8 +2665,8 @@
       "闯入虚空蔓延服务器的你",
       "虚空已在这个服务器蔓延,而你闯入了这里",
       "虚空已然蔓延于这个服务器,而你闯入了这里",
-      "初识这虚空蔓延的服务器,而你闯入了这里",
-      "剖析这虚空蔓延的服务器,而你闯入了这里"
+      "",
+      ""
     ],
     [
       "video-bv18ac7z4e9n",
@@ -501,10 +2676,10 @@
       "游乐王子当霍格沃茨交换生",
       "霍格沃茨这次交换生，竟是游乐王子",
       "霍格沃茨这次迎来的交换生游乐王子",
-      "游乐王子，霍格沃茨交换生",
-      "游乐王子，但他是霍格沃茨交换生",
-      "初识游乐王子，却是霍格沃茨交换生",
-      "深析游乐王子，竟是霍格沃茨交换生"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv18ccvzre7s",
@@ -516,8 +2691,8 @@
       "老串子们不演了集体摊牌",
       "都是老串子，不演了",
       "都是老串子了，不演了",
-      "初识老串子们 不演了",
-      "深析老串子们 不演了"
+      "",
+      ""
     ],
     [
       "video-bv18mctzxe2k",
@@ -529,8 +2704,8 @@
       "审稿本质就是玄学仪式",
       "审稿是种玄学仪式",
       "审稿这事，是一场玄学仪式",
-      "初识审稿，是一场玄学仪式",
-      "深析审稿，是一场玄学仪式"
+      "",
+      ""
     ],
     [
       "video-bv18qcezaejs",
@@ -555,8 +2730,8 @@
       "越深入越崩坏的mc后室感维度",
       "这可能是原版mc里很像后室的地方：越走越不对劲的维度",
       "这可能是原版mc里最接近后室的地方：越深入就越崩坏的维度",
-      "这可能是原版mc里最像后室的地方：浅析越深入就越崩坏的维度",
-      "这可能是原版mc里最像后室的地方：深析越深入就越崩坏的维度"
+      "零基础玩原版mc，这可能是最像后室的地方：越深入就越崩坏的维度",
+      "有基础玩原版mc，这可能是最像后室的地方：越深入就越崩坏的维度"
     ],
     [
       "video-bv18rcez8enr",
@@ -568,8 +2743,8 @@
       "涂山小玉那句闯进我生活的心声",
       "【蓝原/手书】涂山小玉：\"若不是你闯进我的生活\"",
       "【蓝原/手书】涂山小玉的这句：\"若不是你突然闯进我生活\"",
-      "【蓝原/手书】初识涂山小玉：\"若不是你突然闯进我生活\"",
-      "【蓝原/手书】涂山小玉深度赏析：\"若不是你突然闯进我生活\""
+      "",
+      ""
     ],
     [
       "video-bv18sctzrefe",
@@ -581,8 +2756,8 @@
       "小动画里被三等分的小挽昼",
       "【绝区零/小动画】被分三份的小挽昼",
       "【绝区零/小动画】分成三等份的小挽昼",
-      "【绝区零/小动画】初识三等分的小挽昼",
-      "【绝区零/小动画】深析三等分的小挽昼"
+      "",
+      ""
     ],
     [
       "video-bv19cctzmeuv",
@@ -605,10 +2780,10 @@
       "地牢酒馆37里的血族兄妹新篇",
       "血族兄妹遇袭事件，《地牢酒馆37》",
       "地牢酒馆37的血族兄妹遇袭事件",
-      "地牢酒馆-37《遇袭的兄妹》",
-      "地牢酒馆-37《遇袭的血族兄妹二人》",
-      "初识地牢酒馆-37《遇袭的血族兄妹》",
-      "深析地牢酒馆-37《遇袭的血族兄妹》"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv19rcjzhep7",
@@ -618,19 +2793,19 @@
       "中韩赛区地震级交易与转会信息一次汇总",
       "【电竞联播】LPL新赛制怎么改，这次解析讲透！中韩赛区地震级交易同步汇总",
       "LPL新赛制怎么改，这次解析讲透",
-      "【电竞联播】中韩赛区转会消息汇总；LPL赛制变化解析！",
-      "【电竞联播】地震级交易！中韩两大赛区转会信息汇总；LPL新赛制解析",
-      "【电竞联播】初识地震级交易！中韩赛区转会信息汇总；LPL新赛制解析",
-      "【电竞联播】深析地震级交易！中韩赛区转会信息汇总；LPL新赛制解析"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1a1ctzteur",
       "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！",
       "【2026·双12显示器推荐】实测横评！覆盖全价位不同需求！爆肝一个月告诉你！怎样买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！",
-      "【2026·双12显示器推荐】爆肝一个月实测对比！每档价位都逐项验！数据说话帮你避坑！测试过程全摊开！电竞显示器也实测！怎么买到合适的显示器，答案在对比里！建议收藏！",
-      "双12显示器实测对比与爆肝一个月测试过程",
-      "【2026·双12显示器推荐】全价位不同需求照着选！日常到电竞全面覆盖！实测对比加爆肝一个月给结论！主攻怎么买到合适的显示器！不同预算对号入座！看完就会选！建议收藏！",
-      "全价位不同需求照着选的显示器选购",
+      "",
+      "",
+      "",
+      "",
       "【2026·双12显示器推荐】多款对比！覆盖不同价位和需求！爆肝一个月告诉你！怎么选到合适的显示器！学生党可以直接抄，小白看攻略！电竞显示器！建议收藏！",
       "【2026·双12显示器推荐】逐项实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！",
       "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！零基础该怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！",
@@ -646,8 +2821,8 @@
       "美国限制晾衣绳背后的房价与烘干机生意",
       "美国限制晾衣绳，跟房价有关，还是跟烘干机生意有关？",
       "美国限制晾衣绳，是为了房价还是为了烘干机生意？",
-      "浅析美国限制晾衣绳，是为了房价，还是为了烘干机生意？",
-      "深析美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
+      "",
+      ""
     ],
     [
       "video-bv1acctzferr",
@@ -657,10 +2832,10 @@
       "在家背着我做的事情",
       "在家背着我图什么？？？",
       "在家背着我做事的目的",
-      "背着我做什么呢？？？",
-      "背着我在家偷偷干啥？？？",
-      "初探背着我在家干什么？？？",
-      "解谜背着我在家干什么？？？"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1ahczzcejh",
@@ -672,21 +2847,21 @@
       "冰神2000万战技伤害与6+5深渊实战",
       "最强冰C冰神登场！6+5冰神战舰深渊实战！一个战技2000万吓哭了！",
       "最强冰C冰神登场！6+5冰神战舰深渊实战！冰神一个战技2000万，吓哭了！",
-      "最强冰C冰神登场！6+5冰神战舰深渊入门实战！冰神一个战技2000万吓哭了！",
-      "最强冰C冰神登场！6+5冰神战舰深渊进阶实战！冰神一个战技2000万吓哭了！"
+      "",
+      ""
     ],
     [
       "video-bv1avcgz3eww",
       "藏狐：爱我就别投喂我……",
       "藏狐：爱我的话就别投喂我……",
-      "藏狐：想爱我，就先别喂……",
-      "藏狐请求爱它就别喂",
-      "藏狐：投喂不是爱，请别喂……",
-      "投喂不是爱的藏狐提醒",
+      "",
+      "",
+      "",
+      "",
       "藏狐：喜欢我就别喂我……",
       "藏狐：真爱就别再投喂我……",
-      "初识藏狐：爱我就别投喂我……",
-      "深析藏狐：爱我就别投喂我……"
+      "",
+      ""
     ],
     [
       "video-bv1ayc3zaexm",
@@ -696,8 +2871,8 @@
       "",
       "",
       "",
-      "我约到了【沈梦溪】",
-      "我终于约到了【两只沈梦溪】",
+      "",
+      "",
       "我零基础约到【两只沈梦溪】",
       "我有基础约到【两只沈梦溪】"
     ],
@@ -711,8 +2886,8 @@
       "",
       "vibe知识大赏：提到于谦",
       "vibe知识大赏：讲于谦",
-      "vibe知识大赏：浅聊于谦",
-      "vibe知识大赏：深聊于谦"
+      "",
+      ""
     ],
     [
       "video-bv1bac7z4ett",
@@ -724,8 +2899,8 @@
       "",
       "喵喵喵喵叫声！",
       "喵喵喵喵连叫！",
-      "猫语入门喵喵喵！",
-      "猫语进阶喵喵喵！"
+      "",
+      ""
     ],
     [
       "video-bv1bkcxzjemm",
@@ -737,21 +2912,21 @@
       "嬿婉送花反受连累，如穿姚黄梦后位",
       "【如懿传吐槽32】如穿姚黄梦后位  嬿婉送花受牵连",
       "【如懿传吐槽32】如穿姚黄梦后位  嬿婉因送花受连累",
-      "【如懿传吐槽32】浅析如穿姚黄梦后位  嬿婉送花受连累",
-      "【如懿传吐槽32】深析如穿姚黄梦后位  嬿婉送花受连累"
+      "",
+      ""
     ],
     [
       "video-bv1btcizxe6d",
       "假如每过一天，你家附近就会出现一只怪物，第18天",
       "如果每天你家附近都会冒出一只怪物，第18天",
-      "假如每过一天，你家附近都会再出现一只怪物",
-      "每过一天附近就多一只怪物的设定",
-      "第18天到了，你家附近每天一只的怪物还在增加",
-      "第18天附近不断增加的怪物",
+      "",
+      "",
+      "",
+      "",
       "假如每天，你家附近就会出现一只怪物，第18天",
       "假如每过一天，你家附近就会出现一只怪物，到第18天",
-      "生存入门题 每过一天，你家附近就会出现一只怪物，第18天",
-      "生存进阶题 每过一天，你家附近就会出现一只怪物，第18天"
+      "",
+      ""
     ],
     [
       "video-bv1btcizxewj",
@@ -763,8 +2938,8 @@
       "2026收官之作的当场模仿整活",
       "挑战你们说像谁我就模仿谁！2026年收官之作，得狠狠整活呀！",
       "2026年收官之作，挑战你们说我像谁我就模仿谁！必须狠狠整活呀！",
-      "挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠来点入门向整活呀！",
-      "挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠来点进阶向整活呀！"
+      "",
+      ""
     ],
     [
       "video-bv1c9cczte46",
@@ -774,10 +2949,10 @@
       "原地跑4.0现场版首发消息",
       "原地跑4.0现场版首发即震撼",
       "原地跑4.0现场版的震撼首发",
-      "原地跑4.0现场版有新消息",
-      "原地跑4.0现场版正式上线",
-      "初级原地跑4.0现场版震撼首发",
-      "高级原地跑4.0现场版震撼首发"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1cacfzyebj",
@@ -787,10 +2962,10 @@
       "法官安抚凶手与总统怒斥禽兽的反差",
       "法庭上安抚凶手、总统怒斥禽兽，亚裔的怒火终于被点燃",
       "亚裔被点燃的怒火",
-      "法官安抚凶手引争议 总统发声 亚裔群体情绪激化",
-      "法官法庭安抚凶手 总统怒斥禽兽 亚裔怒火就此点燃",
-      "浅析法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃",
-      "深析法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1cfcszaehp",
@@ -800,8 +2975,8 @@
       "巫师4危世将至的世界与预告片",
       "The Game Awards 2026 上，《巫师 4》危世将至预告片正式公布",
       "TGA2026公布巫师4危世将至预告片",
-      "《巫师 4》— 新预告 | The Game Awards 2026",
-      "《巫师 4》— 危世将至 | The Game Awards 2026 完整预告片",
+      "",
+      "",
       "《巫师 4》— 危世将至 | The Game Awards 2026 新预告片初览",
       "《巫师 4》— 危世将至 | The Game Awards 2026 新预告片深读"
     ],
@@ -815,8 +2990,8 @@
       "耗资百万拍下的17种鲸豚种类数与花费",
       "你可以说我不好看，但我拍的鲸豚超好看！来看看我花百万拍的17种鲸豚吧！",
       "你可以说我长得不好看，但来看看我耗资百万拍的17种鲸豚吧！我拍的鲸豚超好看！",
-      "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚入门图鉴吧！",
-      "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚深度图鉴吧！"
+      "",
+      ""
     ],
     [
       "video-bv1cgkfztedt",
@@ -826,8 +3001,8 @@
       "赛车美少女先亮相的竞速二游无限速",
       "竞速二游《无限速》能不能火？全看赛车美少女撑场！",
       "赛车美少女撑场的无限速前景",
-      "新出的赛车二游《无限速》！它能火起来吗？",
-      "赛车美少女题材！全新竞速二游《无限速》能火吗？",
+      "",
+      "",
       "浅评赛车美少女！全新竞速二游《无限速》能不能火？",
       "深评赛车美少女！全新竞速二游《无限速》能不能火？"
     ],
@@ -841,8 +3016,8 @@
       "精讲带背一听就会的肖四史纲分析题",
       "大牙|| 27肖四史纲分析题，带背内容一听就明白！",
       "大牙|| 27肖四史纲分析题精讲带背，听完一遍就会！",
-      "大牙|| 27肖四史纲分析题入门精讲带背，一听你就会！",
-      "大牙|| 27肖四史纲分析题进阶精讲带背，一听你就会！"
+      "大牙|| 零基础学27肖四史纲分析题，精讲带背一听你就会！",
+      "大牙|| 有基础学27肖四史纲分析题，精讲带背一听你就会！"
     ],
     [
       "video-bv1cwcnz5edf",
@@ -854,8 +3029,8 @@
       "追问几个妈妈到底怎么算",
       "你 家 到 底 有 几 位 妈 妈 ？！",
       "快 说 ， 你 有 几 个 妈 妈 ？！",
-      "初探 你 到 底 有 几 个 妈 妈？！",
-      "深析 你 到 底 有 几 个 妈 妈？！"
+      "",
+      ""
     ],
     [
       "video-bv1dlcfz5efh",
@@ -867,8 +3042,8 @@
       "自驾环球路上层出不穷的意外经历",
       "自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了不少意外",
       "自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意想不到的事",
-      "浅谈自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事",
-      "深谈自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事"
+      "",
+      ""
     ],
     [
       "video-bv1dskdzfeut",
@@ -878,10 +3053,10 @@
       "饥荒海难欧皇模拟器的小岛运气",
       "不管欧皇模拟器多欧，饥荒海难都得先活下去",
       "饥荒海难小岛先活下去的生存目标",
-      "小岛生存挑战 在饥荒海难里努力活下去",
-      "小岛生存 欧皇模拟器 饥荒海难里活下去",
-      "小岛生存入门 活下去 欧皇模拟器 饥荒海难",
-      "小岛生存进阶 活下去 欧皇模拟器 饥荒海难"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1dycqz4epy",
@@ -891,10 +3066,10 @@
       "1小时一口气看完的4K无广完整版",
       "整整爆肝了1300小时、消耗积分100W，才换来《末日山宿》第二季4K完整纯净无广版",
       "爆肝1300小时消耗100W积分换来的第二季",
-      "一口气看完总长1小时《末日山宿》第二季纯净版，制作投入了很多时间，爆肝1300小时消耗不少积分",
-      "一口气看完总时长1小时《末日山宿》第二季4K完整纯净无广版，爆肝1300小时消耗积分100W",
-      "一口气看完总时长1小时的入门向《末日山宿》第二季4K完整纯净无广版，爆肝1300小时，消耗积分100W",
-      "一口气看完总时长1小时的进阶向《末日山宿》第二季4K完整纯净无广版，爆肝1300小时，消耗积分100W"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1e5cwzxed4",
@@ -919,8 +3094,8 @@
       "像肉块一样无意义堆在一起的人类名字",
       "名字失去间隔后，像肉块无意义地堆在一起",
       "人类的名字失去间隔，如肉块般无意义地堆在一起",
-      "浅析人类的名字失去间隔，像肉块无意义地堆在一起",
-      "深析人类的名字失去间隔，像肉块无意义地堆在一起"
+      "",
+      ""
     ],
     [
       "video-bv1ebcqzce6v",
@@ -945,8 +3120,8 @@
       "第68集的回归更新",
       "“神秘萝卜酸代言人”第68集又有新动静",
       "“神秘萝卜酸代言人”第68集回来了",
-      "浅评“神秘萝卜酸代言人回来了”第68集",
-      "深评“神秘萝卜酸代言人回来了”第68集"
+      "",
+      ""
     ],
     [
       "video-bv1egkczgeah",
@@ -956,10 +3131,10 @@
       "耗时两年多浓缩成26分钟的JOJO巡礼",
       "“用这26分钟书写JOJO的传奇”【年度动画巡礼】，背后耗时两年多",
       "26分钟书写JOJO传奇的年度动画巡礼",
-      "“用26分钟讲述JOJO的传奇故事”【年度动画巡礼】",
-      "“耗时两年多制作，用26分钟完整书写JOJO的传奇”【年度动画巡礼】",
-      "浅谈“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】",
-      "深谈“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1ejcizjekm",
@@ -971,8 +3146,8 @@
       "用我的世界闯进世界盒子而非自己的世界",
       "我的世界进入世界盒子的世界而不是我的世界的世界，会怎样？",
       "用我的世界进入世界盒子里的世界，而不是我的世界的世界？",
-      "用我的世界入门玩法进入世界盒子的世界而不是我的世界的世界？",
-      "用我的世界进阶玩法进入世界盒子的世界而不是我的世界的世界？"
+      "",
+      ""
     ],
     [
       "video-bv1evc7zze2g",
@@ -982,10 +3157,10 @@
       "狐獴和这窝小狗的和谐气氛",
       "平时见狗就咬，这回狐獴竟和这窝小狗相安无事！",
       "平时见狗就咬的狐獴和小狗相安无事",
-      "狐獴和小狗待在一起挺和谐，平时可不是这样！",
-      "狐獴和这窝小狗和谐相处，平时见到狗却会冲过去咬！",
-      "浅谈狐獴和这窝小狗的和谐，平时见到狗都冲过去咬！",
-      "深谈狐獴和这窝小狗的和谐，平时见到狗都冲过去咬！"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1eykdzjeea",
@@ -997,8 +3172,8 @@
       "第二百集没有尽头的追杀",
       "第二百集：到底为什么追杀？",
       "第二百集：为什么一直追着杀？",
-      "浅聊第二百集：怎么还追着杀？",
-      "深聊第二百集：怎么还追着杀？"
+      "",
+      ""
     ],
     [
       "video-bv1ezcfzzex3",
@@ -1023,21 +3198,21 @@
       "CS2把优雅做成不过时的风格",
       "【CS2】总有人喜欢这份优雅 #081",
       "【CS2】优雅感永不过时 #081",
-      "【CS2】浅谈优雅 永不过时 #081",
-      "【CS2】深谈优雅 永不过时 #081"
+      "",
+      ""
     ],
     [
       "video-bv1f3krzreng",
       "清宵师尊修行碰到误闯梦州的爱弥斯和阿漂...",
       "清宵师尊修行时遇上误闯梦州的爱弥斯与阿漂...",
-      "爱弥斯和阿漂误闯梦州，偏偏撞见清宵师尊...",
-      "爱弥斯阿漂误闯梦州撞见清宵师尊",
-      "清宵师尊修行时，撞见爱弥斯和阿漂两位误闯者...",
-      "清宵师尊修行时撞见两位误闯者",
+      "",
+      "",
+      "",
+      "",
       "清宵师尊遇上误闯梦州的爱弥斯和阿漂...",
       "清宵师尊修行时，碰到误闯梦州的爱弥斯与阿漂...",
-      "浅聊清宵师尊修行碰到误闯梦州的爱弥斯和阿漂...",
-      "深聊清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
+      "",
+      ""
     ],
     [
       "video-bv1fhczzievc",
@@ -1047,49 +3222,49 @@
       "操作轻松还有语音详解的明日方舟低配攻略",
       "【明日方舟】DS-EX1~8“星星不愿入睡”平民低配攻关！不靠高配也能打，这份愉悦攻略一次拿下！《明日方舟》|魔法Zc目录",
       "平民低配攻关的DS-EX1~8明日方舟攻略",
-      "【明日方舟】“星星不愿入睡”DS-EX1~8低配攻略！操作轻松+语音详解，愉悦攻略！《明日方舟》|魔法Zc目录",
-      "【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦打法！《明日方舟》|魔法Zc目录",
-      "【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦入门攻略！《明日方舟》|魔法Zc目录",
-      "【明日方舟】“星星不愿入睡”DS-EX1~8平民低配攻略！操作轻松+语音详解的愉悦进阶攻略！《明日方舟》|魔法Zc目录"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1fhkyzjevy",
       "逆天瞬移秒杀！？",
       "逆天瞬移秒掉！？",
-      "这瞬移也太逆天！？",
-      "逆天瞬移",
-      "瞬间就完成秒杀！？",
-      "一瞬间完成秒杀",
-      "瞬移后发生了什么！？",
-      "逆天瞬移瞬间秒杀！？",
-      "逆天入门瞬移秒杀！？",
-      "逆天进阶瞬移秒杀！？"
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1fzc3z4eqt",
       "假小子烁：「週末切りに行くか 」",
-      "假小子烁：「週末に散髪するか 」",
+      "假小子烁：「週末切りに行くか」",
       "假小子烁开口问：「週末切りに行くか」",
       "假小子烁发问周末安排",
       "假小子烁的邀约：「週末切りに行くか」",
       "假小子烁的周末邀请",
       "假小子烁说：「週末切りに行くか 」",
       "假小子烁问：「週末切りに行くか 」",
-      "浅聊假小子烁：「週末切りに行くか 」",
-      "深聊假小子烁：「週末切りに行くか 」"
+      "",
+      ""
     ],
     [
       "video-bv1gacjzne9g",
       "一山有四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪",
       "一山藏四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪",
-      "一山有四季十里不同天，长白山原始森林里隐居，炭烤乳猪只是添头",
-      "长白山原始森林隐居看四季慢生活",
-      "长白山原始森林隐居，炭烤乳猪才是主角，一山有四季十里不同天作陪",
-      "长白山原始森林里炭烤乳猪才是主角",
+      "",
+      "",
+      "",
+      "",
       "躲进长白山深处过起隐居日子，还吃了顿很豪横的炭烤乳猪",
       "一山藏四季，十里不同天，隐居长白山原始森林里豪吃炭烤乳猪",
-      "一山有四季，十里不同天，轻度隐居长白山原始森林，豪吃炭烤乳猪",
-      "一山有四季，十里不同天，深度隐居长白山原始森林，豪吃炭烤乳猪"
+      "",
+      ""
     ],
     [
       "video-bv1gdkzzkeq6",
@@ -1101,8 +3276,8 @@
       "大胃带偷偷减肥的原因线索",
       "良子人设翻车，娟儿算盘落空，大胃带为何减肥？",
       "良子人设翻车，娟儿算盘落空，大胃带为何偷偷减肥？",
-      "浅谈良子人设翻车，娟儿算盘落空，大胃带因何偷偷减肥？",
-      "深谈良子人设翻车，娟儿算盘落空，大胃带因何偷偷减肥？"
+      "",
+      ""
     ],
     [
       "video-bv1gfcizdeec",
@@ -1114,8 +3289,8 @@
       "人均50在淄博吃小饼卷烤串吃到饱",
       "到淄博吃小饼卷烤串，牛肉羊肉五花肉和素菜，人均50吃挺饱",
       "到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃得挺饱",
-      "到淄博吃小饼卷烤串入门吃法，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱",
-      "到淄博吃小饼卷烤串进阶吃法，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱"
+      "",
+      ""
     ],
     [
       "video-bv1gnkyzteja",
@@ -1125,10 +3300,10 @@
       "吃播正式开拍",
       "头一回拍吃播",
       "头一回尝试拍吃播",
-      "准备拍点吃东西",
-      "第一次开机拍吃播",
-      "第一次拍入门吃播",
-      "第一次拍进阶吃播"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1gtctzselv",
@@ -1138,23 +3313,23 @@
       "流萤打榜两年半坚持到准备退休",
       "本以为退休就是要说再见了，流萤却等来了下一个天亮！",
       "退休前等来下一个天亮的流萤",
-      "为流萤打榜很久，本以为要停下...没想到还有新进展！",
-      "为流萤打榜两年半，本以为要退休了...结果迎来下一个天亮！",
-      "浅聊为流萤打榜两年半，本以为要退休了...结果，下一个天亮！",
-      "深聊为流萤打榜两年半，本以为要退休了...结果，下一个天亮！"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1gukyzeerw",
       "MJ宇宙校园浣彩霞吃浣熊陷汤圆",
       "MJ宇宙校园里浣彩霞吃浣熊馅汤圆",
-      "MJ宇宙校园里的浣彩霞准备开吃",
-      "MJ宇宙校园里准备开吃的浣彩霞",
-      "MJ校园的浣熊陷汤圆端给浣彩霞",
-      "MJ校园端给浣彩霞的浣熊陷汤圆",
-      "MJ宇宙校园里浣彩霞吃了顿奇怪汤圆",
-      "MJ宇宙校园浣彩霞吃浣熊馅汤圆",
-      "浅析MJ宇宙校园浣彩霞吃浣熊陷汤圆",
-      "深析MJ宇宙校园浣彩霞吃浣熊陷汤圆"
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1gwcazdexg",
@@ -1166,8 +3341,8 @@
       "化学界只能有我，拉挖稀和神也得让位",
       "“化学界 只能有一个拉挖稀和一个神”",
       "“整个化学界只能有我 一个拉挖稀一个神”",
-      "浅析“化学界只能有我 一个拉挖稀一个神”",
-      "深析“化学界只能有我 一个拉挖稀一个神”"
+      "",
+      ""
     ],
     [
       "video-bv1gxc4zpebd",
@@ -1179,21 +3354,21 @@
       "原神瑞幸桑多涅木偶茶会周边全收集",
       "【原神×瑞幸】喝咖啡可拿周边，桑多涅/木偶/茶会一条龙全收集",
       "【原神×瑞幸】喝咖啡还能拿周边，全收集一条龙包括桑多涅/木偶/茶会",
-      "【原神×瑞幸】喝咖啡还能拿周边，入门版全收集一条龙/桑多涅/木偶/茶会",
-      "【原神×瑞幸】喝咖啡还能拿周边，进阶版全收集一条龙/桑多涅/木偶/茶会"
+      "",
+      ""
     ],
     [
       "video-bv1h4kazae7m",
       "《灭霸：黄金宝藏》2026.【AI全民制作人】",
       "《灭霸：黄金宝藏》2026年【AI全民制作人】",
-      "2026见《灭霸：黄金宝藏》，【AI全民制作人】带来",
-      "2026见灭霸黄金宝藏，AI全民制作人带来",
-      "2026《灭霸：黄金宝藏》为何交给【AI全民制作人】",
-      "灭霸黄金宝藏为何交给AI全民制作人",
+      "",
+      "",
+      "",
+      "",
       "《灭霸：黄金宝藏》【AI全民制作人】2026",
       "2026年《灭霸：黄金宝藏》【AI全民制作人】",
-      "浅析《灭霸：黄金宝藏》2026.【AI全民制作人】",
-      "深析《灭霸：黄金宝藏》2026.【AI全民制作人】"
+      "",
+      ""
     ],
     [
       "video-bv1hgc8zfee4",
@@ -1212,10 +3387,10 @@
       "video-bv1hhcazwerz",
       "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
       "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义资格~】介绍PV",
-      "限时活动即将开启，《蔚蓝档案》【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】",
-      "蔚蓝档案限时活动魔法少女Heavy Caliber即将开启",
-      "《蔚蓝档案》限时活动PV首曝，【魔法少女Heavy Caliber】埃拉的野心与正义来了",
-      "蔚蓝档案魔法少女Heavy Caliber限时活动PV首曝",
+      "",
+      "",
+      "",
+      "",
       "《蔚蓝档案》新活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】PV",
       "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】完整介绍PV",
       "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】概览PV",
@@ -1231,21 +3406,21 @@
       "给这些钻头想个响亮霸气的名字",
       "兄弟们，给我发明的钻头起个响亮霸气的名字",
       "兄弟们，给我发明的这些钻头起个响亮霸气的名字",
-      "兄弟们，给我发明的这些钻头起个响亮霸气的入门级名字",
-      "兄弟们，给我发明的这些钻头起个响亮霸气的专业级名字"
+      "",
+      ""
     ],
     [
       "video-bv1hpc7z1ehl",
       "这种文物真的存在吗...",
       "这类文物真的存在吗...",
-      "这种文物是什么来头...",
-      "这种文物到底是什么",
-      "世上真的会有这种文物吗...",
-      "这种文物世上真的存在吗",
-      "这种老物件真有吗...",
-      "这种文物真的真实存在吗...",
-      "传说里真有这种文物吗...",
-      "史料里真有这种文物吗..."
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1hqcmzqe72",
@@ -1257,8 +3432,8 @@
       "国际羊肉日吃羊肉面配热气羊肉的上海小店",
       "羊肉店老板，在上海静安区愚园路过【国际羊肉日】的快乐！#国际羊肉日#羊肉面#佬居羊肉面#上海美食#热气羊肉",
       "来看一个羊肉店老板，在上海静安区愚园路，路过【国际羊肉日】的快乐！#国际羊肉日#羊肉面#佬居羊肉面#上海美食#热气羊肉",
-      "游客视角看一个羊肉店老板，在上海静安区愚园路过【国际羊肉日】的快乐！#国际羊肉日#羊肉面#佬居羊肉面#上海美食#热气羊肉",
-      "本地视角看一个羊肉店老板，在上海静安区愚园路过【国际羊肉日】的快乐！#国际羊肉日#羊肉面#佬居羊肉面#上海美食#热气羊肉"
+      "",
+      ""
     ],
     [
       "video-bv1htc7zceec",
@@ -1277,10 +3452,10 @@
       "video-bv1irkxzeeez",
       "Super idol 又见面了🤣🫂",
       "Super idol 再次见面🤣🫂",
-      "Super idol 终于又见面🤣🫂",
-      "Super idol终于又见面",
-      "Super idol 又笑又抱🤣🫂",
-      "Super idol见面又笑又抱",
+      "",
+      "",
+      "",
+      "",
       "Super idol 又来了🤣🫂",
       "Super idol 我们又见面了🤣🫂",
       "大众向Super idol 又见面了🤣🫂",
@@ -1296,8 +3471,8 @@
       "这样够不够恋爱条件",
       "💓这些条件真的算恋爱吗💓",
       "💓这样的条件能满足你恋爱要求吗💓",
-      "💓这样能满足你初阶恋爱的条件吗💓",
-      "💓这样能满足你进阶恋爱的条件吗💓"
+      "",
+      ""
     ],
     [
       "video-bv1jakqzhej7",
@@ -1309,8 +3484,8 @@
       "靠邪神必修课获得第一位教徒的方法",
       "（邪神必修课）怎样才能拥有教徒？",
       "（邪神必修课）如何得到属于自己的第一位教徒？",
-      "（邪神入门课）如何获得你的第一位教徒？",
-      "（邪神进阶课）如何获得你的第一位教徒？"
+      "",
+      ""
     ],
     [
       "video-bv1jekfzweza",
@@ -1335,8 +3510,8 @@
       "全网都缺素材唯独他不缺",
       "《全网最不缺素材的人》",
       "《全网最不缺素材的那一位》",
-      "《全网最不缺素材的大众版》",
-      "《全网最不缺素材的创作版》"
+      "",
+      ""
     ],
     [
       "video-bv1jncjzkevd",
@@ -1348,19 +3523,19 @@
       "土豆姐7条AI提示词是否真配得上顶级",
       "全网热传！土豆姐的 7 条 AI 提示词，就这？",
       "土豆姐的 7 条顶级 AI 提示词全网疯传！就这？",
-      "全网疯传！土豆姐的 7 条顶级入门向 AI 提示词，就这？",
-      "全网疯传！土豆姐的 7 条顶级专业向 AI 提示词，就这？"
+      "",
+      ""
     ],
     [
       "video-bv1jpcwzoert",
       "童年课桌战争来袭！《桌面前线》首支游戏PV展示",
       "童年课桌大战来了！《桌面前线》首支游戏PV公开",
-      "童年课桌战争来袭！《桌面前线》把课桌搬进游戏",
-      "童年课桌战争变成桌面前线",
-      "《桌面前线》首支游戏PV公开！童年课桌战争开打",
-      "桌面前线首支游戏PV公开",
-      "童年课桌战争来了！《桌面前线》首支游戏PV展示",
-      "《桌面前线》首支游戏PV展示！童年课桌战争来袭",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
       "童年课桌战争来袭！《桌面前线》首支游戏PV概览",
       "童年课桌战争来袭！《桌面前线》首支游戏PV拆解"
     ],
@@ -1374,8 +3549,8 @@
       "",
       "【洛天依】原创曲鸦",
       "【洛天依原创曲】曲名鸦",
-      "【洛天依原创入门曲】鸦",
-      "【洛天依原创进阶曲】鸦"
+      "",
+      ""
     ],
     [
       "video-bv1jvkxzyeea",
@@ -1387,17 +3562,17 @@
       "",
       "猜 我 是 谁?【动画】",
       "猜猜我究竟是谁?【动画】",
-      "猜猜我是谁?入门版【动画】",
-      "猜猜我是谁?进阶版【动画】"
+      "",
+      ""
     ],
     [
       "video-bv1jxcizre8m",
       "《向南》动画    happywan漫画分镜",
       "《向南》动画 happywan漫画分镜",
-      "《向南》动画分镜，原来出自happywan漫画",
-      "向南动画分镜原来出自happywan漫画",
-      "happywan用漫画分镜，撑起《向南》的动画画面",
-      "happywan漫画分镜撑起向南动画",
+      "",
+      "",
+      "",
+      "",
       "《向南》动画...happywan漫画分镜",
       "《向南》动画·happywan漫画分镜",
       "《向南》动画    happywan的漫画分镜概览",
@@ -1411,23 +3586,23 @@
       "鸣潮4.0版本前瞻内容",
       "《鸣潮》4.0场景到底长啥样",
       "鸣潮4.0场景前瞻画面",
-      "《鸣潮》4.0新版本有看点",
-      "《鸣潮》4.0版本前瞻场景来袭",
-      "《鸣潮》4.0版本场景初探",
-      "《鸣潮》4.0版本场景深析"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1kbkdzqely",
       "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单",
       "“我仅有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单",
-      "“我只有四天时间让她爱上我”抓耳，【傲娇の小曲】【你听得到】加入循环歌单",
-      "“我只有四天时间让她爱上我”抓耳的循环歌单",
-      "歌单主打【傲娇の小曲】【你听得到】，“我只有四天时间让她爱上我”只算开场",
-      "循环歌单主打傲娇の小曲和你听得到",
+      "",
+      "",
+      "",
+      "",
       "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】歌单",
       "“我只有四天时间让她爱上我”【傲娇の小曲】与【你听得到】循环歌单",
-      "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】入门版循环歌单",
-      "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】进阶版循环歌单"
+      "",
+      ""
     ],
     [
       "video-bv1kgcvzve9b",
@@ -1452,8 +3627,8 @@
       "67宿舍校园跑没跑完后果很惨",
       "67宿舍校园跑没跑完，真够惨的",
       "67宿舍校园跑没能跑完，这下可惨了",
-      "67宿舍初阶校园跑没跑完，这下惨了",
-      "67宿舍进阶校园跑没跑完，这下惨了"
+      "",
+      ""
     ],
     [
       "video-bv1krcqzveuw",
@@ -1465,8 +3640,8 @@
       "AIZO原版MV原来长这样",
       "⚡“这是《AIZO》的原版MV！”⚡",
       "⚡“《AIZO》原版MV，就是这一版！”⚡",
-      "⚡“入门向《AIZO》的原版MV！”⚡",
-      "⚡“进阶向《AIZO》的原版MV！”⚡"
+      "",
+      ""
     ],
     [
       "video-bv1kscdzbef2",
@@ -1491,8 +3666,8 @@
       "强壮贝鸟是雷德王与贝鸟的融合体",
       "强壮贝鸟!雷德王和贝鸟融合（怪兽创新计划第16期）",
       "强壮贝鸟!这是雷德王与贝鸟的融合（怪兽创新计划第16期）",
-      "怪兽初识·强壮贝鸟!雷德王与贝鸟融合（怪兽创新计划第16期）",
-      "怪兽深读·强壮贝鸟!雷德王与贝鸟融合（怪兽创新计划第16期）"
+      "",
+      ""
     ],
     [
       "video-bv1kvcozoe4x",
@@ -1504,21 +3679,21 @@
       "夯级建模到底强在哪里",
       "“ 建 模 有 点 夯 ”",
       "“这 个 建 模 很 夯”",
-      "“夯级建模·入门篇”",
-      "“夯级建模·进阶篇”"
+      "",
+      ""
     ],
     [
       "video-bv1lbctzaefx",
       "【極·行迹】2026iG世界赛纪录片",
       "【極·行迹】2026iG世界赛纪录影片",
-      "【極·行迹】iG的2026世界赛征程",
-      "iG的2026世界赛征程",
-      "【極·行迹】纪录片里的2026iG世界赛",
-      "纪录片里的2026iG世界赛",
+      "",
+      "",
+      "",
+      "",
       "【極·行迹】iG的2026世界赛纪录片",
       "【極·行迹】2026年iG世界赛纪录片",
-      "【極·行迹】入门向2026iG世界赛纪录片",
-      "【極·行迹】进阶向2026iG世界赛纪录片"
+      "",
+      ""
     ],
     [
       "video-bv1lbk9znee3",
@@ -1530,8 +3705,8 @@
       "美班内战开打的求生之路番外",
       "灭霸和复联玩求生之路番外:美班内战",
       "灭霸和复联一起玩，求生之路番外:美班内战",
-      "灭霸和复联一起玩求生之路番外入门局:美班内战",
-      "灭霸和复联一起玩求生之路番外进阶局:美班内战"
+      "",
+      ""
     ],
     [
       "video-bv1lekqzfepf",
@@ -1543,8 +3718,8 @@
       "最后晚餐后就是假期",
       "放假前要吃顿好的",
       "放假前这最后一顿晚餐",
-      "放假前最后晚餐·入门",
-      "放假前最后晚餐·进阶"
+      "",
+      ""
     ],
     [
       "video-bv1lwcjz6euu",
@@ -1554,10 +3729,10 @@
       "迪拜软曲奇这股风的来处",
       "迪拜软曲奇到底软在哪，风都吹来了….",
       "迪拜软曲奇到底软在哪",
-      "迪拜软曲奇的风吹到了我这….",
-      "迪拜软曲奇这股风还是吹到了我这….",
-      "浅聊迪拜软曲奇的风还是吹到了我这….",
-      "深聊迪拜软曲奇的风还是吹到了我这…."
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1m7cezrewx",
@@ -1569,21 +3744,21 @@
       "酒酒酒鬼遇上酒诡",
       "🍷『酒鬼の那点酒事』🍷",
       "🍷『酒酒酒鬼の酒诡』来啦🍷",
-      "🍷入门『酒酒酒鬼の酒诡』🍷",
-      "🍷进阶『酒酒酒鬼の酒诡』🍷"
+      "",
+      ""
     ],
     [
       "video-bv1m9cjzpegw",
       "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
       "全印度最后的猛男！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
-      "全印度最后的硬汉有多猛！狗路过都断两根肋骨！印度雷霆这战力太抽象",
-      "全印度最后的硬汉战力有多猛",
-      "印度雷霆这开挂电影太抽象哈哈哈！全印度最后的硬汉猛得狗路过都断两根肋骨！",
-      "印度雷霆开挂电影抽象又好笑",
+      "",
+      "",
+      "",
+      "",
       "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆电影太抽象了哈哈哈",
       "印度雷霆开挂电影太抽象了哈哈哈！全印度最后的硬汉，狗路过都得断两根肋骨！",
-      "浅聊全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
-      "深聊全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
+      "",
+      ""
     ],
     [
       "video-bv1mccwzve91",
@@ -1595,8 +3770,8 @@
       "玲珑灭灯后你总算开心了",
       "玲珑那边出事了，你满意了吧！",
       "玲珑把灯灭了，现在你该开心了吧！",
-      "浅析玲珑灭灯了，你现在开心了吧！",
-      "深析玲珑灭灯了，你现在开心了吧！"
+      "",
+      ""
     ],
     [
       "video-bv1mgcxzcebv",
@@ -1608,8 +3783,8 @@
       "漆黑噤默能否在幻想乡风生水起",
       "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默能否在幻想乡立足 第六天（下）【废墟图书馆x东方】",
       "【安科|罗幻入】雌雄大盗和黑白双煞|在幻想乡，漆黑噤默能否混得风生水起 第六天（下）【废墟图书馆x东方】",
-      "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）入门篇【废墟图书馆x东方】",
-      "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）进阶篇【废墟图书馆x东方】"
+      "",
+      ""
     ],
     [
       "video-bv1mvc7zsekz",
@@ -1619,10 +3794,10 @@
       "卫戍金曲里拥抱部署创造突袭这句",
       "【卫戍金曲】唱响“拥抱部署，创造突袭”",
       "卫戍金曲唱响拥抱部署创造突袭",
-      "【卫戍金曲】“拥抱与部署，创造与突袭”",
-      "【卫戍金曲】“拥抱部署与创造突袭”",
-      "【卫戍金曲】入门篇“拥抱部署，创造突袭”",
-      "【卫戍金曲】进阶篇“拥抱部署，创造突袭”"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1n4c3ziemk",
@@ -1632,10 +3807,10 @@
       "“恍恍惚惚又一年”单曲循环的抓耳歌单",
       "轮着放才叫循环歌单，【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】加“恍恍惚惚又一年”",
       "最后一舞小曲和Fpd三首歌轮着放的循环歌单",
-      "循环歌单|“恍恍惚惚一年又过去”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
-      "循环歌单|“恍恍惚惚又一年”完整收录【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
-      "循环歌单|入门版“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",
-      "循环歌单|进阶版“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1nbctzuetm",
@@ -1647,8 +3822,8 @@
       "明日方舟这一年bgm回忆与完整榜单介绍",
       "【明日方舟】bgm榜单盘点：这一年有很多好歌！",
       "【明日方舟】最佳bgm榜单与盘点：最吸引人的一年！",
-      "【明日方舟】浅聊最佳bgm榜单与介绍：最吸引人的一年！",
-      "【明日方舟】深聊最佳bgm榜单与介绍：最吸引人的一年！"
+      "",
+      ""
     ],
     [
       "video-bv1ndcwzbeay",
@@ -1658,10 +3833,10 @@
       "赛博朋克Night City Stories的夜之城故事",
       "官方预告：《赛博朋克》Night City Stories亮相",
       "官方预告里亮相的Night City Stories",
-      "《赛博朋克：Night City Stories》官方预告",
-      "官方预告 | 《赛博朋克：Night City Stories》",
-      "《赛博朋克：Night City Stories》入门解读 | 官方预告",
-      "《赛博朋克：Night City Stories》深度解读 | 官方预告"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1njkfzretf",
@@ -1673,21 +3848,21 @@
       "被无数美国民众称为美国队长的男人",
       "“直到现在越来越多美国民众才明白他当时做法，这位男人为何被无数人称作美国队长？”",
       "“直到现在越来越多美国民众才明白了他当时的做法，这个男人为何被无数美国民众称为美国队长？”",
-      "“直到现在越来越多民众才明白了他当时的做法，浅谈这个男人为何被无数美国民众称之为美国队长？”",
-      "“直到现在越来越多民众才明白了他当时的做法，深谈这个男人为何被无数美国民众称之为美国队长？”"
+      "初学历史，“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”",
+      "熟读历史，“直到现在越来越多民众才明白了他当时的做法，这个男人为何被无数美国民众称之为美国队长？”"
     ],
     [
       "video-bv1nkcizae5h",
       "当你以为一起都结束时.....",
-      "当你以为一切都已结束时.....",
+      "在你以为一起都结束时.....",
       "以为一切结束时，你会怎么想",
       "以为一切都结束时你会怎么想",
       "一切都结束的那一刻，你仍这样以为",
       "一切结束时你仍这样以为",
       "当你以为都结束时.....",
       "当你以为一切都结束时.....",
-      "浅谈当你以为一起都结束时.....",
-      "深谈当你以为一起都结束时....."
+      "",
+      ""
     ],
     [
       "video-bv1nqcfzferf",
@@ -1699,8 +3874,8 @@
       "",
       "晚安啦，麻枝准",
       "麻枝准，晚安好梦",
-      "浅聊麻枝准，晚安",
-      "深聊麻枝准，晚安"
+      "",
+      ""
     ],
     [
       "video-bv1nrc7zneek",
@@ -1712,8 +3887,8 @@
       "站在纪念碑前止不住肃然起敬",
       "站在人民英雄纪念碑前，心里满是敬意！",
       "站在人民英雄纪念碑前，我不由得肃然起敬！",
-      "浅谈站在人民英雄纪念碑前，我不禁肃然起敬！",
-      "深谈站在人民英雄纪念碑前，我不禁肃然起敬！"
+      "",
+      ""
     ],
     [
       "video-bv1omcizrebc",
@@ -1725,8 +3900,8 @@
       "国产剧请给观众一个准确答案",
       "近期新剧测评：太子还是太监？社恐还是弱智？国产剧请明确回答",
       "近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给一个准确答案",
-      "近期新剧测评入门版：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案",
-      "近期新剧测评进阶版：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案"
+      "",
+      ""
     ],
     [
       "video-bv1p2c6zlegx",
@@ -1738,34 +3913,34 @@
       "被假情侣整蛊的初中同学",
       "当你和你的辣条固排假装情侣，整蛊同学",
       "当你和你的辣条固排假装情侣，整蛊初中同学时",
-      "浅聊你和你的辣条固排假装情侣整蛊初中同学",
-      "深聊你和你的辣条固排假装情侣整蛊初中同学"
+      "",
+      ""
     ],
     [
       "video-bv1pkc7zse9w",
       "🐕莫菲丝的入职测试？🥺",
       "🐕莫菲丝的入职考核？🥺",
-      "🐕莫菲丝能过入职测试？🥺",
-      "莫菲丝能否通过入职测试",
-      "🥺莫菲丝被入职测试难住？🐕",
-      "莫菲丝被入职测试难住",
-      "🐕莫菲丝遇到入职考验？🥺",
-      "🐕莫菲丝入职测试成绩？🥺",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
       "🐕大众向莫菲丝入职测试？🥺",
       "🐕核心向莫菲丝入职测试？🥺"
     ],
     [
       "video-bv1pucyztexd",
       "所以说...『车祸』『瘫痪』『咽癌』『死后世界』",
-      "因此说...『车祸』『瘫痪』『咽癌』『死后世界』",
+      "所以说...『车祸』『瘫痪』『咽癌』『死后的世界』",
       "『车祸』『瘫痪』『咽癌』连在一起，才有了『死后世界』",
       "车祸瘫痪咽癌连在一起才有死后世界",
       "『车祸』『瘫痪』『咽癌』之后，『死后世界』终于来了",
       "车祸瘫痪咽癌之后的死后世界",
       "关于『车祸』『瘫痪』『咽癌』『死后世界』",
       "所以说...『车祸』『瘫痪』『咽癌』，还有『死后世界』",
-      "所以说...浅聊『车祸』『瘫痪』『咽癌』『死后世界』",
-      "所以说...深聊『车祸』『瘫痪』『咽癌』『死后世界』"
+      "",
+      ""
     ],
     [
       "video-bv1pvcfzhep5",
@@ -1777,8 +3952,8 @@
       "我做的画鱼游戏参加B站AI创造公开赛",
       "做个游戏，让画出来的鱼在B站活过来！【B站AI创造公开赛】",
       "画一条鱼让它在B站活过来！我做的AI小游戏【B站AI创造公开赛】",
-      "浅聊画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】",
-      "深聊画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+      "初学AI，画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】",
+      "深研AI，画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
     ],
     [
       "video-bv1pzcxzreaf",
@@ -1790,8 +3965,8 @@
       "魏县大锅菜才是首选",
       "尝过各地的菜，还是喜欢那口大锅菜——魏县大锅菜",
       "吃过再多南北大菜，仍偏爱地道魏县这口大锅菜",
-      "浅聊吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜",
-      "深聊吃了多少南北大菜，还是中意这口大锅菜——魏县大锅菜"
+      "",
+      ""
     ],
     [
       "video-bv1qbcvzlejf",
@@ -1814,8 +3989,8 @@
       "当年口哨声凭什么统治全球",
       "那个口哨声统治全球的夏天，你还记得吗？🔥",
       "口哨声统治全球的那个夏天，你还记得吗",
-      "还记得那个爆火旋律的夏天吗？🔥",
-      "还记得口哨声席卷全球的那个夏天吗？🔥",
+      "",
+      "",
       "大众向还记得那个口哨声统治全球的夏天吗？🔥",
       "核心向还记得那个口哨声统治全球的夏天吗？🔥"
     ],
@@ -1829,8 +4004,8 @@
       "刘备明知往前走却忍不住回头",
       "刘备：这一生都在往前走，却总忍不住回头",
       "刘备：这一生我都在往前走，却总是忍不住回头",
-      "浅聊刘备：我这一生都在往前走，却总是忍不住回头",
-      "深聊刘备：我这一生都在往前走，却总是忍不住回头"
+      "",
+      ""
     ],
     [
       "video-bv1qpc3zhe4f",
@@ -1842,8 +4017,8 @@
       "华人厨师遇害事件该怎么看",
       "黑人“孩子”虐杀踩死华人厨师，大家怎么看？",
       "如何看待黑人“孩子”虐杀并踩死华人厨师？",
-      "浅谈如何看待黑人“孩子”虐杀踩死华人厨师？",
-      "深谈如何看待黑人“孩子”虐杀踩死华人厨师？"
+      "",
+      ""
     ],
     [
       "video-bv1qvcjzveps",
@@ -1853,10 +4028,10 @@
       "这才叫本该如此",
       "难道“本该如此”",
       "难道本该如此",
-      "“本该”",
-      "“这事本该如此”",
-      "浅聊“本该如此”",
-      "深聊“本该如此”"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1qzcvzye4k",
@@ -1868,8 +4043,8 @@
       "完整版串讲妄想感伤代偿联盟",
       "关于...“妄想”“感伤”“代偿”“联盟”（完整版）",
       "所以说...“妄想”、“感伤”、“代偿”、“联盟”（完整版）",
-      "所以说...浅析“妄想”“感伤”“代偿”“联盟”（完整版）",
-      "所以说...深析“妄想”“感伤”“代偿”“联盟”（完整版）"
+      "",
+      ""
     ],
     [
       "video-bv1r6kdzkecl",
@@ -1879,8 +4054,8 @@
       "在乎的话时间和距离都不算什么",
       "只要你说能外出，凌晨的路我也去，天南地北我都去找你；只要能见面，我可以不远千里赶过去，时间和距离都拦不住，再远也愿意。#星际导航 #高德地图",
       "只要你能外出凌晨和天南地北我都去",
-      "我可以不远千里去见你 我想如果能见面的话 时间算什么 距离又算什么 只要你说能外出 凌晨的路我也去 天南地北我都去找你.#星际导航 #高德地图",
-      "只要你说能外出，凌晨的路我也去，天南地北我都去找你；我可以不远千里去见你，我想如果能见面的话，在乎的话，时间算什么，距离又算什么.#星际导航 #高德地图",
+      "",
+      "",
       "大众向我可以不远千里去见你 我想如果能见面的话 在乎的话 时间算什么 距离又算什么 只要你说能外出 凌晨的路我也去 天南地北我都去找你.#星际导航 #高德地图",
       "核心向我可以不远千里去见你 我想如果能见面的话 在乎的话 时间算什么 距离又算什么 只要你说能外出 凌晨的路我也去 天南地北我都去找你.#星际导航 #高德地图"
     ],
@@ -1894,8 +4069,8 @@
       "口水鸡应战成吉思鸡的挑战",
       "成吉思鸡对上“口水鸡”",
       "“口水鸡”迎来成吉思鸡挑战",
-      "浅聊成吉思鸡挑战“口水鸡”",
-      "深聊成吉思鸡挑战“口水鸡”"
+      "",
+      ""
     ],
     [
       "video-bv1rlcfzeeku",
@@ -1920,8 +4095,8 @@
       "B语言的词到底该怎么猜",
       "《B语言猜词》…",
       "看《B语言猜词》",
-      "《B语言入门猜词》",
-      "《B语言进阶猜词》"
+      "",
+      ""
     ],
     [
       "video-bv1s5czzcebb",
@@ -1931,10 +4106,10 @@
       "游戏出现漏洞，这个漏洞到底出在哪",
       "这里的实体为什么不能相信！你的游戏已出漏洞！【A Breach Happened[4]】",
       "游戏出漏洞后，这里的实体为什么不能相信",
-      "游戏里出现了问题！这里提醒别信那些实体！【A Breach Happened[4]】",
-      "你的游戏出现系统漏洞！这里每个实体都别相信！【A Breach Happened[4]】",
-      "浅析你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】",
-      "深析你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1sbc4zje7f",
@@ -1959,8 +4134,8 @@
       "离谱疯癫的3D版父与子为何称史上最逆天",
       "史上最逆天又离谱--3D版父与子【周余】",
       "3D版父与子【周余】--史上最逆天，离谱又疯癫",
-      "浅聊史上最逆天，离谱又疯癫--3D版父与子【周余】",
-      "深聊史上最逆天，离谱又疯癫--3D版父与子【周余】"
+      "",
+      ""
     ],
     [
       "video-bv1sskdzjebn",
@@ -1972,8 +4147,8 @@
       "让人忍不住叫妈妈的画面",
       "这画面谁忍得住不叫妈妈？",
       "这场景谁能忍住不叫声妈妈？",
-      "浅聊这谁能忍住不叫声妈妈？",
-      "深聊这谁能忍住不叫声妈妈？"
+      "",
+      ""
     ],
     [
       "video-bv1sxcuzbep2",
@@ -1985,8 +4160,8 @@
       "何以当归2聊台湾年轻一代的偏见与现实",
       "偏见还是现实？聊聊《何以当归2》与台湾年轻一代",
       "偏见还是现实？从《何以当归2》看台湾年轻这一代",
-      "偏见还是现实？从《何以当归2》浅聊台湾年轻这一代",
-      "偏见还是现实？从《何以当归2》深聊台湾年轻这一代"
+      "",
+      ""
     ],
     [
       "video-bv1sxkyzpetr",
@@ -1998,13 +4173,13 @@
       "",
       "vibe小知识：林则徐",
       "林则徐生平：vibe知识大赏",
-      "浅聊vibe知识大赏：林则徐",
-      "深聊vibe知识大赏：林则徐"
+      "",
+      ""
     ],
     [
       "video-bv1tbc7zpe5e",
       "smelling like a teen",
-      "smells like a teenager",
+      "",
       "",
       "",
       "",
@@ -2022,10 +4197,10 @@
       "无畏契约夜临行动来袭的官方预告片",
       "【无畏契约】官方预告片首发，揭开《夜临行动》",
       "无畏契约官方预告片揭开夜临行动",
-      "【无畏契约】新行动《夜临》官方预告片",
-      "【无畏契约】《夜临行动》官方预告片正式公开",
-      "【无畏契约】入门向《夜临行动》 // 官方预告片",
-      "【无畏契约】进阶向《夜临行动》 // 官方预告片"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1trctzhe2z",
@@ -2037,8 +4212,8 @@
       "为了享福才干了这杯",
       "喝完享福去",
       "喝完后享福去了",
-      "浅聊喝完享福去了",
-      "深聊喝完享福去了"
+      "",
+      ""
     ],
     [
       "video-bv1ttcaz7eoa",
@@ -2050,21 +4225,21 @@
       "巴克什盛产神人这件事当真吗",
       "朋友说巴克什有神人？",
       "朋友说，巴克什盛产神人？",
-      "浅聊朋友说巴克什盛产神人？",
-      "深聊朋友说巴克什盛产神人？"
+      "",
+      ""
     ],
     [
       "video-bv1tukqzdezn",
       "和张天琪看个日出废老命了",
       "跟张天琪看日出累得够呛",
-      "和张天琪一起看的那场日出",
-      "和张天琪同看日出的经历",
-      "看个日出把老命都废了",
-      "看一场日出把老命都废了",
+      "",
+      "",
+      "",
+      "",
       "和张天琪看个日出会怎样",
       "和张天琪看个日出，废老命了",
-      "浅聊和张天琪看个日出废老命了",
-      "深聊和张天琪看个日出废老命了"
+      "",
+      ""
     ],
     [
       "video-bv1tukqzseyb",
@@ -2076,8 +4251,8 @@
       "相处和沟通是高中三年给我的社会化启蒙",
       "那段校园岁月是我的启蒙，让我学会相处沟通",
       "在高中三年里学会相处沟通，是我的社会化启蒙",
-      "浅谈高中三年是我的社会化启蒙，学会相处学会沟通",
-      "深谈高中三年是我的社会化启蒙，学会相处学会沟通"
+      "",
+      ""
     ],
     [
       "video-bv1tvkezvedm",
@@ -2089,8 +4264,8 @@
       "致命毒气泄漏威胁上千人生命",
       "警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人！",
       "致命毒气泄露威胁上千人生命，警员遭遇F-16战斗机坠落！",
-      "浅析警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！",
-      "深析警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
+      "",
+      ""
     ],
     [
       "video-bv1twc3zbe53",
@@ -2102,8 +4277,8 @@
       "从植物里射出的特殊子弹",
       "植物开火的时候",
       "当植物发射出特殊弹药",
-      "浅聊当植物发射特殊子弹",
-      "深聊当植物发射特殊子弹"
+      "",
+      ""
     ],
     [
       "video-bv1u8c4zue2z",
@@ -2115,8 +4290,8 @@
       "",
       "【鸣潮】4.0前瞻信息汇总，卡池和兑换码，邮箱送800星声+新版本登录送10抽，新卫星蓝发御姐！隧铠上线，新地图包含水下区域，27年同人企划可预约",
       "【鸣潮】4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星是蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约",
-      "【鸣潮】入门向4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约",
-      "【鸣潮】进阶向4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约"
+      "",
+      ""
     ],
     [
       "video-bv1ubcjzcea3",
@@ -2128,8 +4303,8 @@
       "2027是______？同志，磁场真该增加",
       "该增加磁场了！2027是______？",
       "2027是______？同志，该增加磁场了！",
-      "浅析｜同志，该增加磁场了！2027是______？",
-      "深析｜同志，该增加磁场了！2027是______？"
+      "",
+      ""
     ],
     [
       "video-bv1udcnzreth",
@@ -2141,8 +4316,8 @@
       "合集专门收录植2小球对决",
       "植2的小球对决。",
       "植2小球对决的合集。",
-      "植2入门小球对决合集。",
-      "植2进阶小球对决合集。"
+      "",
+      ""
     ],
     [
       "video-bv1umcxzeeae",
@@ -2154,8 +4329,8 @@
       "归墟第二十五集迎来相变，萌新原创末日连载继续",
       "萌新原创末日故事《归墟》新一集-相变【AI全民制作人】",
       "萌新原创末日故事《归墟》第二十五集-相变剧情【AI全民制作人】",
-      "浅聊萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】",
-      "深聊萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】"
+      "",
+      ""
     ],
     [
       "video-bv1uqcjz9ekd",
@@ -2167,8 +4342,8 @@
       "周喆直死亡真相与MOSS藏不住的41年计划",
       "MOSS横跨41年计划！周喆直死亡真相！《流浪地球3》片段！！",
       "《流浪地球3》片段解析！！MOSS横跨41年计划！周喆直死亡真相！",
-      "MOSS横跨41年计划！周喆直死亡真相！《流浪地球3》片段浅析！！",
-      "MOSS横跨41年计划！周喆直死亡真相！《流浪地球3》片段深析！！"
+      "",
+      ""
     ],
     [
       "video-bv1uscszlef8",
@@ -2180,8 +4355,8 @@
       "单人钓鱼场稳定刷新20+条鱼的结果",
       "星布谷地沐白的单人钓鱼场制作演示，能刷新20+条鱼，涵盖河流、瀑布、平原湖泊、高山湖泊",
       "星布谷地沐白演示单人钓鱼场制作流程，稳定刷新20+条鱼，涵盖河流、瀑布、平原湖泊和高山湖泊",
-      "星布谷地沐白的单人钓鱼场入门版制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊",
-      "星布谷地沐白的单人钓鱼场进阶版制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊，高山湖泊"
+      "零基础学星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊、高山湖泊",
+      "有基础学星布谷地沐白的单人钓鱼场制作演示流程，稳定刷新20+条鱼，涵盖河流、瀑布，平原湖泊、高山湖泊"
     ],
     [
       "video-bv1uzceztetn",
@@ -2193,8 +4368,8 @@
       "我的世界版本随着升级一路更换",
       "升级后，就切换我的世界版本！",
       "我的世界版本，每升一级就切换！",
-      "浅聊每升一级，就切换我的世界版本！",
-      "深聊每升一级，就切换我的世界版本！"
+      "",
+      ""
     ],
     [
       "video-bv1v1cnz5ejt",
@@ -2206,21 +4381,21 @@
       "本来想叫人帮忙结果来了局长",
       "打不过就求助，却不小心喊来了局长",
       "打不过就叫人，却一不小心喊来了局长",
-      "浅聊打不过就叫人，却不小心喊来了局长",
-      "深聊打不过就叫人，却不小心喊来了局长"
+      "",
+      ""
     ],
     [
       "video-bv1v2c8zve92",
       "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】",
-      "光来指路，分子落笔：靠塑料长成芯片线路图案【定向自组装】",
+      "光引路，分子落笔：用塑料长出芯片线路的图案【定向自组装】",
       "光指路、分子落笔：【定向自组装】让塑料长出芯片线路的原理",
       "光指路分子落笔实现定向自组装的原理",
       "塑料长出芯片线路图案：光指路、分子落笔的【定向自组装】成果",
       "塑料长出芯片线路图案的定向自组装成果",
       "光与分子配合：用塑料长出芯片线路的图案【定向自组装】",
       "用塑料长出芯片线路的图案：光指路，分子落笔【定向自组装】",
-      "浅析光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】",
-      "深析光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
+      "初学【定向自组装】：光指路，分子落笔，用塑料长出芯片线路的图案",
+      "深研【定向自组装】：光指路，分子落笔，用塑料长出芯片线路的图案"
     ],
     [
       "video-bv1v51qzteex",
@@ -2230,8 +4405,8 @@
       "白银之城1.0版本PV上线的焚尽灰姑娘",
       "《白银之城》1.0版本PV里灰姑娘竟被焚尽",
       "白银之城PV里灰姑娘被焚尽的剧情",
-      "《白银之城》新版本PV | 灰姑娘主题",
-      "《白银之城》1.0版PV | 焚尽灰姑娘亮相",
+      "",
+      "",
       "浅评《白银之城》1.0版本PV | 焚尽灰姑娘",
       "深评《白银之城》1.0版本PV | 焚尽灰姑娘"
     ],
@@ -2245,8 +4420,8 @@
       "",
       "又有新欢！",
       "又遇这位新欢！",
-      "浅聊又遇新欢！",
-      "深聊又遇新欢！"
+      "",
+      ""
     ],
     [
       "video-bv1vhcwzheqg",
@@ -2258,8 +4433,8 @@
       "人人都在用AI，第三种智能体究竟是什么",
       "大家用 AI，为什么会更累、更乱？可能需要第三种智能体！",
       "为什么人人都在用 AI，反而更累、更乱？可能我们需要第三种智能体！",
-      "浅析人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！",
-      "深析人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
+      "",
+      ""
     ],
     [
       "video-bv1vjc4z4eyu",
@@ -2284,8 +4459,8 @@
       "肉干属于握手最快的人",
       "谁握手快谁得肉干！",
       "谁握手快，谁就吃肉干！",
-      "浅聊谁握手快谁吃肉干！",
-      "深聊谁握手快谁吃肉干！"
+      "",
+      ""
     ],
     [
       "video-bv1vxcizreif",
@@ -2297,8 +4472,8 @@
       "",
       "千早爱音又来洗脑啦！！！",
       "千早爱音又来啦，给你洗脑！！！",
-      "浅聊千早爱音又来给你洗脑啦！！！",
-      "深聊千早爱音又来给你洗脑啦！！！"
+      "",
+      ""
     ],
     [
       "video-bv1w1c7zme7x",
@@ -2310,8 +4485,8 @@
       "",
       "【【社会你珑姐是谁】】",
       "【【这就是社会你珑姐】】",
-      "【【浅聊 社会 你 珑 姐】】",
-      "【【深聊 社会 你 珑 姐】】"
+      "",
+      ""
     ],
     [
       "video-bv1wbciznegk",
@@ -2323,8 +4498,8 @@
       "这个家又又又又又又搬家了",
       "又要换个地方住了",
       "又又又又又又搬家换住处",
-      "浅聊又又又又又又搬家了",
-      "深聊又又又又又又搬家了"
+      "",
+      ""
     ],
     [
       "video-bv1wecxzmehc",
@@ -2336,8 +4511,8 @@
       "王祉怡在2026年总决赛疯狂冲击创造奇迹",
       "打破安洗莹不败神话！王祉怡冲击创造奇迹！2026年总决赛",
       "王祉怡疯狂冲击创造奇迹！打破安洗莹不败神话！2026年总决赛",
-      "浅析打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛",
-      "深析打破安洗莹不败神话！王祉怡疯狂冲击创造奇迹！2026年总决赛"
+      "",
+      ""
     ],
     [
       "video-bv1wjcxzqehp",
@@ -2349,8 +4524,8 @@
       "被骂整整5年的国产游戏原作者",
       "【老猫说】国产游戏被老外抄走，原作者被骂了5年！",
       "【老猫说】被老外抄走的国产游戏，原作者反被骂了5年！",
-      "【老猫说】浅析国产游戏被老外抄走，原作者反被骂了整整5年！",
-      "【老猫说】深析国产游戏被老外抄走，原作者反被骂了整整5年！"
+      "",
+      ""
     ],
     [
       "video-bv1wocyzxest",
@@ -2362,8 +4537,8 @@
       "",
       "如果明日方舟有狙击1v1比赛",
       "如果明日方舟有1v1狙击锦标赛",
-      "浅聊如果明日方舟有狙击1v1锦标赛",
-      "深聊如果明日方舟有狙击1v1锦标赛"
+      "",
+      ""
     ],
     [
       "video-bv1wqcoz4ens",
@@ -2375,8 +4550,8 @@
       "scp-5573《天堂之眼》记录了MTF“被遗忘者”小队失踪",
       "【数据删除】MTF-\"被遗忘者”小队失踪信息——scp-5573《天堂之眼》",
       "【数据删除】scp-5573《天堂之眼》——MTF-\"被遗忘者”小队失踪记录",
-      "【数据删除】浅析MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》",
-      "【数据删除】深析MTF-\"被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
+      "",
+      ""
     ],
     [
       "video-bv1wxkfzcewn",
@@ -2388,8 +4563,8 @@
       "丧尸病毒爆发以后会发生什么",
       "【假如丧尸病毒来了】",
       "【假如丧尸病毒爆发的话】",
-      "【浅析假如丧尸病毒爆发】",
-      "【深析假如丧尸病毒爆发】"
+      "",
+      ""
     ],
     [
       "video-bv1xccjzxe9u",
@@ -2401,21 +4576,21 @@
       "是海浪在奏响余音，S2赛季鸣海拾音",
       "S2赛季「鸣海拾音」现已开启，海上奏响余音",
       "S2赛季「鸣海拾音」现已开启——是海，在奏响余音",
-      "是海，在奏响余音——浅聊S2赛季「鸣海拾音」现已开启",
-      "是海，在奏响余音——深聊S2赛季「鸣海拾音」现已开启"
+      "",
+      ""
     ],
     [
       "video-bv1xdcuz3ehz",
       "纯爱VS.病娇",
-      "纯爱VS病娇较量",
+      "纯爱VS病娇",
       "纯爱对病娇正面交锋",
       "纯爱与病娇正面交锋",
       "病娇和纯爱谁占上风",
       "病娇和纯爱到底谁占上风",
       "纯爱还是病娇",
       "纯爱VS病娇对决",
-      "浅析纯爱VS.病娇",
-      "深析纯爱VS.病娇"
+      "",
+      ""
     ],
     [
       "video-bv1xgkqz1ego",
@@ -2440,8 +4615,8 @@
       "季中更新里最抢眼的野火大改牢太加强和5听头登顶",
       "野火迎来改动！牢太迎来加强！5听头登顶！季中更新来了！",
       "野火大改！牢太加强！5听头登顶！季中更新来啦！",
-      "浅析野火大改！牢太加强！5听头登顶！季中更新终于来啦！",
-      "深析野火大改！牢太加强！5听头登顶！季中更新终于来啦！"
+      "",
+      ""
     ],
     [
       "video-bv1xmcwztezi",
@@ -2453,8 +4628,8 @@
       "",
       "用决斗把格调龙带来！【无余】",
       "用决斗给大家带来格调龙！【无余】",
-      "浅聊用决斗 给大家带来格调龙！【无余】",
-      "深聊用决斗 给大家带来格调龙！【无余】"
+      "",
+      ""
     ],
     [
       "video-bv1xrc3zjeim",
@@ -2466,8 +4641,8 @@
       "黑铁素材为什么比成片更难找",
       "为什么黑铁的视频素材难找",
       "黑铁的素材为什么比片难找",
-      "浅析为什么说黑铁的素材比片难找",
-      "深析为什么说黑铁的素材比片难找"
+      "",
+      ""
     ],
     [
       "video-bv1xwcjzre78",
@@ -2479,8 +4654,8 @@
       "大桥底下烤红薯煎牛排的冬天户外小康生活",
       "冬天骑行东北，大桥底下露营，烤红薯煎牛排，在户外生活",
       "冬天骑行东北，烤红薯煎牛排，大桥底下露营，在户外过上小康生活",
-      "浅聊冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活",
-      "深聊冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活"
+      "",
+      ""
     ],
     [
       "video-bv1xzcjzsegd",
@@ -2492,8 +4667,8 @@
       "宿舍行和校园行篮球到底谁更强",
       "宿舍行和校园行打篮球！",
       "宿舍行和校园行，篮球大战！",
-      "浅析篮球宿舍行大战校园行！",
-      "深析篮球宿舍行大战校园行！"
+      "",
+      ""
     ],
     [
       "video-bv1xzcjzseja",
@@ -2505,8 +4680,8 @@
       "中国在东南亚打穿半岛，出手有多狠",
       "中国在东南亚打穿了一个半岛！【地球知识局】",
       "中国在东南亚打穿了一个半岛，太狠了！【地球知识局】",
-      "浅析中国太狠了，在东南亚打穿了一个半岛！【地球知识局】",
-      "深析中国太狠了，在东南亚打穿了一个半岛！【地球知识局】"
+      "",
+      ""
     ],
     [
       "video-bv1yfk9zcez7",
@@ -2518,8 +4693,8 @@
       "",
       "100次离家出走的大肥鱼",
       "大肥鱼的第100次离家出走",
-      "浅聊第100次离家出走的大肥鱼",
-      "深聊第100次离家出走的大肥鱼"
+      "",
+      ""
     ],
     [
       "video-bv1yfkezbeu6",
@@ -2529,10 +4704,10 @@
       "",
       "",
       "",
-      "现场出状况",
-      "这次翻车现场",
-      "浅谈翻车现场",
-      "深谈翻车现场"
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1ygcfzmeaq",
@@ -2544,21 +4719,21 @@
       "玩弄普京的托卡耶夫一脸慈祥却满腹杀机",
       "玩弄普京的托卡耶夫：慈祥和杀机并存【世界领导人02】",
       "玩弄普京的托卡耶夫：满腹杀机，却一脸慈祥【世界领导人02】",
-      "浅析玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】",
-      "深析玩弄普京的托卡耶夫：一脸慈祥，满腹杀机【世界领导人02】"
+      "",
+      ""
     ],
     [
       "video-bv1ymchzbeab",
       "网传多年的高端矿泉水到底有多好喝？",
       "网上流传多年的高端矿泉水到底有多好喝？",
-      "网传多年的高端矿泉水，传言到底靠不靠谱？",
-      "网传多年的高端矿泉水传言靠不靠谱",
-      "高端矿泉水的味道，真配得上多年网传？",
-      "网传多年的高端矿泉水到底好不好喝",
-      "网传多年的高端矿泉水好喝吗？",
-      "高端矿泉水网传多年，到底有多好喝？",
-      "浅聊网传多年的高端矿泉水到底有多好喝？",
-      "深析网传多年的高端矿泉水到底有多好喝？"
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
     ],
     [
       "video-bv1ytcazxeon",
@@ -2596,8 +4771,8 @@
       "被大肥鱼盯着的你",
       "大肥鱼正看着你",
       "不爽的大肥鱼看着你",
-      "浅聊大肥鱼不爽地看着你",
-      "深聊大肥鱼不爽地看着你"
+      "",
+      ""
     ],
     [
       "video-bv1zccezqees",
@@ -2609,8 +4784,8 @@
       "海胆金枪鱼鹅肝和牛饭、香辣锅巴掌中宝和炸鱿鱼圈摆满小灶",
       "厨师长下班用边角料偷偷开小灶，晚餐吃海胆金枪鱼鹅肝和牛饭、香辣锅巴掌中宝和炸鱿鱼圈",
       "厨师长下班偷偷用剩的边角料开个小灶，晚餐吃海胆金枪鱼鹅肝和牛饭，配香辣锅巴掌中宝和炸鱿鱼圈",
-      "浅聊厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈",
-      "深聊厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈"
+      "",
+      ""
     ],
     [
       "video-bv1zicezke7x",
@@ -2622,34 +4797,34 @@
       "29楼的社恐猫为什么一言不合就要跳楼",
       "29楼出现社恐猫？一言不合就要跳楼！",
       "一言不合就要跳楼！29楼惊现社恐猫？",
-      "浅聊29楼惊现社恐猫？一言不合就要跳楼！",
-      "深聊29楼惊现社恐猫？一言不合就要跳楼！"
+      "",
+      ""
     ],
     [
       "video-bv1zpccztehs",
       "尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》",
       "尺码大到不敢外放！全网封神的性教育剧，治愈了无数人的恋爱脑。一口气看完《17.3关于性》",
-      "尺码大到不敢外放！这部《17.3关于性》把性教育话题真正讲明白了，一口气看完",
-      "尺码大到不敢外放的性教育剧《17.3关于性》",
-      "全网封神的《17.3关于性》治好了无数人的恋爱脑！尺码大到不敢外放，一口气看完",
-      "治好无数人恋爱脑的《17.3关于性》",
+      "",
+      "",
+      "",
+      "",
       "尺码大到不敢外放！这部全网封神的性教育剧《17.3关于性》，治好了无数人的恋爱脑",
       "尺码大到不敢外放！《17.3关于性》是全网封神的性教育剧，治好了无数人的恋爱脑，一口气看完",
-      "浅析尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》",
-      "深析尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》"
+      "",
+      ""
     ],
     [
       "video-bv1ztcfz9e5c",
       "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！",
       "流动“混的人”大发善心造福空巢老人！不料获得“点菜成肉”神通，这下老人可惨啦！",
-      "流动“混的人”本想大发善心造福空巢老人！意外拿到“点菜成肉”神通，事情却变味！",
-      "流动“混的人”本想造福空巢老人，却意外拿到“点菜成肉”神通",
-      "“点菜成肉”神通意外到手！流动“混的人”原想造福空巢老人，老人这下可惨啦！",
-      "流动“混的人”的“点菜成肉”神通让空巢老人惨了",
+      "",
+      "",
+      "",
+      "",
       "流动“混的人”大发善心帮空巢老人！意外得到“点菜成肉”神通，结果老人惨了！",
       "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，老人这下可惨啦！",
-      "浅聊流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！",
-      "深聊流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
+      "",
+      ""
     ],
     [
       "video-bv1zvkyz1esu",
@@ -2661,8 +4836,8 @@
       "挖矿回来才知道兄弟的冢都建好了",
       "回来发现兄弟已经建了个冢",
       "挖矿回来发现兄弟已经建好一座冢",
-      "浅聊挖矿回来发现兄弟已经建好冢了",
-      "深聊挖矿回来发现兄弟已经建好冢了"
+      "",
+      ""
     ]
   ]
 }

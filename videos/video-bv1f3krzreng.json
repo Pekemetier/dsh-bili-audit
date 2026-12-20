@@ -30,22 +30,6 @@
         "title": "清宵师尊修行时遇上误闯梦州的爱弥斯与阿漂..."
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "爱弥斯和阿漂误闯梦州，偏偏撞见清宵师尊...",
-        "cover": {
-          "alt": "爱弥斯阿漂误闯梦州撞见清宵师尊"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "清宵师尊修行时，撞见爱弥斯和阿漂两位误闯者...",
-        "cover": {
-          "alt": "清宵师尊修行时撞见两位误闯者"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "⚡“这才是《AIZO》的原版MV！”⚡",
@@ -70,16 +54,6 @@
     "specificity_strong": {
       "recommendation": {
         "title": "清宵师尊修行时，碰到误闯梦州的爱弥斯与阿漂..."
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅聊清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深聊清宵师尊修行碰到误闯梦州的爱弥斯和阿漂..."
       }
     },
     "conflict_weak": {

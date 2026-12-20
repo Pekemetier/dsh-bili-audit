@@ -72,16 +72,6 @@
         "title": "挖矿回来发现兄弟已经建好一座冢"
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅聊挖矿回来发现兄弟已经建好冢了"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深聊挖矿回来发现兄弟已经建好冢了"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "采矿回来发现兄弟已经建好坟了",

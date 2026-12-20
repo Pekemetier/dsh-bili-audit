@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "循环歌单|“恍恍惚惚一年又过去”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "循环歌单|“恍恍惚惚又一年”完整收录【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "循环歌单|入门版“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "循环歌单|进阶版“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "循环歌单|“恍恍惚惚又是一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】",

@@ -30,22 +30,6 @@
         "title": "“我仅有四天时间让她爱上我”【傲娇の小曲】【你听得到】循环歌单"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "“我只有四天时间让她爱上我”抓耳，【傲娇の小曲】【你听得到】加入循环歌单",
-        "cover": {
-          "alt": "“我只有四天时间让她爱上我”抓耳的循环歌单"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "歌单主打【傲娇の小曲】【你听得到】，“我只有四天时间让她爱上我”只算开场",
-        "cover": {
-          "alt": "循环歌单主打傲娇の小曲和你听得到"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
@@ -70,16 +54,6 @@
     "specificity_strong": {
       "recommendation": {
         "title": "“我只有四天时间让她爱上我”【傲娇の小曲】与【你听得到】循环歌单"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】入门版循环歌单"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "“我只有四天时间让她爱上我”【傲娇の小曲】【你听得到】进阶版循环歌单"
       }
     },
     "conflict_weak": {

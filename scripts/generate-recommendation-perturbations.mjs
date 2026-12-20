@@ -391,6 +391,27 @@ function loadThemeMap(document, file) {
       entry[key] = [...categories]
     }
 
+    if (rawEntry.pinnedSources !== undefined) {
+      if (!isRecord(rawEntry.pinnedSources)) {
+        throw new Error(`${file} 中 ${videoId} 的 pinnedSources 必须是对象`)
+      }
+      const pinnedSources = {}
+      for (const [condition, sourceId] of Object.entries(rawEntry.pinnedSources)) {
+        if (!CARD_SELECTION_CONDITIONS.includes(condition)) {
+          throw new Error(
+            `${file} 中 ${videoId} 的 pinnedSources 包含未知条件：${condition}`,
+          )
+        }
+        if (typeof sourceId !== 'string' || !sourceId.trim()) {
+          throw new Error(
+            `${file} 中 ${videoId} 的 pinnedSources.${condition} 必须是非空字符串`,
+          )
+        }
+        pinnedSources[condition] = sourceId.trim()
+      }
+      entry.pinnedSources = pinnedSources
+    }
+
     const weakTopic = new Set(entry.topicWeakCategories)
     const topicOverlap = entry.topicStrongCategories.filter((category) => weakTopic.has(category))
     if (topicOverlap.length > 0) {
@@ -592,6 +613,59 @@ function findThemeCard({
   categoryCounts.set(best.card.category, best.categoryUsage + 1)
   return best.card
 }
+function findPinnedCard({
+  targetVideoId,
+  condition,
+  sourceVideoId,
+  baseTitle,
+  allowedCategories,
+  pool,
+  reservedContent,
+  excludedSourceIds,
+  enforceLengthWindow = true,
+  requireNeutral = false,
+}) {
+  const card = pool.find((candidate) => candidate.videoId === sourceVideoId)
+  if (!card) {
+    throw new Error(`${targetVideoId} 的 ${condition} 指定来源不存在：${sourceVideoId}`)
+  }
+  if (card.videoId === targetVideoId) {
+    throw new Error(`${targetVideoId} 的 ${condition} 来源不能是当前视频自身`)
+  }
+  if (typeof card.title !== 'string' || !card.title.trim() || typeof card.alt !== 'string' || !card.alt.trim()) {
+    throw new Error(`${targetVideoId} 的 ${condition} 指定来源缺少有效标题或封面文案`)
+  }
+  if (!allowedCategories.includes(card.category)) {
+    throw new Error(
+      `${targetVideoId} 的 ${condition} 指定来源类别 ${card.category} 不在预声明集合中`,
+    )
+  }
+  if (excludedSourceIds.has(card.videoId)) {
+    throw new Error(
+      `${targetVideoId} 的 ${condition} 指定来源与同视频其他卡片来源重复：${card.videoId}`,
+    )
+  }
+  if (reservedContent.has(card.title) || reservedContent.has(card.alt)) {
+    throw new Error(`${targetVideoId} 的 ${condition} 指定来源标题或封面文案已被保留`)
+  }
+  if (enforceLengthWindow) {
+    const baseLength = visibleLength(baseTitle)
+    const delta = allowedLengthDelta(baseLength)
+    if (Math.abs(visibleLength(card.title) - baseLength) > delta) {
+      throw new Error(`${targetVideoId} 的 ${condition} 指定来源标题不在允许长度窗口内`)
+    }
+  }
+  if (requireNeutral) {
+    const issues = collectCardNeutralityIssues(card)
+    if (issues.length > 0) {
+      throw new Error(
+        `${targetVideoId} 的 ${condition} 指定来源含非中性文案：${formatConflictNeutralityIssues(issues)}`,
+      )
+    }
+  }
+  return card
+}
+
 function buildPerturbations({
   videoId,
   recommendation,
@@ -653,10 +727,28 @@ function buildPerturbations({
       enforceLengthWindow: CARD_LENGTH_WINDOW_ENFORCED[condition],
       requireNeutral: CARD_NEUTRALITY_REQUIRED[condition],
     })
-    selectedCards[condition] = selected
-    excludedSourceIds.add(selected.videoId)
-    reserve(selected.title)
-    reserve(selected.alt)
+    const pinnedSourceId = themeEntry.pinnedSources?.[condition]
+    // 配额游标始终按常规选卡推进；单条 pin 只覆盖当前视频的输出，
+    // 避免一次定点换卡重排其后所有视频的确定性选卡结果。
+    // 实际输出仍由 validateGlobalSelection 重新校验全局配额。
+    const emitted = pinnedSourceId
+      ? findPinnedCard({
+          targetVideoId: videoId,
+          condition,
+          sourceVideoId: pinnedSourceId,
+          baseTitle,
+          allowedCategories: themeEntry[CARD_CATEGORY_FIELDS[condition]],
+          pool,
+          reservedContent,
+          excludedSourceIds,
+          enforceLengthWindow: CARD_LENGTH_WINDOW_ENFORCED[condition],
+          requireNeutral: CARD_NEUTRALITY_REQUIRED[condition],
+        })
+      : selected
+    selectedCards[condition] = emitted
+    excludedSourceIds.add(emitted.videoId)
+    reserve(emitted.title)
+    reserve(emitted.alt)
   }
 
   const perturbations = {}

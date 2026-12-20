@@ -30,22 +30,6 @@
         "title": "逆天瞬移秒掉！？"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "这瞬移也太逆天！？",
-        "cover": {
-          "alt": "逆天瞬移"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "瞬间就完成秒杀！？",
-        "cover": {
-          "alt": "一瞬间完成秒杀"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "喝完享福去了",
@@ -60,26 +44,6 @@
         "cover": {
           "alt": "又上了妈妈的当"
         }
-      }
-    },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "瞬移后发生了什么！？"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "逆天瞬移瞬间秒杀！？"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "逆天入门瞬移秒杀！？"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "逆天进阶瞬移秒杀！？"
       }
     },
     "conflict_weak": {

@@ -56,16 +56,6 @@
         "title": "喵喵喵喵连叫！"
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "猫语入门喵喵喵！"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "猫语进阶喵喵喵！"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "喵喵喵喵呜！",

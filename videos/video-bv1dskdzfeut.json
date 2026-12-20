@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "小岛生存挑战 在饥荒海难里努力活下去"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "小岛生存 欧皇模拟器 饥荒海难里活下去"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "小岛生存入门 活下去 欧皇模拟器 饥荒海难"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "小岛生存进阶 活下去 欧皇模拟器 饥荒海难"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "小岛求生 活下去 欧皇模拟器 饥荒海难版",

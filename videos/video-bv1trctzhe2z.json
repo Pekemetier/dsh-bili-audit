@@ -72,16 +72,6 @@
         "title": "喝完后享福去了"
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅聊喝完享福去了"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深聊喝完享福去了"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "喝完享清福去了",

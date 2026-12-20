@@ -72,16 +72,6 @@
         "title": "谁握手快，谁就吃肉干！"
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅聊谁握手快谁吃肉干！"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深聊谁握手快谁吃肉干！"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "谁握手快谁拿肉干！",

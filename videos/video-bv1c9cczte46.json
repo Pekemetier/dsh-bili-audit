@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "原地跑4.0现场版有新消息"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "原地跑4.0现场版正式上线"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "初级原地跑4.0现场版震撼首发"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "高级原地跑4.0现场版震撼首发"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "原地跑4.0现场版首度震撼发布",

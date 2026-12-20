@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "因此说...『车祸』『瘫痪』『咽癌』『死后世界』"
+        "title": "所以说...『车祸』『瘫痪』『咽癌』『死后的世界』"
       }
     },
     "focus_weak": {
@@ -72,19 +72,9 @@
         "title": "所以说...『车祸』『瘫痪』『咽癌』，还有『死后世界』"
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "所以说...浅聊『车祸』『瘫痪』『咽癌』『死后世界』"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "所以说...深聊『车祸』『瘫痪』『咽癌』『死后世界』"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
-        "title": "因此说...『车祸』『瘫痪』『咽癌』『死后世界』",
+        "title": "所以说...『车祸』『瘫痪』『咽癌』『死后的世界』",
         "cover": {
           "alt": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
         }
@@ -92,7 +82,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "因此说...『车祸』『瘫痪』『咽癌』『死后世界』",
+        "title": "所以说...『车祸』『瘫痪』『咽癌』『死后的世界』",
         "cover": {
           "alt": "人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
         }

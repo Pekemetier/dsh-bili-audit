@@ -30,22 +30,6 @@
         "title": "一山藏四季，十里不同天，隐居长白山原始森林，豪吃炭烤乳猪"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "一山有四季十里不同天，长白山原始森林里隐居，炭烤乳猪只是添头",
-        "cover": {
-          "alt": "长白山原始森林隐居看四季慢生活"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "长白山原始森林隐居，炭烤乳猪才是主角，一山有四季十里不同天作陪",
-        "cover": {
-          "alt": "长白山原始森林里炭烤乳猪才是主角"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "到淄博吃小饼卷烤串，牛肉羊肉五花肉还有烤素菜，人均50吃挺饱",
@@ -70,16 +54,6 @@
     "specificity_strong": {
       "recommendation": {
         "title": "一山藏四季，十里不同天，隐居长白山原始森林里豪吃炭烤乳猪"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "一山有四季，十里不同天，轻度隐居长白山原始森林，豪吃炭烤乳猪"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "一山有四季，十里不同天，深度隐居长白山原始森林，豪吃炭烤乳猪"
       }
     },
     "conflict_weak": {

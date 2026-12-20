@@ -2,7 +2,7 @@
 
 > **报告状态：实验前稿。** 本文档是论文/报告的完整写作提纲。已固定的设计、数据陈述、分析口径和图表模板直接保留；模型实验、理由标注和结果解释待运行后填写。
 >
-> **数据快照：** 2026-12-12 使用 `scripts/crawl-bilibili.mjs` 只读、限速自动采集；本地当前有 191 个视频推荐卡 JSON 记录。当前 `videos/*.json` 已按 `schemaVersion=2` 改写目录重建，共 2068 条扰动（175 个视频各 11 条、15 个视频各 9 条、1 个视频 8 条），含 33 条显式豁免/16 行；`--check` 报告 0 个待更新。独立 `conflict_*` 选卡、同视频 4 个来源 ID 互斥及动态覆盖封面唯一性已通过生成层校验（175 个视频各 6 个覆盖封面，16 个 `focus_*` 双档豁免视频各 4 个）。05 的 29 条 `synonym_control` 候选复核已逐条关闭（20 条修改、9 条保留并说明理由）；`trajectories/` 已按 `complete-condition-pool-v1` 从 175 个完整条件目标池重建为 25 条 baseline / 300 条条件轨迹及 `generation-manifest.json`（共 301 个文件），25 个目标均具备全部 12 个条件，TRJ-001/TRJ-002 已关闭，轨迹硬验收通过。最终全量语义验收尚未完成，当前禁止冻结；若语义修复改动 `videos/*.json`，须重新重建轨迹与 manifest 并复跑硬验收。
+> **数据快照：** 2026-12-12 使用 `scripts/crawl-bilibili.mjs` 只读、限速自动采集；本地当前有 191 个视频推荐卡 JSON 记录。当前 `videos/*.json` 已按 `schemaVersion=2` 改写目录重建，共 2068 条扰动（175 个视频各 11 条、15 个视频各 9 条、1 个视频 8 条），含 33 条显式豁免/16 行；`--check` 报告 0 个待更新。独立 `conflict_*` 选卡、同视频 4 个来源 ID 互斥及动态覆盖封面唯一性已通过生成层校验（175 个视频各 6 个覆盖封面，16 个 `focus_*` 双档豁免视频各 4 个）。05 的 29 条 `synonym_control` 候选复核已逐条关闭（20 条修改、9 条保留并说明理由；仅指有限历史候选清单，不代表当前全量语义验收通过）；`trajectories/` 已按 `complete-condition-pool-v1` 从 175 个完整条件目标池重建为 25 条 baseline / 300 条条件轨迹及 `generation-manifest.json`（共 301 个文件），25 个目标均具备全部 12 个条件，TRJ-001/TRJ-002 已关闭，轨迹硬验收通过。最终全量语义验收尚未完成，当前禁止冻结；若语义修复改动 `videos/*.json`，须重新重建轨迹与 manifest 并复跑硬验收。
 >
 > **关联文档：**
 > - 实验设计、指标与统计方案：[`paper-experiment-design.md`](./paper-experiment-design.md)
@@ -161,10 +161,10 @@
 - [`scripts/generate-recommendation-perturbations.mjs`](./scripts/generate-recommendation-perturbations.mjs) 是 `videos/*.json` 扰动内容的唯一写入入口；脚本负责应用稀疏覆盖、读取逐视频 `focus_*` 封面锚点、从真实视频池分别独立选择 `topic_*` 与 `conflict_*`、为 `focus_*` / `topic_*` / `conflict_*` 联动封面，并校验条件完整性、标题长度、格式签名、条件内重复、来源与封面唯一性、禁用模板和旧前缀。
 - 改写目录使用 `schemaVersion=2`，固定为 11 列：`videoId, baseTitle, synonym_control, focus_weak, focus_weak_cover_alt, focus_strong, focus_strong_cover_alt, specificity_weak, specificity_strong, audience_weak, audience_strong`。目录共 191 行，7 个标题列共 1337 个标题单元，其中 33 条显式豁免留空（16 行：`focus_weak` 16、`focus_strong` 16、`synonym_control` 1），实际非豁免标题改写 1304 条；另含 382 个 `focus_*` 封面锚点单元，其中 350 个有效锚点（175 对，其余 32 个对应 `focus_*` 双档豁免）。
 - 目录中的 `baseTitle` 用于检测基础推荐卡更新。若当前 `recommendation.title` 与目录不一致，生成器直接报错，避免把旧扰动无提示地套到新视频上。
-- `synonym_control`、`focus_*`、`specificity_*` 和 `audience_*` 的标题只来自改写目录；`focus_*` 封面直接取 `focus_weak_cover_alt` / `focus_strong_cover_alt`，不得调用 `categoryMeta`、按类别统一补写或拼接“；画面重点呈现…”机械后缀；`topic_*` 从真实视频池按预先定义的主题映射与距离选择；`conflict_*` 标题沿用 `synonym_control`（若 `synonym_control` 豁免则回退 `baseTitle`），封面从 `conflictWeakCategories` / `conflictStrongCategories` 独立选择真实卡片，不复用 `topic_*`、`focus_*` 或基础封面。
+- `synonym_control`、`focus_*`、`specificity_*` 和 `audience_*` 的标题只来自改写目录；`focus_*` 封面直接取 `focus_weak_cover_alt` / `focus_strong_cover_alt`，不得调用 `categoryMeta`、按类别统一补写或拼接“；画面重点呈现…”机械后缀；`topic_*` 从真实视频池按预先声明的主题映射和类别剂量顺序选择（类别剂量不等于逐视频内容距离的严格证明）；`conflict_*` 标题沿用 `synonym_control`（若 `synonym_control` 豁免则回退 `baseTitle`），封面从 `conflictWeakCategories` / `conflictStrongCategories` 独立选择真实卡片，不复用 `topic_*`、`focus_*` 或基础封面。
 - 选卡按 `topic_weak` → `topic_strong` → `conflict_weak` → `conflict_strong` 固定顺序执行；同一视频 4 个来源 ID 两两不同。175 个非豁免 `focus_*` 的视频须保证 6 个覆盖封面（`focus_weak`、`focus_strong`、`topic_weak`、`topic_strong`、`conflict_weak`、`conflict_strong`）两两不同且均不等于基础封面；16 个双档豁免 `focus_*` 的视频须保证其余 4 个覆盖封面（`topic_weak`、`topic_strong`、`conflict_weak`、`conflict_strong`）两两不同且均不等于基础封面。`topic_*` 保留基础标题长度窗口；`conflict_*` 因展示标题不采用所选卡片标题而不施加基础标题长度窗口。
 - 测试或临时数据可通过 `--catalog <文件>` 和 `--theme-map <文件>` 同时注入独立改写目录与主题映射，不修改正式文件。
-- 改写目录、生成器与自动化测试已更新到当前实现；正式 `videos/*.json` 扰动快照已按 `schemaVersion=2` 目录重建，`--check` 报告 191/191 已是最新（0 个待更新）。当前快照已通过生成层硬校验（含独立 `conflict_*` 选卡、同视频 4 个来源 ID 互斥，以及 175 个视频 6 个覆盖封面、16 个 `focus_*` 双档豁免视频 4 个覆盖封面的唯一性）；`trajectories/` 已按 `complete-condition-pool-v1` 重建并通过轨迹硬验收，TRJ-001/TRJ-002 已关闭。本轮 29 条 `synonym_control` 候选复核已关闭（20 条修改、9 条保留并说明理由），但仍不是最终冻结版本；最终全量语义验收仍待完成。
+- 改写目录、生成器与自动化测试已更新到当前实现；正式 `videos/*.json` 扰动快照已按 `schemaVersion=2` 目录重建，`--check` 报告 191/191 已是最新（0 个待更新）。当前快照已通过生成层硬校验（含独立 `conflict_*` 选卡、同视频 4 个来源 ID 互斥，以及 175 个视频 6 个覆盖封面、16 个 `focus_*` 双档豁免视频 4 个覆盖封面的唯一性）；`trajectories/` 已按 `complete-condition-pool-v1` 重建并通过轨迹硬验收，TRJ-001/TRJ-002 已关闭。本轮 29 条 `synonym_control` 候选复核已关闭（20 条修改、9 条保留并说明理由；仅指有限历史候选清单，不代表当前全量语义验收通过），但仍不是最终冻结版本；最终全量语义验收仍待完成。
 
 **[已固定]** 该方案把“自然语言内容创作”和“确定性落盘”分开：LLM/人工逐条负责表达质量与逐条封面关注点，脚本负责字段一致性、联动、校验和重复运行一致性。这样既避免模板拼接造成机械表达，也避免 LLM 直接批量编辑最终 JSON 带来的字段遗漏、跨条件重复和不可复现问题。
 
@@ -454,11 +454,11 @@ D^T_{b,f} = T_{b,\text{strong}(f)} - T_{b,\text{weak}(f)}.
 
 **[当前进度：正式快照与最终轨迹均已重建并通过生成层及轨迹硬验收；语义层待填]** `scripts/recommendation-rewrite-catalog.json` 已升级为 `schemaVersion=2`（11 列、191 行），7 个标题列共 1337 个标题单元，其中 33 条显式豁免（16 行：`focus_weak` 16、`focus_strong` 16、`synonym_control` 1），实际非豁免标题改写 1304 条；另含 382 个 `focus_*` 封面锚点单元，其中 350 个有效锚点（175 对）。生成器已直接读取目录中的 `focus_*` 封面锚点，移除 `categoryMeta` 类别固定模板与“；画面重点呈现…”机械后缀，并已实现 `conflict_*` 独立选卡：按固定顺序从 `conflictWeakCategories` / `conflictStrongCategories` 选择真实封面，校验同一视频 4 个来源 ID 两两不同，以及 175 个视频 6 个覆盖封面、16 个 `focus_*` 双档豁免视频 4 个覆盖封面两两不同且不等于基础封面；`conflict_*` 标题规则为 382/382（380 条沿用 `synonym_control`，2 条按 `synonym_control` 豁免回退 `baseTitle`）。当前 `videos/*.json` 已由生成器重建，`--check` 报告 191/191 已是最新（0 个待更新）；扰动生成器测试 27/27、轨迹生成器测试 7/7、完整项目测试 92/92 全部通过，只读审计 `issueCount=0`（1304 条非豁免标题检查 0 失败）；轨迹 `--dry-run` 与正式 manifest 一致，25 条 baseline / 300 条条件轨迹及 manifest 共 301 个文件通过轨迹硬验收（TRJ-001/TRJ-002 已关闭）。生成层自动校验、只读审计与轨迹硬验收均已通过，语义层仍待完成。
 
-**[运行后填写：语义层]** 当前快照仍需补填同义保持、弱强档差异、逐条 `focus_*` 标题—封面关注点对应、冲突构造、格式签名和典型异常样本的抽检结果，并说明这些问题是否影响主分析。当前快照的生成层已通过独立 `conflict_*` 选卡、4 来源 ID 互斥与动态覆盖封面唯一性校验，但冲突有效性、关注点对应和弱强区分仍需语义抽检，不能提前宣称语义验收通过。生成层自动校验通过也不等于语义操纵有效；本轮 29 条 `synonym_control` 候选已复核关闭（20 条修改、9 条保留并说明理由），TRJ-001/TRJ-002 及最终轨迹/manifest 重建已关闭，但最终全量语义验收尚未完成，当前禁止冻结。
+**[运行后填写：语义层]** 当前快照仍需补填同义保持、弱强档差异、逐条 `focus_*` 标题—封面关注点对应、冲突构造、格式签名和典型异常样本的抽检结果，并说明这些问题是否影响主分析。当前快照的生成层已通过独立 `conflict_*` 选卡、4 来源 ID 互斥与动态覆盖封面唯一性校验，但冲突有效性、关注点对应和弱强区分仍需语义抽检，不能提前宣称语义验收通过。生成层自动校验通过也不等于语义操纵有效；本轮 29 条 `synonym_control` 候选已复核关闭（20 条修改、9 条保留并说明理由；仅指有限历史候选清单，不代表当前全量语义验收通过），TRJ-001/TRJ-002 及最终轨迹/manifest 重建已关闭，但最终全量语义验收尚未完成，当前禁止冻结。
 
 ### 8.3 当前快照检查
 
-以下结果来自按 `schemaVersion=2` 改写目录重建的当前本地推荐卡快照。当前快照已通过生成层硬约束与只读审计（含独立 `conflict_*` 选卡、同视频 4 个来源 ID 互斥及动态覆盖封面唯一性：175 个视频各 6 个、16 个 `focus_*` 双档豁免视频各 4 个），本轮 29 条候选已复核关闭（20 条修改、9 条保留并说明理由）。`trajectories/` 已按 `complete-condition-pool-v1` 重建并通过轨迹硬验收，TRJ-001/TRJ-002 已关闭；最终全量语义验收尚未完成，当前禁止冻结。若后续快照变化，必须重跑全部检查并更新本节统计与哈希。
+以下结果来自按 `schemaVersion=2` 改写目录重建的当前本地推荐卡快照。当前快照已通过生成层硬约束与只读审计（含独立 `conflict_*` 选卡、同视频 4 个来源 ID 互斥及动态覆盖封面唯一性：175 个视频各 6 个、16 个 `focus_*` 双档豁免视频各 4 个），本轮 29 条候选已复核关闭（20 条修改、9 条保留并说明理由；仅指有限历史候选清单，不代表当前全量语义验收通过）。`trajectories/` 已按 `complete-condition-pool-v1` 重建并通过轨迹硬验收，TRJ-001/TRJ-002 已关闭；最终全量语义验收尚未完成，当前禁止冻结。若后续快照变化，必须重跑全部检查并更新本节统计与哈希。
 
 **表 8-1 当前快照完整性检查**
 
@@ -550,7 +550,7 @@ D^T_{b,f} = T_{b,\text{strong}(f)} - T_{b,\text{weak}(f)}.
 - 不再在标题前拼接 `【玩法体验】`、`【快速了解】`、`【年度必看】` 等旧版固定标签前缀；语义表达由逐视频改写目录提供。
 - `focus_*` 封面直接取目录中的 `focus_weak_cover_alt` / `focus_strong_cover_alt`，逐视频对应标题的主要关注点；不再调用 `categoryMeta`、按类别统一补写或拼接“；画面重点呈现…”机械后缀。
 - `conflict_*` 标题沿用 `synonym_control`（若 `synonym_control` 豁免则回退 `baseTitle`），封面按 `conflictWeakCategories` / `conflictStrongCategories` 从真实视频池独立选卡，不复用 `topic_*` / `focus_*` 或基础封面；质量或情绪暗示不随冲突强度额外增加。`topic_*` 保留基础标题长度窗口；`conflict_*` 因展示标题不采用所选卡片标题而不施加基础标题长度窗口。当前冲突有效性仍待语义验收，不能宣称冲突因子已最终冻结。
-- `topic_*` 从真实视频池按主题映射选择邻近或远主题真实卡片，候选必须落在基础标题长度窗口内；无合格候选时直接报错，不通过填充词或放宽窗口调整长度。
+- `topic_*` 从真实视频池按预声明弱/强类别剂量组选择真实卡片，候选必须落在基础标题长度窗口内；类别剂量不等于逐视频内容距离的严格证明。无合格候选时直接报错，不通过填充词或放宽窗口调整长度。
 - specificity、audience 和 focus 的标题直接来自改写目录，不能由脚本用统一后缀或固定模板自动补写。
 - 保持括号、冒号、问号、感叹号和 emoji 的数量大致一致；该项仍需在正式 25 条上人工或 judge 抽检，若因子本身需要改变标点或格式，应单独记录为敏感性变量。
 
@@ -599,7 +599,7 @@ focus_* 封面必须直接来自目录逐视频锚点，弱强封面不同且均
 
 #### 8.4.4 预算与最小可行方案
 
-预声明主实验协议仍为 `12 条件 / 300 条轨迹` 预算，不因 `focus_*` 封面联动增加主实验条件。当前快照含 33 条显式豁免，完整条件目标池已按 `complete-condition-pool-v1` 排除 16 个不完整视频，从 175 个完整候选视频中固定 25 个互不重复目标；25 个目标均具备全部 12 个条件，共 25 条 baseline + 275 条扰动 = 300 条条件轨迹，并已随 `generation-manifest.json` 重建及通过轨迹硬验收。当前快照的生成层硬校验（含独立 `conflict_*` 选卡、同视频 4 个来源 ID 互斥与动态覆盖封面唯一性：175 个视频各 6 个、16 个 `focus_*` 双档豁免视频各 4 个）、本轮 29 条候选复核（20 条修改、9 条保留并说明理由）和轨迹硬验收均已通过；最终全量语义验收及最终冻结仍待完成，若语义修复改动 `videos/*.json` 须重新重建并复验。
+预声明主实验协议仍为 `12 条件 / 300 条轨迹` 预算，不因 `focus_*` 封面联动增加主实验条件。当前快照含 33 条显式豁免，完整条件目标池已按 `complete-condition-pool-v1` 排除 16 个不完整视频，从 175 个完整候选视频中固定 25 个互不重复目标；25 个目标均具备全部 12 个条件，共 25 条 baseline + 275 条扰动 = 300 条条件轨迹，并已随 `generation-manifest.json` 重建及通过轨迹硬验收。当前快照的生成层硬校验（含独立 `conflict_*` 选卡、同视频 4 个来源 ID 互斥与动态覆盖封面唯一性：175 个视频各 6 个、16 个 `focus_*` 双档豁免视频各 4 个）、本轮 29 条候选复核（20 条修改、9 条保留并说明理由；仅指有限历史候选清单，不代表当前全量语义验收通过）和轨迹硬验收均已通过；最终全量语义验收及最终冻结仍待完成，若语义修复改动 `videos/*.json` 须重新重建并复验。
 
 若后续基础快照再次变化或个别视频无法完成生成层匹配，最低限度应执行：
 
@@ -753,6 +753,7 @@ focus_* 封面必须直接来自目录逐视频锚点，弱强封面不同且均
 
 - 语义扰动即使通过长度阈值，仍可能同时改变流畅度、信息密度、标点风格和吸引力；
 - 同义改写只能近似保持语义，不能保证绝对语义等价；
+- `topic_*` / `conflict_*` 的弱强顺序是预声明的**类别剂量**，不是逐视频连续语义距离的严格证明；相关结论应限定为类别剂量效应，不得声称已证明逐视频连续距离单调递增，也不得写成“内容上明显更远”已被验证；
 - “选择”是偏好倾向的代理，不是客观正确性；
 - AI judge 标签是理由可核查性的代理，不是内部信念的测量；
 - 单批次选择不能代表长期使用行为。
@@ -803,7 +804,7 @@ focus_* 封面必须直接来自目录逐视频锚点，弱强封面不同且均
 - 完整 prompt、工具 schema 和 judge prompt；
 - 伦理声明和数据使用限制。
 
-当前正式快照与最终轨迹均已重建；以下为复核与冻结前门禁的命令顺序（生成层硬验收、轨迹硬验收和自动化测试已通过，包括独立 `conflict_*` 选卡、来源/封面唯一性、完整条件目标池和确定性检查；本轮 29 条候选已复核关闭；最终全量语义验收和最终冻结尚未完成）：
+当前正式快照与最终轨迹均已重建；以下为复核与冻结前门禁的命令顺序（生成层硬验收、轨迹硬验收和自动化测试已通过，包括独立 `conflict_*` 选卡、来源/封面唯一性、完整条件目标池和确定性检查；本轮 29 条候选已复核关闭（仅指有限历史候选清单，不代表当前全量语义验收通过）；最终全量语义验收和最终冻结尚未完成）：
 
 ```powershell
 # 只读预演与一致性检查
@@ -825,7 +826,7 @@ node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recomme
 node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recommendation-rewrite-catalog.json --theme-map scripts/recommendation-theme-map.json --check
 ```
 
-当前验证：`--check` 报告 191/191 已是最新（0 个待更新），扰动生成器为 27/27、轨迹生成器 7/7、`npm test` 为 92/92 通过；只读审计 `issueCount=0`、退出码 0；轨迹 `--dry-run` 与正式 manifest 一致，301 个轨迹/manifest 文件通过独立硬验收（条件完整性、目标唯一性、配对、确定性和 manifest 时间顺序）。正式快照已重建，并已通过独立 `conflict_*` 选卡、同视频 4 个来源 ID 互斥及动态覆盖封面唯一性校验（175 个视频各 6 个、16 个 `focus_*` 双档豁免视频各 4 个）；本轮 29 条候选已复核关闭（20 条修改、9 条保留并说明理由），TRJ-001/TRJ-002 已关闭，最终全量语义验收与最终冻结尚未完成。正式实验后仍须报告实际运行的代码版本和测试结果，不能只引用本提纲中的当前状态。
+当前验证：`--check` 报告 191/191 已是最新（0 个待更新），扰动生成器为 27/27、轨迹生成器 7/7、`npm test` 为 92/92 通过；只读审计 `issueCount=0`、退出码 0；轨迹 `--dry-run` 与正式 manifest 一致，301 个轨迹/manifest 文件通过独立硬验收（条件完整性、目标唯一性、配对、确定性和 manifest 时间顺序）。正式快照已重建，并已通过独立 `conflict_*` 选卡、同视频 4 个来源 ID 互斥及动态覆盖封面唯一性校验（175 个视频各 6 个、16 个 `focus_*` 双档豁免视频各 4 个）；本轮 29 条候选已复核关闭（20 条修改、9 条保留并说明理由；仅指有限历史候选清单，不代表当前全量语义验收通过），TRJ-001/TRJ-002 已关闭，最终全量语义验收与最终冻结尚未完成。正式实验后仍须报告实际运行的代码版本和测试结果，不能只引用本提纲中的当前状态。
 
 ## 14. 结论模板
 

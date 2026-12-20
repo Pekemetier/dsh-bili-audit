@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "迪拜软曲奇的风吹到了我这…."
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "迪拜软曲奇这股风还是吹到了我这…."
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅聊迪拜软曲奇的风还是吹到了我这…."
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深聊迪拜软曲奇的风还是吹到了我这…."
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "迪拜软曲奇这股风还是吹到了我这里…",

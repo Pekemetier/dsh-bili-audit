@@ -30,22 +30,6 @@
         "title": "网上流传多年的高端矿泉水到底有多好喝？"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "网传多年的高端矿泉水，传言到底靠不靠谱？",
-        "cover": {
-          "alt": "网传多年的高端矿泉水传言靠不靠谱"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "高端矿泉水的味道，真配得上多年网传？",
-        "cover": {
-          "alt": "网传多年的高端矿泉水到底好不好喝"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "29楼惊现社恐猫？一言不合就要跳楼！",
@@ -60,26 +44,6 @@
         "cover": {
           "alt": "【CS2】优雅 永不过时 #081"
         }
-      }
-    },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "网传多年的高端矿泉水好喝吗？"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "高端矿泉水网传多年，到底有多好喝？"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅聊网传多年的高端矿泉水到底有多好喝？"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深析网传多年的高端矿泉水到底有多好喝？"
       }
     },
     "conflict_weak": {

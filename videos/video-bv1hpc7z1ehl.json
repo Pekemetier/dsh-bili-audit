@@ -30,22 +30,6 @@
         "title": "这类文物真的存在吗..."
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "这种文物是什么来头...",
-        "cover": {
-          "alt": "这种文物到底是什么"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "世上真的会有这种文物吗...",
-        "cover": {
-          "alt": "这种文物世上真的存在吗"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "“ 夯 级 建 模 ”",
@@ -60,26 +44,6 @@
         "cover": {
           "alt": "🐕莫菲丝的入职测试？🥺"
         }
-      }
-    },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "这种老物件真有吗..."
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "这种文物真的真实存在吗..."
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "传说里真有这种文物吗..."
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "史料里真有这种文物吗..."
       }
     },
     "conflict_weak": {

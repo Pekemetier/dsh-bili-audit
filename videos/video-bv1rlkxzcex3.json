@@ -72,16 +72,6 @@
         "title": "看《B语言猜词》"
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "《B语言入门猜词》"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "《B语言进阶猜词》"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "《B语言猜词游戏》",

@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "纯爱VS病娇较量"
+        "title": "纯爱VS病娇"
       }
     },
     "focus_weak": {
@@ -72,19 +72,9 @@
         "title": "纯爱VS病娇对决"
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅析纯爱VS.病娇"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深析纯爱VS.病娇"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
-        "title": "纯爱VS病娇较量",
+        "title": "纯爱VS病娇",
         "cover": {
           "alt": "3年半……非星在我这里占格子，还是让这个叼毛拿着吧"
         }
@@ -92,7 +82,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "纯爱VS病娇较量",
+        "title": "纯爱VS病娇",
         "cover": {
           "alt": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈"
         }

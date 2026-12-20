@@ -46,16 +46,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "我约到了【沈梦溪】"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "我终于约到了【两只沈梦溪】"
-      }
-    },
     "audience_weak": {
       "recommendation": {
         "title": "我零基础约到【两只沈梦溪】"

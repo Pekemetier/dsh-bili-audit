@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "假小子烁：「週末に散髪するか 」"
+        "title": "假小子烁：「週末切りに行くか」"
       }
     },
     "focus_weak": {
@@ -72,19 +72,9 @@
         "title": "假小子烁问：「週末切りに行くか 」"
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅聊假小子烁：「週末切りに行くか 」"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深聊假小子烁：「週末切りに行くか 」"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
-        "title": "假小子烁：「週末に散髪するか 」",
+        "title": "假小子烁：「週末切りに行くか」",
         "cover": {
           "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
         }
@@ -92,7 +82,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "假小子烁：「週末に散髪するか 」",
+        "title": "假小子烁：「週末切りに行くか」",
         "cover": {
           "alt": "自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事"
         }

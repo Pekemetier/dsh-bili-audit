@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "法官安抚凶手引争议 总统发声 亚裔群体情绪激化"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "法官法庭安抚凶手 总统怒斥禽兽 亚裔怒火就此点燃"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅析法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深析法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "法官在法庭安抚凶手 总统怒斥禽兽 亚裔怒火终被点燃",

@@ -62,31 +62,11 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "一口气看完总长1小时《末日山宿》第二季纯净版，制作投入了很多时间，爆肝1300小时消耗不少积分"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "一口气看完总时长1小时《末日山宿》第二季4K完整纯净无广版，爆肝1300小时消耗积分100W"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "一口气看完总时长1小时的入门向《末日山宿》第二季4K完整纯净无广版，爆肝1300小时，消耗积分100W"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "一口气看完总时长1小时的进阶向《末日山宿》第二季4K完整纯净无广版，爆肝1300小时，消耗积分100W"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "一口气看完全长1小时的《末日山宿》第二季4K纯净无广无删减版，爆肝1300小时，花掉积分100W",
         "cover": {
-          "alt": "萌新原创末日故事连载《归墟》第二十五集-相变【AI全民制作人】"
+          "alt": "地牢酒馆-37《遇袭的血族兄妹》"
         }
       }
     },

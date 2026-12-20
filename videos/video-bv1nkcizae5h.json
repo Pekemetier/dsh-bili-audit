@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "当你以为一切都已结束时....."
+        "title": "在你以为一起都结束时....."
       }
     },
     "focus_weak": {
@@ -72,19 +72,9 @@
         "title": "当你以为一切都结束时....."
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅谈当你以为一起都结束时....."
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深谈当你以为一起都结束时....."
-      }
-    },
     "conflict_weak": {
       "recommendation": {
-        "title": "当你以为一切都已结束时.....",
+        "title": "在你以为一起都结束时.....",
         "cover": {
           "alt": "用决斗 给大家带来格调龙！【无余】"
         }
@@ -92,7 +82,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "当你以为一切都已结束时.....",
+        "title": "在你以为一起都结束时.....",
         "cover": {
           "alt": "辛辛苦苦给二哈减了20多天肥，结果它还胖了！"
         }

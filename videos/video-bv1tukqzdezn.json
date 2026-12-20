@@ -30,22 +30,6 @@
         "title": "跟张天琪看日出累得够呛"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "和张天琪一起看的那场日出",
-        "cover": {
-          "alt": "和张天琪同看日出的经历"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "看个日出把老命都废了",
-        "cover": {
-          "alt": "看一场日出把老命都废了"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "教你如何做美食適合大家一起吃",
@@ -70,16 +54,6 @@
     "specificity_strong": {
       "recommendation": {
         "title": "和张天琪看个日出，废老命了"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅聊和张天琪看个日出废老命了"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深聊和张天琪看个日出废老命了"
       }
     },
     "conflict_weak": {

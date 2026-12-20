@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "“用26分钟讲述JOJO的传奇故事”【年度动画巡礼】"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "“耗时两年多制作，用26分钟完整书写JOJO的传奇”【年度动画巡礼】"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅谈“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深谈“耗时两年多，用这26分钟书写JOJO的传奇”【年度动画巡礼】"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "“耗时两年多，用这26分钟谱写JOJO的传奇”【年度动画巡礼】",

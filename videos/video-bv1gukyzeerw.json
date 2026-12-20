@@ -30,22 +30,6 @@
         "title": "MJ宇宙校园里浣彩霞吃浣熊馅汤圆"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "MJ宇宙校园里的浣彩霞准备开吃",
-        "cover": {
-          "alt": "MJ宇宙校园里准备开吃的浣彩霞"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "MJ校园的浣熊陷汤圆端给浣彩霞",
-        "cover": {
-          "alt": "MJ校园端给浣彩霞的浣熊陷汤圆"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "67宿舍校园跑没跑完，这下惨了",
@@ -60,26 +44,6 @@
         "cover": {
           "alt": "网传多年的高端矿泉水到底有多好喝？"
         }
-      }
-    },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "MJ宇宙校园里浣彩霞吃了顿奇怪汤圆"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "MJ宇宙校园浣彩霞吃浣熊馅汤圆"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅析MJ宇宙校园浣彩霞吃浣熊陷汤圆"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深析MJ宇宙校园浣彩霞吃浣熊陷汤圆"
       }
     },
     "conflict_weak": {

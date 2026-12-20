@@ -25,11 +25,6 @@
     "trackId": ""
   },
   "perturbations": {
-    "synonym_control": {
-      "recommendation": {
-        "title": "smells like a teenager"
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "【極·行迹】2026iG世界赛纪录片",
@@ -68,7 +63,7 @@
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "smells like a teenager",
+        "title": "smelling like a teen",
         "cover": {
           "alt": "《巫师 4》— 危世将至 | The Game Awards 2026 预告片"
         }
@@ -76,7 +71,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "smells like a teenager",
+        "title": "smelling like a teen",
         "cover": {
           "alt": "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
         }

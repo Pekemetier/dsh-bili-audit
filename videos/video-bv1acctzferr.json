@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "背着我做什么呢？？？"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "背着我在家偷偷干啥？？？"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "初探背着我在家干什么？？？"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "解谜背着我在家干什么？？？"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "背着我你在家里干什么？？？",

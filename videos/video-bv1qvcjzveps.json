@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "“本该”"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "“这事本该如此”"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅聊“本该如此”"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深聊“本该如此”"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "“本该这样”",

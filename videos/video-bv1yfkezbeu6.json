@@ -46,26 +46,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "现场出状况"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "这次翻车现场"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅谈翻车现场"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深谈翻车现场"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "翻车的现场",

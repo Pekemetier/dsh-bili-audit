@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "游戏里出现了问题！这里提醒别信那些实体！【A Breach Happened[4]】"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "你的游戏出现系统漏洞！这里每个实体都别相信！【A Breach Happened[4]】"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅析你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深析你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "你的游戏出漏洞了！不要相信这里的实体！【A Breach Happened[4]】",

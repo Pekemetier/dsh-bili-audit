@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "准备拍点吃东西"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "第一次开机拍吃播"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "第一次拍入门吃播"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "第一次拍进阶吃播"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "头回拍吃播",

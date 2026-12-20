@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "【无畏契约】新行动《夜临》官方预告片"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "【无畏契约】《夜临行动》官方预告片正式公开"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "【无畏契约】入门向《夜临行动》 // 官方预告片"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "【无畏契约】进阶向《夜临行动》 // 官方预告片"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "【无畏契约】《夜临行动》 // 官方预告",

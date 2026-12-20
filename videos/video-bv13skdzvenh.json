@@ -30,22 +30,6 @@
         "title": "凌晨去凶宅拍照的时候，请留意自己背后！"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "凌晨给凶宅拍照，为什么要挑这个时间！",
-        "cover": {
-          "alt": "凌晨去凶宅拍照的时间选择"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "凶宅拍照时，真正该提防的是自己身后！",
-        "cover": {
-          "alt": "凶宅拍照时最该提防的身后"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "虚空已然蔓延这个服务器,而你闯入了这里",
@@ -70,16 +54,6 @@
     "specificity_strong": {
       "recommendation": {
         "title": "在凌晨给凶宅拍照时，请当心自己的身后！"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "凌晨给凶宅拍照时，入门请小心自己的身后！"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "凌晨给凶宅拍照时，进阶请小心自己的身后！"
       }
     },
     "conflict_weak": {

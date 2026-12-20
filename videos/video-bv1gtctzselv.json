@@ -62,26 +62,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "为流萤打榜很久，本以为要停下...没想到还有新进展！"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "为流萤打榜两年半，本以为要退休了...结果迎来下一个天亮！"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅聊为流萤打榜两年半，本以为要退休了...结果，下一个天亮！"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深聊为流萤打榜两年半，本以为要退休了...结果，下一个天亮！"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "替流萤打榜两年半，原以为要退休了...结果，下一个天亮！",

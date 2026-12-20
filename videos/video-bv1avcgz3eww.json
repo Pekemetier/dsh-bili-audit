@@ -30,22 +30,6 @@
         "title": "藏狐：爱我的话就别投喂我……"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "藏狐：想爱我，就先别喂……",
-        "cover": {
-          "alt": "藏狐请求爱它就别喂"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "藏狐：投喂不是爱，请别喂……",
-        "cover": {
-          "alt": "投喂不是爱的藏狐提醒"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "成吉思鸡挑战“口水鸡”",
@@ -70,16 +54,6 @@
     "specificity_strong": {
       "recommendation": {
         "title": "藏狐：真爱就别再投喂我……"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "初识藏狐：爱我就别投喂我……"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深析藏狐：爱我就别投喂我……"
       }
     },
     "conflict_weak": {

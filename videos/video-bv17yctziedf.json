@@ -72,16 +72,6 @@
         "title": "虚空已然蔓延于这个服务器,而你闯入了这里"
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "初识这虚空蔓延的服务器,而你闯入了这里"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "剖析这虚空蔓延的服务器,而你闯入了这里"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "虚空已经蔓延这个服务器,而你闯进了这里",

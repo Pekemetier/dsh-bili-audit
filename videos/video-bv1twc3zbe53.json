@@ -72,16 +72,6 @@
         "title": "当植物发射出特殊弹药"
       }
     },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅聊当植物发射特殊子弹"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深聊当植物发射特殊子弹"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "当植物射出特殊子弹",
