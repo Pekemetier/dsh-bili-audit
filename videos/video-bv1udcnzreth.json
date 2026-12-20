@@ -34,7 +34,7 @@
       "recommendation": {
         "title": "植2小球对决都收进来了",
         "cover": {
-          "alt": "植2小球对决都被收进合集"
+          "alt": "植2小球对决全收进合集"
         }
       }
     },
@@ -42,7 +42,7 @@
       "recommendation": {
         "title": "合集专门收植2小球对决",
         "cover": {
-          "alt": "合集专门收录植2小球对决"
+          "alt": "合集专收植2小球对决"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "植2小球对决的合集。"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看植2小球对决合集。"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完植2小球对决合集。"
       }
     },
     "conflict_weak": {

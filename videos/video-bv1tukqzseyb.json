@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "高中三年，我靠相处和沟通完成社会化启蒙",
+        "title": "高中三年，我学会了相处，也学会了沟通",
         "cover": {
-          "alt": "高中三年靠相处和沟通完成社会化启蒙"
+          "alt": "高中三年，我学会了相处和沟通"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "相处和沟通，是高中三年给我的社会化启蒙",
+        "title": "相处和沟通，是我在高中三年学会的两件事",
         "cover": {
-          "alt": "相处和沟通是高中三年给我的社会化启蒙"
+          "alt": "相处和沟通，是高中三年学会的两件事"
         }
       }
     },
@@ -69,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "在高中三年里学会相处沟通，是我的社会化启蒙"
+        "title": "高中三年让我学会相处沟通，也成了我的社会化启蒙"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看，高中三年是我的社会化启蒙，学会相处沟通"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段看，高中三年是我的社会化启蒙，学会相处沟通"
       }
     },
     "conflict_weak": {

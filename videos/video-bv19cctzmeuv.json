@@ -64,22 +64,12 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "才...才没偷懒！"
+        "title": "才...没偷懒！"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "才...才没在偷懒呢！"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "初学还...还没偷懒呢！"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "有基础还...还没偷懒！"
       }
     },
     "conflict_weak": {

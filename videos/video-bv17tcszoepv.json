@@ -32,9 +32,9 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【IGN】《黄昏血族》新预告来了 | TGA 2026",
+        "title": "【IGN】《黄昏血族》发售日预告 | 来自 TGA 2026",
         "cover": {
-          "alt": "黄昏血族新预告亮相TGA 2026"
+          "alt": "黄昏血族发售日预告来自TGA 2026"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "【20分钟速通四六级】四大题型的得分技巧、听读写译抢分焚决！"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "【IGN】《黄昏血族》预告 | TGA 2026"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【IGN】《黄昏血族》发售日预告片 | TGA 2026"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【IGN】《黄昏血族》发售日预告初览 | TGA 2026"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【IGN】《黄昏血族》发售日预告逐帧拆解 | TGA 2026"
       }
     },
     "conflict_weak": {

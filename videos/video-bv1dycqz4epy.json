@@ -62,6 +62,26 @@
         }
       }
     },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "一口气看完总时长1小时的《末日山宿》第二季4K版，爆肝1300小时，消耗积分100W"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "一口气看完总时长1小时的《末日山宿》第二季4K完整纯净无广版，整整爆肝1300小时，足足消耗100W积分"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "想先了解《末日山宿》第二季，1小时4K完整纯净无广版，爆肝1300小时，消耗积分100W"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段拆解《末日山宿》第二季，1小时4K完整纯净无广版，爆肝1300小时，消耗积分100W"
+      }
+    },
     "conflict_weak": {
       "recommendation": {
         "title": "一口气看完全长1小时的《末日山宿》第二季4K纯净无广无删减版，爆肝1300小时，花掉积分100W",

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "29楼惊现社恐猫？它竟一言不合要跳楼！",
+        "title": "29楼惊现社恐猫？它竟一言不合就要跳楼！",
         "cover": {
-          "alt": "29楼惊现一只社恐猫"
+          "alt": "29楼惊现社恐猫？它竟一言不合就要跳楼！"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "一言不合要跳楼！29楼这只社恐猫怎么了？",
+        "title": "一言不合就要跳楼！29楼惊现社恐猫？",
         "cover": {
-          "alt": "29楼的社恐猫为什么一言不合就要跳楼"
+          "alt": "一言不合就要跳楼！29楼惊现社恐猫？"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "29楼出现社恐猫？一言不合就要跳楼！"
+        "title": "惊现社恐猫？一言不合就要跳楼！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "一言不合就要跳楼！29楼惊现社恐猫？"
+        "title": "29楼惊现一只社恐猫？它一言不合就要跳楼！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看，29楼惊现社恐猫？一言不合就要跳楼！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完，29楼惊现社恐猫？一言不合就要跳楼！"
       }
     },
     "conflict_weak": {

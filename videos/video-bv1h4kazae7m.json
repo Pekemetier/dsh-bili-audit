@@ -30,6 +30,22 @@
         "title": "《灭霸：黄金宝藏》2026年【AI全民制作人】"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "《灭霸：黄金宝藏》【AI全民制作人】2026",
+        "cover": {
+          "alt": "《灭霸：黄金宝藏》AI全民制作人2026"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "2026【AI全民制作人】《灭霸：黄金宝藏》",
+        "cover": {
+          "alt": "2026 AI全民制作人《灭霸：黄金宝藏》"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\"",
@@ -48,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "《灭霸：黄金宝藏》【AI全民制作人】2026"
+        "title": "《灭霸：宝藏》2026.【AI全民制作人】"
       }
     },
     "specificity_strong": {

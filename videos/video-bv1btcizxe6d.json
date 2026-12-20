@@ -30,6 +30,22 @@
         "title": "如果每天你家附近都会冒出一只怪物，第18天"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "假如你家附近每天出现一只怪物，到了第18天",
+        "cover": {
+          "alt": "你家附近每天一只怪物到第18天"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "第18天，假如你家附近每天都会出现一只怪物",
+        "cover": {
+          "alt": "第18天假如你家附近每天出现一只怪物"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓",
@@ -48,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "假如每天，你家附近就会出现一只怪物，第18天"
+        "title": "假如每过一天，你家附近就会出现怪物，第18天"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "假如每过一天，你家附近就会出现一只怪物，到第18天"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "假如每天一只怪物，你家附近第18天先看个大概"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "假如每天一只怪物，你家附近到第18天逐层推演"
       }
     },
     "conflict_weak": {

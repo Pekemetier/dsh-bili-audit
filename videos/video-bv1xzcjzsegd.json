@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "宿舍行与校园行的篮球对决！",
+        "title": "篮球对决，宿舍行对校园行！",
         "cover": {
-          "alt": "宿舍行和校园行的篮球对决"
+          "alt": "篮球对决，宿舍行对校园行！"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "宿舍行校园行，篮球谁更强！",
+        "title": "篮球大战，宿舍行对校园行！",
         "cover": {
-          "alt": "宿舍行和校园行篮球到底谁更强"
+          "alt": "篮球大战，宿舍行对校园行！"
         }
       }
     },
@@ -69,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "宿舍行和校园行，篮球大战！"
+        "title": "宿舍行和校园行的篮球大战！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看篮球宿舍行大战校园行！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完篮球宿舍行大战校园行！"
       }
     },
     "conflict_weak": {

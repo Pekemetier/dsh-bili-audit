@@ -46,6 +46,16 @@
         }
       }
     },
+    "audience_weak": {
+      "recommendation": {
+        "title": "这种文物真伪，先大概了解下"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "这种文物真伪，深入查证一下"
+      }
+    },
     "conflict_weak": {
       "recommendation": {
         "title": "这类文物真的存在吗...",

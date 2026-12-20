@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "《B语言》猜词游戏",
+        "title": "《B语言》猜词",
         "cover": {
-          "alt": "B语言猜词游戏的玩法"
+          "alt": "B语言的猜词游戏"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "《B语言》词怎么猜",
+        "title": "猜词游戏《B语言》",
         "cover": {
-          "alt": "B语言的词到底该怎么猜"
+          "alt": "玩《B语言猜词》"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "《B语言猜词》…"
+        "title": "《B语言》猜谜"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "看《B语言猜词》"
+        "title": "用《B语言》猜词"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看《B语言猜词》"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完《B语言猜词》"
       }
     },
     "conflict_weak": {

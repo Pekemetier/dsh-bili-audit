@@ -30,6 +30,22 @@
         "title": "用决斗 给大家展示格调龙！【无余】"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "格调龙，用决斗给大家带来！【无余】",
+        "cover": {
+          "alt": "格调龙，用决斗给大家带来！【无余】"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "格调龙！用决斗把它带给大家【无余】",
+        "cover": {
+          "alt": "格调龙！用决斗把它带给大家【无余】"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "千早爱音又来给你洗脑啦！！！",
@@ -53,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "用决斗给大家带来格调龙！【无余】"
+        "title": "用决斗，给大家带来格调龙！【无余】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看，用决斗给大家带来格调龙！【无余】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段看，用决斗给大家带来格调龙！【无余】"
       }
     },
     "conflict_weak": {

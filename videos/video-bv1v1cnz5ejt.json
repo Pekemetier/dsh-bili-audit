@@ -34,15 +34,15 @@
       "recommendation": {
         "title": "打不过就叫人，没想到把局长喊来了",
         "cover": {
-          "alt": "打不过就叫人却不小心喊来局长"
+          "alt": "打不过就叫人，没想到把局长喊来了"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "本来想叫人帮忙，来的却是局长",
+        "title": "喊来的竟是局长，打不过就叫人",
         "cover": {
-          "alt": "本来想叫人帮忙结果来了局长"
+          "alt": "喊来的竟是局长，打不过就叫人"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "打不过就求助，却不小心喊来了局长"
+        "title": "打不过就叫人，却把局长喊来了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "打不过就叫人，却一不小心喊来了局长"
+        "title": "打不过就叫人，却不小心把局长喊来了"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看打不过就叫人，却不小心喊来了局长"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完打不过就叫人，却不小心喊来了局长"
       }
     },
     "conflict_weak": {

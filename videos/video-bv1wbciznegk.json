@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "搬家又又又又又又来了",
+        "title": "又又又又又又，搬家了",
         "cover": {
-          "alt": "搬家这件事又又又又又又来了"
+          "alt": "又又又又又又，搬家了"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "这个家又又又又又又搬了",
+        "title": "搬家，又又又又又又来了",
         "cover": {
-          "alt": "这个家又又又又又又搬家了"
+          "alt": "搬家，又又又又又又来了"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "又要换个地方住了"
+        "title": "又又又又搬家了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "又又又又又又搬家换住处"
+        "title": "又又又又又又搬了家"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看又又又又又又搬家了"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完又又又又又又搬家了"
       }
     },
     "conflict_weak": {

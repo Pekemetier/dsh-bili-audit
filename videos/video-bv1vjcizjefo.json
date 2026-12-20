@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "谁握手快谁拿肉干！"
+        "title": "握手快的人吃肉干！"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "握手快的人才能吃肉干！",
+        "title": "谁握手快，肉干就归谁！",
         "cover": {
-          "alt": "握手够快才能吃到肉干"
+          "alt": "谁握手快，肉干就归谁！"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "肉干只给握手最快的人！",
+        "title": "吃肉干，就看谁握手快！",
         "cover": {
-          "alt": "肉干属于握手最快的人"
+          "alt": "吃肉干，就看谁握手快！"
         }
       }
     },
@@ -64,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "谁握手快谁得肉干！"
+        "title": "谁快谁吃肉干！"
       }
     },
     "specificity_strong": {
@@ -72,9 +72,19 @@
         "title": "谁握手快，谁就吃肉干！"
       }
     },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看谁握手快谁吃肉干！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完谁握手快谁吃肉干！"
+      }
+    },
     "conflict_weak": {
       "recommendation": {
-        "title": "谁握手快谁拿肉干！",
+        "title": "握手快的人吃肉干！",
         "cover": {
           "alt": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
         }
@@ -82,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "谁握手快谁拿肉干！",
+        "title": "握手快的人吃肉干！",
         "cover": {
           "alt": "来看一个羊肉店老板，在上海静安区愚园路过【国际羊肉日】的快乐！#国际羊肉日#羊肉面#佬居羊肉面#上海美食#热气羊肉"
         }

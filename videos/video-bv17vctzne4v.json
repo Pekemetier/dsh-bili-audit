@@ -32,9 +32,9 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "穿着自己做的cos服去绝区零fes，效果会怎样？",
+        "title": "去绝区零fes，自己做的cos服也能被当成官c？",
         "cover": {
-          "alt": "自己做的cos服穿去绝区零fes"
+          "alt": "去绝区零fes自制cos服也能被当成官c"
         }
       }
     },
@@ -62,14 +62,24 @@
         }
       }
     },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "穿着cos服去绝区零fes也能被当成官c？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "穿着自己亲手做的cos服去绝区零fes也能被当成官c？"
+      }
+    },
     "audience_weak": {
       "recommendation": {
-        "title": "零基础自制cos服去绝区零fes也能被当成官c？"
+        "title": "自制cos服去绝区零fes，为什么会被认成官c？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "有基础自制cos服去绝区零fes也能被当成官c？"
+        "title": "自制cos服去绝区零fes，被认成官c的细节有哪些？"
       }
     },
     "conflict_weak": {

@@ -32,15 +32,15 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "放假前这顿晚餐吃什么",
+        "title": "最后的晚餐就在放假前",
         "cover": {
-          "alt": "放假前的最后晚餐吃什么"
+          "alt": "放假前那顿最后的晚餐"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "最后晚餐吃完就放假了",
+        "title": "最后晚餐一吃完就放假",
         "cover": {
           "alt": "最后晚餐后就是假期"
         }
@@ -64,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "放假前要吃顿好的"
+        "title": "放假前这顿晚餐"
       }
     },
     "specificity_strong": {

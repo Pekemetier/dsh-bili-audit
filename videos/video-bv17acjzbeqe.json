@@ -32,9 +32,9 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "为了给家族谋条出路，万税爷看上了“老钱”生意？",
+        "title": "万税爷准备做点“老钱”生意，能为家族谋条出路吗？",
         "cover": {
-          "alt": "万税爷为家族谋出路的新打算"
+          "alt": "万税爷做“老钱”生意能给家族谋出路吗"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "万税爷为家族谋出路？准备做点“老钱”生意了"
+        "title": "万税爷为家族谋出路？想做点“老钱”生意了"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "万税爷开始替家族谋出路？准备做点“老钱”生意了"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "万税爷为家族谋出路？先看这桩“老钱”生意"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "万税爷的“老钱”生意怎么布局？家族出路逐项拆解"
       }
     },
     "conflict_weak": {

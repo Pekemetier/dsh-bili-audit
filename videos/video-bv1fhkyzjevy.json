@@ -30,6 +30,22 @@
         "title": "逆天瞬移秒掉！？"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "逆天！瞬移秒杀？",
+        "cover": {
+          "alt": "逆天，瞬移秒杀"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "瞬移秒杀！逆天？",
+        "cover": {
+          "alt": "瞬移秒杀，逆天"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "喝完享福去了",

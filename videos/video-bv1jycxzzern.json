@@ -62,6 +62,16 @@
         }
       }
     },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看《鸣潮》4.0版本场景前瞻"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐帧看《鸣潮》4.0场景前瞻"
+      }
+    },
     "conflict_weak": {
       "recommendation": {
         "title": "《鸣潮》4.0版场景抢先看",

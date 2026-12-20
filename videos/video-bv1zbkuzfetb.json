@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "大肥鱼为何一脸不爽",
+        "title": "大肥鱼一脸不爽地看着你",
         "cover": {
-          "alt": "大肥鱼一脸不爽的原因"
+          "alt": "大肥鱼一脸不爽地看着你"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "大肥鱼正盯着你看",
+        "title": "满脸不爽的大肥鱼盯着你",
         "cover": {
-          "alt": "被大肥鱼盯着的你"
+          "alt": "满脸不爽的大肥鱼盯着你"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "不爽的大肥鱼看着你"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看大肥鱼不爽地看着你"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完大肥鱼不爽地看着你"
       }
     },
     "conflict_weak": {

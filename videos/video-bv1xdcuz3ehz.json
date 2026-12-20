@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "纯爱对病娇正面交锋",
+        "title": "病娇对阵纯爱",
         "cover": {
-          "alt": "纯爱与病娇正面交锋"
+          "alt": "病娇对阵纯爱"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "病娇和纯爱谁占上风",
+        "title": "病娇正面迎战纯爱",
         "cover": {
-          "alt": "病娇和纯爱到底谁占上风"
+          "alt": "病娇正面迎战纯爱"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "纯爱VS病娇对决"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看纯爱VS.病娇"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完纯爱VS.病娇"
       }
     },
     "conflict_weak": {

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "“恍恍惚惚又一年”单曲循环最抓耳，【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】作陪",
+        "title": "循环歌单|“恍恍惚惚又一年”【Fpd ff7 botsu 8-MARETU】【最后一舞の小曲】",
         "cover": {
-          "alt": "“恍恍惚惚又一年”单曲循环的抓耳歌单"
+          "alt": "循环歌单里“恍恍惚惚又一年”、Fpd ff7 botsu 8-MARETU与最后一舞の小曲"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "轮着放才叫循环歌单，【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】加“恍恍惚惚又一年”",
+        "title": "循环歌单|【Fpd ff7 botsu 8-MARETU】“恍恍惚惚又一年”【最后一舞の小曲】",
         "cover": {
-          "alt": "最后一舞小曲和Fpd三首歌轮着放的循环歌单"
+          "alt": "Fpd ff7 botsu 8-MARETU，“恍恍惚惚又一年”和最后一舞の小曲的循环歌单"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "循环歌单|“恍恍惚惚又一年”还有【最后一舞の小曲】【Fpd ff7 botsu 版本】"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "循环歌单|“恍恍惚惚又一年”还有【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "循环歌单|先听一遍“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "循环歌单|逐首听完“恍恍惚惚又一年”【最后一舞の小曲】【Fpd ff7 botsu 8-MARETU】"
       }
     },
     "conflict_weak": {

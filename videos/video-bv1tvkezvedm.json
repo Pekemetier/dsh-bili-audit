@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "警员亲历F-16坠落，又遇致命毒气泄露，上千人生命受威胁！",
+        "title": "警员遭遇F-16坠落，致命毒气泄露正威胁上千人生命！",
         "cover": {
-          "alt": "警员亲历F-16坠落又遇致命毒气泄漏"
+          "alt": "警员遭遇F-16坠落，致命毒气泄露威胁上千人生命！"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "致命毒气泄露威胁上千人生命！警员还遭遇F-16坠落",
+        "title": "致命毒气泄露威胁上千人生命，警员遭遇F-16战斗机坠落！",
         "cover": {
-          "alt": "致命毒气泄漏威胁上千人生命"
+          "alt": "致命毒气泄露威胁上千人生命！警员遭遇F-16坠落"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人！"
+        "title": "警员遭遇F-16战斗机坠落，毒气泄露威胁上千人！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "致命毒气泄露威胁上千人生命，警员遭遇F-16战斗机坠落！"
+        "title": "警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人的生命！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看，警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段看，警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
       }
     },
     "conflict_weak": {

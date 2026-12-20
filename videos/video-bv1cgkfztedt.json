@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "赛车美少女先登场！《无限速》这竞速二游能火吗？",
+        "title": "赛车美少女！全新竞速二游《无限速》到底能不能火？",
         "cover": {
-          "alt": "赛车美少女先亮相的竞速二游无限速"
+          "alt": "赛车美少女与全新竞速二游无限速到底能不能火"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "竞速二游《无限速》能不能火？全看赛车美少女撑场！",
+        "title": "全新竞速二游《无限速》能不能火？赛车美少女！",
         "cover": {
-          "alt": "赛车美少女撑场的无限速前景"
+          "alt": "全新竞速二游无限速能不能火？赛车美少女！"
         }
       }
     },
@@ -62,14 +62,24 @@
         }
       }
     },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "赛车美少女！竞速二游《无限速》能不能火？"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "全新竞速二游《无限速》能不能火？还有赛车美少女！"
+      }
+    },
     "audience_weak": {
       "recommendation": {
-        "title": "浅评赛车美少女！全新竞速二游《无限速》能不能火？"
+        "title": "赛车美少女！想先看全新竞速二游《无限速》的概览？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深评赛车美少女！全新竞速二游《无限速》能不能火？"
+        "title": "赛车美少女！想拆解全新竞速二游《无限速》走红前景？"
       }
     },
     "conflict_weak": {

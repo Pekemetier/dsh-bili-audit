@@ -30,6 +30,22 @@
         "title": "凌晨去凶宅拍照的时候，请留意自己背后！"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "凌晨在凶宅拍照，更该留心的是自己身后！",
+        "cover": {
+          "alt": "凌晨在凶宅拍照，更该留心自己身后"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "最该当心的是身后！凌晨在凶宅拍照请留意。",
+        "cover": {
+          "alt": "最该当心的是身后，凌晨凶宅拍照请留意"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "虚空已然蔓延这个服务器,而你闯入了这里",
@@ -48,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "凌晨去凶宅拍照时，记得当心自己身后！"
+        "title": "晚上去凶宅拍照，记得当心自己身后！"
       }
     },
     "specificity_strong": {

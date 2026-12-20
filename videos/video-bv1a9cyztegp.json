@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "美国限制晾衣绳，背后究竟藏着什么真正的考虑？",
+        "title": "美国限制晾衣绳，烘干机生意算不算关键原因？",
         "cover": {
-          "alt": "美国限制晾衣绳背后的考虑"
+          "alt": "美国限制晾衣绳，烘干机生意算不算关键原因"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "为房价还是烘干机生意？美国限制晾衣绳，答案绕不开这两点",
+        "title": "烘干机生意，是美国限制晾衣绳的关键原因吗？",
         "cover": {
-          "alt": "美国限制晾衣绳背后的房价与烘干机生意"
+          "alt": "烘干机生意，是美国限制晾衣绳的关键原因吗"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "美国限制晾衣绳，是为了房价还是为了烘干机生意？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "想先看美国限制晾衣绳、房价与烘干机生意概览？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "想深入拆解美国限制晾衣绳的房价与烘干机生意？"
       }
     },
     "conflict_weak": {

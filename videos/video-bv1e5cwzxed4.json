@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "“天下万般兵刃再锋利，也伤不过过往”",
+        "title": "“天下万般兵刃，终不及过往伤人深”",
         "cover": {
-          "alt": "天下万般兵刃都比不过的过往"
+          "alt": "天下万般兵刃，终不及过往伤人深"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "“最深的伤不在兵刃，而在过往”",
+        "title": "“过往伤人最深，天下万般兵刃终不及”",
         "cover": {
-          "alt": "最深的伤来自过往"
+          "alt": "过往伤人最深，天下万般兵刃终不及"
         }
       }
     },
@@ -70,16 +70,6 @@
     "specificity_strong": {
       "recommendation": {
         "title": "“天下万般兵刃 都不及过往留下的伤最深”"
-      }
-    },
-    "audience_weak": {
-      "recommendation": {
-        "title": "浅解“天下万般兵刃 唯有过往伤人最深”"
-      }
-    },
-    "audience_strong": {
-      "recommendation": {
-        "title": "深解“天下万般兵刃 唯有过往伤人最深”"
       }
     },
     "conflict_weak": {

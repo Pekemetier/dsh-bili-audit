@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "黑铁素材比片难找，说法从何而来",
+        "title": "黑铁素材凭什么比片难找",
         "cover": {
-          "alt": "黑铁素材比片难找的说法从何而来"
+          "alt": "黑铁素材凭什么比片难找"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "黑铁素材为什么比成片还难找",
+        "title": "到底凭什么，黑铁素材比片难找",
         "cover": {
-          "alt": "黑铁素材为什么比成片更难找"
+          "alt": "到底凭什么，黑铁素材比片难找"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "黑铁的素材为什么比片难找"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看，黑铁素材为何比片难找"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段看，黑铁素材为何比片难找"
       }
     },
     "conflict_weak": {

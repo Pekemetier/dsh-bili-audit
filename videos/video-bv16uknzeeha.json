@@ -30,6 +30,22 @@
         "title": "邓亚萍对话陈梦：魔王聚首，谈谈乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "魔王聚首：邓亚萍对话陈梦，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】",
+        "cover": {
+          "alt": "邓亚萍对话陈梦：魔王聚首"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "魔王聚首：邓亚萍对话陈梦，聊乒乓球输赢时刻 | 冠军下半场EP03【视频播客】",
+        "cover": {
+          "alt": "魔王聚首：邓亚萍陈梦聊乒乓球输赢时刻"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "《巫师 4》— 危世将至 | The Game Awards 2026 预告片",
@@ -44,6 +60,26 @@
         "cover": {
           "alt": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "邓亚萍对话陈梦：聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "邓亚萍对话陈梦：两位魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "邓亚萍对话陈梦：魔王聚首，把乒乓球的输赢时刻聊个大概 | 冠军下半场EP03【视频播客】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "邓亚萍对话陈梦：魔王聚首，把乒乓球的输赢时刻聊透 | 冠军下半场EP03【视频播客】"
       }
     },
     "conflict_weak": {

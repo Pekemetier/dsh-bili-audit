@@ -64,12 +64,12 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "虚空已在这个服务器蔓延,而你闯入了这里"
+        "title": "虚空在这个服务器蔓延,而你闯入了这里"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "虚空已然蔓延于这个服务器,而你闯入了这里"
+        "title": "虚空已然蔓延到这个服务器,而你闯入了这里"
       }
     },
     "conflict_weak": {

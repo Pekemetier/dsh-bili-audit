@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "《赛博朋克：Night City Stories》夜之城故事来了",
+        "title": "《赛博朋克：Night City Stories》的官方预告",
         "cover": {
-          "alt": "赛博朋克Night City Stories的夜之城故事"
+          "alt": "赛博朋克Night City Stories的官方预告"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "官方预告：《赛博朋克》Night City Stories亮相",
+        "title": "官方预告《赛博朋克：Night City Stories》",
         "cover": {
-          "alt": "官方预告里亮相的Night City Stories"
+          "alt": "官方预告赛博朋克Night City Stories"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "《赛博朋克：Night City Stories》预告"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "《赛博朋克：Night City Stories》官方预告片"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看《赛博朋克：Night City Stories》官方预告"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐帧看《赛博朋克：Night City Stories》官方预告"
       }
     },
     "conflict_weak": {

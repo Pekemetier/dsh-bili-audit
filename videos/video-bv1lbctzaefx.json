@@ -30,6 +30,22 @@
         "title": "【極·行迹】2026iG世界赛纪录影片"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "【極·行迹】iG世界赛2026纪录片",
+        "cover": {
+          "alt": "2026iG世界赛纪录片，極·行迹"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "【iG世界赛】極·行迹2026纪录片",
+        "cover": {
+          "alt": "iG世界赛2026纪录片，極·行迹"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "地牢酒馆-37《遇袭的血族兄妹》",
@@ -48,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "【極·行迹】iG的2026世界赛纪录片"
+        "title": "【極·行迹】iG的2026纪录片"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "【極·行迹】2026年iG世界赛纪录片"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【極·行迹】先看2026iG世界赛纪录片"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【極·行迹】深挖2026iG世界赛纪录片"
       }
     },
     "conflict_weak": {

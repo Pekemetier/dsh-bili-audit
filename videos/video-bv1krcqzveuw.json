@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "⚡“这是《AIZO》的原版MV！”⚡"
+        "title": "⚡“这是《AIZO》的MV！”⚡"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "⚡“《AIZO》原版MV，就是这一版！”⚡"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "⚡“《AIZO》原版MV，先听一遍！”⚡"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "⚡“《AIZO》原版MV，完整听完！”⚡"
       }
     },
     "conflict_weak": {

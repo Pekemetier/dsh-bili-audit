@@ -32,15 +32,15 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "地牢酒馆-37《血族兄妹》新篇",
+        "title": "地牢酒馆-37《血族兄妹》遇袭",
         "cover": {
-          "alt": "地牢酒馆37里的血族兄妹新篇"
+          "alt": "地牢酒馆37的血族兄妹遇袭"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "血族兄妹遇袭事件，《地牢酒馆37》",
+        "title": "血族兄妹遇袭，《地牢酒馆-37》",
         "cover": {
           "alt": "地牢酒馆37的血族兄妹遇袭事件"
         }
@@ -60,6 +60,16 @@
         "cover": {
           "alt": "67宿舍校园跑没跑完，这下惨了"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "地牢酒馆-37《血族兄妹篇》"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "地牢酒馆-37《血族兄妹遇袭事件》"
       }
     },
     "conflict_weak": {

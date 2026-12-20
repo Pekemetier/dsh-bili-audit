@@ -30,22 +30,6 @@
         "title": "头回拍吃播"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "吃播开拍",
-        "cover": {
-          "alt": "吃播正式开拍"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "头一回拍吃播",
-        "cover": {
-          "alt": "头一回尝试拍吃播"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "又上了妈妈的当",

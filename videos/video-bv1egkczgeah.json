@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "“耗时两年多，浓缩成26分钟”【年度动画巡礼】，JOJO的传奇来了",
+        "title": "“用这26分钟书写JOJO的传奇，耗时两年多”【年度动画巡礼】",
         "cover": {
-          "alt": "耗时两年多浓缩成26分钟的JOJO巡礼"
+          "alt": "用这26分钟书写JOJO的传奇，耗时两年多"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "“用这26分钟书写JOJO的传奇”【年度动画巡礼】，背后耗时两年多",
+        "title": "耗时两年多，“用这26分钟书写JOJO的传奇”【年度动画巡礼】",
         "cover": {
-          "alt": "26分钟书写JOJO传奇的年度动画巡礼"
+          "alt": "耗时两年多，用这26分钟书写JOJO的传奇"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "“耗时许久，用不到半小时书写JOJO的传奇”【年度动画巡礼】"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "“耗时两年多，用整整26分钟书写JOJO的传奇”【年度动画巡礼】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "“耗时两年多，用26分钟纵览JOJO的传奇”【年度动画巡礼】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "“耗时两年多，用这26分钟细数JOJO的传奇”【年度动画巡礼】"
       }
     },
     "conflict_weak": {

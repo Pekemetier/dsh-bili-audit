@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》音轨视频片段"
+        "title": "【EXO】EXO-KASE《Cream》音轨视频内容"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE携《Cream》新歌正式登场",
+        "title": "【EXO】《Cream》是EXO-KASE的Track Video",
         "cover": {
-          "alt": "EXO-KASE携新歌Cream正式登场"
+          "alt": "【EXO】《Cream》是EXO-KASE的Track Video"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【EXO】《Cream》Track Video上线，EXO-KASE出演",
+        "title": "【EXO】《Cream》Track Video - EXO-KASE",
         "cover": {
-          "alt": "EXO-KASE出演的Cream Track Video"
+          "alt": "【EXO】《Cream》Track Video - EXO-KASE"
         }
       }
     },
@@ -64,27 +64,27 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》相关视频片段"
+        "title": "【EXO】EXO-KASE《Cream》相关视频内容"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》歌曲Track Video"
+        "title": "【EXO】EXO-KASE的《Cream》Track Video"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "【EXO】大众向EXO-KASE《Cream》Track Video"
+        "title": "【EXO】先看EXO-KASE的《Cream》Track Video"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "【EXO】核心向EXO-KASE《Cream》Track Video"
+        "title": "【EXO】逐段看EXO-KASE的《Cream》Track Video"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》音轨视频片段",
+        "title": "【EXO】EXO-KASE《Cream》音轨视频内容",
         "cover": {
           "alt": "当植物发射特殊子弹"
         }
@@ -92,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【EXO】EXO-KASE《Cream》音轨视频片段",
+        "title": "【EXO】EXO-KASE《Cream》音轨视频内容",
         "cover": {
           "alt": "地牢酒馆-37《遇袭的血族兄妹》"
         }

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "🍷『酒酒酒鬼』の酒诡篇🍷",
+        "title": "🍷酒酒酒鬼の『酒诡』篇🍷",
         "cover": {
-          "alt": "酒酒酒鬼の酒诡篇"
+          "alt": "酒酒酒鬼の『酒诡』篇"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "🍷酒酒酒鬼遇上『酒诡』🍷",
+        "title": "🍷『酒诡』の酒酒酒鬼🍷",
         "cover": {
-          "alt": "酒酒酒鬼遇上酒诡"
+          "alt": "『酒诡』の酒酒酒鬼"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "🍷『酒酒酒鬼の酒诡』来啦🍷"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "🍷先看『酒酒酒鬼の酒诡』🍷"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "🍷深挖『酒酒酒鬼の酒诡』🍷"
       }
     },
     "conflict_weak": {

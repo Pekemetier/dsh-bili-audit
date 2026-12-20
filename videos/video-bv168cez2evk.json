@@ -30,6 +30,22 @@
         "title": "二游赛道开年大作无限大，真有机会爆火吗？"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "二游开年大作无限大，爆火机会真的大吗？",
+        "cover": {
+          "alt": "二游开年大作无限大，爆火机会真的大吗？"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "爆火机会有多大？二游赛道的开年大作无限大",
+        "cover": {
+          "alt": "爆火机会有多大？二游赛道的开年大作无限大"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "《灭霸：黄金宝藏》2026.【AI全民制作人】",
@@ -48,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "二游赛道的开年大作无限大，有机会爆火吗？"
+        "title": "这款开年新游无限大，真有机会爆火吗？"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "二游赛道的开年大作无限大，它真有机会爆火吗？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "二游开年大作无限大，爆火机会先看个大概？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "二游开年大作无限大，爆火机会逐项拆解？"
       }
     },
     "conflict_weak": {

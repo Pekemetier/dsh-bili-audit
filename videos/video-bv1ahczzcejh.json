@@ -32,9 +32,9 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "最强冰C冰神登场！6+5冰神战舰成型！深渊实战直接检验这套配队！",
+        "title": "最强冰C冰神登场！冰神一个战技2000万！6+5冰神战舰深渊实战！",
         "cover": {
-          "alt": "6+5冰神战舰的深渊配队"
+          "alt": "6+5冰神战舰深渊实战：冰神一个战技2000万"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "最强冰C冰神登场！6+5冰神战舰深渊实战！一个战技2000万吓哭了！"
+        "title": "冰神登场！6+5冰神战舰深渊实战！冰神一个战技2000万吓哭了！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "最强冰C冰神登场！6+5冰神战舰深渊实战！冰神一个战技2000万，吓哭了！"
+        "title": "最强冰C冰神登场！6+5冰神战舰深渊实战！冰神一个战技2000万，直接吓哭了！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "最强冰C冰神登场！6+5冰神战舰深渊实战！先看冰神2000万伤害！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "最强冰C冰神登场！6+5冰神战舰深渊实战！冰神2000万伤害与配队拆解！"
       }
     },
     "conflict_weak": {

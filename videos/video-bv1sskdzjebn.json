@@ -30,22 +30,6 @@
         "title": "谁能忍住不喊声妈妈？"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "叫出这声妈妈，谁忍得住？",
-        "cover": {
-          "alt": "忍不住叫出这声妈妈"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "什么画面让人忍不住叫妈？",
-        "cover": {
-          "alt": "让人忍不住叫妈妈的画面"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "轮到梵小妹来帮你洗脑了~",
@@ -62,14 +46,14 @@
         }
       }
     },
-    "specificity_weak": {
+    "audience_weak": {
       "recommendation": {
-        "title": "这画面谁忍得住不叫妈妈？"
+        "title": "先看，谁忍得住不叫声妈妈？"
       }
     },
-    "specificity_strong": {
+    "audience_strong": {
       "recommendation": {
-        "title": "这场景谁能忍住不叫声妈妈？"
+        "title": "看完，谁忍得住不叫声妈妈？"
       }
     },
     "conflict_weak": {

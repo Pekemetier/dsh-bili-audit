@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "所以说...“妄想”“感伤”“代偿”“联盟”四个词（完整版）",
+        "title": "所以说...“联盟”，还有“妄想”“感伤”“代偿”（完整版）",
         "cover": {
-          "alt": "妄想感伤代偿联盟四个词的完整版"
+          "alt": "所以说，联盟，还有妄想、感伤、代偿（完整版）"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "（完整版）把“妄想”“感伤”“代偿”“联盟”串起来讲",
+        "title": "“联盟”，还有“妄想”“感伤”“代偿”（完整版）",
         "cover": {
-          "alt": "完整版串讲妄想感伤代偿联盟"
+          "alt": "联盟，还有妄想、感伤、代偿（完整版）"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "关于...“妄想”“感伤”“代偿”“联盟”（完整版）"
+        "title": "关于...“妄想”“感伤”“代偿”“联盟”这些词（完整版）"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "所以说...“妄想”、“感伤”、“代偿”、“联盟”（完整版）"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看...“妄想”“感伤”“代偿”“联盟”（完整版）"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐一拆解...“妄想”“感伤”“代偿”“联盟”（完整版）"
       }
     },
     "conflict_weak": {

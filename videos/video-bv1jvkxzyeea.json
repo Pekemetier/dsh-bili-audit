@@ -46,16 +46,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "猜 我 是 谁?【动画】"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "猜猜我究竟是谁?【动画】"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "猜 一 猜 我 是 谁?【动画】",

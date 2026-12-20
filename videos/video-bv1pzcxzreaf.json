@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "南北大菜吃过不少，最后中意的还是魏县这口大锅菜",
+        "title": "吃了多少南北大菜，中意的仍是魏县这口大锅菜",
         "cover": {
-          "alt": "南北大菜吃过不少最后中意魏县大锅菜"
+          "alt": "吃了多少南北大菜，仍中意魏县这口大锅菜"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "魏县大锅菜才是首选，南北大菜吃过多少都替代不了它",
+        "title": "魏县大锅菜，吃了多少南北大菜后还是中意这口",
         "cover": {
-          "alt": "魏县大锅菜才是首选"
+          "alt": "魏县大锅菜，吃过多少南北大菜仍中意这口"
         }
       }
     },
@@ -69,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "吃过再多南北大菜，仍偏爱地道魏县这口大锅菜"
+        "title": "吃了多少南北大菜，到最后还是中意这口魏县大锅菜"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看南北大菜，最后还是中意这口大锅菜——魏县大锅菜"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐道看完南北大菜，最后还是中意这口大锅菜——魏县大锅菜"
       }
     },
     "conflict_weak": {

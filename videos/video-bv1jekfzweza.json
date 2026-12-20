@@ -32,9 +32,9 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "丧尸病毒真的能在中国爆发吗？",
+        "title": "丧尸病毒在中国爆发，会怎么样？",
         "cover": {
-          "alt": "丧尸病毒能否在中国爆发"
+          "alt": "丧尸病毒在中国爆发会怎么样"
         }
       }
     },
@@ -42,7 +42,7 @@
       "recommendation": {
         "title": "一旦丧尸病毒在中国爆发，会怎么样？",
         "cover": {
-          "alt": "丧尸病毒在中国爆发的后果"
+          "alt": "一旦丧尸病毒在中国爆发会怎么样"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "按电影设定，丧尸病毒在中国爆发会怎样？"
+        "title": "如果丧尸病毒在中国爆发，先看会怎样？"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "按传播模型，丧尸病毒在中国爆发会怎样？"
+        "title": "如果丧尸病毒在中国爆发，推演到底会怎样？"
       }
     },
     "conflict_weak": {

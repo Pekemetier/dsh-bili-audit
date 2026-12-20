@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "《巫师 4》危世将至的世界，The Game Awards 2026 预告片抢先展示",
+        "title": "《巫师 4》— The Game Awards 2026 预告片 | 危世将至",
         "cover": {
-          "alt": "巫师4危世将至的世界与预告片"
+          "alt": "《巫师 4》The Game Awards 2026 预告片·危世将至"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "The Game Awards 2026 上，《巫师 4》危世将至预告片正式公布",
+        "title": "The Game Awards 2026 | 《巫师 4》— 危世将至 预告片",
         "cover": {
-          "alt": "TGA2026公布巫师4危世将至预告片"
+          "alt": "The Game Awards 2026 上的《巫师 4》危世将至预告片"
         }
       }
     },
@@ -62,14 +62,24 @@
         }
       }
     },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "《巫师 4》— 危世将至 | The Game Awards 2026"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "《巫师 4》—危世将至 | The Game Awards 2026 预告片"
+      }
+    },
     "audience_weak": {
       "recommendation": {
-        "title": "《巫师 4》— 危世将至 | The Game Awards 2026 新预告片初览"
+        "title": "《巫师 4》危世将至 | The Game Awards 2026 预告片先看个大概"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "《巫师 4》— 危世将至 | The Game Awards 2026 新预告片深读"
+        "title": "《巫师 4》危世将至 | The Game Awards 2026 预告片逐帧拆解"
       }
     },
     "conflict_weak": {

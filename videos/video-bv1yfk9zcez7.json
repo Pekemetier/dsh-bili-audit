@@ -30,6 +30,22 @@
         "title": "第100回离家出走的大肥鱼"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "大肥鱼第100次离家出走",
+        "cover": {
+          "alt": "大肥鱼第100次离家出走"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "大肥鱼竟然第100次离家出走",
+        "cover": {
+          "alt": "大肥鱼竟然第100次离家出走"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "篮球宿舍行大战校园行！",
@@ -54,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "大肥鱼的第100次离家出走"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看第100次离家出走的大肥鱼"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完第100次离家出走的大肥鱼"
       }
     },
     "conflict_weak": {

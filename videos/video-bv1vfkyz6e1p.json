@@ -48,12 +48,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "又有新欢！"
+        "title": "有新欢！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "又遇这位新欢！"
+        "title": "又遇到新欢！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看又遇新欢！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完又遇新欢！"
       }
     },
     "conflict_weak": {

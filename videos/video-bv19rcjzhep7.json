@@ -32,9 +32,9 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【电竞联播】中韩赛区地震级交易！转会信息一次汇总，LPL新赛制顺带解析",
+        "title": "【电竞联播】中韩赛区地震级交易！转会信息一次汇总，LPL新赛制也来解析",
         "cover": {
-          "alt": "中韩赛区地震级交易与转会信息一次汇总"
+          "alt": "中韩赛区转会汇总，LPL新赛制也来解析"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "自驾环球，穿越世界上谋杀率最高的国家之一，路上发生了太多意向不到的事"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "【电竞联播】交易消息！中韩赛区转会信息汇总；LPL赛制解析"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【电竞联播】地震级交易！中韩赛区转会信息汇总；LPL新赛制变化解析"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【电竞联播】地震级交易！中韩赛区转会信息先看要点；LPL新赛制解析"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【电竞联播】地震级交易！中韩赛区转会信息逐条细说；LPL新赛制解析"
       }
     },
     "conflict_weak": {

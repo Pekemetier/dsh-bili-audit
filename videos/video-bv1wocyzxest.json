@@ -30,6 +30,22 @@
         "title": "倘若明日方舟有狙击1v1锦标赛"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "如果明日方舟有1v1狙击锦标赛",
+        "cover": {
+          "alt": "如果明日方舟有1v1狙击锦标赛"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "1v1狙击锦标赛，明日方舟有的话",
+        "cover": {
+          "alt": "1v1狙击锦标赛，明日方舟有的话"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "假小子烁：「週末切りに行くか 」",
@@ -53,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "如果明日方舟有1v1狙击锦标赛"
+        "title": "如果明日方舟有一场狙击1v1锦标赛"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "若明日方舟有狙击1v1锦标赛，先看"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "若明日方舟有狙击1v1锦标赛，看完"
       }
     },
     "conflict_weak": {

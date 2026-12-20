@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "“拉挖稀和神”都在化学界，却只能留我一个",
+        "title": "“化学界只能有我，一个拉挖稀一个神”",
         "cover": {
-          "alt": "拉挖稀和神都在化学界，却只能留我一个"
+          "alt": "化学界只能有我，一个拉挖稀一个神"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "“化学界只能有我”，拉挖稀和神也得让位",
+        "title": "“一个拉挖稀一个神，化学界只能有我”",
         "cover": {
-          "alt": "化学界只能有我，拉挖稀和神也得让位"
+          "alt": "一个拉挖稀一个神，化学界只能有我"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "“化学界 只能有一个拉挖稀和一个神”"
+        "title": "“化学界只能有一个拉挖稀、一个神”"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "“整个化学界只能有我 一个拉挖稀一个神”"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看“化学界只能有我 一个拉挖稀一个神”"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "来拆解“化学界只能有我 一个拉挖稀一个神”"
       }
     },
     "conflict_weak": {

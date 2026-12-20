@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "画一条鱼，它就能在B站活过来！【B站AI创造公开赛】这游戏怎么做到的",
+        "title": "画一条鱼，它就能在B站活过来！我为【B站AI创造公开赛】做了个游戏",
         "cover": {
-          "alt": "画鱼就能在B站活过来的游戏怎么做到"
+          "alt": "画一条鱼就能在B站活过来，我为【B站AI创造公开赛】做了个游戏"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "我做了一个游戏参加【B站AI创造公开赛】！画鱼就能在B站活过来",
+        "title": "我为【B站AI创造公开赛】做了个游戏，画一条鱼就能在B站活过来！",
         "cover": {
-          "alt": "我做的画鱼游戏参加B站AI创造公开赛"
+          "alt": "我为【B站AI创造公开赛】做了个游戏，画一条鱼就能在B站活过来"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "初学AI，画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+        "title": "先看画一条鱼如何在B站活过来！我做了一个游戏【B站AI创造公开赛】"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "深研AI，画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+        "title": "逐段拆解画一条鱼如何在B站活过来！我做了一个游戏【B站AI创造公开赛】"
       }
     },
     "conflict_weak": {

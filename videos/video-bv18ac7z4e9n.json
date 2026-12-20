@@ -62,6 +62,16 @@
         }
       }
     },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "游乐王子，但是霍格沃茨学生"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "游乐王子，竟然是霍格沃茨交换生"
+      }
+    },
     "conflict_weak": {
       "recommendation": {
         "title": "游乐王子，但设定是霍格沃茨交换生",

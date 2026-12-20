@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "vibe知识大赏：谈于谦"
+        "title": "vibe知识大赏：嘉宾于谦"
       }
     },
     "topic_weak": {
@@ -46,19 +46,9 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "vibe知识大赏：提到于谦"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "vibe知识大赏：讲于谦"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
-        "title": "vibe知识大赏：谈于谦",
+        "title": "vibe知识大赏：嘉宾于谦",
         "cover": {
           "alt": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
         }
@@ -66,7 +56,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "vibe知识大赏：谈于谦",
+        "title": "vibe知识大赏：嘉宾于谦",
         "cover": {
           "alt": "纯爱VS.病娇"
         }

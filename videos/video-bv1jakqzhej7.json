@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "（邪神必修课）你的第一位教徒会是谁？",
+        "title": "（邪神必修课）第一位教徒怎么获得？",
         "cover": {
-          "alt": "邪神必修课里第一位教徒是谁"
+          "alt": "邪神必修课：第一位教徒怎么获得"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "靠（邪神必修课）怎样获得第一位教徒？",
+        "title": "第一位教徒，如何靠（邪神必修课）获得？",
         "cover": {
-          "alt": "靠邪神必修课获得第一位教徒的方法"
+          "alt": "第一位教徒如何靠邪神必修课获得"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "（邪神必修课）如何得到属于自己的第一位教徒？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "（邪神必修课）先了解怎么获得第一位教徒？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "（邪神必修课）完整拆解怎么获得第一位教徒？"
       }
     },
     "conflict_weak": {

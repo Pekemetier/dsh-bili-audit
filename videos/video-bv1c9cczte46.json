@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "原地跑4.0现场版终于首发",
+        "title": "原地跑4.0现场版首发够震撼",
         "cover": {
-          "alt": "原地跑4.0现场版首发消息"
+          "alt": "原地跑4.0现场版首发带来的震撼"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "原地跑4.0现场版首发即震撼",
+        "title": "震撼首发的原地跑4.0现场版",
         "cover": {
-          "alt": "原地跑4.0现场版的震撼首发"
+          "alt": "震撼首发的原地跑4.0现场版"
         }
       }
     },
@@ -60,6 +60,16 @@
         "cover": {
           "alt": "67宇宙动物园规则怪谈全集"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "原地跑4.0现场版首发"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "原地跑4.0现场版已经震撼首发"
       }
     },
     "conflict_weak": {

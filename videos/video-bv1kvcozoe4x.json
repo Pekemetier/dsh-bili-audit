@@ -69,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "“这 个 建 模 很 夯”"
+        "title": "“ 这 建 模 夯 级 ”"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "“夯级建模，先看个大概”"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "“夯级建模，逐层拆开讲”"
       }
     },
     "conflict_weak": {

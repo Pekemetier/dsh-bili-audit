@@ -30,6 +30,22 @@
         "title": "千早爱音又跑来给你洗脑啦！！！"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "千早爱音又来啦！！！继续给你洗脑",
+        "cover": {
+          "alt": "千早爱音又来啦！！！继续给你洗脑"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "给你洗脑啦！！！千早爱音又来了",
+        "cover": {
+          "alt": "给你洗脑啦！！！千早爱音又来了"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "为什么说黑铁的素材比片难找",
@@ -54,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "千早爱音又来啦，给你洗脑！！！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看千早爱音又来给你洗脑啦！！！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完千早爱音又来给你洗脑啦！！！"
       }
     },
     "conflict_weak": {

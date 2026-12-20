@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "审稿这关，真像玄学仪式",
+        "title": "像玄学仪式一样的审稿关",
         "cover": {
-          "alt": "像玄学仪式的审稿关"
+          "alt": "像玄学仪式一样的审稿关"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "审稿，本质上就是玄学仪式",
+        "title": "玄学仪式感拉满的审稿关",
         "cover": {
-          "alt": "审稿本质就是玄学仪式"
+          "alt": "玄学仪式感拉满的审稿关"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "审稿这事，是一场玄学仪式"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "审稿玄学，先看个大概"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "审稿玄学，逐层拆开讲"
       }
     },
     "conflict_weak": {

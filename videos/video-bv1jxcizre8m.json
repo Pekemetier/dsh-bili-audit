@@ -30,6 +30,22 @@
         "title": "《向南》动画 happywan漫画分镜"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "《向南》动画，看happywan的漫画分镜",
+        "cover": {
+          "alt": "《向南》动画，看happywan的漫画分镜"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "happywan漫画分镜，《向南》动画",
+        "cover": {
+          "alt": "happywan漫画分镜，《向南》动画"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "《白银之城》1.0版本PV | 焚尽灰姑娘",
@@ -48,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "《向南》动画...happywan漫画分镜"
+        "title": "《向南》动画    happywan漫画"
       }
     },
     "specificity_strong": {
@@ -58,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "《向南》动画    happywan的漫画分镜概览"
+        "title": "先看《向南》动画    happywan漫画分镜"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "《向南》动画    happywan的漫画分镜拆解"
+        "title": "逐格拆解happywan漫画分镜，《向南》动画"
       }
     },
     "conflict_weak": {

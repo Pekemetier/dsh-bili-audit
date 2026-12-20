@@ -48,12 +48,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "晚安啦，麻枝准"
+        "title": "向麻枝准道晚安"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "麻枝准，晚安好梦"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先听麻枝准道晚安"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "听完麻枝准道晚安"
       }
     },
     "conflict_weak": {

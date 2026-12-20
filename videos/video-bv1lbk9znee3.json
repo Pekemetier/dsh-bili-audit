@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "灭霸和复联组队：求生之路番外开玩",
+        "title": "灭霸和复联一起玩：美班内战的求生之路番外",
         "cover": {
-          "alt": "灭霸和复联组队玩求生之路番外"
+          "alt": "灭霸和复联一起玩美班内战的求生之路番外"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "美班内战开打：灭霸和复联的求生之路番外",
+        "title": "美班内战：灭霸和复联玩求生之路番外",
         "cover": {
-          "alt": "美班内战开打的求生之路番外"
+          "alt": "美班内战：灭霸和复联玩求生之路番外"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "灭霸和复联一起玩，求生之路番外:美班内战"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看美班内战：灭霸和复联玩求生之路番外"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "美班内战逐层拆解：灭霸和复联玩求生之路番外"
       }
     },
     "conflict_weak": {

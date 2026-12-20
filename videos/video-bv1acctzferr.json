@@ -30,22 +30,6 @@
         "title": "背着我你在家里干什么？？？"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "在家背着我做什么？？？",
-        "cover": {
-          "alt": "在家背着我做的事情"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "在家背着我图什么？？？",
-        "cover": {
-          "alt": "在家背着我做事的目的"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "又又又又又又搬家了",

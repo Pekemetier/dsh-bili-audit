@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "你的游戏出现了漏洞！这个漏洞到底出在哪！【A Breach Happened[4]】",
+        "title": "你的游戏出现了漏洞！这里的实体不要相信！【A Breach Happened[4]】",
         "cover": {
-          "alt": "游戏出现漏洞，这个漏洞到底出在哪"
+          "alt": "游戏出现漏洞，这里的实体不要相信"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "这里的实体为什么不能相信！你的游戏已出漏洞！【A Breach Happened[4]】",
+        "title": "不要相信这里的实体！你的游戏出现了漏洞！【A Breach Happened[4]】",
         "cover": {
-          "alt": "游戏出漏洞后，这里的实体为什么不能相信"
+          "alt": "不要相信这里的实体，你的游戏出现了漏洞"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "你的游戏好像有漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "你的游戏里出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看大概，你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段看完，你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
       }
     },
     "conflict_weak": {

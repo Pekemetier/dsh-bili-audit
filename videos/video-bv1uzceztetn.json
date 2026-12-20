@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "每升一级，就切一次我的世界版本！",
+        "title": "每升一级，我的世界版本就切换！",
         "cover": {
-          "alt": "每升一级就换一次我的世界版本"
+          "alt": "每升一级，我的世界版本就切换！"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "我的世界版本，跟着升级一路换！",
+        "title": "我的世界版本，每升一级就切换！",
         "cover": {
-          "alt": "我的世界版本随着升级一路更换"
+          "alt": "我的世界版本，每升一级就切换！"
         }
       }
     },
@@ -69,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "我的世界版本，每升一级就切换！"
+        "title": "每升一级，就切换一次我的世界版本！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看每升一级就换我的世界版本！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段看每升一级就换我的世界版本！"
       }
     },
     "conflict_weak": {

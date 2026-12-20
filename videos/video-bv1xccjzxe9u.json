@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "S2赛季「鸣海拾音」现已开启，新赛季正式拉开帷幕",
+        "title": "S2赛季「鸣海拾音」已开启，是海在奏响余音",
         "cover": {
-          "alt": "S2赛季鸣海拾音已开启，新赛季正式拉开帷幕"
+          "alt": "S2赛季「鸣海拾音」已开启，是海在奏响余音"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "是海，在奏响余音——S2赛季「鸣海拾音」",
+        "title": "S2赛季「鸣海拾音」现已开启——海上余音正回响",
         "cover": {
-          "alt": "是海浪在奏响余音，S2赛季鸣海拾音"
+          "alt": "S2赛季「鸣海拾音」现已开启——海上余音正回响"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "S2赛季「鸣海拾音」现已开启——是海，在奏响余音"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看，是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段看，是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
       }
     },
     "conflict_weak": {

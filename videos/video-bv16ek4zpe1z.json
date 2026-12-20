@@ -32,15 +32,15 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "我的世界这局太离谱，所有生物都穿上了无尽贪婪装备！",
+        "title": "所有生物都穿上了无尽贪婪装备！我的世界这下该如何生存",
         "cover": {
-          "alt": "所有生物都穿上无尽贪婪装备的我的世界"
+          "alt": "所有生物都穿上无尽贪婪装备，我的世界这下该如何生存"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "想在我的世界活下去，先过所有生物的无尽贪婪装备！",
+        "title": "想在我的世界活下去，先应对所有生物的无尽贪婪装备！",
         "cover": {
           "alt": "我的世界里面对无尽贪婪生物的生存挑战"
         }
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "当所有生物都穿上无尽贪婪装备！我该怎么生存 我的世界"
+        "title": "当生物都穿上无尽贪婪装备！我该如何生存 我的世界"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "当所有生物都穿上了无尽贪婪装备！我该如何在我的世界生存"
+        "title": "当所有生物都穿上了无尽贪婪装备！我究竟该如何在我的世界生存"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "当所有生物都穿上了无尽贪婪装备！我的世界生存挑战先看个大概"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "当所有生物都穿上了无尽贪婪装备！我的世界生存方案完整拆解"
       }
     },
     "conflict_weak": {

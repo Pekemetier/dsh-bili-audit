@@ -30,6 +30,22 @@
         "title": "流动“混的人”大发善心造福空巢老人！不料获得“点菜成肉”神通，这下老人可惨啦！"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "流动“混的人”大发善心造福空巢老人！“点菜成肉”神通意外到手，这下老人可惨啦！",
+        "cover": {
+          "alt": "流动“混的人”大发善心造福空巢老人！“点菜成肉”神通意外到手，这下老人可惨啦！"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "“点菜成肉”神通意外到手！流动“混的人”大发善心造福空巢老人，这下老人可惨啦！",
+        "cover": {
+          "alt": "“点菜成肉”神通意外到手！流动“混的人”大发善心造福空巢老人，这下老人可惨啦！"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】",
@@ -48,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "流动“混的人”大发善心帮空巢老人！意外得到“点菜成肉”神通，结果老人惨了！"
+        "title": "流动“混的人”好心帮老人！意外得到“点菜成肉”神通，结果老人惨了！"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，老人这下可惨啦！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看，流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段看，流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
       }
     },
     "conflict_weak": {

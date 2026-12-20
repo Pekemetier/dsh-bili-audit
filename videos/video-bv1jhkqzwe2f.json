@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "《这位才是全网素材王》",
+        "title": "《最不缺素材的这位》",
         "cover": {
-          "alt": "全网最不缺素材的那位"
+          "alt": "最不缺素材的这位"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "《全网缺素材，唯有他不缺》",
+        "title": "《最不缺素材的正是这位》",
         "cover": {
-          "alt": "全网都缺素材唯独他不缺"
+          "alt": "最不缺素材的正是这位"
         }
       }
     },
@@ -64,7 +64,7 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "《全网最不缺素材的人》"
+        "title": "《全网不缺素材的人》"
       }
     },
     "specificity_strong": {

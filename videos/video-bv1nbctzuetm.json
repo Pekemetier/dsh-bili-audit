@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【明日方舟】最佳bgm榜单：哪些曲子撑起最吸引人的一年！",
+        "title": "【明日方舟】最佳bgm榜单：最吸引人的一年！",
         "cover": {
-          "alt": "明日方舟最佳bgm榜单里撑起这一年的曲子"
+          "alt": "明日方舟最佳bgm榜单与最吸引人的一年"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【明日方舟】最吸引人的一年：bgm拉满回忆，榜单介绍听全！",
+        "title": "【明日方舟】最吸引人的一年：最佳bgm榜单与介绍！",
         "cover": {
-          "alt": "明日方舟这一年bgm回忆与完整榜单介绍"
+          "alt": "明日方舟最吸引人的一年，最佳bgm榜单与介绍"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "【明日方舟】bgm榜单盘点：这一年有很多好歌！"
+        "title": "【明日方舟】bgm榜单：这一年的BGM介绍！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【明日方舟】最佳bgm榜单与盘点：最吸引人的一年！"
+        "title": "【明日方舟】最佳bgm榜单与介绍：最吸引人的这一年！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【明日方舟】先看最佳bgm榜单与介绍：最吸引人的一年！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【明日方舟】逐首听最佳bgm榜单与介绍：最吸引人的一年！"
       }
     },
     "conflict_weak": {

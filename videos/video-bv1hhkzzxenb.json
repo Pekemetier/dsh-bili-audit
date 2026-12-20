@@ -32,15 +32,15 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "我发明的这些钻头，兄弟们觉得该叫什么才够响亮霸气",
+        "title": "兄弟们，给我发明的这些钻头起名，要响亮还要霸气",
         "cover": {
-          "alt": "我发明的钻头要叫得响亮霸气"
+          "alt": "我发明的钻头，得起个响亮霸气的名字"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "起名要响亮还要霸气，兄弟们帮我发明的钻头想一个吧",
+        "title": "起名要响亮还要霸气，兄弟们给我发明的钻头想一个吧",
         "cover": {
           "alt": "给这些钻头想个响亮霸气的名字"
         }
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "兄弟们，给我发明的钻头起个响亮霸气的名字"
+        "title": "兄弟们，给我发明的钻头起一个响亮点的名字"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "兄弟们，给我发明的这些钻头起个响亮霸气的名字"
+        "title": "兄弟们，给我发明的这些钻头起一个响亮又霸气的名字"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "兄弟们，想给我发明的这些钻头起名，大概了解下就行"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "兄弟们，想给我发明的这些钻头起名，深入了解后再定"
       }
     },
     "conflict_weak": {

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "法官在法庭安抚凶手，总统却怒斥禽兽，态度两极",
+        "title": "法官法庭安抚凶手 总统怒斥禽兽 亚裔的怒火终于燃起",
         "cover": {
-          "alt": "法官安抚凶手与总统怒斥禽兽的反差"
+          "alt": "法官法庭安抚凶手、总统怒斥禽兽，亚裔的怒火终于燃起"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "法庭上安抚凶手、总统怒斥禽兽，亚裔的怒火终于被点燃",
+        "title": "亚裔怒火终于点燃 法官法庭安抚凶手 总统怒斥禽兽",
         "cover": {
-          "alt": "亚裔被点燃的怒火"
+          "alt": "亚裔怒火终于点燃：法官安抚凶手，总统怒斥禽兽"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "史上最逆天，离谱又疯癫--3D版父与子【周余】"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "法官安抚凶手 总统怒斥禽兽 亚裔怒火点燃"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "法官在法庭安抚凶手 总统怒斥禽兽 亚裔怒火终于被点燃"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "法官安抚凶手 总统怒斥禽兽 亚裔怒火燃起"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "法官法庭安抚凶手 总统怒斥禽兽 亚裔怒火来龙去脉"
       }
     },
     "conflict_weak": {

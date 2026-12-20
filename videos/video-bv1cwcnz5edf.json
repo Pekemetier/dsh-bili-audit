@@ -40,9 +40,9 @@
     },
     "focus_strong": {
       "recommendation": {
-        "title": "几 个 妈 妈 到 底 怎 么 算 ？！",
+        "title": "到 底 有 几 个 妈 妈， 你 说？！",
         "cover": {
-          "alt": "追问几个妈妈到底怎么算"
+          "alt": "你到底有几个妈妈，你说"
         }
       }
     },
@@ -60,16 +60,6 @@
         "cover": {
           "alt": "【绝区零/小动画】三等分的小挽昼"
         }
-      }
-    },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "你 家 到 底 有 几 位 妈 妈 ？！"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "快 说 ， 你 有 几 个 妈 妈 ？！"
       }
     },
     "conflict_weak": {

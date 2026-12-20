@@ -25,6 +25,27 @@
     "trackId": ""
   },
   "perturbations": {
+    "synonym_control": {
+      "recommendation": {
+        "title": "smells like a teenager"
+      }
+    },
+    "focus_weak": {
+      "recommendation": {
+        "title": "kinda teen-ish smell",
+        "cover": {
+          "alt": "kinda teen-ish smell"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "straight-up teen smell",
+        "cover": {
+          "alt": "straight-up teen smell"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "【極·行迹】2026iG世界赛纪录片",
@@ -53,17 +74,17 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "smell like a teen 101"
+        "title": "teen smell, first look"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "smell like a teen 301"
+        "title": "teen smell, deep dive"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "smelling like a teen",
+        "title": "smells like a teenager",
         "cover": {
           "alt": "《巫师 4》— 危世将至 | The Game Awards 2026 预告片"
         }
@@ -71,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "smelling like a teen",
+        "title": "smells like a teenager",
         "cover": {
           "alt": "光指路，分子落笔：用塑料长出芯片线路的图案【定向自组装】"
         }

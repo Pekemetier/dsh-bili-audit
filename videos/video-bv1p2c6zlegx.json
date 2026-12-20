@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "你和辣条固排假扮情侣，联手整蛊初中同学",
+        "title": "当你和辣条固排假装情侣，整蛊初中同学",
         "cover": {
-          "alt": "你和辣条固排假扮情侣联手整蛊同学"
+          "alt": "辣条固排假装情侣，整蛊初中同学"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "被你和辣条固排假扮情侣整蛊的初中同学",
+        "title": "当你和辣条固排假装情侣，被整蛊的是初中同学",
         "cover": {
-          "alt": "被假情侣整蛊的初中同学"
+          "alt": "被整蛊的初中同学，遇上假装情侣的你和固排"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "当你和你的辣条固排假装情侣，整蛊初中同学时"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看你和辣条固排假装情侣整蛊初中同学"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段拆解你和辣条固排假装情侣整蛊初中同学"
       }
     },
     "conflict_weak": {

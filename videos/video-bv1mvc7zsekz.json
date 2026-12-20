@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【卫戍金曲】里一句“拥抱部署，创造突袭”",
+        "title": "【卫戍金曲】这句“拥抱部署，创造突袭”",
         "cover": {
-          "alt": "卫戍金曲里拥抱部署创造突袭这句"
+          "alt": "卫戍金曲这句拥抱部署创造突袭"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【卫戍金曲】唱响“拥抱部署，创造突袭”",
+        "title": "【“拥抱部署，创造突袭”】卫戍金曲",
         "cover": {
-          "alt": "卫戍金曲唱响拥抱部署创造突袭"
+          "alt": "拥抱部署创造突袭，卫戍金曲"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "灭霸和复联一起玩求生之路番外:美班内战"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "【卫戍金曲】一句“拥抱部署”"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【卫戍金曲】整句“拥抱部署，创造突袭”"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【卫戍金曲】先听“拥抱部署，创造突袭”"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【卫戍金曲】逐句听“拥抱部署，创造突袭”"
       }
     },
     "conflict_weak": {

@@ -30,6 +30,22 @@
         "title": "开子ovo在漫展跳起了猎空舞"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "开子ovo的漫展猎空舞现场",
+        "cover": {
+          "alt": "开子ovo的漫展猎空舞现场"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "漫展猎空舞，开子ovo开跳",
+        "cover": {
+          "alt": "漫展猎空舞，开子ovo开跳"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "原地跑4.0现场版震撼首发",
@@ -48,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "漫展上，开子ovo跳猎空舞"
+        "title": "开子ovo跳猎空舞的现场"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "开子ovo在漫展上跳猎空舞"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "开子ovo漫展猎空舞现场速看"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "开子ovo漫展猎空舞动作拆解"
       }
     },
     "conflict_weak": {

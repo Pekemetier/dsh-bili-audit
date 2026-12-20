@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "狐獴和这窝小狗凑在一起，气氛倒还挺和谐！",
+        "title": "狐獴和这窝小狗还挺和谐，别看它平时见狗就冲过去咬！",
         "cover": {
-          "alt": "狐獴和这窝小狗的和谐气氛"
+          "alt": "狐獴和这窝小狗挺和谐，别看它平时见狗就冲过去咬"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "平时见狗就咬，这回狐獴竟和这窝小狗相安无事！",
+        "title": "平时见狗就冲过去咬，狐獴却跟这窝小狗挺和谐！",
         "cover": {
-          "alt": "平时见狗就咬的狐獴和小狗相安无事"
+          "alt": "平时见狗就冲过去咬，狐獴却跟这窝小狗挺和谐"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "【蓝原/手书】涂山小玉：\"若不是你突然闯进我生活\""
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "狐獴和这窝小狗还挺和谐，平时见到狗可不客气！"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "狐獴和这窝小狗还挺和谐，可平时一见到狗就冲过去咬！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看狐獴和这窝小狗多和谐，平时见狗却冲过去咬！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "狐獴和小狗为啥能和谐相处，平时见狗却冲过去咬！"
       }
     },
     "conflict_weak": {

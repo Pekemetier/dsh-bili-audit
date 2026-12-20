@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "以为一切结束时，你会怎么想",
+        "title": "以为一起都结束时，再想想.....",
         "cover": {
-          "alt": "以为一切都结束时你会怎么想"
+          "alt": "以为一起都结束了，再想想"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "一切都结束的那一刻，你仍这样以为",
+        "title": "一起结束只是你以为.....",
         "cover": {
-          "alt": "一切结束时你仍这样以为"
+          "alt": "一起结束，只是你以为"
         }
       }
     },
@@ -69,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "当你以为一切都结束时....."
+        "title": "当你以为一起都结束的时候....."
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "以为一起都结束时，先看个大概"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "以为一起都结束时，逐段拆开来看"
       }
     },
     "conflict_weak": {

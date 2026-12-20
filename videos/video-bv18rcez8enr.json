@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "【蓝原/手书】涂山小玉：“若不是你突然闯进我生活”"
+        "title": "【蓝原/手书】涂山小玉：\"若不是你突然闯入我生活\""
       }
     },
     "focus_weak": {
@@ -74,7 +74,7 @@
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "【蓝原/手书】涂山小玉：“若不是你突然闯进我生活”",
+        "title": "【蓝原/手书】涂山小玉：\"若不是你突然闯入我生活\"",
         "cover": {
           "alt": "我约到了【两只沈梦溪】"
         }
@@ -82,7 +82,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "【蓝原/手书】涂山小玉：“若不是你突然闯进我生活”",
+        "title": "【蓝原/手书】涂山小玉：\"若不是你突然闯入我生活\"",
         "cover": {
           "alt": "【假如丧尸病毒爆发】"
         }

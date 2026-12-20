@@ -40,9 +40,9 @@
     },
     "focus_strong": {
       "recommendation": {
-        "title": "巴克什盛产神人？当真吗",
+        "title": "巴克什盛产神人？朋友说的",
         "cover": {
-          "alt": "巴克什盛产神人这件事当真吗"
+          "alt": "巴克什盛产神人，朋友说的"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "朋友说，巴克什盛产神人？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看，朋友说巴克什神人多？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完，朋友说巴克什神人多？"
       }
     },
     "conflict_weak": {

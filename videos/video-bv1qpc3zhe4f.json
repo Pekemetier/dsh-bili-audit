@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "黑人“孩子”虐杀踩死华人厨师，事情经过如何？",
+        "title": "黑人“孩子”虐杀踩死华人厨师，该如何看待？",
         "cover": {
-          "alt": "黑人“孩子”虐杀踩死华人厨师的事情经过"
+          "alt": "黑人“孩子”虐杀踩死华人厨师，该如何看待"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "华人厨师遭黑人“孩子”虐杀踩死，该怎么看？",
+        "title": "华人厨师被黑人“孩子”虐杀踩死，到底怎么看？",
         "cover": {
-          "alt": "华人厨师遇害事件该怎么看"
+          "alt": "华人厨师被黑人“孩子”虐杀踩死，到底怎么看"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "黑人“孩子”虐杀踩死华人厨师，大家怎么看？"
+        "title": "如何看待黑人“孩子”虐杀华人厨师？"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "如何看待黑人“孩子”虐杀并踩死华人厨师？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "简评黑人“孩子”虐杀踩死华人厨师？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐层分析黑人“孩子”虐杀踩死华人厨师？"
       }
     },
     "conflict_weak": {

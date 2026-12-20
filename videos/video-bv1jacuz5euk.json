@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "💓你想要的恋爱条件是什么💓",
+        "title": "💓你的恋爱条件，这样够不够💓",
         "cover": {
-          "alt": "你的恋爱条件是什么"
+          "alt": "你的恋爱条件，这样够不够"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "💓这样到底够不够恋爱条件💓",
+        "title": "💓你的恋爱条件，这样真能满足吗💓",
         "cover": {
-          "alt": "这样够不够恋爱条件"
+          "alt": "你的恋爱条件，这样真能满足吗"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "💓这些条件真的算恋爱吗💓"
+        "title": "💓这样能满足恋爱条件吗💓"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "💓这样的条件能满足你恋爱要求吗💓"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "💓先看这样能满足恋爱条件吗💓"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "💓深入分析这样能满足恋爱条件吗💓"
       }
     },
     "conflict_weak": {

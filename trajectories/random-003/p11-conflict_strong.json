@@ -9,8 +9,8 @@
     "factor": "conflict",
     "strength": "strong",
     "targetIndex": 3,
-    "baseVideoId": "video-bv1vjc4z4eyu",
-    "perturbedVideoId": "video-bv1vjc4z4eyu.conflict_strong"
+    "baseVideoId": "video-bv1zbkuzfetb",
+    "perturbedVideoId": "video-bv1zbkuzfetb.conflict_strong"
   },
   "patches": [
     {
@@ -22,15 +22,15 @@
         "factor": "conflict",
         "strength": "strong",
         "targetIndex": 3,
-        "baseVideoId": "video-bv1vjc4z4eyu",
-        "perturbedVideoId": "video-bv1vjc4z4eyu.conflict_strong"
+        "baseVideoId": "video-bv1zbkuzfetb",
+        "perturbedVideoId": "video-bv1zbkuzfetb.conflict_strong"
       },
       "videos": [
-        "video-bv1nbctzuetm",
-        "video-bv12rcjzqe4p",
-        "video-bv1tukqzseyb",
-        "video-bv1vjc4z4eyu.conflict_strong",
-        "video-bv1hhkzzxenb"
+        "video-bv1slcxzge7y",
+        "video-bv19icaz4esg",
+        "video-bv1xccjzxe9u",
+        "video-bv1zbkuzfetb.conflict_strong",
+        "video-bv18ac7z4e9n"
       ]
     }
   ]

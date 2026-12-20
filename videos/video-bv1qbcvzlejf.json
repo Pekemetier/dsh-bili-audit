@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "成女合集已经备好",
+        "title": "成女合集，是谁要看",
         "cover": {
-          "alt": "成女合集已经整理好"
+          "alt": "成女合集，有谁要看"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "点名要成女合集的是哪位",
+        "title": "成女合集，到底是谁要看",
         "cover": {
-          "alt": "点名要成女合集的是谁"
+          "alt": "成女合集，究竟是谁要看"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "是谁要看大众向成女合集"
+        "title": "成女合集，先看个大概"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "是谁要看核心向成女合集"
+        "title": "成女合集，逐一看完"
       }
     },
     "conflict_weak": {

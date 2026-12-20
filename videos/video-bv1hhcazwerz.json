@@ -30,6 +30,22 @@
         "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义资格~】介绍PV"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "《蔚蓝档案》限时活动介绍PV【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】",
+        "cover": {
+          "alt": "蔚蓝档案限时活动介绍PV魔法少女Heavy Caliber"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "《蔚蓝档案》介绍PV｜限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】",
+        "cover": {
+          "alt": "蔚蓝档案介绍PV魔法少女Heavy Caliber限时活动"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "一口气看完总时长1小时的《末日山宿》第二季4K完整纯净无广版，爆肝1300小时，消耗积分100W",
@@ -58,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】概览PV"
+        "title": "先看《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】深读PV"
+        "title": "逐段拆解《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
       }
     },
     "conflict_weak": {

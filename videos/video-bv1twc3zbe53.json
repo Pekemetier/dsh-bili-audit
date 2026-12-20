@@ -32,9 +32,9 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "植物发射特殊子弹的那刻",
+        "title": "植物发射的特殊子弹",
         "cover": {
-          "alt": "植物发射特殊子弹的那一刻"
+          "alt": "植物发射出的特殊子弹"
         }
       }
     },
@@ -42,7 +42,7 @@
       "recommendation": {
         "title": "特殊子弹从植物里射出",
         "cover": {
-          "alt": "从植物里射出的特殊子弹"
+          "alt": "特殊子弹从植物中射出"
         }
       }
     },
@@ -69,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "当植物发射出特殊弹药"
+        "title": "当植物发射出特殊子弹"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看植物发射特殊子弹"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段看植物发射特殊子弹"
       }
     },
     "conflict_weak": {

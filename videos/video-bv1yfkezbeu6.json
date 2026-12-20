@@ -30,6 +30,22 @@
         "title": "翻车的现场"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "现场翻车",
+        "cover": {
+          "alt": "现场翻车"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "现场大翻车",
+        "cover": {
+          "alt": "现场大翻车"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "晚安，麻枝准",
@@ -44,6 +60,26 @@
         "cover": {
           "alt": "喵喵喵喵喵！"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "翻车了"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "现场翻车了"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看翻车现场"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完翻车现场"
       }
     },
     "conflict_weak": {

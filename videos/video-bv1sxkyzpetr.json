@@ -27,7 +27,7 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "vibe知识大赏：走近林则徐"
+        "title": "vibe知识大赏：人物林则徐"
       }
     },
     "topic_weak": {
@@ -46,19 +46,9 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "vibe小知识：林则徐"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "林则徐生平：vibe知识大赏"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
-        "title": "vibe知识大赏：走近林则徐",
+        "title": "vibe知识大赏：人物林则徐",
         "cover": {
           "alt": "咒术转盘83:16岁，害怕暴力，面对霸凌我们就练起来！"
         }
@@ -66,7 +56,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "vibe知识大赏：走近林则徐",
+        "title": "vibe知识大赏：人物林则徐",
         "cover": {
           "alt": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
         }

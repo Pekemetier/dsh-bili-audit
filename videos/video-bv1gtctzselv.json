@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "为了流萤打榜整整两年半，本来都准备退休了却还在坚持！",
+        "title": "为流萤打榜两年半，结果，下一个天亮！本以为要退休了...",
         "cover": {
-          "alt": "流萤打榜两年半坚持到准备退休"
+          "alt": "流萤打榜两年半，结果下一个天亮"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "本以为退休就是要说再见了，流萤却等来了下一个天亮！",
+        "title": "下一个天亮！为流萤打榜两年半，本以为要退休了...",
         "cover": {
-          "alt": "退休前等来下一个天亮的流萤"
+          "alt": "下一个天亮！流萤打榜两年半"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "冬天骑行东北，大桥底下露营，烤红薯煎牛排在户外过上小康生活"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "为流萤打榜许久，本以为要退休了...结果，下一个天亮！"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "为流萤打榜整整两年半，本以为要退休了...结果，下一个天亮！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "为流萤打榜两年半，先看想退休到下一个天亮的过程！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "为流萤打榜两年半，完整拆解想退休到下一个天亮的过程！"
       }
     },
     "conflict_weak": {

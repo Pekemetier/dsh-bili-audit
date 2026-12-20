@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "『车祸』『瘫痪』『咽癌』连在一起，才有了『死后世界』",
+        "title": "所以说...『死后世界』，还有『车祸』『瘫痪』『咽癌』",
         "cover": {
-          "alt": "车祸瘫痪咽癌连在一起才有死后世界"
+          "alt": "所以说，『死后世界』，还有车祸、瘫痪、咽癌"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "『车祸』『瘫痪』『咽癌』之后，『死后世界』终于来了",
+        "title": "『死后世界』，还有『车祸』『瘫痪』『咽癌』",
         "cover": {
-          "alt": "车祸瘫痪咽癌之后的死后世界"
+          "alt": "『死后世界』，还有车祸、瘫痪、咽癌"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "所以说...『车祸』『瘫痪』『咽癌』，还有『死后世界』"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "『车祸』『瘫痪』『咽癌』『死后世界』，先看个大概"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "『车祸』『瘫痪』『咽癌』『死后世界』，逐段拆开来讲"
       }
     },
     "conflict_weak": {

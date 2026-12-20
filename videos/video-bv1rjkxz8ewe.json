@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "成吉思鸡向“口水鸡”下战书",
+        "title": "成吉思鸡向“口水鸡”挑战",
         "cover": {
-          "alt": "成吉思鸡主动向口水鸡发起挑战"
+          "alt": "成吉思鸡向“口水鸡”发起挑战"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "“口水鸡”应战成吉思鸡",
+        "title": "“口水鸡”迎来成吉思鸡挑战",
         "cover": {
-          "alt": "口水鸡应战成吉思鸡的挑战"
+          "alt": "“口水鸡”成了成吉思鸡的挑战对象"
         }
       }
     },
@@ -69,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "“口水鸡”迎来成吉思鸡挑战"
+        "title": "成吉思鸡向“口水鸡”下战书"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看成吉思鸡挑战“口水鸡”"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完成吉思鸡挑战“口水鸡”"
       }
     },
     "conflict_weak": {

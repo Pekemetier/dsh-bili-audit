@@ -27,22 +27,22 @@
   "perturbations": {
     "synonym_control": {
       "recommendation": {
-        "title": "圣诞老人仿妆:cos系列"
+        "title": "cos系列:圣诞老人仿妆"
       }
     },
     "focus_weak": {
       "recommendation": {
-        "title": "cos仿妆:圣诞老人怎么画",
+        "title": "cos仿妆:圣诞老人妆面",
         "cover": {
-          "alt": "cos仿妆系列里的圣诞老人画法"
+          "alt": "cos仿妆系列里的圣诞老人妆面"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "圣诞老人妆面:cos仿妆成品",
+        "title": "圣诞老人妆面:cos仿妆系列",
         "cover": {
-          "alt": "圣诞老人妆面的cos仿妆成品"
+          "alt": "圣诞老人妆面:cos仿妆系列"
         }
       }
     },
@@ -69,12 +69,22 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "cos系列仿妆:圣诞老人妆"
+        "title": "cos系列仿妆:圣诞老人妆面"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "cos仿妆:先看圣诞老人妆面"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "cos仿妆:圣诞老人画法拆解"
       }
     },
     "conflict_weak": {
       "recommendation": {
-        "title": "圣诞老人仿妆:cos系列",
+        "title": "cos系列:圣诞老人仿妆",
         "cover": {
           "alt": "猜 猜 我 是 谁?【动画】"
         }
@@ -82,7 +92,7 @@
     },
     "conflict_strong": {
       "recommendation": {
-        "title": "圣诞老人仿妆:cos系列",
+        "title": "cos系列:圣诞老人仿妆",
         "cover": {
           "alt": "【BIlibiliToy】我复刻出了以前爆火的心跳水立方！【B站AI创造公开赛】"
         }

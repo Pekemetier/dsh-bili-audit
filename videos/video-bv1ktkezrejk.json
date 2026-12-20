@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "雷德王与贝鸟合体，强壮贝鸟就此诞生!（怪兽创新计划第16期）",
+        "title": "强壮贝鸟!雷德王与贝鸟合体（怪兽创新计划第16期）",
         "cover": {
-          "alt": "雷德王与贝鸟合体诞生强壮贝鸟"
+          "alt": "强壮贝鸟!雷德王与贝鸟合体"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "强壮贝鸟现身!由雷德王与贝鸟融合而成（怪兽创新计划第16期）",
+        "title": "雷德王与贝鸟合体，强壮贝鸟诞生!（怪兽创新计划第16期）",
         "cover": {
-          "alt": "强壮贝鸟是雷德王与贝鸟的融合体"
+          "alt": "雷德王与贝鸟合体，强壮贝鸟诞生"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "强壮贝鸟!雷德王和贝鸟融合（怪兽创新计划第16期）"
+        "title": "强壮贝鸟!两只怪兽融合（怪兽创新计划第16期）"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "强壮贝鸟!这是雷德王与贝鸟的融合（怪兽创新计划第16期）"
+        "title": "强壮贝鸟!由雷德王与贝鸟融合而成（怪兽创新计划第16期）"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "强壮贝鸟!先看雷德王与贝鸟的融合（怪兽创新计划第16期）"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "强壮贝鸟!深挖雷德王与贝鸟的融合（怪兽创新计划第16期）"
       }
     },
     "conflict_weak": {

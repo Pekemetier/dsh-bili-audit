@@ -30,6 +30,22 @@
         "title": "我把【两只沈梦溪】约到了"
       }
     },
+    "focus_weak": {
+      "recommendation": {
+        "title": "我约到了【沈梦溪】，有两只",
+        "cover": {
+          "alt": "我约到了沈梦溪，有两只"
+        }
+      }
+    },
+    "focus_strong": {
+      "recommendation": {
+        "title": "两只【沈梦溪】都被我约到了",
+        "cover": {
+          "alt": "两只沈梦溪都被我约到了"
+        }
+      }
+    },
     "topic_weak": {
       "recommendation": {
         "title": "《全网最不缺素材之人》",
@@ -46,14 +62,14 @@
         }
       }
     },
-    "audience_weak": {
+    "specificity_weak": {
       "recommendation": {
-        "title": "我零基础约到【两只沈梦溪】"
+        "title": "我约到了【沈梦溪】"
       }
     },
-    "audience_strong": {
+    "specificity_strong": {
       "recommendation": {
-        "title": "我有基础约到【两只沈梦溪】"
+        "title": "我成功约到了【两只沈梦溪】"
       }
     },
     "conflict_weak": {

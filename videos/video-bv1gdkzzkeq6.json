@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "良子人设翻车、娟儿算盘落空，大胃带减肥只是配角？",
+        "title": "良子人设翻车，大胃带因何偷偷减肥，娟儿算盘落空？",
         "cover": {
-          "alt": "良子翻车娟儿落空，大胃带减肥成了配角"
+          "alt": "良子人设翻车，大胃带偷偷减肥，娟儿算盘落空"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "大胃带为何偷偷减肥？线索或许在良子翻车和娟儿落空里",
+        "title": "大胃带因何偷偷减肥？良子人设翻车，娟儿算盘落空",
         "cover": {
-          "alt": "大胃带偷偷减肥的原因线索"
+          "alt": "大胃带因何偷偷减肥，良子翻车娟儿落空"
         }
       }
     },
@@ -69,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "良子人设翻车，娟儿算盘落空，大胃带为何偷偷减肥？"
+        "title": "良子人设翻车，娟儿算盘落空，大胃带究竟为何偷偷减肥？"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "良子人设翻车、娟儿算盘落空，先看大胃带为何偷偷减肥？"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "大胃带为何偷偷减肥，深入拆解良子人设翻车与娟儿算盘落空？"
       }
     },
     "conflict_weak": {

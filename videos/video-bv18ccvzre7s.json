@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "原来一屋子全是老串子",
+        "title": "老串子们，全都不演了",
         "cover": {
-          "alt": "一屋子全是老串子"
+          "alt": "老串子们全都不演了"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "不演了，老串子们集体摊牌",
+        "title": "不演了 原来全是老串子",
         "cover": {
-          "alt": "老串子们不演了集体摊牌"
+          "alt": "不演了 原来全是老串子"
         }
       }
     },
@@ -64,12 +64,12 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "都是老串子，不演了"
+        "title": "老串子们都不演了"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "都是老串子了，不演了"
+        "title": "全都是老串子，彻底不演了"
       }
     },
     "conflict_weak": {

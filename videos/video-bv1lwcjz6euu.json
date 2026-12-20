@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "迪拜软曲奇的风，究竟从哪儿吹来….",
+        "title": "迪拜软曲奇这股风，总算吹到了我这….",
         "cover": {
-          "alt": "迪拜软曲奇这股风的来处"
+          "alt": "迪拜软曲奇这股风总算吹到我这"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "迪拜软曲奇到底软在哪，风都吹来了….",
+        "title": "这阵风总算吹到我这了，迪拜软曲奇….",
         "cover": {
-          "alt": "迪拜软曲奇到底软在哪"
+          "alt": "这阵风总算吹到我这，迪拜软曲奇"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "如果明日方舟有狙击1v1锦标赛"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "迪拜甜点这股风还是吹到了我这…."
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "迪拜软曲奇这股风还是吹到了我这…."
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看迪拜软曲奇的这股风潮…."
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "迪拜软曲奇这股风潮，值得深挖…."
       }
     },
     "conflict_weak": {

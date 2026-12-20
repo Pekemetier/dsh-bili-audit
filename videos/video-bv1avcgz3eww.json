@@ -46,16 +46,6 @@
         }
       }
     },
-    "specificity_weak": {
-      "recommendation": {
-        "title": "藏狐：喜欢我就别喂我……"
-      }
-    },
-    "specificity_strong": {
-      "recommendation": {
-        "title": "藏狐：真爱就别再投喂我……"
-      }
-    },
     "conflict_weak": {
       "recommendation": {
         "title": "藏狐：爱我的话就别投喂我……",

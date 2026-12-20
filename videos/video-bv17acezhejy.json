@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "我24岁给祖堂重建捐款，上了功德碑（喜）"
+        "title": "我24岁给祖堂捐款，上了功德碑（喜）"
       }
     },
     "specificity_strong": {
       "recommendation": {
         "title": "我24岁时因给祖堂重建捐款，上了功德碑（喜）"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "我24岁给祖堂捐款上了功德碑，先看个大概（喜）"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "我24岁给祖堂重建捐款上了功德碑的详细经过（喜）"
       }
     },
     "conflict_weak": {

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "3D版父与子【周余】到底是一部什么样的作品",
+        "title": "史上最逆天，3D版父与子【周余】--离谱又疯癫",
         "cover": {
-          "alt": "3D版父与子周余到底是一部什么样的作品"
+          "alt": "离谱又疯癫的3D版父与子【周余】"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "离谱又疯癫--3D版父与子【周余】为何称史上最逆天",
+        "title": "3D版父与子【周余】--离谱又疯癫，史上最逆天",
         "cover": {
-          "alt": "离谱疯癫的3D版父与子为何称史上最逆天"
+          "alt": "3D版父与子【周余】--史上最逆天，离谱又疯癫"
         }
       }
     },
@@ -69,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "3D版父与子【周余】--史上最逆天，离谱又疯癫"
+        "title": "史上最逆天，既离谱又疯癫--3D版父与子【周余】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看，史上最逆天，离谱又疯癫的3D版父与子【周余】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段看，史上最逆天，离谱又疯癫的3D版父与子【周余】"
       }
     },
     "conflict_weak": {

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "当年那个口哨声凭什么统治全球？🔥",
+        "title": "那个口哨声统治全球的夏天，你还记得吗？🔥",
         "cover": {
-          "alt": "当年口哨声凭什么统治全球"
+          "alt": "那个口哨声统治全球的夏天，你还记得吗"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "那个口哨声统治全球的夏天，你还记得吗？🔥",
+        "title": "口哨声统治全球的那个夏天，谁还记得？🔥",
         "cover": {
-          "alt": "口哨声统治全球的那个夏天，你还记得吗"
+          "alt": "口哨声统治全球的那个夏天，谁还记得"
         }
       }
     },
@@ -62,14 +62,24 @@
         }
       }
     },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "还记得那个声音统治全球的夏天吗？🔥"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "你还记得那个口哨声统治全球的夏天吗？🔥"
+      }
+    },
     "audience_weak": {
       "recommendation": {
-        "title": "大众向还记得那个口哨声统治全球的夏天吗？🔥"
+        "title": "先听段口哨声，还记得它统治全球的夏天吗？🔥"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "核心向还记得那个口哨声统治全球的夏天吗？🔥"
+        "title": "听完口哨声，还记得它统治全球的夏天吗？🔥"
       }
     },
     "conflict_weak": {

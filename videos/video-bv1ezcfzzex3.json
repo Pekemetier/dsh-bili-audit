@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "Jacky事件不该被忽略，亚裔的声音也需要被听见",
+        "title": "为亚裔发声，更希望更多人关注Jacky事件本身。",
         "cover": {
-          "alt": "别忽略Jacky事件和亚裔声音"
+          "alt": "为亚裔发声，更希望更多人关注Jacky事件本身"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "为亚裔发声是起点，更多人关注Jacky事件才是重点",
+        "title": "希望更多人关注Jacky事件，为亚裔发声。",
         "cover": {
-          "alt": "为亚裔发声更要关注Jacky事件"
+          "alt": "希望更多人关注Jacky事件，为亚裔发声"
         }
       }
     },
@@ -69,17 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "为亚裔发声，希望更多人能关注Jacky事件。"
+        "title": "为亚裔发声，希望更多人都能关注Jacky事件本身。"
       }
     },
     "audience_weak": {
       "recommendation": {
-        "title": "为亚裔发声，希望更多人初步了解Jacky事件。"
+        "title": "为亚裔发声，希望更多人先了解Jacky事件。"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "为亚裔发声，希望更多人深入理解Jacky事件。"
+        "title": "为亚裔发声，希望更多人深入梳理Jacky事件。"
       }
     },
     "conflict_weak": {

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "刚挖矿回来，就撞见兄弟建好的冢",
+        "title": "挖矿回来，竟发现兄弟已经建好冢了",
         "cover": {
-          "alt": "刚挖矿回来就撞见兄弟建好的冢"
+          "alt": "挖矿回来，竟发现兄弟已经建好冢了"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "兄弟的冢都建好了，挖矿回来才知道",
+        "title": "兄弟已经建好冢了，挖矿回来才知道",
         "cover": {
-          "alt": "挖矿回来才知道兄弟的冢都建好了"
+          "alt": "兄弟已经建好冢了，挖矿回来才知道"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "挖矿回来发现兄弟已经建好一座冢"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看，挖矿回来发现兄弟建好冢了"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "看完，挖矿回来发现兄弟建好冢了"
       }
     },
     "conflict_weak": {

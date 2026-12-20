@@ -30,22 +30,6 @@
         "title": "“本该这样”"
       }
     },
-    "focus_weak": {
-      "recommendation": {
-        "title": "才叫“本该如此”",
-        "cover": {
-          "alt": "这才叫本该如此"
-        }
-      }
-    },
-    "focus_strong": {
-      "recommendation": {
-        "title": "难道“本该如此”",
-        "cover": {
-          "alt": "难道本该如此"
-        }
-      }
-    },
     "topic_weak": {
       "recommendation": {
         "title": "晚安，麻枝准",
@@ -60,6 +44,16 @@
         "cover": {
           "alt": "第一次拍吃播"
         }
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看“本该如此”"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "细拆“本该如此”"
       }
     },
     "conflict_weak": {

@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "人民英雄纪念碑前，敬意自然涌上心头！",
+        "title": "人民英雄纪念碑前，肃然起敬涌上心头！",
         "cover": {
-          "alt": "人民英雄纪念碑前敬意涌上心头"
+          "alt": "人民英雄纪念碑前，敬意涌上心头"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "站在人民英雄纪念碑前，我止不住肃然起敬！",
+        "title": "肃然起敬，我站在人民英雄纪念碑前！",
         "cover": {
-          "alt": "站在纪念碑前止不住肃然起敬"
+          "alt": "肃然起敬，在人民英雄纪念碑前"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "站在人民英雄纪念碑前，心里满是敬意！"
+        "title": "站在那座纪念碑前，我不禁肃然起敬！"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "站在人民英雄纪念碑前，我不由得肃然起敬！"
+        "title": "我站在人民英雄纪念碑前，不禁肃然起敬！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "站在人民英雄纪念碑前，先体会这份敬意！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "站在人民英雄纪念碑前，逐段讲清这份敬意！"
       }
     },
     "conflict_weak": {

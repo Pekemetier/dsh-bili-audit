@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "67宿舍校园跑没跑完，真够惨的"
+        "title": "67宿舍校园跑没跑完，真惨"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "67宿舍校园跑没能跑完，这下可惨了"
+        "title": "67宿舍的校园跑没能跑完，这下惨了"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "67宿舍校园跑没跑完，先看咋回事"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "67宿舍校园跑没跑完，复盘整件事"
       }
     },
     "conflict_weak": {

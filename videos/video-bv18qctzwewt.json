@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "原版mc里最像后室的地方：或许就是眼前这处维度",
+        "title": "原版mc里最像后室的地方：越深入就越崩坏的这处维度",
         "cover": {
-          "alt": "原版mc里最像后室的地方"
+          "alt": "原版mc里最像后室的地方 越深入越崩坏"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "越深入越崩坏：原版mc这处维度，后室感可能就是这么强",
+        "title": "越深入就越崩坏：这可能是原版mc最像后室的维度",
         "cover": {
-          "alt": "越深入越崩坏的mc后室感维度"
+          "alt": "越深入越崩坏的mc后室维度"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "零基础玩原版mc，这可能是最像后室的地方：越深入就越崩坏的维度"
+        "title": "原版mc最像后室的维度：越深入越崩坏先看个大概"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "有基础玩原版mc，这可能是最像后室的地方：越深入就越崩坏的维度"
+        "title": "原版mc最像后室的维度：越深入越崩坏把门道拆开讲"
       }
     },
     "conflict_weak": {

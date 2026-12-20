@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "第二百集：到底为啥还追着杀？",
+        "title": "第二百集了：怎么还追着杀？",
         "cover": {
-          "alt": "第二百集为什么还追着杀"
+          "alt": "第二百集了：怎么还追着杀"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "第二百集：这追杀还没完没了？",
+        "title": "追着杀到第二百集：为啥？",
         "cover": {
-          "alt": "第二百集没有尽头的追杀"
+          "alt": "追着杀到第二百集，为啥"
         }
       }
     },
@@ -64,12 +64,12 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "第二百集：到底为什么追杀？"
+        "title": "第二百集：还在追杀？"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "第二百集：为什么一直追着杀？"
+        "title": "第二百集：怎么还一直追着杀？"
       }
     },
     "conflict_weak": {

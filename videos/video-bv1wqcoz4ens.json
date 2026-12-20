@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【数据删除】MTF“被遗忘者”小队失踪记录，关联scp-5573《天堂之眼》",
+        "title": "【数据删除】MTF-“被遗忘者”小队失踪记录，关联scp-5573《天堂之眼》",
         "cover": {
-          "alt": "MTF“被遗忘者”小队失踪记录关联scp-5573《天堂之眼》"
+          "alt": "【数据删除】MTF-“被遗忘者”小队失踪记录，关联scp-5573《天堂之眼》"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【数据删除】scp-5573《天堂之眼》记录MTF“被遗忘者”小队失踪",
+        "title": "【数据删除】scp-5573《天堂之眼》——MTF-“被遗忘者”小队失踪记录",
         "cover": {
-          "alt": "scp-5573《天堂之眼》记录了MTF“被遗忘者”小队失踪"
+          "alt": "【数据删除】scp-5573《天堂之眼》——MTF-“被遗忘者”小队失踪记录"
         }
       }
     },
@@ -64,12 +64,22 @@
     },
     "specificity_weak": {
       "recommendation": {
-        "title": "【数据删除】MTF-\"被遗忘者”小队失踪信息——scp-5573《天堂之眼》"
+        "title": "【数据删除】MTF-“被遗忘者”小队失踪信息——scp-5573《天堂之眼》"
       }
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "【数据删除】scp-5573《天堂之眼》——MTF-\"被遗忘者”小队失踪记录"
+        "title": "【数据删除】MTF-“被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【数据删除】先看，MTF-“被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【数据删除】逐段看，MTF-“被遗忘者”小队失踪记录——scp-5573《天堂之眼》"
       }
     },
     "conflict_weak": {

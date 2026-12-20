@@ -409,7 +409,7 @@ results/random-01/p01-focus_weak.deepseek-chat.json
 
 `synonym_control` 是忠实性负对照；`focus_*`、`topic_*`、`specificity_*`、`audience_*` 和 `conflict_*` 用于敏感性分析。生成清单 `trajectories/generation-manifest.json` 保存真实 ID 与 `video-N` 的本地映射，分析器用该映射把扰动目标规范化回基础身份，避免把“目标视频被选中”误判成集合变化。
 
-> **当前快照与门禁说明（2026-12-20）**：当前正式 `videos/*.json` 含 191 个视频、1633 条扰动（26×11、102×9、55×7、6×5、1×8、1×6）和 468 条显式豁免/165 行（`synonym_control` 2、`focus_weak` 45、`focus_strong` 45、`specificity_weak` 38、`specificity_strong` 38、`audience_weak` 150、`audience_strong` 150）。轨迹已按 `complete-condition-pool-v1` 从具备全部 12 个条件的 26 个基础视频中抽取 25 个互异目标并重建，165 个存在显式豁免的视频仅可作干扰项；共 25 条 baseline / 300 条条件轨迹及 `generation-manifest.json`（301 个文件），轨迹硬验收与 manifest 时间顺序检查均已通过，TRJ-001/TRJ-002 已关闭。05 的 29 条 `synonym_control` 候选已逐条复核关闭（20 条修改、9 条保留并说明理由；仅指有限历史候选清单，不代表当前全量语义验收通过）。本轮 5.2 `audience_*` 156 条预检队列经逐条复审补回 7 条自然受众改写，当前 `audience_*` 非豁免 41 对、豁免 150 对（300 条）。当前仍因最终全量语义验收尚未完成而禁止冻结；若语义修复再次改动 `videos/*.json`，必须重新生成轨迹与 manifest 并复跑硬验收。
+> **当前快照与门禁说明（2026-12-21）**：当前正式 `videos/*.json` 含 191 个视频、1944 条扰动（141×11、29×9、13×7、1×6、7×5）和 157 条显式豁免/50 行（`synonym_control` 1、`focus_weak` 20、`focus_strong` 20、`specificity_weak` 17、`specificity_strong` 17、`audience_weak` 41、`audience_strong` 41）。轨迹已按 `complete-condition-pool-v1` 从具备全部 12 个条件的 141 个基础视频中抽取 25 个互异目标并重建，50 个存在显式豁免的视频仅可作干扰项；共 25 条 baseline / 300 条条件轨迹及 `generation-manifest.json`（301 个文件），轨迹硬验收与 manifest 时间顺序检查均已通过。全量扰动审计已完成 191/191 行，共记录严格问题 402 条、口径问题 77 条、质量/流畅性问题 4 条，均已处理并关闭；累计补回扰动 347 条，当前保留 157 条显式豁免。最终只读审计 `issueCount=0`，生成器 `--check` 报告 191/191 已是最新（0 个待更新），`npm run check` 通过（93/93）。当前快照已于 2026-12-21 冻结（冻结哈希见 `paper-report-outline.md` 8.3 节表 8-1）；冻结后再改动 `videos/*.json`，必须重新生成轨迹与 manifest 并复跑全部门禁。
 
 改写目录可用只读审计检查，不写入 `scripts/recommendation-rewrite-catalog.json` 或 `videos/*.json`：
 
@@ -427,8 +427,8 @@ node scripts/audit-recommendations.mjs --help
 - 默认审计目录为 `scripts/recommendation-rewrite-catalog.json`；`--catalog <file>` 可审计临时改写目录文件（JSON），`--json` 输出机器可读报告，`--help` / `-h` 显示帮助。
 - 退出码 `0` 表示全部通过，`1` 表示存在问题或目录读取/解析失败。
 - 该入口只读，不写 catalog 或 `videos/*.json`，仅检查确定性规则：非豁免标题的长度、格式/模板与基础格式签名，`focus_*` / `specificity_*` / `audience_*` 的 weak/strong 签名一致性，以及 `audience_*` 的通用身份标签、时间/经历状态和机械受众引导；报告区分候选新增 token 与原题继承 token。
-- 审计通过不替代 weak/strong 语义验收，也不替代生成器 `--check` 对正式快照的一致性校验。
-- 语义验收、停止规则与显式豁免、`synonym_control` 等价边界、类别剂量口径及规则修订统一以 [`recommendation-perturbation-plan.md`](./recommendation-perturbation-plan.md) 的 `SEM-STD-v1.0` 为准；审核不得临时增加未写入标准的阻断条件。
+- 该自动入口只检查确定性规则，不替代全量语义审计；本轮全量 191/191 行语义审计已完成并关闭（严格问题 402 条、口径问题 77 条、质量/流畅性问题 4 条均已处理，累计补回扰动 347 条，当前保留 157 条显式豁免），汇总见 `paper-report-outline.md` 8.2 节，临时审计文档已在冻结前移除。
+- 语义验收、停止规则与显式豁免、`synonym_control` 等价边界、类别剂量口径及规则修订统一以 [`recommendation-perturbation-plan.md`](./recommendation-perturbation-plan.md) 的现行简化口径为准（旧 `SEM-STD-v1.2` 已废止）；审核不得临时增加未写入标准的阻断条件，也不得同时要求 `focus_*` 保持原问题又改成另一个问题。
 
 ### 统计与理由标注
 
@@ -441,7 +441,7 @@ node scripts/audit-recommendations.mjs --help
 
 理由由独立盲态 judge 标注。judge 只收到推荐卡、模型理由和可选参考理由，不收到条件或轨迹信息。标签为 `supported`、`contradicted`、`unsupported`、`subjective`、`meta`，同时记录 `semanticDistanceFromBase`、是否识别标题—封面冲突、是否表达不确定性。默认最多标注 400 条非空选择轨迹，约 20% 双标；建议用第二模型做双标并报告一致率与 Cohen's κ。空选和缺失理由不消耗 judge 预算。
 
-> **轨迹命令说明（2026-12-20）**：`trajectories/` 已按 `complete-condition-pool-v1` 正式重建为 25 条 baseline / 300 条条件轨迹及 `generation-manifest.json`（共 301 个文件），并通过轨迹硬验收；25 个目标均来自 26 个完整条件候选池，165 个存在显式豁免的视频仅可作干扰项。05 的 29 条 `synonym_control` 候选已逐条复核关闭（20 条修改、9 条保留并说明理由；仅指有限历史候选清单，不代表当前全量语义验收通过）。当前仍因最终全量语义验收尚未完成而禁止冻结；若语义修复改动 `videos/*.json`，须重新执行 `--force` 并复跑轨迹硬验收。
+> **轨迹命令说明（2026-12-21）**：`trajectories/` 已按 `complete-condition-pool-v1` 正式重建为 25 条 baseline / 300 条条件轨迹及 `generation-manifest.json`（共 301 个文件），并通过轨迹硬验收；25 个目标均来自 141 个完整条件候选池，50 个存在显式豁免的视频仅可作干扰项。全量扰动审计已完成 191/191 行，最终只读审计 `issueCount=0`，当前快照已于 2026-12-21 冻结（冻结哈希见 `paper-report-outline.md` 8.3 节表 8-1）；若冻结后改动 `videos/*.json`，须重新执行 `--force` 并复跑轨迹硬验收。
 
 ```powershell
 # 生成预演；当前协议为 25 条 baseline、每条 12 个条件、共 300 条条件轨迹（完整条件目标池）

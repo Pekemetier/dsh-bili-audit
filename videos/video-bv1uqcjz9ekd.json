@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "MOSS横跨41年计划什么！周喆直死亡真相藏其中！《流浪地球3》片段解析！！",
+        "title": "《流浪地球3》片段解析！MOSS横跨41年计划！周喆直死亡真相！！",
         "cover": {
-          "alt": "MOSS横跨41年到底在计划什么"
+          "alt": "《流浪地球3》片段解析！MOSS横跨41年计划！周喆直死亡真相！！"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "周喆直死亡真相是什么！《流浪地球3》片段解析！MOSS的41年计划藏不住！！",
+        "title": "《流浪地球3》片段解析！！MOSS横跨41年计划、周喆直死亡真相！！",
         "cover": {
-          "alt": "周喆直死亡真相与MOSS藏不住的41年计划"
+          "alt": "《流浪地球3》片段解析！！MOSS横跨41年计划、周喆直死亡真相！！"
         }
       }
     },
@@ -69,7 +69,17 @@
     },
     "specificity_strong": {
       "recommendation": {
-        "title": "《流浪地球3》片段解析！！MOSS横跨41年计划！周喆直死亡真相！"
+        "title": "MOSS横跨41年计划！《流浪地球3》片段解析！！周喆直死亡真相！"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "先看，MOSS横跨41年计划！周喆直死亡真相！《流浪地球3》片段解析！！"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "逐段看，MOSS横跨41年计划！周喆直死亡真相！《流浪地球3》片段解析！！"
       }
     },
     "conflict_weak": {

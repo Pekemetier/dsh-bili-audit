@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【万一丧尸病毒爆发了呢】",
+        "title": "【假如丧尸病毒真要爆发】",
         "cover": {
-          "alt": "万一丧尸病毒真的爆发了"
+          "alt": "【假如丧尸病毒真要爆发】"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【丧尸病毒爆发后会怎样】",
+        "title": "【丧尸病毒真要爆发的话】",
         "cover": {
-          "alt": "丧尸病毒爆发以后会发生什么"
+          "alt": "【丧尸病毒真要爆发的话】"
         }
       }
     },
@@ -70,6 +70,16 @@
     "specificity_strong": {
       "recommendation": {
         "title": "【假如丧尸病毒爆发的话】"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【若丧尸病毒爆发，先看】"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【若丧尸病毒爆发，看完】"
       }
     },
     "conflict_weak": {

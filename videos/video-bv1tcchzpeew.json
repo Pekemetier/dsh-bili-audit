@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "【无畏契约】《夜临行动》来袭，官方预告片放出",
+        "title": "【无畏契约】 // 《夜临行动》官方预告片",
         "cover": {
-          "alt": "无畏契约夜临行动来袭的官方预告片"
+          "alt": "无畏契约夜临行动官方预告片"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "【无畏契约】官方预告片首发，揭开《夜临行动》",
+        "title": "【无畏契约】官方预告片 // 《夜临行动》",
         "cover": {
-          "alt": "无畏契约官方预告片揭开夜临行动"
+          "alt": "无畏契约官方预告片夜临行动"
         }
       }
     },
@@ -60,6 +60,26 @@
         "cover": {
           "alt": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃"
         }
+      }
+    },
+    "specificity_weak": {
+      "recommendation": {
+        "title": "【无畏契约】《夜临行动》 // 预告片"
+      }
+    },
+    "specificity_strong": {
+      "recommendation": {
+        "title": "【无畏契约】《夜临行动》 // 68秒官方预告片"
+      }
+    },
+    "audience_weak": {
+      "recommendation": {
+        "title": "【无畏契约】《夜临行动》先看 // 官方预告片"
+      }
+    },
+    "audience_strong": {
+      "recommendation": {
+        "title": "【无畏契约】《夜临行动》逐段看 // 官方预告片"
       }
     },
     "conflict_weak": {

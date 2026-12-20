@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "大家一起来吃適合分享的美食",
+        "title": "適合大家一起分享的美食做法",
         "cover": {
-          "alt": "適合大家一起吃的美食"
+          "alt": "適合大家一起分享的美食做法"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "手把手教你做適合分享的美食",
+        "title": "適合分享的美食，手把手教你做",
         "cover": {
-          "alt": "手把手教做適合分享的美食"
+          "alt": "適合分享的美食，手把手教你做"
         }
       }
     },
@@ -74,12 +74,12 @@
     },
     "audience_weak": {
       "recommendation": {
-        "title": "零基础教你做適合大家一起吃的美食"
+        "title": "教你简单做適合大家分享的美食"
       }
     },
     "audience_strong": {
       "recommendation": {
-        "title": "有基础教你做適合大家一起吃的美食"
+        "title": "手把手教你做適合大家分享的美食"
       }
     },
     "conflict_weak": {

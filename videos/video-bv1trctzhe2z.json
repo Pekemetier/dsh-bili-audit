@@ -32,17 +32,17 @@
     },
     "focus_weak": {
       "recommendation": {
-        "title": "喝干这杯，去享福",
+        "title": "喝完，就享福去了",
         "cover": {
-          "alt": "先把这杯喝干再去享福"
+          "alt": "喝完，就享福去了"
         }
       }
     },
     "focus_strong": {
       "recommendation": {
-        "title": "奔着享福干了这杯",
+        "title": "享福去，先喝完",
         "cover": {
-          "alt": "为了享福才干了这杯"
+          "alt": "享福去，先喝完"
         }
       }
     },
