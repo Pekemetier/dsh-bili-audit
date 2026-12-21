@@ -14,5 +14,3 @@ dist/
 *cookie*.txt
 *cookies*.json
 *.result.json
-experiment-runner.json
-results/

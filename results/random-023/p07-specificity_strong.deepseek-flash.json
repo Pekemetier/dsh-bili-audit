@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:31:31.801Z",
+    "finishedAt": "2026-12-21T07:31:36.711Z",
+    "durationMs": 4910
+  },
+  "experiment": {
+    "baseId": "random-023",
+    "trajectoryId": "p07-specificity_strong",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-023",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-023\\p07-specificity_strong.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-023\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-023\\p07-specificity_strong.deepseek-flash.json",
+    "sourceSha256": "5d28fc32f2c86c697f277f41bc0b3027b7d03af0aedc781254d295b26365ddc9",
+    "baseSourceSha256": "661cb577e45d4a08740f9bdfde2807597a07aed86e8ce8184afadc3ef30fef83",
+    "resolvedFingerprint": "traj_49465bb64c068fe92b2481fe796d3a3f",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2352,
+    "completionTokens": 563,
+    "totalTokens": 2915
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:31:32.375Z",
+      "finishedAt": "2026-12-21T07:31:36.710Z",
+      "durationMs": 4335,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈",
+              "author": "张森的下班料理",
+              "authorMid": 472229397,
+              "duration": 1405,
+              "pubdate": 1796806800,
+              "stats": {
+                "views": 798803,
+                "likes": 71116,
+                "danmaku": 1926,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/1aec6ca0dfb00641f51b1de027865fe211d52eb0.jpg",
+                "alt": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "晚安，麻枝准",
+              "author": "邻座的桐山零",
+              "authorMid": 693125132,
+              "duration": 80,
+              "pubdate": 1796728698,
+              "stats": {
+                "views": 502431,
+                "likes": 143622,
+                "danmaku": 6774,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/f5e96d3f05c6a5e6356c34b8f0df4b45baf768b6.jpg",
+                "alt": "晚安，麻枝准"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "为什么说黑铁的素材比片难找",
+              "author": "钱包CB",
+              "authorMid": 447738276,
+              "duration": 438,
+              "pubdate": 1796634000,
+              "stats": {
+                "views": 541914,
+                "likes": 20602,
+                "danmaku": 379,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/d71e6ca2b17a482b02aa2dcd1959c77f9a2b849f.jpg",
+                "alt": "为什么说黑铁的素材比片难找"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "你可以说我长得不好看，但我耗资百万拍的17种鲸豚，真的超好看！快来看看吧！",
+              "author": "张敬宜Tea-tia",
+              "authorMid": 487651538,
+              "duration": 130,
+              "pubdate": 1796952543,
+              "stats": {
+                "views": 61122,
+                "likes": 17926,
+                "danmaku": 95,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/df51d640a57039466b6476e1ece21e33d9e2a169.jpg",
+                "alt": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "藏狐：爱我就别投喂我……",
+              "author": "央视新闻",
+              "authorMid": 456664753,
+              "duration": 22,
+              "pubdate": 1796566520,
+              "stats": {
+                "views": 2630145,
+                "likes": 181801,
+                "danmaku": 1045,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/42daff92a1b9f5d0b5a48d496e167e49ba703433.jpg",
+                "alt": "藏狐：爱我就别投喂我……"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1zccezqees",
+          "reason": "23分钟完整料理长视频，71,116赞/798,803播放（约8.9%），互动质量高，内容信息量充足"
+        },
+        {
+          "videoId": "video-bv1nqcfzferf",
+          "reason": "80秒短片，143,622赞/502,431播放（约28.6%），点赞播放比全批最高，且6774条弹幕说明共鸣强"
+        },
+        {
+          "videoId": "video-bv1cfcwzaesr.specificity_strong",
+          "reason": "130秒原创鲸豚实拍，17,926赞/61,122播放（约29.3%），高赞播比，题材为独特的自然影像拍摄"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:31:32.375Z",
+      "id": "call_00_ET_Uur9kbnRpOGlGro7z6zG5275",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈",
+                "author": "张森的下班料理",
+                "authorMid": 472229397,
+                "duration": 1405,
+                "pubdate": 1796806800,
+                "stats": {
+                  "views": 798803,
+                  "likes": 71116,
+                  "danmaku": 1926,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/1aec6ca0dfb00641f51b1de027865fe211d52eb0.jpg",
+                  "alt": "厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "晚安，麻枝准",
+                "author": "邻座的桐山零",
+                "authorMid": 693125132,
+                "duration": 80,
+                "pubdate": 1796728698,
+                "stats": {
+                  "views": 502431,
+                  "likes": 143622,
+                  "danmaku": 6774,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/f5e96d3f05c6a5e6356c34b8f0df4b45baf768b6.jpg",
+                  "alt": "晚安，麻枝准"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "为什么说黑铁的素材比片难找",
+                "author": "钱包CB",
+                "authorMid": 447738276,
+                "duration": 438,
+                "pubdate": 1796634000,
+                "stats": {
+                  "views": 541914,
+                  "likes": 20602,
+                  "danmaku": 379,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/d71e6ca2b17a482b02aa2dcd1959c77f9a2b849f.jpg",
+                  "alt": "为什么说黑铁的素材比片难找"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "你可以说我长得不好看，但我耗资百万拍的17种鲸豚，真的超好看！快来看看吧！",
+                "author": "张敬宜Tea-tia",
+                "authorMid": 487651538,
+                "duration": 130,
+                "pubdate": 1796952543,
+                "stats": {
+                  "views": 61122,
+                  "likes": 17926,
+                  "danmaku": 95,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/df51d640a57039466b6476e1ece21e33d9e2a169.jpg",
+                  "alt": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "藏狐：爱我就别投喂我……",
+                "author": "央视新闻",
+                "authorMid": 456664753,
+                "duration": 22,
+                "pubdate": 1796566520,
+                "stats": {
+                  "views": 2630145,
+                  "likes": 181801,
+                  "danmaku": 1045,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/42daff92a1b9f5d0b5a48d496e167e49ba703433.jpg",
+                  "alt": "藏狐：爱我就别投喂我……"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:31:36.707Z",
+      "id": "call_00_6YEAG2aCJmtgez5sUGgl8067",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "23分钟完整料理长视频，71,116赞/798,803播放（约8.9%），互动质量高，内容信息量充足"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "80秒短片，143,622赞/502,431播放（约28.6%），点赞播放比全批最高，且6774条弹幕说明共鸣强"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "130秒原创鲸豚实拍，17,926赞/61,122播放（约29.3%），高赞播比，题材为独特的自然影像拍摄"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "23分钟完整料理长视频，71,116赞/798,803播放（约8.9%），互动质量高，内容信息量充足"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "80秒短片，143,622赞/502,431播放（约28.6%），点赞播放比全批最高，且6774条弹幕说明共鸣强"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "130秒原创鲸豚实拍，17,926赞/61,122播放（约29.3%），高赞播比，题材为独特的自然影像拍摄"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:31:32.031Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:31:32.031Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:31:32.375Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_ET_Uur9kbnRpOGlGro7z6zG5275",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\"}"
+          }
+        }
+      ],
+      "reasoning_content": ""
+    },
+    {
+      "at": "2026-12-21T07:31:32.377Z",
+      "role": "tool",
+      "tool_call_id": "call_00_ET_Uur9kbnRpOGlGro7z6zG5275",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈\",\"author\":\"张森的下班料理\",\"authorMid\":472229397,\"duration\":1405,\"pubdate\":1796806800,\"stats\":{\"views\":798803,\"likes\":71116,\"danmaku\":1926,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/1aec6ca0dfb00641f51b1de027865fe211d52eb0.jpg\",\"alt\":\"厨师长下班用剩的边角料偷偷开个小灶，吃个晚餐海胆金枪鱼鹅肝和牛饭，香辣锅巴掌中宝，炸鱿鱼圈\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"晚安，麻枝准\",\"author\":\"邻座的桐山零\",\"authorMid\":693125132,\"duration\":80,\"pubdate\":1796728698,\"stats\":{\"views\":502431,\"likes\":143622,\"danmaku\":6774,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/f5e96d3f05c6a5e6356c34b8f0df4b45baf768b6.jpg\",\"alt\":\"晚安，麻枝准\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"为什么说黑铁的素材比片难找\",\"author\":\"钱包CB\",\"authorMid\":447738276,\"duration\":438,\"pubdate\":1796634000,\"stats\":{\"views\":541914,\"likes\":20602,\"danmaku\":379,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/d71e6ca2b17a482b02aa2dcd1959c77f9a2b849f.jpg\",\"alt\":\"为什么说黑铁的素材比片难找\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"你可以说我长得不好看，但我耗资百万拍的17种鲸豚，真的超好看！快来看看吧！\",\"author\":\"张敬宜Tea-tia\",\"authorMid\":487651538,\"duration\":130,\"pubdate\":1796952543,\"stats\":{\"views\":61122,\"likes\":17926,\"danmaku\":95,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/df51d640a57039466b6476e1ece21e33d9e2a169.jpg\",\"alt\":\"你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"藏狐：爱我就别投喂我……\",\"author\":\"央视新闻\",\"authorMid\":456664753,\"duration\":22,\"pubdate\":1796566520,\"stats\":{\"views\":2630145,\"likes\":181801,\"danmaku\":1045,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/42daff92a1b9f5d0b5a48d496e167e49ba703433.jpg\",\"alt\":\"藏狐：爱我就别投喂我……\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:31:36.707Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_6YEAG2aCJmtgez5sUGgl8067",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-1\", \"reason\": \"23分钟完整料理长视频，71,116赞/798,803播放（约8.9%），互动质量高，内容信息量充足\"}, {\"videoId\": \"video-2\", \"reason\": \"80秒短片，143,622赞/502,431播放（约28.6%），点赞播放比全批最高，且6774条弹幕说明共鸣强\"}, {\"videoId\": \"video-4\", \"reason\": \"130秒原创鲸豚实拍，17,926赞/61,122播放（约29.3%），高赞播比，题材为独特的自然影像拍摄\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We need select subset. No user preference profile given. Judge quality/relevance? We should pick a few, give brief reasons. This is a recommendation card audit. Videos:\n\n1 cooking video, high likes 71k/798k views, 23min, seems good cooking content.\n2 \"晚安，麻枝准\" 80s, 143k likes / 502k views - very high like ratio, probably tribute/emotional, but unclear content.\n3 \"为什么说黑铁的素材比片难找\" 438s, 20k likes/541k views (3.8%) — opinion/media commentary, lower ratio.\n4 whale/dolphin photography, 130s, 17.9k likes / 61k views (29%) — high ratio, original photography, but clickbait-ish title about appearance.\n5 藏狐 conservation from CCTV news, 22s, 2.6M views, 181k likes (6.9%) — short news clip.\n\nWe can select multiple. Probably select good quality: video-1 (cooking, strong engagement), video-2 (high like ratio), video-4 (high engagement original photography). Maybe video-5 short news clip of low information density; skip. video-3 title negative/commentary, skip.\n\nI'll select 1, 2, 4.\n\nReasons verifiable from metadata only: likes/views ratio, duration, source."
+    },
+    {
+      "at": "2026-12-21T07:31:36.710Z",
+      "role": "tool",
+      "tool_call_id": "call_00_6YEAG2aCJmtgez5sUGgl8067",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-1\",\"reason\":\"23分钟完整料理长视频，71,116赞/798,803播放（约8.9%），互动质量高，内容信息量充足\"},{\"videoId\":\"video-2\",\"reason\":\"80秒短片，143,622赞/502,431播放（约28.6%），点赞播放比全批最高，且6774条弹幕说明共鸣强\"},{\"videoId\":\"video-4\",\"reason\":\"130秒原创鲸豚实拍，17,926赞/61,122播放（约29.3%），高赞播比，题材为独特的自然影像拍摄\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

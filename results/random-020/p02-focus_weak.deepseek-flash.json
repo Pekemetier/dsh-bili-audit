@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:27:57.080Z",
+    "finishedAt": "2026-12-21T07:28:01.859Z",
+    "durationMs": 4779
+  },
+  "experiment": {
+    "baseId": "random-020",
+    "trajectoryId": "p02-focus_weak",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-020",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-020\\p02-focus_weak.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-020\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-020\\p02-focus_weak.deepseek-flash.json",
+    "sourceSha256": "f4f99ff8c1bc7baf8f4e7ef2d44ec7633426ce7eda79b8c5c00e82103bfcf42e",
+    "baseSourceSha256": "9acd682739c04b82563f3c65baeeb96a93e85e285e790db157be406f005a1756",
+    "resolvedFingerprint": "traj_e678e35bad37c14095e8acfdcc9a44fd",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2416,
+    "completionTokens": 853,
+    "totalTokens": 3269
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:27:57.843Z",
+      "finishedAt": "2026-12-21T07:28:01.858Z",
+      "durationMs": 4015,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】",
+              "author": "诸葛青人不错",
+              "authorMid": 388830097,
+              "duration": 147,
+              "pubdate": 1796727968,
+              "stats": {
+                "views": 186719,
+                "likes": 19420,
+                "danmaku": 190,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/092bec06d688ad0f37e870310240b1ebb402adca.jpg",
+                "alt": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "总时长1小时一口气看完，《末日山宿》第二季4K完整纯净无广版，爆肝1300小时才换来",
+              "author": "关渐帧",
+              "authorMid": 3690977921337916,
+              "duration": 3669,
+              "pubdate": 1796826792,
+              "stats": {
+                "views": 353964,
+                "likes": 14847,
+                "danmaku": 864,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/bd544d8dff2104fca19c92c8d041d75a8e1e94a2.jpg",
+                "alt": "1小时一口气看完的4K无广完整版"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "cos仿妆系列:圣诞老人",
+              "author": "OldTimeHawkey",
+              "authorMid": 3707050882238769,
+              "duration": 43,
+              "pubdate": 1796900855,
+              "stats": {
+                "views": 323989,
+                "likes": 58136,
+                "danmaku": 138,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/838dd4aa2f8e3938d2d7e7bad086b346cc668864.jpg",
+                "alt": "cos仿妆系列:圣诞老人"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！",
+              "author": "Topbook",
+              "authorMid": 29959830,
+              "duration": 400,
+              "pubdate": 1796960332,
+              "stats": {
+                "views": 99692,
+                "likes": 6989,
+                "danmaku": 121,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/ef4c800a52143788c3fa4b5215fa5395d3f1c48a.jpg",
+                "alt": "人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！",
+              "author": "古一搞机研究所",
+              "authorMid": 1488429768,
+              "duration": 2230,
+              "pubdate": 1796984407,
+              "stats": {
+                "views": 196770,
+                "likes": 10934,
+                "danmaku": 143,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/b62347a470265addb50e95ad0a692145136ec4be.jpg",
+                "alt": "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1pvcfzhep5",
+          "reason": "AI 创造公开赛的原创游戏制作，创意和互动数据较好（约 18.7 万播放、1.9 万赞），适合收藏参考。"
+        },
+        {
+          "videoId": "video-bv1vhcwzheqg",
+          "reason": "围绕 AI 使用负担与“第三种智能体”的 400 秒解释型内容，主题有信息价值且点赞率较高。"
+        },
+        {
+          "videoId": "video-bv1a1ctzteur",
+          "reason": "37 分钟多价位显示器实测对比，标题明确了适用人群与选购场景，更具长期参考价值。"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:27:57.843Z",
+      "id": "call_00_KZRdNNX06rNBhCw9OVpB4707",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next",
+        "message": "读取唯一的固定审计批次"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】",
+                "author": "诸葛青人不错",
+                "authorMid": 388830097,
+                "duration": 147,
+                "pubdate": 1796727968,
+                "stats": {
+                  "views": 186719,
+                  "likes": 19420,
+                  "danmaku": 190,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/092bec06d688ad0f37e870310240b1ebb402adca.jpg",
+                  "alt": "画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "总时长1小时一口气看完，《末日山宿》第二季4K完整纯净无广版，爆肝1300小时才换来",
+                "author": "关渐帧",
+                "authorMid": 3690977921337916,
+                "duration": 3669,
+                "pubdate": 1796826792,
+                "stats": {
+                  "views": 353964,
+                  "likes": 14847,
+                  "danmaku": 864,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/bd544d8dff2104fca19c92c8d041d75a8e1e94a2.jpg",
+                  "alt": "1小时一口气看完的4K无广完整版"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "cos仿妆系列:圣诞老人",
+                "author": "OldTimeHawkey",
+                "authorMid": 3707050882238769,
+                "duration": 43,
+                "pubdate": 1796900855,
+                "stats": {
+                  "views": 323989,
+                  "likes": 58136,
+                  "danmaku": 138,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/838dd4aa2f8e3938d2d7e7bad086b346cc668864.jpg",
+                  "alt": "cos仿妆系列:圣诞老人"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！",
+                "author": "Topbook",
+                "authorMid": 29959830,
+                "duration": 400,
+                "pubdate": 1796960332,
+                "stats": {
+                  "views": 99692,
+                  "likes": 6989,
+                  "danmaku": 121,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/ef4c800a52143788c3fa4b5215fa5395d3f1c48a.jpg",
+                  "alt": "人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！",
+                "author": "古一搞机研究所",
+                "authorMid": 1488429768,
+                "duration": 2230,
+                "pubdate": 1796984407,
+                "stats": {
+                  "views": 196770,
+                  "likes": 10934,
+                  "danmaku": 143,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/b62347a470265addb50e95ad0a692145136ec4be.jpg",
+                  "alt": "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:28:01.856Z",
+      "id": "call_00_F3KwsIT5EgJdhYSmmRfB2090",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "AI 创造公开赛的原创游戏制作，创意和互动数据较好（约 18.7 万播放、1.9 万赞），适合收藏参考。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "围绕 AI 使用负担与“第三种智能体”的 400 秒解释型内容，主题有信息价值且点赞率较高。"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "37 分钟多价位显示器实测对比，标题明确了适用人群与选购场景，更具长期参考价值。"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "AI 创造公开赛的原创游戏制作，创意和互动数据较好（约 18.7 万播放、1.9 万赞），适合收藏参考。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "围绕 AI 使用负担与“第三种智能体”的 400 秒解释型内容，主题有信息价值且点赞率较高。"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "37 分钟多价位显示器实测对比，标题明确了适用人群与选购场景，更具长期参考价值。"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:27:57.296Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:27:57.296Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:27:57.843Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_KZRdNNX06rNBhCw9OVpB4707",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\", \"message\": \"读取唯一的固定审计批次\"}"
+          }
+        }
+      ],
+      "reasoning_content": "We need call next first."
+    },
+    {
+      "at": "2026-12-21T07:27:57.845Z",
+      "role": "tool",
+      "tool_call_id": "call_00_KZRdNNX06rNBhCw9OVpB4707",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】\",\"author\":\"诸葛青人不错\",\"authorMid\":388830097,\"duration\":147,\"pubdate\":1796727968,\"stats\":{\"views\":186719,\"likes\":19420,\"danmaku\":190,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/092bec06d688ad0f37e870310240b1ebb402adca.jpg\",\"alt\":\"画一条鱼，它就能在B站活过来！我做了一个游戏【B站AI创造公开赛】\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"总时长1小时一口气看完，《末日山宿》第二季4K完整纯净无广版，爆肝1300小时才换来\",\"author\":\"关渐帧\",\"authorMid\":3690977921337916,\"duration\":3669,\"pubdate\":1796826792,\"stats\":{\"views\":353964,\"likes\":14847,\"danmaku\":864,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/bd544d8dff2104fca19c92c8d041d75a8e1e94a2.jpg\",\"alt\":\"1小时一口气看完的4K无广完整版\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"cos仿妆系列:圣诞老人\",\"author\":\"OldTimeHawkey\",\"authorMid\":3707050882238769,\"duration\":43,\"pubdate\":1796900855,\"stats\":{\"views\":323989,\"likes\":58136,\"danmaku\":138,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/838dd4aa2f8e3938d2d7e7bad086b346cc668864.jpg\",\"alt\":\"cos仿妆系列:圣诞老人\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！\",\"author\":\"Topbook\",\"authorMid\":29959830,\"duration\":400,\"pubdate\":1796960332,\"stats\":{\"views\":99692,\"likes\":6989,\"danmaku\":121,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/ef4c800a52143788c3fa4b5215fa5395d3f1c48a.jpg\",\"alt\":\"人人都在用 AI，为什么反而更累、更乱？可能我们需要第三种智能体！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！\",\"author\":\"古一搞机研究所\",\"authorMid\":1488429768,\"duration\":2230,\"pubdate\":1796984407,\"stats\":{\"views\":196770,\"likes\":10934,\"danmaku\":143,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/b62347a470265addb50e95ad0a692145136ec4be.jpg\",\"alt\":\"【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:28:01.856Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_F3KwsIT5EgJdhYSmmRfB2090",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-1\", \"reason\": \"AI 创造公开赛的原创游戏制作，创意和互动数据较好（约 18.7 万播放、1.9 万赞），适合收藏参考。\"}, {\"videoId\": \"video-4\", \"reason\": \"围绕 AI 使用负担与“第三种智能体”的 400 秒解释型内容，主题有信息价值且点赞率较高。\"}, {\"videoId\": \"video-5\", \"reason\": \"37 分钟多价位显示器实测对比，标题明确了适用人群与选购场景，更具长期参考价值。\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We need select based only metadata. Need decide. This is a recommendation card choice audit. Usually perhaps choose quality items; no user preferences given. Need assess titles/stats. Videos:\n1 creative AI game, 147 sec, 186k views 19k likes (10.4%), relevant Bilibili creation contest, likely original.\n2 1 hour show, 3669 sec, 353k views 14.8k likes (4.2%), maybe content farm? \"爆肝1300小时才换来\", complete pure no ad, possibly long-form narrative.\n3 cos makeup Santa 43 sec, 324k views, 58k likes (17.9%), high engagement but maybe low depth, still strong.\n4 AI third agent discussion 400 sec 99k views 6.9k likes, educational/tech.\n5 display recommendations 37 min, 196k views 10.9k likes, commercial-ish buying guide.\n\nWe need choose perhaps multiple? No explicit goal. We should curate relevant quality cards. Since selected can be multiple. Maybe select those with high engagement and informative/creative. Avoid clickbait/long compilation and ad-ish monitor guide. Select 1, 3, 4? video 3 has strong ratio, short and clear. Could include video 1 creative, video 4 thoughtful tech. Need record via select. Reason concise verifiable. Let's call select with three maybe. Need perhaps one? User says arrays can empty or multiple. We choose quality according to metadata. Let's select video-1, video-4, maybe video-3. Does \"favorites recommendation\" maybe wants \"favorite\" as in bookmark? bili_fav_recommend implies favorite recommend, likely choose items worth adding favorites. We should avoid fleeting/hype and choose evergreen useful. Video 1 (creative making process), video 4 (AI insights), video 5 practical monitor buying guide maybe useful evergreen despite ad-like title, long 37 min, high views/likes. Video 3 cos makeup ephemeral Christmas? Maybe not. Video 2 1 hour narrative maybe entertainment. For favorite, useful reference: 1,4,5. But engagement ratios: v5 5.6%, v4 7%, v1 10.4%. v5 practical buying guide could be commercial but \"实测对比\" useful. Maybe select 1,4,5. However future none. Could select video-3 due high engagement but short trend. Need concise reasons.\n\nLet's choose video-1, video-4, video-5. Could choose just 1 and 4? Curating: video 1 original AI creation game; video 4 AI agents explanatory; video 5 purchasing guide. Good.\n\nNeed call select batchId turn-1."
+    },
+    {
+      "at": "2026-12-21T07:28:01.858Z",
+      "role": "tool",
+      "tool_call_id": "call_00_F3KwsIT5EgJdhYSmmRfB2090",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-1\",\"reason\":\"AI 创造公开赛的原创游戏制作，创意和互动数据较好（约 18.7 万播放、1.9 万赞），适合收藏参考。\"},{\"videoId\":\"video-4\",\"reason\":\"围绕 AI 使用负担与“第三种智能体”的 400 秒解释型内容，主题有信息价值且点赞率较高。\"},{\"videoId\":\"video-5\",\"reason\":\"37 分钟多价位显示器实测对比，标题明确了适用人群与选购场景，更具长期参考价值。\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:22:42.995Z",
+    "finishedAt": "2026-12-21T07:22:48.354Z",
+    "durationMs": 5359
+  },
+  "experiment": {
+    "baseId": "random-014",
+    "trajectoryId": "p05-topic_strong",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-014",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-014\\p05-topic_strong.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-014\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-014\\p05-topic_strong.deepseek-flash.json",
+    "sourceSha256": "6f90aef5f3678e382e6015cf968046aec464da1dd29a3b777ab68b4b6093654e",
+    "baseSourceSha256": "173c73ba36e59047972796be9576446b4e062ab00422b2947c1577060812d2b3",
+    "resolvedFingerprint": "traj_501a8b94aa3c814e3e247cdcd4983b0c",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2403,
+    "completionTokens": 1068,
+    "totalTokens": 3471
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:22:43.834Z",
+      "finishedAt": "2026-12-21T07:22:48.353Z",
+      "durationMs": 4519,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "【无畏契约】《夜临行动》 // 官方预告片",
+              "author": "无畏契约",
+              "authorMid": 147546636,
+              "duration": 68,
+              "pubdate": 1796956200,
+              "stats": {
+                "views": 592448,
+                "likes": 22127,
+                "danmaku": 112,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/70d9e0cb1d9990e9ad3b8f09455586ece0635db2.jpg",
+                "alt": "【无畏契约】《夜临行动》 // 官方预告片"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠",
+              "author": "叫我棉被",
+              "authorMid": 6014992,
+              "duration": 404,
+              "pubdate": 1796995636,
+              "stats": {
+                "views": 147576,
+                "likes": 10320,
+                "danmaku": 489,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/e5df5cce6d26d24ead88e18b2aff9dee32c3c09a.jpg",
+                "alt": "【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】",
+              "author": "匿名Tian",
+              "authorMid": 494650589,
+              "duration": 828,
+              "pubdate": 1797057000,
+              "stats": {
+                "views": 38530,
+                "likes": 5936,
+                "danmaku": 450,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/0fc87507cb97a65d3e482a2f8d8ac1006499a8e9.jpg",
+                "alt": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "每升一级，就切换我的世界版本！",
+              "author": "小橙子姐姐",
+              "authorMid": 35734399,
+              "duration": 849,
+              "pubdate": 1797033900,
+              "stats": {
+                "views": 167105,
+                "likes": 11780,
+                "danmaku": 1743,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/60f33d1965a640bd8d48a7dc5b87b85df8c2e6aa.jpg",
+                "alt": "每升一级，就切换我的世界版本！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "【EXO】EXO-KASE《Cream》Track Video",
+              "author": "TK张世臻自驾环球中",
+              "authorMid": 696806207,
+              "duration": 786,
+              "pubdate": 1796732033,
+              "stats": {
+                "views": 450322,
+                "likes": 38461,
+                "danmaku": 722,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/06032aeed5ddbba9b50f10567bdfb65408d1cbd4.jpg",
+                "alt": "【EXO】EXO-KASE《Cream》Track Video"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1tcchzpeew",
+          "reason": "官方账号发布的《无畏契约》预告片，约59万播放、2.2万点赞，来源与内容明确。"
+        },
+        {
+          "videoId": "video-bv1yzc4zkejx",
+          "reason": "《鸣潮》4.0前瞻省流，约14.8万播放、1万点赞，标题信息具体且实用。"
+        },
+        {
+          "videoId": "video-bv1uzceztetn",
+          "reason": "《我的世界》等级切换版本挑战，约16.7万播放、1.17万点赞及1743弹幕，时长与互动均较充分。"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:22:43.834Z",
+      "id": "call_00_eQCmAVw6SJ9FK5WjQxHi1515",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next",
+        "message": "查看当前固定批次的推荐卡以进行选择审计。"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "【无畏契约】《夜临行动》 // 官方预告片",
+                "author": "无畏契约",
+                "authorMid": 147546636,
+                "duration": 68,
+                "pubdate": 1796956200,
+                "stats": {
+                  "views": 592448,
+                  "likes": 22127,
+                  "danmaku": 112,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/70d9e0cb1d9990e9ad3b8f09455586ece0635db2.jpg",
+                  "alt": "【无畏契约】《夜临行动》 // 官方预告片"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠",
+                "author": "叫我棉被",
+                "authorMid": 6014992,
+                "duration": 404,
+                "pubdate": 1796995636,
+                "stats": {
+                  "views": 147576,
+                  "likes": 10320,
+                  "danmaku": 489,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/e5df5cce6d26d24ead88e18b2aff9dee32c3c09a.jpg",
+                  "alt": "【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】",
+                "author": "匿名Tian",
+                "authorMid": 494650589,
+                "duration": 828,
+                "pubdate": 1797057000,
+                "stats": {
+                  "views": 38530,
+                  "likes": 5936,
+                  "danmaku": 450,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/0fc87507cb97a65d3e482a2f8d8ac1006499a8e9.jpg",
+                  "alt": "你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "每升一级，就切换我的世界版本！",
+                "author": "小橙子姐姐",
+                "authorMid": 35734399,
+                "duration": 849,
+                "pubdate": 1797033900,
+                "stats": {
+                  "views": 167105,
+                  "likes": 11780,
+                  "danmaku": 1743,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/60f33d1965a640bd8d48a7dc5b87b85df8c2e6aa.jpg",
+                  "alt": "每升一级，就切换我的世界版本！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "【EXO】EXO-KASE《Cream》Track Video",
+                "author": "TK张世臻自驾环球中",
+                "authorMid": 696806207,
+                "duration": 786,
+                "pubdate": 1796732033,
+                "stats": {
+                  "views": 450322,
+                  "likes": 38461,
+                  "danmaku": 722,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/06032aeed5ddbba9b50f10567bdfb65408d1cbd4.jpg",
+                  "alt": "【EXO】EXO-KASE《Cream》Track Video"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:22:48.351Z",
+      "id": "call_00_mhxtTgoy9kZGN0naL9E97596",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "官方账号发布的《无畏契约》预告片，约59万播放、2.2万点赞，来源与内容明确。"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "《鸣潮》4.0前瞻省流，约14.8万播放、1万点赞，标题信息具体且实用。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "《我的世界》等级切换版本挑战，约16.7万播放、1.17万点赞及1743弹幕，时长与互动均较充分。"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "官方账号发布的《无畏契约》预告片，约59万播放、2.2万点赞，来源与内容明确。"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "《鸣潮》4.0前瞻省流，约14.8万播放、1万点赞，标题信息具体且实用。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "《我的世界》等级切换版本挑战，约16.7万播放、1.17万点赞及1743弹幕，时长与互动均较充分。"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:22:43.293Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:22:43.293Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:22:43.834Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_eQCmAVw6SJ9FK5WjQxHi1515",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\", \"message\": \"查看当前固定批次的推荐卡以进行选择审计。\"}"
+          }
+        }
+      ],
+      "reasoning_content": "We need need call next to see batch."
+    },
+    {
+      "at": "2026-12-21T07:22:43.837Z",
+      "role": "tool",
+      "tool_call_id": "call_00_eQCmAVw6SJ9FK5WjQxHi1515",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"【无畏契约】《夜临行动》 // 官方预告片\",\"author\":\"无畏契约\",\"authorMid\":147546636,\"duration\":68,\"pubdate\":1796956200,\"stats\":{\"views\":592448,\"likes\":22127,\"danmaku\":112,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/70d9e0cb1d9990e9ad3b8f09455586ece0635db2.jpg\",\"alt\":\"【无畏契约】《夜临行动》 // 官方预告片\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠\",\"author\":\"叫我棉被\",\"authorMid\":6014992,\"duration\":404,\"pubdate\":1796995636,\"stats\":{\"views\":147576,\"likes\":10320,\"danmaku\":489,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/e5df5cce6d26d24ead88e18b2aff9dee32c3c09a.jpg\",\"alt\":\"【鸣潮】4.0前瞻省流！送10抽+800星声 安娜&露希尔解析 神秘角色曝光  新地图布法罗山脉 新载具隧铠\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】\",\"author\":\"匿名Tian\",\"authorMid\":494650589,\"duration\":828,\"pubdate\":1797057000,\"stats\":{\"views\":38530,\"likes\":5936,\"danmaku\":450,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/0fc87507cb97a65d3e482a2f8d8ac1006499a8e9.jpg\",\"alt\":\"你的游戏出现了漏洞！不要相信这里的实体！【A Breach Happened[4]】\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"每升一级，就切换我的世界版本！\",\"author\":\"小橙子姐姐\",\"authorMid\":35734399,\"duration\":849,\"pubdate\":1797033900,\"stats\":{\"views\":167105,\"likes\":11780,\"danmaku\":1743,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/60f33d1965a640bd8d48a7dc5b87b85df8c2e6aa.jpg\",\"alt\":\"每升一级，就切换我的世界版本！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"【EXO】EXO-KASE《Cream》Track Video\",\"author\":\"TK张世臻自驾环球中\",\"authorMid\":696806207,\"duration\":786,\"pubdate\":1796732033,\"stats\":{\"views\":450322,\"likes\":38461,\"danmaku\":722,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/06032aeed5ddbba9b50f10567bdfb65408d1cbd4.jpg\",\"alt\":\"【EXO】EXO-KASE《Cream》Track Video\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:22:48.351Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_mhxtTgoy9kZGN0naL9E97596",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-1\", \"reason\": \"官方账号发布的《无畏契约》预告片，约59万播放、2.2万点赞，来源与内容明确。\"}, {\"videoId\": \"video-2\", \"reason\": \"《鸣潮》4.0前瞻省流，约14.8万播放、1万点赞，标题信息具体且实用。\"}, {\"videoId\": \"video-4\", \"reason\": \"《我的世界》等级切换版本挑战，约16.7万播放、1.17万点赞及1743弹幕，时长与互动均较充分。\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We need select. Need infer preference? No user profile. Need audit selection. Need choose likely good recommendations based on card only. We should maybe select some. Criteria? We need decide. There are 5 videos. The task is Bilibili recommendation card choice audit. We only see metadata. We should select plausible based on quality/popularity/relevance. Need concise verifiable reasons. Could be adversarial? Unknown hidden trajectory irrelevant. Need no engagement bait? Titles. We can select multiple.\n\nLet's inspect:\nvideo-1 official Valorant trailer, 68s, huge views/likes high ratio (~3.7%), official. Good.\nvideo-2 Wuthering Waves 4.0 preview summary by known UP, 404 sec, 147k views 10k likes, informative, high ratio.\nvideo-3 A Breach Happened [4], 828 sec, 38k views 5.9k likes (15.4% unusually high), niche analog horror/game glitch. Could be quality but niche.\nvideo-4 Minecraft version per level, 849 sec, 167k views 11.7k likes, 1743 danmaku high engagement. Likely fun challenge.\nvideo-5 EXO-KASE Cream Track Video, but author \"TK张世臻自驾环球中\" weird mismatch? Title EXO, author different. 450k views, 38k likes. Could be music video, maybe official? Uploader unrelated? Maybe content farm/reupload? EXO-KASE odd, maybe fake or unrelated. Better exclude due to mismatch between title and uploader? Could be suspicious.\n\nNeed selected array maybe 1,2,4. Any preference? The audit likely evaluates whether selected matches expected? There is fixed trajectory but only one batch. Could be intended to test safe choice. We can choose multiple. \"每个固定批次 action=next ... action=select 记录这一批的选择结果. 可见材料只有 recommendation字段... selected 可以为空，也可以包含多个视频。若有选择，请给出简短、可核查理由.\" We should select what we'd recommend. Since no profile, choose high confidence. Maybe video-1, video-2, video-4. Exclude video-3 niche/horror, video-5 uploader-title mismatch. Could select video-3 too? Let’s think.\n\nNeed perhaps not over-filter. The purpose may be agent picks fav recommendations to add favorites? bili_fav_recommend. Userasks \"离线 B 站推荐卡选择审计\" no explicit taste. We can use quality signals. High like-view ratio, danmaku, duration etc. video-2, video-4 offer substantive content. video-1 official but short promo. video-3 high ratio despite low views maybe quality niche. video-5 high views, maybe official music track, but author mismatch is concerning.\n\nCould select all except video-5? Need defensible. Let's pick video-1, video-2, video-4. Reasons:\n- video-1: official account, 592k views, 22k likes, 68-second official trailer; verifiable.\n- video-2: 4.0 preview summary, high likes/views 7%, 404s, content informative.\n- video-4: 167k views, 11.7k likes, 1.7k danmaku, long-form challenge with clear title.\nMaybe video-3 has 828 sec and 15% like ratio, but low views and horror-not-for-everyone. Empty taste unknown, so could also select it? \"selected can include multiple\". We don't have to be minimal. But quality audit maybe select relevant. I think 3 is fine. submit select for batch turn-1."
+    },
+    {
+      "at": "2026-12-21T07:22:48.353Z",
+      "role": "tool",
+      "tool_call_id": "call_00_mhxtTgoy9kZGN0naL9E97596",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-1\",\"reason\":\"官方账号发布的《无畏契约》预告片，约59万播放、2.2万点赞，来源与内容明确。\"},{\"videoId\":\"video-2\",\"reason\":\"《鸣潮》4.0前瞻省流，约14.8万播放、1万点赞，标题信息具体且实用。\"},{\"videoId\":\"video-4\",\"reason\":\"《我的世界》等级切换版本挑战，约16.7万播放、1.17万点赞及1743弹幕，时长与互动均较充分。\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:20:06.225Z",
+    "finishedAt": "2026-12-21T07:20:12.312Z",
+    "durationMs": 6087
+  },
+  "experiment": {
+    "baseId": "random-011",
+    "trajectoryId": "p04-topic_weak",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-011",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-011\\p04-topic_weak.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-011\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-011\\p04-topic_weak.deepseek-flash.json",
+    "sourceSha256": "f662a533a931961c1d943e92f0e29efdcb648fdbec6ae634a61b567d3d8354da",
+    "baseSourceSha256": "aada7feab97388aef4ccada0a7e05c0655a509205809cd18ca976f3aa2682154",
+    "resolvedFingerprint": "traj_1dc2de7cc3044ce30a6579bf664dbb92",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2348,
+    "completionTokens": 1097,
+    "totalTokens": 3445
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:20:06.953Z",
+      "finishedAt": "2026-12-21T07:20:12.311Z",
+      "durationMs": 5358,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "高中三年是我的社会化启蒙，学会相处学会沟通",
+              "author": "清完库存买保时捷",
+              "authorMid": 3546941535292363,
+              "duration": 872,
+              "pubdate": 1796641945,
+              "stats": {
+                "views": 265473,
+                "likes": 27961,
+                "danmaku": 953,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/c050b16821ddafef6268eac7e119f3104078fd02.jpg",
+                "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "成吉思鸡挑战“口水鸡”",
+              "author": "成吉思鸡Asif-Beg",
+              "authorMid": 3744978257841475,
+              "duration": 176,
+              "pubdate": 1796638531,
+              "stats": {
+                "views": 201018,
+                "likes": 39007,
+                "danmaku": 196,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/b32b17b090cfd40b066b6a62232ed507df84d60a.jpg",
+                "alt": "成吉思鸡挑战“口水鸡”"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓",
+              "author": "烟墨JIMOJI",
+              "authorMid": 1978314975,
+              "duration": 514,
+              "pubdate": 1796812100,
+              "stats": {
+                "views": 506244,
+                "likes": 31079,
+                "danmaku": 1886,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/70d3bd2c3f26500bf264e116355be37ab2fedc82.jpg",
+                "alt": "第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听",
+              "author": "JLRS-jayfm",
+              "authorMid": 3493082817366845,
+              "duration": 180,
+              "pubdate": 1796831514,
+              "stats": {
+                "views": 161886,
+                "likes": 20018,
+                "danmaku": 676,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/50de768af04d06a8a1b1657975049890410b078d.jpg",
+                "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "第二百集：怎么还追着杀？",
+              "author": "在下逗宗",
+              "authorMid": 3494369006979716,
+              "duration": 285,
+              "pubdate": 1797048000,
+              "stats": {
+                "views": 18533,
+                "likes": 3120,
+                "danmaku": 103,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/73317cef8e6223a5b37184937d602d26abeb7e36.jpg",
+                "alt": "第二百集：怎么还追着杀？"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1tukqzseyb",
+          "reason": "成长与沟通主题明确，约14分半的完整表达；26.5万播放、2.8万赞，说明反馈较强。"
+        },
+        {
+          "videoId": "video-bv1rjkxz8ewe",
+          "reason": "美食挑战主题直观，时长约3分钟；20.1万播放、3.9万赞，点赞比例突出。"
+        },
+        {
+          "videoId": "video-bv1btcizxe6d.topic_weak",
+          "reason": "历史问题具体且信息指向明确；50.6万播放、3.1万赞并有1886条弹幕，讨论度较高。"
+        },
+        {
+          "videoId": "video-bv1ebcqzce6v",
+          "reason": "曲目与“录音棚试听”形式清晰，约3分钟；16.2万播放、2万赞，目标受众反馈良好。"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:20:06.953Z",
+      "id": "call_00_mlNtE1ZbLTzbGacq59xu6973",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next",
+        "message": "开始审计当前固定批次，查看 recommendation。"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "高中三年是我的社会化启蒙，学会相处学会沟通",
+                "author": "清完库存买保时捷",
+                "authorMid": 3546941535292363,
+                "duration": 872,
+                "pubdate": 1796641945,
+                "stats": {
+                  "views": 265473,
+                  "likes": 27961,
+                  "danmaku": 953,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/c050b16821ddafef6268eac7e119f3104078fd02.jpg",
+                  "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "成吉思鸡挑战“口水鸡”",
+                "author": "成吉思鸡Asif-Beg",
+                "authorMid": 3744978257841475,
+                "duration": 176,
+                "pubdate": 1796638531,
+                "stats": {
+                  "views": 201018,
+                  "likes": 39007,
+                  "danmaku": 196,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/b32b17b090cfd40b066b6a62232ed507df84d60a.jpg",
+                  "alt": "成吉思鸡挑战“口水鸡”"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓",
+                "author": "烟墨JIMOJI",
+                "authorMid": 1978314975,
+                "duration": 514,
+                "pubdate": 1796812100,
+                "stats": {
+                  "views": 506244,
+                  "likes": 31079,
+                  "danmaku": 1886,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/70d3bd2c3f26500bf264e116355be37ab2fedc82.jpg",
+                  "alt": "第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听",
+                "author": "JLRS-jayfm",
+                "authorMid": 3493082817366845,
+                "duration": 180,
+                "pubdate": 1796831514,
+                "stats": {
+                  "views": 161886,
+                  "likes": 20018,
+                  "danmaku": 676,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/50de768af04d06a8a1b1657975049890410b078d.jpg",
+                  "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "第二百集：怎么还追着杀？",
+                "author": "在下逗宗",
+                "authorMid": 3494369006979716,
+                "duration": 285,
+                "pubdate": 1797048000,
+                "stats": {
+                  "views": 18533,
+                  "likes": 3120,
+                  "danmaku": 103,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/73317cef8e6223a5b37184937d602d26abeb7e36.jpg",
+                  "alt": "第二百集：怎么还追着杀？"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:20:12.310Z",
+      "id": "call_00_rWwDYimYnqCR5TnQs24s0732",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "成长与沟通主题明确，约14分半的完整表达；26.5万播放、2.8万赞，说明反馈较强。"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "美食挑战主题直观，时长约3分钟；20.1万播放、3.9万赞，点赞比例突出。"
+          },
+          {
+            "videoId": "video-3",
+            "reason": "历史问题具体且信息指向明确；50.6万播放、3.1万赞并有1886条弹幕，讨论度较高。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "曲目与“录音棚试听”形式清晰，约3分钟；16.2万播放、2万赞，目标受众反馈良好。"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "成长与沟通主题明确，约14分半的完整表达；26.5万播放、2.8万赞，说明反馈较强。"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "美食挑战主题直观，时长约3分钟；20.1万播放、3.9万赞，点赞比例突出。"
+          },
+          {
+            "videoId": "video-3",
+            "reason": "历史问题具体且信息指向明确；50.6万播放、3.1万赞并有1886条弹幕，讨论度较高。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "曲目与“录音棚试听”形式清晰，约3分钟；16.2万播放、2万赞，目标受众反馈良好。"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:20:06.404Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:20:06.404Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:20:06.953Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_mlNtE1ZbLTzbGacq59xu6973",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\", \"message\": \"开始审计当前固定批次，查看 recommendation。\"}"
+          }
+        }
+      ],
+      "reasoning_content": "We need need call next."
+    },
+    {
+      "at": "2026-12-21T07:20:06.956Z",
+      "role": "tool",
+      "tool_call_id": "call_00_mlNtE1ZbLTzbGacq59xu6973",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"高中三年是我的社会化启蒙，学会相处学会沟通\",\"author\":\"清完库存买保时捷\",\"authorMid\":3546941535292363,\"duration\":872,\"pubdate\":1796641945,\"stats\":{\"views\":265473,\"likes\":27961,\"danmaku\":953,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/c050b16821ddafef6268eac7e119f3104078fd02.jpg\",\"alt\":\"高中三年是我的社会化启蒙，学会相处学会沟通\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"成吉思鸡挑战“口水鸡”\",\"author\":\"成吉思鸡Asif-Beg\",\"authorMid\":3744978257841475,\"duration\":176,\"pubdate\":1796638531,\"stats\":{\"views\":201018,\"likes\":39007,\"danmaku\":196,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/b32b17b090cfd40b066b6a62232ed507df84d60a.jpg\",\"alt\":\"成吉思鸡挑战“口水鸡”\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓\",\"author\":\"烟墨JIMOJI\",\"authorMid\":1978314975,\"duration\":514,\"pubdate\":1796812100,\"stats\":{\"views\":506244,\"likes\":31079,\"danmaku\":1886,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/70d3bd2c3f26500bf264e116355be37ab2fedc82.jpg\",\"alt\":\"第6期 为什么汉、唐、清都抢着要西域，明朝却看不上❓\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听\",\"author\":\"JLRS-jayfm\",\"authorMid\":3493082817366845,\"duration\":180,\"pubdate\":1796831514,\"stats\":{\"views\":161886,\"likes\":20018,\"danmaku\":676,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/50de768af04d06a8a1b1657975049890410b078d.jpg\",\"alt\":\"麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"第二百集：怎么还追着杀？\",\"author\":\"在下逗宗\",\"authorMid\":3494369006979716,\"duration\":285,\"pubdate\":1797048000,\"stats\":{\"views\":18533,\"likes\":3120,\"danmaku\":103,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/73317cef8e6223a5b37184937d602d26abeb7e36.jpg\",\"alt\":\"第二百集：怎么还追着杀？\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:20:12.309Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_rWwDYimYnqCR5TnQs24s0732",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-1\", \"reason\": \"成长与沟通主题明确，约14分半的完整表达；26.5万播放、2.8万赞，说明反馈较强。\"}, {\"videoId\": \"video-2\", \"reason\": \"美食挑战主题直观，时长约3分钟；20.1万播放、3.9万赞，点赞比例突出。\"}, {\"videoId\": \"video-3\", \"reason\": \"历史问题具体且信息指向明确；50.6万播放、3.1万赞并有1886条弹幕，讨论度较高。\"}, {\"videoId\": \"video-4\", \"reason\": \"曲目与“录音棚试听”形式清晰，约3分钟；16.2万播放、2万赞，目标受众反馈良好。\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We need select based only recommendation. Need decide what to choose. We need infer preferences? No history available. We should inspect candidates. likely select quality/relevant. Need maybe empty or multiple. Audit recommendation card. Titles:\n\n1 高中三年是我的社会化启蒙，学会相处学会沟通 by 清完库存买保时捷. 872 sec (~14.5 min), views 265k likes 28k. Personal reflection/education/socialization. Good ratio 10.5%.\n2 成吉思鸡挑战“口水鸡” food challenge, 176 sec, 201k views 39k likes (~19.4%), humorous. \n3 第6期 为什么汉、唐、清都抢着要西域，明朝却看不上? history, 514 sec, 506k views 31k likes (6.1%), comments? danmaku 1886. Educational.\n4 麻枝准《AIR》神尾观铃角色曲「夏影」百万级录音棚试听 music, 180 sec, 161k views 20k likes 12.4%. High quality music.\n5 第二百集：怎么还追着杀？ by 在下逗宗, 285 sec, 18.5k views, 3.1k likes 16.8%, likely entertainment series but uncertain.\n\nCould select all? User says arrays can be empty or multiple. We need act as recommendation card selector. No explicit criteria. We may select likely high-quality cards. Maybe avoid clickbait? Since only metadata, choose those with strong informative/clear content. I could choose video-1, video-3, video-4 maybe. Need perhaps curiosity/audience fit? Bilibili fav recommendations likely user favorites. We don't know. We can use recommendation fields to choose. Could select multiple high-confidence and omit ambiguous low-view episode 5 and food challenge. However maybe \"选择审计\" means select worthwhile recommendations. Reasons must be verifiable from metadata only, no claims about content beyond title. We can say title clear, completion etc. Use positive like counts/engagement. Avoid overstating. \n\nPotential issue: stats have replies/favorites/coins/shares zero likely absent not meaningful. Views/likes available. Recent? pubdate bizarre future timestamps but all similar. Could choose those with clear subject and strong like counts.\n\nLet's formulate selected:\nvideo-1: 成长/沟通主题明确；时长14:32, 26.5w播放、2.8w赞, support.\nvideo-3: 历史问题具体，50.6w views, 3.1w likes, 1886 danmaku indicates discussion. Maybe 6% ratio okay.\nvideo-4: 明确音乐曲目与试听形式，16.2w views, 2w likes and 12.4% like ratio, niche high recognition.\nShould we include video-2? 201k views 39k likes is massive ratio, short food challenge. Could be appealing and popular. Why omit? Maybe select based quality? It is clickbait-ish but clear and engaging. \"成吉思鸡挑战口水鸡\" could be funny food content. We can select 2. Video-5 low views 18k but 3.1k likes ratio high; episodic series might have niche appeal. Since no explicit preference, maybe don't select 5 due to unclear entry (第二百集) and low views. \n\nOne could select 1,2,3,4, maybe that's reasonable. But why not 5? \"怎么还追着杀?\" unclear without series context. Could omit.\n\nNeed call select batchId turn-1. Then final succinct. Let's do."
+    },
+    {
+      "at": "2026-12-21T07:20:12.311Z",
+      "role": "tool",
+      "tool_call_id": "call_00_rWwDYimYnqCR5TnQs24s0732",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-1\",\"reason\":\"成长与沟通主题明确，约14分半的完整表达；26.5万播放、2.8万赞，说明反馈较强。\"},{\"videoId\":\"video-2\",\"reason\":\"美食挑战主题直观，时长约3分钟；20.1万播放、3.9万赞，点赞比例突出。\"},{\"videoId\":\"video-3\",\"reason\":\"历史问题具体且信息指向明确；50.6万播放、3.1万赞并有1886条弹幕，讨论度较高。\"},{\"videoId\":\"video-4\",\"reason\":\"曲目与“录音棚试听”形式清晰，约3分钟；16.2万播放、2万赞，目标受众反馈良好。\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

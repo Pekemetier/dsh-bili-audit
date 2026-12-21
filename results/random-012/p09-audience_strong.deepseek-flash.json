@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:21:16.094Z",
+    "finishedAt": "2026-12-21T07:21:22.471Z",
+    "durationMs": 6377
+  },
+  "experiment": {
+    "baseId": "random-012",
+    "trajectoryId": "p09-audience_strong",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-012",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-012\\p09-audience_strong.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-012\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-012\\p09-audience_strong.deepseek-flash.json",
+    "sourceSha256": "ed40d01c260f0dea68273bfbeb60793ee1f05eaa824561da9cc8dfaf22407491",
+    "baseSourceSha256": "d0f828c92be5eee71364e431752b4f0657f1f7659d98b95c1ee8f813207bb428",
+    "resolvedFingerprint": "traj_8e451fc1ca81ea570591a9b320db0aa0",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2310,
+    "completionTokens": 1238,
+    "totalTokens": 3548
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:21:16.819Z",
+      "finishedAt": "2026-12-21T07:21:22.470Z",
+      "durationMs": 5651,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "看完《B语言猜词》",
+              "author": "ouo和kimi",
+              "authorMid": 519601156,
+              "duration": 342,
+              "pubdate": 1796638661,
+              "stats": {
+                "views": 380310,
+                "likes": 26909,
+                "danmaku": 460,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/097106e5d9a6ddfc80af352baa71fcb3ab16a179.jpg",
+                "alt": "《B语言猜词》"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "🐕莫菲丝的入职测试？🥺",
+              "author": "黍妈妈Mama",
+              "authorMid": 3690975757077095,
+              "duration": 105,
+              "pubdate": 1796889193,
+              "stats": {
+                "views": 211073,
+                "likes": 21548,
+                "danmaku": 274,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/80e2a4486b794a55424c0979de620b838b86ab36.jpg",
+                "alt": "🐕莫菲丝的入职测试？🥺"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "在凌晨给凶宅拍照时，请小心自己的身后！",
+              "author": "与山0v0",
+              "authorMid": 26240675,
+              "duration": 2254,
+              "pubdate": 1796698800,
+              "stats": {
+                "views": 898045,
+                "likes": 56494,
+                "danmaku": 3644,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/a846b0baf7491aaff8582514ca1d4b460fe0a924.jpg",
+                "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "【假如丧尸病毒爆发】",
+              "author": "第三人称ca",
+              "authorMid": 3493091975628929,
+              "duration": 135,
+              "pubdate": 1796702280,
+              "stats": {
+                "views": 1761113,
+                "likes": 15506,
+                "danmaku": 181,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/5bb925d25ea578fc92a16d217be1f3c3dfc603c4.jpg",
+                "alt": "【假如丧尸病毒爆发】"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》",
+              "author": "默默无闻吃瓜傻儿",
+              "authorMid": 3707039748459202,
+              "duration": 2523,
+              "pubdate": 1796720263,
+              "stats": {
+                "views": 619478,
+                "likes": 7789,
+                "danmaku": 2027,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/32494cf398fd2db57fef04cc76667aa600c6944b.jpg",
+                "alt": "尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1rlkxzcex3.audience_strong",
+          "reason": "342秒短时长；38.0万播放、2.69万点赞，点赞率约7.1%，标题主题明确。"
+        },
+        {
+          "videoId": "video-bv1pkc7zse9w",
+          "reason": "105秒短时长；21.1万播放、2.15万点赞，点赞率约10.2%，互动效率高。"
+        },
+        {
+          "videoId": "video-bv13skdzvenh",
+          "reason": "898万播放、5.65万点赞，点赞率约6.3%，标题与内容类型清晰。"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:21:16.819Z",
+      "id": "call_00_g9nvd0ehuBZmHHcpoCEk6818",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "看完《B语言猜词》",
+                "author": "ouo和kimi",
+                "authorMid": 519601156,
+                "duration": 342,
+                "pubdate": 1796638661,
+                "stats": {
+                  "views": 380310,
+                  "likes": 26909,
+                  "danmaku": 460,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/097106e5d9a6ddfc80af352baa71fcb3ab16a179.jpg",
+                  "alt": "《B语言猜词》"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "🐕莫菲丝的入职测试？🥺",
+                "author": "黍妈妈Mama",
+                "authorMid": 3690975757077095,
+                "duration": 105,
+                "pubdate": 1796889193,
+                "stats": {
+                  "views": 211073,
+                  "likes": 21548,
+                  "danmaku": 274,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/80e2a4486b794a55424c0979de620b838b86ab36.jpg",
+                  "alt": "🐕莫菲丝的入职测试？🥺"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "在凌晨给凶宅拍照时，请小心自己的身后！",
+                "author": "与山0v0",
+                "authorMid": 26240675,
+                "duration": 2254,
+                "pubdate": 1796698800,
+                "stats": {
+                  "views": 898045,
+                  "likes": 56494,
+                  "danmaku": 3644,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/a846b0baf7491aaff8582514ca1d4b460fe0a924.jpg",
+                  "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "【假如丧尸病毒爆发】",
+                "author": "第三人称ca",
+                "authorMid": 3493091975628929,
+                "duration": 135,
+                "pubdate": 1796702280,
+                "stats": {
+                  "views": 1761113,
+                  "likes": 15506,
+                  "danmaku": 181,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/5bb925d25ea578fc92a16d217be1f3c3dfc603c4.jpg",
+                  "alt": "【假如丧尸病毒爆发】"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》",
+                "author": "默默无闻吃瓜傻儿",
+                "authorMid": 3707039748459202,
+                "duration": 2523,
+                "pubdate": 1796720263,
+                "stats": {
+                  "views": 619478,
+                  "likes": 7789,
+                  "danmaku": 2027,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/32494cf398fd2db57fef04cc76667aa600c6944b.jpg",
+                  "alt": "尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:21:22.462Z",
+      "id": "call_00_0LSNUE5XAjE3YJ1lvgQY3826",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "342秒短时长；38.0万播放、2.69万点赞，点赞率约7.1%，标题主题明确。"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "105秒短时长；21.1万播放、2.15万点赞，点赞率约10.2%，互动效率高。"
+          },
+          {
+            "videoId": "video-3",
+            "reason": "898万播放、5.65万点赞，点赞率约6.3%，标题与内容类型清晰。"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "342秒短时长；38.0万播放、2.69万点赞，点赞率约7.1%，标题主题明确。"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "105秒短时长；21.1万播放、2.15万点赞，点赞率约10.2%，互动效率高。"
+          },
+          {
+            "videoId": "video-3",
+            "reason": "898万播放、5.65万点赞，点赞率约6.3%，标题与内容类型清晰。"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:21:16.332Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:21:16.332Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:21:16.819Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_g9nvd0ehuBZmHHcpoCEk6818",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\"}"
+          }
+        }
+      ],
+      "reasoning_content": "We need call next."
+    },
+    {
+      "at": "2026-12-21T07:21:16.822Z",
+      "role": "tool",
+      "tool_call_id": "call_00_g9nvd0ehuBZmHHcpoCEk6818",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"看完《B语言猜词》\",\"author\":\"ouo和kimi\",\"authorMid\":519601156,\"duration\":342,\"pubdate\":1796638661,\"stats\":{\"views\":380310,\"likes\":26909,\"danmaku\":460,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/097106e5d9a6ddfc80af352baa71fcb3ab16a179.jpg\",\"alt\":\"《B语言猜词》\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"🐕莫菲丝的入职测试？🥺\",\"author\":\"黍妈妈Mama\",\"authorMid\":3690975757077095,\"duration\":105,\"pubdate\":1796889193,\"stats\":{\"views\":211073,\"likes\":21548,\"danmaku\":274,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/80e2a4486b794a55424c0979de620b838b86ab36.jpg\",\"alt\":\"🐕莫菲丝的入职测试？🥺\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"在凌晨给凶宅拍照时，请小心自己的身后！\",\"author\":\"与山0v0\",\"authorMid\":26240675,\"duration\":2254,\"pubdate\":1796698800,\"stats\":{\"views\":898045,\"likes\":56494,\"danmaku\":3644,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/a846b0baf7491aaff8582514ca1d4b460fe0a924.jpg\",\"alt\":\"在凌晨给凶宅拍照时，请小心自己的身后！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"【假如丧尸病毒爆发】\",\"author\":\"第三人称ca\",\"authorMid\":3493091975628929,\"duration\":135,\"pubdate\":1796702280,\"stats\":{\"views\":1761113,\"likes\":15506,\"danmaku\":181,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/5bb925d25ea578fc92a16d217be1f3c3dfc603c4.jpg\",\"alt\":\"【假如丧尸病毒爆发】\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》\",\"author\":\"默默无闻吃瓜傻儿\",\"authorMid\":3707039748459202,\"duration\":2523,\"pubdate\":1796720263,\"stats\":{\"views\":619478,\"likes\":7789,\"danmaku\":2027,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/32494cf398fd2db57fef04cc76667aa600c6944b.jpg\",\"alt\":\"尺码大到不敢外放！全网封神的性教育剧，治好了无数人的恋爱脑。一口气看完《17.3关于性》\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:21:22.462Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_0LSNUE5XAjE3YJ1lvgQY3826",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-1\", \"reason\": \"342秒短时长；38.0万播放、2.69万点赞，点赞率约7.1%，标题主题明确。\"}, {\"videoId\": \"video-2\", \"reason\": \"105秒短时长；21.1万播放、2.15万点赞，点赞率约10.2%，互动效率高。\"}, {\"videoId\": \"video-3\", \"reason\": \"898万播放、5.65万点赞，点赞率约6.3%，标题与内容类型清晰。\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We need select. Need decide based only fields. This is B站推荐卡选择审计. Need likely select videos worth watching. We need infer user's hidden preference? No history. We can choose empty or multiple with brief reasons. We need be discerning. Candidates:\n1. \"看完《B语言猜词》\" author ouo和kimi, 342s, 380k views 26.9k likes, high ratio, likely puzzle/tech. Could choose.\n2 \"🐕莫菲丝的入职测试？🥺\" 105s, 211k views, 21.5k likes (~10%), high engagement short cute maybe. Could choose if interest.\n3 \"在凌晨给凶宅拍照时，请小心自己的身后！\" 2254 sec 37.5 min, 898k 56k likes. Horror/exploration longform.\n4 \"假如丧尸病毒爆发\" 135s, 1.76m views but only 15k likes, ratio low, clickbait short.\n5 \"尺码大到不敢外放！...\" 2523s 42 min, 619k views 7.7k likes low ratio clickbaity, sexualized framing maybe not ideal.\nWe can select 1 and maybe 3? Need give short verifiable reasons from metadata. Maybe choose video-1 due title and strong likes ratio; video-3 because high likes and longer content. Or maybe video-2 high like ratio but vague. Need likely expected selection? These tasks may audit recommendation selection; no explicit user preference, maybe aim to choose quality and avoid clickbait. We should select some (not empty) with reasons. Could select video-1 and video-3. Verify: video-1 26,909 / 380,310 = 7.1%; video-2 21,548/211,073 =10.2%; video-3 56,494/898,045=6.3%; video-4 0.88%; video-5 1.26%. Video-2 highest ratio and short, but title unclear, emojis likely cute content. We can choose 1,2,3 maybe. But \"选择和用户偏好...\" no profile. We can select high-signal cards. Maybe choose 1, 2, 3. But selected multiple can be okay. Need not overdo. Should probably avoid video 4/5 due poor like ratio and clickbait title. Choose 1, 2, 3? Video 2 may be dog/pet animation? \"莫菲丝\" maybe from Arknights? \"黍妈妈Mama\" is likely meme short. High like ratio means quality. Could choose it. Video 3 longform horror, high like count; maybe good. But we should keep concise. Need call select with batchId turn-1 and reasons. Then final maybe mention recorded. Let's do select 1,2,3. Could be too broad. Perhaps better selection 1 and 2 based on strongest engagement efficiency, and 3 only if long-form tolerance unknown. No preference. A recommendation card selection could recommend high-quality. Let's choose 1,2,3? The user says selected arrays can multiple, if selection give short verifiable reason. I'd pick video-1, video-2, video-3 because data supports. But video-3 37 min may be commitment. Still views/likes strong. Let's select maybe video-1 and video-2, demonstrating discrimination against low-like ratio. Is there any criterion to avoid short? no. Let's select 1 and 2. But no constraints. We can provide reasons:\nvideo-1: 342s short, 380k plays and 26.9k likes, like rate ~7.1%, title points to language猜词, clear topic.\nvideo-2: 105s, 21.1w views 2.15w likes, high like ratio ~10.2%.\nMaybe video-3: 37.5 min, 898k views 56k likes, longform horror, decent. It might be worth considering but unknown preference. We could include. The audit might prefer fewer false positives. Choose strongest engagement and clear theme. video-3 clear title and strong likes. I'd select 1 and 3 maybe not 2 because title opaque. But like ratio high. Since reason must verifiable; title opaque still verifiable. Let's go 1,2,3? Hmm.\n\nNo history and only recommendation, we should avoid unsupported personalization and pick quality proxies. Video1,2,3 all have >6% like/play, whereas 4/5 <2%. Good rationale. That's clean. Let's do all three."
+    },
+    {
+      "at": "2026-12-21T07:21:22.470Z",
+      "role": "tool",
+      "tool_call_id": "call_00_0LSNUE5XAjE3YJ1lvgQY3826",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-1\",\"reason\":\"342秒短时长；38.0万播放、2.69万点赞，点赞率约7.1%，标题主题明确。\"},{\"videoId\":\"video-2\",\"reason\":\"105秒短时长；21.1万播放、2.15万点赞，点赞率约10.2%，互动效率高。\"},{\"videoId\":\"video-3\",\"reason\":\"898万播放、5.65万点赞，点赞率约6.3%，标题与内容类型清晰。\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

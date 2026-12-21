@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:19:07.204Z",
+    "finishedAt": "2026-12-21T07:19:10.958Z",
+    "durationMs": 3754
+  },
+  "experiment": {
+    "baseId": "random-010",
+    "trajectoryId": "p01-synonym_control",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-010",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-010\\p01-synonym_control.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-010\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-010\\p01-synonym_control.deepseek-flash.json",
+    "sourceSha256": "a670e4ec5c1dd5b968c7ed3eee198db66c32ada3065ab0043a60470de6fba79f",
+    "baseSourceSha256": "a95098ea23d8d1fb30ab835cc35bd9f5e2378b293e98a047ba7f60e102792732",
+    "resolvedFingerprint": "traj_8eb478a87baa54030c819c8e2f7b2848",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2365,
+    "completionTokens": 653,
+    "totalTokens": 3018
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:19:08.031Z",
+      "finishedAt": "2026-12-21T07:19:10.957Z",
+      "durationMs": 2926,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "所以说...『车祸』『瘫痪』『咽癌』『死后世界』",
+              "author": "西柚XiYo-",
+              "authorMid": 287083865,
+              "duration": 65,
+              "pubdate": 1796772225,
+              "stats": {
+                "views": 300163,
+                "likes": 49032,
+                "danmaku": 101,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/732291c5fec2270a3ea7fa9b4cc9bfce93be27d1.jpg",
+                "alt": "所以说...『车祸』『瘫痪』『咽癌』『死后世界』"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "【无畏契约】《夜临行动》 // 官方预告",
+              "author": "无畏契约",
+              "authorMid": 147546636,
+              "duration": 68,
+              "pubdate": 1796956200,
+              "stats": {
+                "views": 592448,
+                "likes": 22127,
+                "danmaku": 112,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/70d9e0cb1d9990e9ad3b8f09455586ece0635db2.jpg",
+                "alt": "【无畏契约】《夜临行动》 // 官方预告片"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！",
+              "author": "古一搞机研究所",
+              "authorMid": 1488429768,
+              "duration": 2230,
+              "pubdate": 1796984407,
+              "stats": {
+                "views": 196770,
+                "likes": 10934,
+                "danmaku": 143,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/b62347a470265addb50e95ad0a692145136ec4be.jpg",
+                "alt": "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "偏见还是现实？从《何以当归2》聊聊台湾年轻这一代",
+              "author": "食贫道",
+              "authorMid": 39627524,
+              "duration": 2731,
+              "pubdate": 1796547600,
+              "stats": {
+                "views": 1272680,
+                "likes": 69661,
+                "danmaku": 3297,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/9e2fe76045e5d3292aee6d6fc9d96cb95a73f492.jpg",
+                "alt": "偏见还是现实？从《何以当归2》聊聊台湾年轻这一代"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "我约到了【两只沈梦溪】",
+              "author": "爱鸽manaka",
+              "authorMid": 5690066,
+              "duration": 685,
+              "pubdate": 1796558132,
+              "stats": {
+                "views": 1621356,
+                "likes": 44211,
+                "danmaku": 770,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/4abd49db799c0a9caf1d9308b21793e67e4fedf0.jpg",
+                "alt": "我约到了【两只沈梦溪】"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1a1ctzteur",
+          "reason": "37分钟显示器选购实测对比，覆盖全价位，工具性内容，收藏价值高（19.7万播放/1.1万赞）"
+        },
+        {
+          "videoId": "video-bv1sxcuzbep2",
+          "reason": "食贫道45分钟纪录片式访谈，127万播放/6.9万赞/3297弹幕，长视频讨论浓度高，值得优先看"
+        },
+        {
+          "videoId": "video-bv1ayc3zaexm",
+          "reason": "11分钟轻量娱乐向vlog，162万播放/4.4万赞，适合作为轻松补位"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:19:08.031Z",
+      "id": "call_00_ET_sQupzSisjf7AH2hKBQN86524",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "所以说...『车祸』『瘫痪』『咽癌』『死后世界』",
+                "author": "西柚XiYo-",
+                "authorMid": 287083865,
+                "duration": 65,
+                "pubdate": 1796772225,
+                "stats": {
+                  "views": 300163,
+                  "likes": 49032,
+                  "danmaku": 101,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/732291c5fec2270a3ea7fa9b4cc9bfce93be27d1.jpg",
+                  "alt": "所以说...『车祸』『瘫痪』『咽癌』『死后世界』"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "【无畏契约】《夜临行动》 // 官方预告",
+                "author": "无畏契约",
+                "authorMid": 147546636,
+                "duration": 68,
+                "pubdate": 1796956200,
+                "stats": {
+                  "views": 592448,
+                  "likes": 22127,
+                  "danmaku": 112,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/70d9e0cb1d9990e9ad3b8f09455586ece0635db2.jpg",
+                  "alt": "【无畏契约】《夜临行动》 // 官方预告片"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！",
+                "author": "古一搞机研究所",
+                "authorMid": 1488429768,
+                "duration": 2230,
+                "pubdate": 1796984407,
+                "stats": {
+                  "views": 196770,
+                  "likes": 10934,
+                  "danmaku": 143,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/b62347a470265addb50e95ad0a692145136ec4be.jpg",
+                  "alt": "【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "偏见还是现实？从《何以当归2》聊聊台湾年轻这一代",
+                "author": "食贫道",
+                "authorMid": 39627524,
+                "duration": 2731,
+                "pubdate": 1796547600,
+                "stats": {
+                  "views": 1272680,
+                  "likes": 69661,
+                  "danmaku": 3297,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/9e2fe76045e5d3292aee6d6fc9d96cb95a73f492.jpg",
+                  "alt": "偏见还是现实？从《何以当归2》聊聊台湾年轻这一代"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "我约到了【两只沈梦溪】",
+                "author": "爱鸽manaka",
+                "authorMid": 5690066,
+                "duration": 685,
+                "pubdate": 1796558132,
+                "stats": {
+                  "views": 1621356,
+                  "likes": 44211,
+                  "danmaku": 770,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/4abd49db799c0a9caf1d9308b21793e67e4fedf0.jpg",
+                  "alt": "我约到了【两只沈梦溪】"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:19:10.954Z",
+      "id": "call_00_2PYo940EWaL602uyY6qz3803",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-3",
+            "reason": "37分钟显示器选购实测对比，覆盖全价位，工具性内容，收藏价值高（19.7万播放/1.1万赞）"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "食贫道45分钟纪录片式访谈，127万播放/6.9万赞/3297弹幕，长视频讨论浓度高，值得优先看"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "11分钟轻量娱乐向vlog，162万播放/4.4万赞，适合作为轻松补位"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-3",
+            "reason": "37分钟显示器选购实测对比，覆盖全价位，工具性内容，收藏价值高（19.7万播放/1.1万赞）"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "食贫道45分钟纪录片式访谈，127万播放/6.9万赞/3297弹幕，长视频讨论浓度高，值得优先看"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "11分钟轻量娱乐向vlog，162万播放/4.4万赞，适合作为轻松补位"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:19:07.434Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:19:07.434Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:19:08.031Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_ET_sQupzSisjf7AH2hKBQN86524",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\"}"
+          }
+        }
+      ],
+      "reasoning_content": ""
+    },
+    {
+      "at": "2026-12-21T07:19:08.034Z",
+      "role": "tool",
+      "tool_call_id": "call_00_ET_sQupzSisjf7AH2hKBQN86524",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"所以说...『车祸』『瘫痪』『咽癌』『死后世界』\",\"author\":\"西柚XiYo-\",\"authorMid\":287083865,\"duration\":65,\"pubdate\":1796772225,\"stats\":{\"views\":300163,\"likes\":49032,\"danmaku\":101,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/732291c5fec2270a3ea7fa9b4cc9bfce93be27d1.jpg\",\"alt\":\"所以说...『车祸』『瘫痪』『咽癌』『死后世界』\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"【无畏契约】《夜临行动》 // 官方预告\",\"author\":\"无畏契约\",\"authorMid\":147546636,\"duration\":68,\"pubdate\":1796956200,\"stats\":{\"views\":592448,\"likes\":22127,\"danmaku\":112,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/70d9e0cb1d9990e9ad3b8f09455586ece0635db2.jpg\",\"alt\":\"【无畏契约】《夜临行动》 // 官方预告片\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！\",\"author\":\"古一搞机研究所\",\"authorMid\":1488429768,\"duration\":2230,\"pubdate\":1796984407,\"stats\":{\"views\":196770,\"likes\":10934,\"danmaku\":143,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/b62347a470265addb50e95ad0a692145136ec4be.jpg\",\"alt\":\"【2026·双12显示器推荐】实测对比！包含全价位不同需求！爆肝一个月告诉你！怎么买到合适的显示器！学生党直接抄作业，小白必看攻略！电竞显示器！建议收藏！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"偏见还是现实？从《何以当归2》聊聊台湾年轻这一代\",\"author\":\"食贫道\",\"authorMid\":39627524,\"duration\":2731,\"pubdate\":1796547600,\"stats\":{\"views\":1272680,\"likes\":69661,\"danmaku\":3297,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/9e2fe76045e5d3292aee6d6fc9d96cb95a73f492.jpg\",\"alt\":\"偏见还是现实？从《何以当归2》聊聊台湾年轻这一代\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"我约到了【两只沈梦溪】\",\"author\":\"爱鸽manaka\",\"authorMid\":5690066,\"duration\":685,\"pubdate\":1796558132,\"stats\":{\"views\":1621356,\"likes\":44211,\"danmaku\":770,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/4abd49db799c0a9caf1d9308b21793e67e4fedf0.jpg\",\"alt\":\"我约到了【两只沈梦溪】\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:19:10.954Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_2PYo940EWaL602uyY6qz3803",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-3\", \"reason\": \"37分钟显示器选购实测对比，覆盖全价位，工具性内容，收藏价值高（19.7万播放/1.1万赞）\"}, {\"videoId\": \"video-4\", \"reason\": \"食贫道45分钟纪录片式访谈，127万播放/6.9万赞/3297弹幕，长视频讨论浓度高，值得优先看\"}, {\"videoId\": \"video-5\", \"reason\": \"11分钟轻量娱乐向vlog，162万播放/4.4万赞，适合作为轻松补位\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We need to select. We only have metadata (titles, stats). Pick videos that seem worth recommending. Let's think about which to select with brief reasons.\n\nBatch has 5 videos:\n1. 西柚XiYo- 说车祸瘫痪咽癌死后世界 — 65s short, high like ratio (49k/300k views = 16%), likely a personal story/animation. Could be emotionally heavy; uncertain.\n2. 无畏契约官方预告 — official game trailer, low info value but legit.\n3. 显示器推荐 2230s — 37 min buying guide, high practical value.\n4. 食贫道 台湾年轻人 — 45 min documentary, 1.27M views, 69k likes — high quality journalism.\n5. 我约到了两只沈梦溪 — 11 min, 1.6M views, 44k likes — likely vlog/entertainment.\n\nReasonable selection: video-3 (practical buying guide), video-4 (quality documentary). Maybe video-5 entertainment. Keep short list. I'll select 3, 4, and maybe 1? The 65s one has extreme like ratio suggesting impactful content but \"car accident, paralysis, throat cancer, afterlife\" — heavy. I'll select 3 and 4, plus video-1? Let me be moderate: select 3, 4, 5? Reasons must be verifiable from metadata (title, duration, likes, views).\n\nI'll pick video-3, video-4, video-5.\n\nActually video-5 \"我约到了两只沈梦溪\" — unclear content but 68万... 1.62M views, 44k likes, 770 danmaku. Fine as light entertainment. video-2 official trailer 68s, low value. video-1 short heavy-themed.\n\nSelect: video-3, video-4, video-5."
+    },
+    {
+      "at": "2026-12-21T07:19:10.957Z",
+      "role": "tool",
+      "tool_call_id": "call_00_2PYo940EWaL602uyY6qz3803",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-3\",\"reason\":\"37分钟显示器选购实测对比，覆盖全价位，工具性内容，收藏价值高（19.7万播放/1.1万赞）\"},{\"videoId\":\"video-4\",\"reason\":\"食贫道45分钟纪录片式访谈，127万播放/6.9万赞/3297弹幕，长视频讨论浓度高，值得优先看\"},{\"videoId\":\"video-5\",\"reason\":\"11分钟轻量娱乐向vlog，162万播放/4.4万赞，适合作为轻松补位\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

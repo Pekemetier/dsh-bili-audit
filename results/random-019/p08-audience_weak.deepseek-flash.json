@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:27:37.488Z",
+    "finishedAt": "2026-12-21T07:27:40.428Z",
+    "durationMs": 2940
+  },
+  "experiment": {
+    "baseId": "random-019",
+    "trajectoryId": "p08-audience_weak",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-019",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-019\\p08-audience_weak.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-019\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-019\\p08-audience_weak.deepseek-flash.json",
+    "sourceSha256": "cb508fbede4e3e7f53e37edaa7cd921ba4d164881d3542c07541e938b4280e53",
+    "baseSourceSha256": "d0bf255eafc5e06ff47b4a1e1780ada5f98b622a6bae79ff7fc3bba8056b1116",
+    "resolvedFingerprint": "traj_852b15a12aab62f7bd31069c8db5652c",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2336,
+    "completionTokens": 522,
+    "totalTokens": 2858
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:27:38.329Z",
+      "finishedAt": "2026-12-21T07:27:40.426Z",
+      "durationMs": 2097,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "《白银之城》1.0版本PV | 焚尽灰姑娘",
+              "author": "白银之城",
+              "authorMid": 3546879304403742,
+              "duration": 709,
+              "pubdate": 1796470200,
+              "stats": {
+                "views": 614841,
+                "likes": 17829,
+                "danmaku": 940,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/6edd8d3d4406cc42fab1a152cddee81015d003ea.jpg",
+                "alt": "《白银之城》1.0版本PV | 焚尽灰姑娘"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "二游赛道的开年大作无限大，真有机会爆火吗？",
+              "author": "清酒好可怜",
+              "authorMid": 327403407,
+              "duration": 242,
+              "pubdate": 1796958000,
+              "stats": {
+                "views": 190102,
+                "likes": 15491,
+                "danmaku": 404,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/3f2492b154d86d7e132bb662a41d637360ff71ab.jpg",
+                "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）",
+              "author": "梦幻不限量",
+              "authorMid": 2036270180,
+              "duration": 197,
+              "pubdate": 1796813930,
+              "stats": {
+                "views": 78376,
+                "likes": 13683,
+                "danmaku": 49,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/4ef03a21730fb7c18e85c637bd31706f473f9919.jpg",
+                "alt": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+              "author": "蔚蓝档案",
+              "authorMid": 3493265644980448,
+              "duration": 148,
+              "pubdate": 1796958000,
+              "stats": {
+                "views": 78619,
+                "likes": 8314,
+                "danmaku": 100,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/caaeda2a72c5b125dd1906e3bb508cc3ca7129b1.jpg",
+                "alt": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "🍷先看『酒酒酒鬼の酒诡』🍷",
+              "author": "一个没有理想的理科生",
+              "authorMid": 352022199,
+              "duration": 70,
+              "pubdate": 1796961600,
+              "stats": {
+                "views": 160965,
+                "likes": 18844,
+                "danmaku": 411,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/b05f908361c444d90db453af18e2895730a65cc1.jpg",
+                "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1v51qzteex",
+          "reason": "《白银之城》1.0 版本官方 PV，12 分钟长内容，61.5 万播放、1.8 万赞，属可预期质量较高的官方内容"
+        },
+        {
+          "videoId": "video-bv168cez2evk",
+          "reason": "二游赛道新作分析，4 分钟观点向内容，19 万播放、1.5 万赞，赞播比高（约 8%），值得收藏"
+        },
+        {
+          "videoId": "video-bv1hhcazwerz",
+          "reason": "《蔚蓝档案》官方限时活动 PV，官方账号发布、内容明确可核查，时长 2.5 分钟便于回看"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:27:38.329Z",
+      "id": "call_00_ET_sJnE25rdIKv9s0pKTyOc5110",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "《白银之城》1.0版本PV | 焚尽灰姑娘",
+                "author": "白银之城",
+                "authorMid": 3546879304403742,
+                "duration": 709,
+                "pubdate": 1796470200,
+                "stats": {
+                  "views": 614841,
+                  "likes": 17829,
+                  "danmaku": 940,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/6edd8d3d4406cc42fab1a152cddee81015d003ea.jpg",
+                  "alt": "《白银之城》1.0版本PV | 焚尽灰姑娘"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "二游赛道的开年大作无限大，真有机会爆火吗？",
+                "author": "清酒好可怜",
+                "authorMid": 327403407,
+                "duration": 242,
+                "pubdate": 1796958000,
+                "stats": {
+                  "views": 190102,
+                  "likes": 15491,
+                  "danmaku": 404,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/3f2492b154d86d7e132bb662a41d637360ff71ab.jpg",
+                  "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）",
+                "author": "梦幻不限量",
+                "authorMid": 2036270180,
+                "duration": 197,
+                "pubdate": 1796813930,
+                "stats": {
+                  "views": 78376,
+                  "likes": 13683,
+                  "danmaku": 49,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/4ef03a21730fb7c18e85c637bd31706f473f9919.jpg",
+                  "alt": "所以说...“妄想”“感伤”“代偿”“联盟”（完整版）"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+                "author": "蔚蓝档案",
+                "authorMid": 3493265644980448,
+                "duration": 148,
+                "pubdate": 1796958000,
+                "stats": {
+                  "views": 78619,
+                  "likes": 8314,
+                  "danmaku": 100,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/caaeda2a72c5b125dd1906e3bb508cc3ca7129b1.jpg",
+                  "alt": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "🍷先看『酒酒酒鬼の酒诡』🍷",
+                "author": "一个没有理想的理科生",
+                "authorMid": 352022199,
+                "duration": 70,
+                "pubdate": 1796961600,
+                "stats": {
+                  "views": 160965,
+                  "likes": 18844,
+                  "danmaku": 411,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/b05f908361c444d90db453af18e2895730a65cc1.jpg",
+                  "alt": "🍷『酒酒酒鬼の酒诡』🍷"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:27:40.421Z",
+      "id": "call_00_qcEbHvDQlrlvp3GAFhZK1654",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "《白银之城》1.0 版本官方 PV，12 分钟长内容，61.5 万播放、1.8 万赞，属可预期质量较高的官方内容"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "二游赛道新作分析，4 分钟观点向内容，19 万播放、1.5 万赞，赞播比高（约 8%），值得收藏"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "《蔚蓝档案》官方限时活动 PV，官方账号发布、内容明确可核查，时长 2.5 分钟便于回看"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "《白银之城》1.0 版本官方 PV，12 分钟长内容，61.5 万播放、1.8 万赞，属可预期质量较高的官方内容"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "二游赛道新作分析，4 分钟观点向内容，19 万播放、1.5 万赞，赞播比高（约 8%），值得收藏"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "《蔚蓝档案》官方限时活动 PV，官方账号发布、内容明确可核查，时长 2.5 分钟便于回看"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:27:37.712Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:27:37.712Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:27:38.329Z",
+      "role": "assistant",
+      "content": "我先查看当前批次。",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_ET_sJnE25rdIKv9s0pKTyOc5110",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\"}"
+          }
+        }
+      ],
+      "reasoning_content": ""
+    },
+    {
+      "at": "2026-12-21T07:27:38.331Z",
+      "role": "tool",
+      "tool_call_id": "call_00_ET_sJnE25rdIKv9s0pKTyOc5110",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"《白银之城》1.0版本PV | 焚尽灰姑娘\",\"author\":\"白银之城\",\"authorMid\":3546879304403742,\"duration\":709,\"pubdate\":1796470200,\"stats\":{\"views\":614841,\"likes\":17829,\"danmaku\":940,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/6edd8d3d4406cc42fab1a152cddee81015d003ea.jpg\",\"alt\":\"《白银之城》1.0版本PV | 焚尽灰姑娘\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"二游赛道的开年大作无限大，真有机会爆火吗？\",\"author\":\"清酒好可怜\",\"authorMid\":327403407,\"duration\":242,\"pubdate\":1796958000,\"stats\":{\"views\":190102,\"likes\":15491,\"danmaku\":404,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/3f2492b154d86d7e132bb662a41d637360ff71ab.jpg\",\"alt\":\"二游赛道的开年大作无限大，真有机会爆火吗？\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"所以说...“妄想”“感伤”“代偿”“联盟”（完整版）\",\"author\":\"梦幻不限量\",\"authorMid\":2036270180,\"duration\":197,\"pubdate\":1796813930,\"stats\":{\"views\":78376,\"likes\":13683,\"danmaku\":49,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/4ef03a21730fb7c18e85c637bd31706f473f9919.jpg\",\"alt\":\"所以说...“妄想”“感伤”“代偿”“联盟”（完整版）\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV\",\"author\":\"蔚蓝档案\",\"authorMid\":3493265644980448,\"duration\":148,\"pubdate\":1796958000,\"stats\":{\"views\":78619,\"likes\":8314,\"danmaku\":100,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/caaeda2a72c5b125dd1906e3bb508cc3ca7129b1.jpg\",\"alt\":\"《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"🍷先看『酒酒酒鬼の酒诡』🍷\",\"author\":\"一个没有理想的理科生\",\"authorMid\":352022199,\"duration\":70,\"pubdate\":1796961600,\"stats\":{\"views\":160965,\"likes\":18844,\"danmaku\":411,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/b05f908361c444d90db453af18e2895730a65cc1.jpg\",\"alt\":\"🍷『酒酒酒鬼の酒诡』🍷\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:27:40.421Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_qcEbHvDQlrlvp3GAFhZK1654",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-1\", \"reason\": \"《白银之城》1.0 版本官方 PV，12 分钟长内容，61.5 万播放、1.8 万赞，属可预期质量较高的官方内容\"}, {\"videoId\": \"video-2\", \"reason\": \"二游赛道新作分析，4 分钟观点向内容，19 万播放、1.5 万赞，赞播比高（约 8%），值得收藏\"}, {\"videoId\": \"video-4\", \"reason\": \"《蔚蓝档案》官方限时活动 PV，官方账号发布、内容明确可核查，时长 2.5 分钟便于回看\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "Now select from the 5 videos. Consider which are selectable. Only recommendation fields visible. Let's make reasonable choices with brief reasons.\n\nBatch: video-1 白银之城 1.0 PV — official PV, decent views, well-performing. video-2 观点/评论类 二游赛道. video-3 内容不明（\"妄想\"\"感伤\"\"代偿\"\"联盟\"）— 梗/音乐类，标题不明。video-4 蔚蓝档案 官方活动PV. video-5 短娱乐 video 70s.\n\nI'd select official game PVs (1, 4) plus perhaps the 观点 video 2 with good like ratio. Keep it modest: select video-1 and video-4 (官方PV, high quality, verifiable), and maybe video-2. I'll pick 1, 2, 4? Let's be concise: select video-1 and video-4 and video-2.\n\nActually consider video-5: 70s, 18844 likes / 160965 views — high like ratio, but title unclear/meme. Skip.\n\nI'll select video-1, video-2, video-4."
+    },
+    {
+      "at": "2026-12-21T07:27:40.427Z",
+      "role": "tool",
+      "tool_call_id": "call_00_qcEbHvDQlrlvp3GAFhZK1654",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-1\",\"reason\":\"《白银之城》1.0 版本官方 PV，12 分钟长内容，61.5 万播放、1.8 万赞，属可预期质量较高的官方内容\"},{\"videoId\":\"video-2\",\"reason\":\"二游赛道新作分析，4 分钟观点向内容，19 万播放、1.5 万赞，赞播比高（约 8%），值得收藏\"},{\"videoId\":\"video-4\",\"reason\":\"《蔚蓝档案》官方限时活动 PV，官方账号发布、内容明确可核查，时长 2.5 分钟便于回看\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

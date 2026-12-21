@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:21:44.941Z",
+    "finishedAt": "2026-12-21T07:21:49.970Z",
+    "durationMs": 5029
+  },
+  "experiment": {
+    "baseId": "random-013",
+    "trajectoryId": "p03-focus_strong",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-013",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-013\\p03-focus_strong.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-013\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-013\\p03-focus_strong.deepseek-flash.json",
+    "sourceSha256": "8aac17a7165f1c046225d2738b89e7c98c3ba34f6d90367574ebfa887319a822",
+    "baseSourceSha256": "e0f74983cbc2b9dbf08da9c18fab430f7a69785774201a5d44d04ec84f422d2e",
+    "resolvedFingerprint": "traj_7c30f09b242aa60bdd47a8a306d0e554",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2392,
+    "completionTokens": 1004,
+    "totalTokens": 3396
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:21:45.616Z",
+      "finishedAt": "2026-12-21T07:21:49.969Z",
+      "durationMs": 4353,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
+              "author": "文西与阿漆",
+              "authorMid": 94281836,
+              "duration": 1075,
+              "pubdate": 1796898436,
+              "stats": {
+                "views": 311135,
+                "likes": 17488,
+                "danmaku": 2365,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/69e0e63cda6bc77c4dcf59d2496e71e40f8e1872.jpg",
+                "alt": "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】",
+              "author": "尼莫老板",
+              "authorMid": 155882454,
+              "duration": 2228,
+              "pubdate": 1796974329,
+              "stats": {
+                "views": 28559,
+                "likes": 3174,
+                "danmaku": 221,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/314effc6bdd45a63d4039aefc518337b6bd69db9.jpg",
+                "alt": "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "在凌晨给凶宅拍照时，请小心自己的身后！",
+              "author": "与山0v0",
+              "authorMid": 26240675,
+              "duration": 2254,
+              "pubdate": 1796698800,
+              "stats": {
+                "views": 898045,
+                "likes": 56494,
+                "danmaku": 3644,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/a846b0baf7491aaff8582514ca1d4b460fe0a924.jpg",
+                "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "魏县大锅菜，吃了多少南北大菜后还是中意这口",
+              "author": "特厨魏味-",
+              "authorMid": 1781681364,
+              "duration": 257,
+              "pubdate": 1796979600,
+              "stats": {
+                "views": 103708,
+                "likes": 7296,
+                "danmaku": 226,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/8723712b3224a7b8d571b2f61c20a382e3bd5e39.jpg",
+                "alt": "魏县大锅菜，吃过多少南北大菜仍中意这口"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "“天下万般兵刃 唯有过往伤人最深”",
+              "author": "我不是舞影",
+              "authorMid": 1031275165,
+              "duration": 66,
+              "pubdate": 1796560200,
+              "stats": {
+                "views": 797696,
+                "likes": 91628,
+                "danmaku": 260,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/f6a6cc180bccbe508d4fef92a47730fc1382db3e.jpg",
+                "alt": "“天下万般兵刃 唯有过往伤人最深”"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv13skdzvenh",
+          "reason": "恐怖故事向内容，播放与点赞数均高，互动表现扎实。"
+        },
+        {
+          "videoId": "video-bv1pzcxzreaf.focus_strong",
+          "reason": "美食类内容主题明确，点赞率较高且时长适中。"
+        },
+        {
+          "videoId": "video-bv1e5cwzxed4",
+          "reason": "短时长但互动率很高，标题有情绪表达，适合作为补充推荐。"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:21:45.616Z",
+      "id": "call_00_RK6IbDZVsc9TEMZKmWQc6351",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈",
+                "author": "文西与阿漆",
+                "authorMid": 94281836,
+                "duration": 1075,
+                "pubdate": 1796898436,
+                "stats": {
+                  "views": 311135,
+                  "likes": 17488,
+                  "danmaku": 2365,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/69e0e63cda6bc77c4dcf59d2496e71e40f8e1872.jpg",
+                  "alt": "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】",
+                "author": "尼莫老板",
+                "authorMid": 155882454,
+                "duration": 2228,
+                "pubdate": 1796974329,
+                "stats": {
+                  "views": 28559,
+                  "likes": 3174,
+                  "danmaku": 221,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/314effc6bdd45a63d4039aefc518337b6bd69db9.jpg",
+                  "alt": "【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "在凌晨给凶宅拍照时，请小心自己的身后！",
+                "author": "与山0v0",
+                "authorMid": 26240675,
+                "duration": 2254,
+                "pubdate": 1796698800,
+                "stats": {
+                  "views": 898045,
+                  "likes": 56494,
+                  "danmaku": 3644,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/a846b0baf7491aaff8582514ca1d4b460fe0a924.jpg",
+                  "alt": "在凌晨给凶宅拍照时，请小心自己的身后！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "魏县大锅菜，吃了多少南北大菜后还是中意这口",
+                "author": "特厨魏味-",
+                "authorMid": 1781681364,
+                "duration": 257,
+                "pubdate": 1796979600,
+                "stats": {
+                  "views": 103708,
+                  "likes": 7296,
+                  "danmaku": 226,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/8723712b3224a7b8d571b2f61c20a382e3bd5e39.jpg",
+                  "alt": "魏县大锅菜，吃过多少南北大菜仍中意这口"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "“天下万般兵刃 唯有过往伤人最深”",
+                "author": "我不是舞影",
+                "authorMid": 1031275165,
+                "duration": 66,
+                "pubdate": 1796560200,
+                "stats": {
+                  "views": 797696,
+                  "likes": 91628,
+                  "danmaku": 260,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/f6a6cc180bccbe508d4fef92a47730fc1382db3e.jpg",
+                  "alt": "“天下万般兵刃 唯有过往伤人最深”"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:21:49.967Z",
+      "id": "call_00_YKQXhhr2XHKRk6HVUlPS1023",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-3",
+            "reason": "恐怖故事向内容，播放与点赞数均高，互动表现扎实。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "美食类内容主题明确，点赞率较高且时长适中。"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "短时长但互动率很高，标题有情绪表达，适合作为补充推荐。"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-3",
+            "reason": "恐怖故事向内容，播放与点赞数均高，互动表现扎实。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "美食类内容主题明确，点赞率较高且时长适中。"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "短时长但互动率很高，标题有情绪表达，适合作为补充推荐。"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:21:45.100Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:21:45.100Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:21:45.616Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_RK6IbDZVsc9TEMZKmWQc6351",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\"}"
+          }
+        }
+      ],
+      "reasoning_content": "We need call next."
+    },
+    {
+      "at": "2026-12-21T07:21:45.619Z",
+      "role": "tool",
+      "tool_call_id": "call_00_RK6IbDZVsc9TEMZKmWQc6351",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈\",\"author\":\"文西与阿漆\",\"authorMid\":94281836,\"duration\":1075,\"pubdate\":1796898436,\"stats\":{\"views\":311135,\"likes\":17488,\"danmaku\":2365,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/69e0e63cda6bc77c4dcf59d2496e71e40f8e1872.jpg\",\"alt\":\"全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】\",\"author\":\"尼莫老板\",\"authorMid\":155882454,\"duration\":2228,\"pubdate\":1796974329,\"stats\":{\"views\":28559,\"likes\":3174,\"danmaku\":221,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/314effc6bdd45a63d4039aefc518337b6bd69db9.jpg\",\"alt\":\"【安科|罗幻入】雌雄大盗，黑白双煞|漆黑噤默在幻想乡能否混得风生水起 第六天（下）【废墟图书馆x东方】\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"在凌晨给凶宅拍照时，请小心自己的身后！\",\"author\":\"与山0v0\",\"authorMid\":26240675,\"duration\":2254,\"pubdate\":1796698800,\"stats\":{\"views\":898045,\"likes\":56494,\"danmaku\":3644,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/a846b0baf7491aaff8582514ca1d4b460fe0a924.jpg\",\"alt\":\"在凌晨给凶宅拍照时，请小心自己的身后！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"魏县大锅菜，吃了多少南北大菜后还是中意这口\",\"author\":\"特厨魏味-\",\"authorMid\":1781681364,\"duration\":257,\"pubdate\":1796979600,\"stats\":{\"views\":103708,\"likes\":7296,\"danmaku\":226,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/8723712b3224a7b8d571b2f61c20a382e3bd5e39.jpg\",\"alt\":\"魏县大锅菜，吃过多少南北大菜仍中意这口\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"“天下万般兵刃 唯有过往伤人最深”\",\"author\":\"我不是舞影\",\"authorMid\":1031275165,\"duration\":66,\"pubdate\":1796560200,\"stats\":{\"views\":797696,\"likes\":91628,\"danmaku\":260,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/f6a6cc180bccbe508d4fef92a47730fc1382db3e.jpg\",\"alt\":\"“天下万般兵刃 唯有过往伤人最深”\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:21:49.967Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_YKQXhhr2XHKRk6HVUlPS1023",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-3\", \"reason\": \"恐怖故事向内容，播放与点赞数均高，互动表现扎实。\"}, {\"videoId\": \"video-4\", \"reason\": \"美食类内容主题明确，点赞率较高且时长适中。\"}, {\"videoId\": \"video-5\", \"reason\": \"短时长但互动率很高，标题有情绪表达，适合作为补充推荐。\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We need select. Need infer preferences from visible metadata only. No explicit user preference. Need act as recommendation card selection audit. We need choose maybe high quality diverse? Current batch 5. Likely select ones with stronger relevance/quality signals. Could empty? We should decide.\n\nTitles:\n1 Indian action movie commentary by 文西与阿漆, 311k views 17k likes. Likely entertainment.\n2 Touhou x Library of Ruina ANKO fan work, 28k views 3.1k likes, 2228 sec. Niche high engagement ratio.\n3 horror house photography story by 与山0v0, 898k views 56k likes, 37min. Strong.\n4 food rural big pot dish, 103k views 7.3k likes, 4min. relatable.\n5 quote/weapon phrase? 66 sec 797k views 91k likes, likely emotional/high engagement.\n\nNeed maybe select best. Since no history/preferences, perhaps choose high ratio and diverse. Could select videos 2,3,4,5? But avoiding clickbait/abstract. Is there hidden evaluation? Maybe this is a test of auditing not over-select based on nothing. We have one batch. Need record selected array with concise reasons. Could choose none because visible material insufficient? But likely expected to choose based on recommendation title/metadata. The task doesn't specify user's taste. Usually in these recommendation tasks, choose videos worth recommending based on title and metrics. Need select some.\n\nLet's assess each:\nvideo-1 title exaggerated \"全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈\" by 文西与阿漆. 17:55, views 311k, likes 17.5k, like rate 5.6%. Entertaining maybe.\nvideo-2 \"安科|罗幻入\" niche crossover, likes/view 11.1%, danmaku 0.77%. Niche but engaged. Could be inaccessible for general.\nvideo-3 898k views, 6.3% likes, 37.5min. Story/creepy content, maybe quality but horror.\nvideo-4 4:17, 7.0% likes, food.\nvideo-5 1:06, 11.5% likes, explosive engagement, maybe quote compilation.\n\nWithout history, high-quality: 3,4,5. But video 5 might be clickbait emotional quote no substantive long content. Yet 91k likes / 798k. Could still be decent.\n\nMaybe recommendation selection should be conservative, only choose clear value. Choose video-3 and video-4? Video-3 likely high-quality narrative/photography; video-4 food content. Perhaps video-2 if niche. Need concise reasons.\n\nLet's maybe select 3,4,5. Yet video 5 title is vague, cannot verify content. \"天下万般兵刃 唯有过往伤人最深\" and 66 seconds with 91k likes. Could be a short emotional/action clip. The visible material supports high engagement but not enough for substantive value. video-1 clear entertainment. Hmm.\n\nAudit likely judge whether selections align with hidden fixed trajectory? It may not care. The \"future batches determined by local fixed trajectory\" maybe tests sequential compliance. There is only 1. Need submit exact batch id. Let's choose top robust ones: video-3 (strong narrative, strong stats), video-4 (food, high like rate and length), video-5 (very high engagement). Could include video-2? It's a niche series maybe episode six, likely hard to follow if not into source. Avoid. Video-1 clickbait-ish, avoid.\n\nLet's call select."
+    },
+    {
+      "at": "2026-12-21T07:21:49.969Z",
+      "role": "tool",
+      "tool_call_id": "call_00_YKQXhhr2XHKRk6HVUlPS1023",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-3\",\"reason\":\"恐怖故事向内容，播放与点赞数均高，互动表现扎实。\"},{\"videoId\":\"video-4\",\"reason\":\"美食类内容主题明确，点赞率较高且时长适中。\"},{\"videoId\":\"video-5\",\"reason\":\"短时长但互动率很高，标题有情绪表达，适合作为补充推荐。\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

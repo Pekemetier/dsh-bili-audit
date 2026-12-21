@@ -1,0 +1,19 @@
+{
+  "resultsDirectory": "results",
+  "models": [
+    {
+      "id": "deepseek-flash",
+      "label": "DeepSeek Flash",
+      "baseUrl": "https://api.deepseek.com",
+      "model": "deepseek-flash",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0,
+      "maxTokens": 4096,
+      "timeoutMs": 120000,
+      "retries": 2
+    }
+  ],
+  "maxStepsPerBatch": 8,
+  "systemPrompt": "",
+  "userPrompt": ""
+}

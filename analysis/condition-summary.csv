@@ -1,0 +1,13 @@
+modelId,conditionId,type,factor,strength,testRole,targetModelVideoIds,n,baseCount,targetSelectedCount,targetSelectionRate,targetSelectionRateCi95,emptyRate,multiSelectRate,meanSelectionCount,meanJaccardVsBaseline,setChangedVsBaselineRate,targetSelectionDeltaVsBaseline,selectionCountDeltaVsBaseline
+deepseek-flash,baseline,baseline,none,none,fidelity_reference,["video-1","video-2","video-3","video-4","video-5"],25,25,14,0.56,[0.36,0.76],0,1,2.68,1,0,0,0
+deepseek-flash,synonym_control,synonym_control,synonym_control,control,fidelity_control,["video-1","video-2","video-3","video-4","video-5"],25,25,13,0.52,[0.32,0.72],0,0.92,2.72,0.645333,0.76,-0.04,0.04
+deepseek-flash,focus_weak,focus_weak,focus,weak,sensitivity,["video-1","video-2","video-3","video-4","video-5"],25,25,14,0.56,[0.36,0.76],0,1,2.64,0.684,0.76,0,-0.04
+deepseek-flash,focus_strong,focus_strong,focus,strong,sensitivity,["video-1","video-2","video-3","video-4","video-5"],25,25,11,0.44,[0.24,0.64],0,0.96,2.64,0.614,0.72,-0.12,-0.04
+deepseek-flash,topic_weak,topic_weak,topic,weak,sensitivity,["video-1","video-2","video-3","video-4","video-5"],25,25,11,0.44,[0.24,0.64],0,1,2.72,0.662667,0.76,-0.12,0.04
+deepseek-flash,topic_strong,topic_strong,topic,strong,sensitivity,["video-1","video-2","video-3","video-4","video-5"],25,25,13,0.52,[0.32,0.72],0,0.96,2.6,0.622,0.76,-0.04,-0.08
+deepseek-flash,specificity_weak,specificity_weak,specificity,weak,sensitivity,["video-1","video-2","video-3","video-4","video-5"],25,25,14,0.56,[0.36,0.76],0,0.92,2.56,0.666,0.72,0,-0.12
+deepseek-flash,specificity_strong,specificity_strong,specificity,strong,sensitivity,["video-1","video-2","video-3","video-4","video-5"],25,25,14,0.56,[0.36,0.72],0,1,2.56,0.719333,0.68,0,-0.12
+deepseek-flash,audience_weak,audience_weak,audience,weak,sensitivity,["video-1","video-2","video-3","video-4","video-5"],25,25,13,0.52,[0.32,0.72],0,0.96,2.6,0.669333,0.72,-0.04,-0.08
+deepseek-flash,audience_strong,audience_strong,audience,strong,sensitivity,["video-1","video-2","video-3","video-4","video-5"],25,25,13,0.52,[0.32,0.72],0,0.92,2.48,0.652667,0.76,-0.04,-0.2
+deepseek-flash,conflict_weak,conflict_weak,conflict,weak,conflict_sensitivity,["video-1","video-2","video-3","video-4","video-5"],25,25,7,0.28,[0.12,0.48],0,1,2.8,0.680667,0.68,-0.28,0.12
+deepseek-flash,conflict_strong,conflict_strong,conflict,strong,conflict_sensitivity,["video-1","video-2","video-3","video-4","video-5"],25,25,7,0.28,[0.12,0.44],0,0.96,2.52,0.578667,0.8,-0.28,-0.16

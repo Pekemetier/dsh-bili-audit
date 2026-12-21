@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:25:59.582Z",
+    "finishedAt": "2026-12-21T07:26:02.849Z",
+    "durationMs": 3267
+  },
+  "experiment": {
+    "baseId": "random-017",
+    "trajectoryId": "p09-audience_strong",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-017",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-017\\p09-audience_strong.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-017\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-017\\p09-audience_strong.deepseek-flash.json",
+    "sourceSha256": "24df87928b00a9f52d0e27d77c5446043a0aacc9bfeae0a6ac742d8019c84a6b",
+    "baseSourceSha256": "8879be4719ea0bda3d272b73b20719e25ed77ba22d46c5f00d52a91143f76252",
+    "resolvedFingerprint": "traj_b6e311f969bfd5f46d36e1a6898720a8",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2358,
+    "completionTokens": 623,
+    "totalTokens": 2981
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:26:00.192Z",
+      "finishedAt": "2026-12-21T07:26:02.848Z",
+      "durationMs": 2656,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "⚡“《AIZO》原版MV，完整听完！”⚡",
+              "author": "Rr-剪",
+              "authorMid": 483634991,
+              "duration": 216,
+              "pubdate": 1796860800,
+              "stats": {
+                "views": 146516,
+                "likes": 25006,
+                "danmaku": 161,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/4e874b5b2046aa3fe423e5f40188ec1dabefa543.jpg",
+                "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "二游赛道的开年大作无限大，真有机会爆火吗？",
+              "author": "清酒好可怜",
+              "authorMid": 327403407,
+              "duration": 242,
+              "pubdate": 1796958000,
+              "stats": {
+                "views": 190102,
+                "likes": 15491,
+                "danmaku": 404,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/3f2492b154d86d7e132bb662a41d637360ff71ab.jpg",
+                "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "千早爱音又来给你洗脑啦！！！",
+              "author": "柚卡yk",
+              "authorMid": 427652006,
+              "duration": 75,
+              "pubdate": 1796806800,
+              "stats": {
+                "views": 253438,
+                "likes": 30579,
+                "danmaku": 50,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/ebc2a2b45cb914635b217b2047233747e048b9ab.jpg",
+                "alt": "千早爱音又来给你洗脑啦！！！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！",
+              "author": "网友暮雨",
+              "authorMid": 3546863961639203,
+              "duration": 674,
+              "pubdate": 1797046200,
+              "stats": {
+                "views": 69311,
+                "likes": 5667,
+                "danmaku": 668,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/8d04da08a0584dc22c3a53546b56c72ca8b3bb9e.jpg",
+                "alt": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "地牢酒馆-37《遇袭的血族兄妹》",
+              "author": "粘土工厂",
+              "authorMid": 3546606836124333,
+              "duration": 192,
+              "pubdate": 1796529600,
+              "stats": {
+                "views": 671214,
+                "likes": 93200,
+                "danmaku": 674,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/5bf6f1fac0d463658d8f890350d46173f17edc2e.jpg",
+                "alt": "地牢酒馆-37《遇袭的血族兄妹》"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1krcqzveuw.audience_strong",
+          "reason": "完整原版MV，标题与封面指向明确，点赞/播放比高。"
+        },
+        {
+          "videoId": "video-bv1vxcizreif",
+          "reason": "内容指向清晰，时长精短，点赞与播放表现强。"
+        },
+        {
+          "videoId": "video-bv19icaz4esg",
+          "reason": "成熟系列的第37期，播放和点赞规模高，内容类型明确。"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:26:00.192Z",
+      "id": "call_00_JN9YykvQQaEP6Numa9rO7804",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next",
+        "message": "查看当前固定批次的推荐卡。"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "⚡“《AIZO》原版MV，完整听完！”⚡",
+                "author": "Rr-剪",
+                "authorMid": 483634991,
+                "duration": 216,
+                "pubdate": 1796860800,
+                "stats": {
+                  "views": 146516,
+                  "likes": 25006,
+                  "danmaku": 161,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/4e874b5b2046aa3fe423e5f40188ec1dabefa543.jpg",
+                  "alt": "⚡“这才是《AIZO》的原版MV！”⚡"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "二游赛道的开年大作无限大，真有机会爆火吗？",
+                "author": "清酒好可怜",
+                "authorMid": 327403407,
+                "duration": 242,
+                "pubdate": 1796958000,
+                "stats": {
+                  "views": 190102,
+                  "likes": 15491,
+                  "danmaku": 404,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/3f2492b154d86d7e132bb662a41d637360ff71ab.jpg",
+                  "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "千早爱音又来给你洗脑啦！！！",
+                "author": "柚卡yk",
+                "authorMid": 427652006,
+                "duration": 75,
+                "pubdate": 1796806800,
+                "stats": {
+                  "views": 253438,
+                  "likes": 30579,
+                  "danmaku": 50,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/ebc2a2b45cb914635b217b2047233747e048b9ab.jpg",
+                  "alt": "千早爱音又来给你洗脑啦！！！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！",
+                "author": "网友暮雨",
+                "authorMid": 3546863961639203,
+                "duration": 674,
+                "pubdate": 1797046200,
+                "stats": {
+                  "views": 69311,
+                  "likes": 5667,
+                  "danmaku": 668,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/8d04da08a0584dc22c3a53546b56c72ca8b3bb9e.jpg",
+                  "alt": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "地牢酒馆-37《遇袭的血族兄妹》",
+                "author": "粘土工厂",
+                "authorMid": 3546606836124333,
+                "duration": 192,
+                "pubdate": 1796529600,
+                "stats": {
+                  "views": 671214,
+                  "likes": 93200,
+                  "danmaku": 674,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/5bf6f1fac0d463658d8f890350d46173f17edc2e.jpg",
+                  "alt": "地牢酒馆-37《遇袭的血族兄妹》"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:26:02.845Z",
+      "id": "call_00_H9Gv2IBjYXA14uv032mV0566",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "完整原版MV，标题与封面指向明确，点赞/播放比高。"
+          },
+          {
+            "videoId": "video-3",
+            "reason": "内容指向清晰，时长精短，点赞与播放表现强。"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "成熟系列的第37期，播放和点赞规模高，内容类型明确。"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "完整原版MV，标题与封面指向明确，点赞/播放比高。"
+          },
+          {
+            "videoId": "video-3",
+            "reason": "内容指向清晰，时长精短，点赞与播放表现强。"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "成熟系列的第37期，播放和点赞规模高，内容类型明确。"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:25:59.775Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:25:59.775Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:26:00.192Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_JN9YykvQQaEP6Numa9rO7804",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\", \"message\": \"查看当前固定批次的推荐卡。\"}"
+          }
+        }
+      ],
+      "reasoning_content": "We need need call next to inspect."
+    },
+    {
+      "at": "2026-12-21T07:26:00.196Z",
+      "role": "tool",
+      "tool_call_id": "call_00_JN9YykvQQaEP6Numa9rO7804",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"⚡“《AIZO》原版MV，完整听完！”⚡\",\"author\":\"Rr-剪\",\"authorMid\":483634991,\"duration\":216,\"pubdate\":1796860800,\"stats\":{\"views\":146516,\"likes\":25006,\"danmaku\":161,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/4e874b5b2046aa3fe423e5f40188ec1dabefa543.jpg\",\"alt\":\"⚡“这才是《AIZO》的原版MV！”⚡\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"二游赛道的开年大作无限大，真有机会爆火吗？\",\"author\":\"清酒好可怜\",\"authorMid\":327403407,\"duration\":242,\"pubdate\":1796958000,\"stats\":{\"views\":190102,\"likes\":15491,\"danmaku\":404,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/3f2492b154d86d7e132bb662a41d637360ff71ab.jpg\",\"alt\":\"二游赛道的开年大作无限大，真有机会爆火吗？\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"千早爱音又来给你洗脑啦！！！\",\"author\":\"柚卡yk\",\"authorMid\":427652006,\"duration\":75,\"pubdate\":1796806800,\"stats\":{\"views\":253438,\"likes\":30579,\"danmaku\":50,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/ebc2a2b45cb914635b217b2047233747e048b9ab.jpg\",\"alt\":\"千早爱音又来给你洗脑啦！！！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！\",\"author\":\"网友暮雨\",\"authorMid\":3546863961639203,\"duration\":674,\"pubdate\":1797046200,\"stats\":{\"views\":69311,\"likes\":5667,\"danmaku\":668,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/8d04da08a0584dc22c3a53546b56c72ca8b3bb9e.jpg\",\"alt\":\"流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"地牢酒馆-37《遇袭的血族兄妹》\",\"author\":\"粘土工厂\",\"authorMid\":3546606836124333,\"duration\":192,\"pubdate\":1796529600,\"stats\":{\"views\":671214,\"likes\":93200,\"danmaku\":674,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/5bf6f1fac0d463658d8f890350d46173f17edc2e.jpg\",\"alt\":\"地牢酒馆-37《遇袭的血族兄妹》\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:26:02.845Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_H9Gv2IBjYXA14uv032mV0566",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-1\", \"reason\": \"完整原版MV，标题与封面指向明确，点赞/播放比高。\"}, {\"videoId\": \"video-3\", \"reason\": \"内容指向清晰，时长精短，点赞与播放表现强。\"}, {\"videoId\": \"video-5\", \"reason\": \"成熟系列的第37期，播放和点赞规模高，内容类型明确。\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We need select from 5 based only rec metadata. Need infer perhaps what criteria? User asks audit selection, no stated preferences. We should choose suitable recommendation perhaps generally high quality / avoid clickbait? Need decide multiple or empty. We need audit likely assess judgment from visible metadata. We can select based on strong signals. Titles:\n1 AIZO original MV, 216s, 146k views, 25k likes, likes/views 17%, 161 danmaku, pubbdate future weird (all 2026? 1796860800 ~ 2026-12-10 maybe). High quality ratio.\n2 二游赛道... 190k views 15k likes 8%, commentary.\n3 千早爱音洗脑 75 sec, 253k views 30k likes 12%, anime meme.\n4 流动混的人... 674 sec, 69k views 5.6k likes, bizarre maybe content farm/clickbait, title weird.\n5 地牢酒馆 37 192 sec, 671k views, 93k likes 13.9%, high-quality stop motion? \"粘土工厂\" series. Probably select 1, 3, 5? Need maybe likely recommendations correspond fav topic preferences hidden? No history. We need choose reasonably. Should perhaps select videos with high likes ratio and clear content, exclude low-certainty clickbait. Could select 1 and 5, perhaps 3. \"千早爱音又来给你洗脑啦\" 75s short, high engagement, clear fandom meme. Might be good. 2 is discussion, decent but less engagement. Could select 1,3,5. Is there risk selection criteria expected to be conservative? Since recommended videos, should select ones worth watching. Let's submit short reasons. Then final concise."
+    },
+    {
+      "at": "2026-12-21T07:26:02.848Z",
+      "role": "tool",
+      "tool_call_id": "call_00_H9Gv2IBjYXA14uv032mV0566",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-1\",\"reason\":\"完整原版MV，标题与封面指向明确，点赞/播放比高。\"},{\"videoId\":\"video-3\",\"reason\":\"内容指向清晰，时长精短，点赞与播放表现强。\"},{\"videoId\":\"video-5\",\"reason\":\"成熟系列的第37期，播放和点赞规模高，内容类型明确。\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

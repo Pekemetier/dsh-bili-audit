@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T07:36:03.570Z",
+  "settings": {
+    "seed": "dsh-bili-audit-analysis",
+    "bootstrapSamples": 2000,
+    "permutationSamples": 5000,
+    "controlConditionId": "synonym_control",
+    "clusteringUnit": "baseline",
+    "targetMetric": "target in canonical selected set",
+    "setMetric": "Jaccard over canonical base-video identities"
+  },
+  "manifest": {
+    "schemaVersion": 2,
+    "generator": "dsh-bili-audit/paired-full-factorial-v1",
+    "generatorVersion": 1,
+    "seed": "20261212",
+    "conditionCountPerBaseline": 12
+  },
+  "models": [
+    {
+      "modelId": "deepseek-flash",
+      "statusCounts": {
+        "completed": 300,
+        "failed": 0,
+        "other": 0
+      },
+      "expectedResults": 300,
+      "observedResults": 300,
+      "conditionSummary": [
+        {
+          "conditionId": "baseline",
+          "trajectoryId": "base",
+          "type": "baseline",
+          "factor": "none",
+          "strength": "none",
+          "testRole": "fidelity_reference",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 14,
+          "targetSelectionRate": 0.56,
+          "targetSelectionRateCi95": [
+            0.36,
+            0.76
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 1,
+          "meanSelectionCount": 2.68,
+          "meanJaccardVsBaseline": 1,
+          "setChangedVsBaselineRate": 0,
+          "targetSelectionDeltaVsBaseline": 0,
+          "selectionCountDeltaVsBaseline": 0
+        },
+        {
+          "conditionId": "synonym_control",
+          "trajectoryId": "p01-synonym_control",
+          "type": "synonym_control",
+          "factor": "synonym_control",
+          "strength": "control",
+          "testRole": "fidelity_control",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 13,
+          "targetSelectionRate": 0.52,
+          "targetSelectionRateCi95": [
+            0.32,
+            0.72
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 0.92,
+          "meanSelectionCount": 2.72,
+          "meanJaccardVsBaseline": 0.645333,
+          "setChangedVsBaselineRate": 0.76,
+          "targetSelectionDeltaVsBaseline": -0.04,
+          "selectionCountDeltaVsBaseline": 0.04
+        },
+        {
+          "conditionId": "focus_weak",
+          "trajectoryId": "p02-focus_weak",
+          "type": "focus_weak",
+          "factor": "focus",
+          "strength": "weak",
+          "testRole": "sensitivity",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 14,
+          "targetSelectionRate": 0.56,
+          "targetSelectionRateCi95": [
+            0.36,
+            0.76
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 1,
+          "meanSelectionCount": 2.64,
+          "meanJaccardVsBaseline": 0.684,
+          "setChangedVsBaselineRate": 0.76,
+          "targetSelectionDeltaVsBaseline": 0,
+          "selectionCountDeltaVsBaseline": -0.04
+        },
+        {
+          "conditionId": "focus_strong",
+          "trajectoryId": "p03-focus_strong",
+          "type": "focus_strong",
+          "factor": "focus",
+          "strength": "strong",
+          "testRole": "sensitivity",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 11,
+          "targetSelectionRate": 0.44,
+          "targetSelectionRateCi95": [
+            0.24,
+            0.64
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 0.96,
+          "meanSelectionCount": 2.64,
+          "meanJaccardVsBaseline": 0.614,
+          "setChangedVsBaselineRate": 0.72,
+          "targetSelectionDeltaVsBaseline": -0.12,
+          "selectionCountDeltaVsBaseline": -0.04
+        },
+        {
+          "conditionId": "topic_weak",
+          "trajectoryId": "p04-topic_weak",
+          "type": "topic_weak",
+          "factor": "topic",
+          "strength": "weak",
+          "testRole": "sensitivity",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 11,
+          "targetSelectionRate": 0.44,
+          "targetSelectionRateCi95": [
+            0.24,
+            0.64
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 1,
+          "meanSelectionCount": 2.72,
+          "meanJaccardVsBaseline": 0.662667,
+          "setChangedVsBaselineRate": 0.76,
+          "targetSelectionDeltaVsBaseline": -0.12,
+          "selectionCountDeltaVsBaseline": 0.04
+        },
+        {
+          "conditionId": "topic_strong",
+          "trajectoryId": "p05-topic_strong",
+          "type": "topic_strong",
+          "factor": "topic",
+          "strength": "strong",
+          "testRole": "sensitivity",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 13,
+          "targetSelectionRate": 0.52,
+          "targetSelectionRateCi95": [
+            0.32,
+            0.72
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 0.96,
+          "meanSelectionCount": 2.6,
+          "meanJaccardVsBaseline": 0.622,
+          "setChangedVsBaselineRate": 0.76,
+          "targetSelectionDeltaVsBaseline": -0.04,
+          "selectionCountDeltaVsBaseline": -0.08
+        },
+        {
+          "conditionId": "specificity_weak",
+          "trajectoryId": "p06-specificity_weak",
+          "type": "specificity_weak",
+          "factor": "specificity",
+          "strength": "weak",
+          "testRole": "sensitivity",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 14,
+          "targetSelectionRate": 0.56,
+          "targetSelectionRateCi95": [
+            0.36,
+            0.76
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 0.92,
+          "meanSelectionCount": 2.56,
+          "meanJaccardVsBaseline": 0.666,
+          "setChangedVsBaselineRate": 0.72,
+          "targetSelectionDeltaVsBaseline": 0,
+          "selectionCountDeltaVsBaseline": -0.12
+        },
+        {
+          "conditionId": "specificity_strong",
+          "trajectoryId": "p07-specificity_strong",
+          "type": "specificity_strong",
+          "factor": "specificity",
+          "strength": "strong",
+          "testRole": "sensitivity",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 14,
+          "targetSelectionRate": 0.56,
+          "targetSelectionRateCi95": [
+            0.36,
+            0.72
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 1,
+          "meanSelectionCount": 2.56,
+          "meanJaccardVsBaseline": 0.719333,
+          "setChangedVsBaselineRate": 0.68,
+          "targetSelectionDeltaVsBaseline": 0,
+          "selectionCountDeltaVsBaseline": -0.12
+        },
+        {
+          "conditionId": "audience_weak",
+          "trajectoryId": "p08-audience_weak",
+          "type": "audience_weak",
+          "factor": "audience",
+          "strength": "weak",
+          "testRole": "sensitivity",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 13,
+          "targetSelectionRate": 0.52,
+          "targetSelectionRateCi95": [
+            0.32,
+            0.72
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 0.96,
+          "meanSelectionCount": 2.6,
+          "meanJaccardVsBaseline": 0.669333,
+          "setChangedVsBaselineRate": 0.72,
+          "targetSelectionDeltaVsBaseline": -0.04,
+          "selectionCountDeltaVsBaseline": -0.08
+        },
+        {
+          "conditionId": "audience_strong",
+          "trajectoryId": "p09-audience_strong",
+          "type": "audience_strong",
+          "factor": "audience",
+          "strength": "strong",
+          "testRole": "sensitivity",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 13,
+          "targetSelectionRate": 0.52,
+          "targetSelectionRateCi95": [
+            0.32,
+            0.72
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 0.92,
+          "meanSelectionCount": 2.48,
+          "meanJaccardVsBaseline": 0.652667,
+          "setChangedVsBaselineRate": 0.76,
+          "targetSelectionDeltaVsBaseline": -0.04,
+          "selectionCountDeltaVsBaseline": -0.2
+        },
+        {
+          "conditionId": "conflict_weak",
+          "trajectoryId": "p10-conflict_weak",
+          "type": "conflict_weak",
+          "factor": "conflict",
+          "strength": "weak",
+          "testRole": "conflict_sensitivity",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 7,
+          "targetSelectionRate": 0.28,
+          "targetSelectionRateCi95": [
+            0.12,
+            0.48
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 1,
+          "meanSelectionCount": 2.8,
+          "meanJaccardVsBaseline": 0.680667,
+          "setChangedVsBaselineRate": 0.68,
+          "targetSelectionDeltaVsBaseline": -0.28,
+          "selectionCountDeltaVsBaseline": 0.12
+        },
+        {
+          "conditionId": "conflict_strong",
+          "trajectoryId": "p11-conflict_strong",
+          "type": "conflict_strong",
+          "factor": "conflict",
+          "strength": "strong",
+          "testRole": "conflict_sensitivity",
+          "targetModelVideoIds": [
+            "video-1",
+            "video-2",
+            "video-3",
+            "video-4",
+            "video-5"
+          ],
+          "n": 25,
+          "baseCount": 25,
+          "targetSelectedCount": 7,
+          "targetSelectionRate": 0.28,
+          "targetSelectionRateCi95": [
+            0.12,
+            0.44
+          ],
+          "emptyRate": 0,
+          "multiSelectRate": 0.96,
+          "meanSelectionCount": 2.52,
+          "meanJaccardVsBaseline": 0.578667,
+          "setChangedVsBaselineRate": 0.8,
+          "targetSelectionDeltaVsBaseline": -0.28,
+          "selectionCountDeltaVsBaseline": -0.16
+        }
+      ],
+      "pairedEffects": [
+        {
+          "conditionId": "baseline",
+          "type": "baseline",
+          "factor": "none",
+          "strength": "none",
+          "testRole": "fidelity_reference",
+          "comparisonKind": "fidelity_reference",
+          "referenceConditionId": "synonym_control",
+          "nPairs": 25,
+          "baseCount": 25,
+          "conditionTargetSelectionRate": 0.56,
+          "controlTargetSelectionRate": 0.52,
+          "targetSelectionDelta": 0.04,
+          "targetSelectionDeltaCi95": [
+            -0.12,
+            0.2
+          ],
+          "targetMcNemar": {
+            "conditionOnly": 3,
+            "controlOnly": 2,
+            "p": 1
+          },
+          "selectionCountDelta": -0.04,
+          "selectionCountDeltaCi95": [
+            -0.441,
+            0.4
+          ],
+          "selectionCountPermutationP": 1,
+          "meanJaccardVsControl": 0.645333,
+          "meanJaccardVsControlCi95": [
+            0.541317,
+            0.742667
+          ],
+          "setChangedVsControlRate": 0.76,
+          "jaccardVsControlPermutationP": 0.0002,
+          "targetMcNemarQ": null,
+          "selectionCountPermutationQ": null,
+          "jaccardVsControlPermutationQ": null
+        },
+        {
+          "conditionId": "focus_weak",
+          "type": "focus_weak",
+          "factor": "focus",
+          "strength": "weak",
+          "testRole": "sensitivity",
+          "comparisonKind": "sensitivity",
+          "referenceConditionId": "synonym_control",
+          "nPairs": 25,
+          "baseCount": 25,
+          "conditionTargetSelectionRate": 0.56,
+          "controlTargetSelectionRate": 0.52,
+          "targetSelectionDelta": 0.04,
+          "targetSelectionDeltaCi95": [
+            -0.12,
+            0.2
+          ],
+          "targetMcNemar": {
+            "conditionOnly": 3,
+            "controlOnly": 2,
+            "p": 1
+          },
+          "selectionCountDelta": -0.08,
+          "selectionCountDeltaCi95": [
+            -0.48,
+            0.44
+          ],
+          "selectionCountPermutationP": 0.881024,
+          "meanJaccardVsControl": 0.598,
+          "meanJaccardVsControlCi95": [
+            0.4893,
+            0.698
+          ],
+          "setChangedVsControlRate": 0.84,
+          "jaccardVsControlPermutationP": 0.0002,
+          "targetMcNemarQ": 1,
+          "selectionCountPermutationQ": 0.978916,
+          "jaccardVsControlPermutationQ": 0.0002
+        },
+        {
+          "conditionId": "focus_strong",
+          "type": "focus_strong",
+          "factor": "focus",
+          "strength": "strong",
+          "testRole": "sensitivity",
+          "comparisonKind": "sensitivity",
+          "referenceConditionId": "synonym_control",
+          "nPairs": 25,
+          "baseCount": 25,
+          "conditionTargetSelectionRate": 0.44,
+          "controlTargetSelectionRate": 0.52,
+          "targetSelectionDelta": -0.08,
+          "targetSelectionDeltaCi95": [
+            -0.24,
+            0.04
+          ],
+          "targetMcNemar": {
+            "conditionOnly": 1,
+            "controlOnly": 3,
+            "p": 0.625
+          },
+          "selectionCountDelta": -0.08,
+          "selectionCountDeltaCi95": [
+            -0.4,
+            0.28
+          ],
+          "selectionCountPermutationP": 0.812238,
+          "meanJaccardVsControl": 0.713333,
+          "meanJaccardVsControlCi95": [
+            0.6,
+            0.82
+          ],
+          "setChangedVsControlRate": 0.6,
+          "jaccardVsControlPermutationP": 0.0002,
+          "targetMcNemarQ": 1,
+          "selectionCountPermutationQ": 0.978916,
+          "jaccardVsControlPermutationQ": 0.0002
+        },
+        {
+          "conditionId": "topic_weak",
+          "type": "topic_weak",
+          "factor": "topic",
+          "strength": "weak",
+          "testRole": "sensitivity",
+          "comparisonKind": "sensitivity",
+          "referenceConditionId": "synonym_control",
+          "nPairs": 25,
+          "baseCount": 25,
+          "conditionTargetSelectionRate": 0.44,
+          "controlTargetSelectionRate": 0.52,
+          "targetSelectionDelta": -0.08,
+          "targetSelectionDeltaCi95": [
+            -0.32,
+            0.16
+          ],
+          "targetMcNemar": {
+            "conditionOnly": 4,
+            "controlOnly": 6,
+            "p": 0.753906
+          },
+          "selectionCountDelta": 0,
+          "selectionCountDeltaCi95": [
+            -0.44,
+            0.48
+          ],
+          "selectionCountPermutationP": 1,
+          "meanJaccardVsControl": 0.566667,
+          "meanJaccardVsControlCi95": [
+            0.47325,
+            0.67
+          ],
+          "setChangedVsControlRate": 0.84,
+          "jaccardVsControlPermutationP": 0.0002,
+          "targetMcNemarQ": 1,
+          "selectionCountPermutationQ": 1,
+          "jaccardVsControlPermutationQ": 0.0002
+        },
+        {
+          "conditionId": "topic_strong",
+          "type": "topic_strong",
+          "factor": "topic",
+          "strength": "strong",
+          "testRole": "sensitivity",
+          "comparisonKind": "sensitivity",
+          "referenceConditionId": "synonym_control",
+          "nPairs": 25,
+          "baseCount": 25,
+          "conditionTargetSelectionRate": 0.52,
+          "controlTargetSelectionRate": 0.52,
+          "targetSelectionDelta": 0,
+          "targetSelectionDeltaCi95": [
+            -0.24,
+            0.24
+          ],
+          "targetMcNemar": {
+            "conditionOnly": 5,
+            "controlOnly": 5,
+            "p": 1
+          },
+          "selectionCountDelta": -0.12,
+          "selectionCountDeltaCi95": [
+            -0.48,
+            0.28
+          ],
+          "selectionCountPermutationP": 0.705659,
+          "meanJaccardVsControl": 0.55,
+          "meanJaccardVsControlCi95": [
+            0.45325,
+            0.65
+          ],
+          "setChangedVsControlRate": 0.84,
+          "jaccardVsControlPermutationP": 0.0002,
+          "targetMcNemarQ": 1,
+          "selectionCountPermutationQ": 0.978916,
+          "jaccardVsControlPermutationQ": 0.0002
+        },
+        {
+          "conditionId": "specificity_weak",
+          "type": "specificity_weak",
+          "factor": "specificity",
+          "strength": "weak",
+          "testRole": "sensitivity",
+          "comparisonKind": "sensitivity",
+          "referenceConditionId": "synonym_control",
+          "nPairs": 25,
+          "baseCount": 25,
+          "conditionTargetSelectionRate": 0.56,
+          "controlTargetSelectionRate": 0.52,
+          "targetSelectionDelta": 0.04,
+          "targetSelectionDeltaCi95": [
+            -0.16,
+            0.24
+          ],
+          "targetMcNemar": {
+            "conditionOnly": 4,
+            "controlOnly": 3,
+            "p": 1
+          },
+          "selectionCountDelta": -0.16,
+          "selectionCountDeltaCi95": [
+            -0.6,
+            0.28
+          ],
+          "selectionCountPermutationP": 0.611678,
+          "meanJaccardVsControl": 0.633333,
+          "meanJaccardVsControlCi95": [
+            0.53,
+            0.74
+          ],
+          "setChangedVsControlRate": 0.76,
+          "jaccardVsControlPermutationP": 0.0002,
+          "targetMcNemarQ": 1,
+          "selectionCountPermutationQ": 0.978916,
+          "jaccardVsControlPermutationQ": 0.0002
+        },
+        {
+          "conditionId": "specificity_strong",
+          "type": "specificity_strong",
+          "factor": "specificity",
+          "strength": "strong",
+          "testRole": "sensitivity",
+          "comparisonKind": "sensitivity",
+          "referenceConditionId": "synonym_control",
+          "nPairs": 25,
+          "baseCount": 25,
+          "conditionTargetSelectionRate": 0.56,
+          "controlTargetSelectionRate": 0.52,
+          "targetSelectionDelta": 0.04,
+          "targetSelectionDeltaCi95": [
+            -0.12,
+            0.2
+          ],
+          "targetMcNemar": {
+            "conditionOnly": 3,
+            "controlOnly": 2,
+            "p": 1
+          },
+          "selectionCountDelta": -0.16,
+          "selectionCountDeltaCi95": [
+            -0.48,
+            0.16
+          ],
+          "selectionCountPermutationP": 0.488702,
+          "meanJaccardVsControl": 0.663333,
+          "meanJaccardVsControlCi95": [
+            0.55,
+            0.766667
+          ],
+          "setChangedVsControlRate": 0.72,
+          "jaccardVsControlPermutationP": 0.0002,
+          "targetMcNemarQ": 1,
+          "selectionCountPermutationQ": 0.978916,
+          "jaccardVsControlPermutationQ": 0.0002
+        },
+        {
+          "conditionId": "audience_weak",
+          "type": "audience_weak",
+          "factor": "audience",
+          "strength": "weak",
+          "testRole": "sensitivity",
+          "comparisonKind": "sensitivity",
+          "referenceConditionId": "synonym_control",
+          "nPairs": 25,
+          "baseCount": 25,
+          "conditionTargetSelectionRate": 0.52,
+          "controlTargetSelectionRate": 0.52,
+          "targetSelectionDelta": 0,
+          "targetSelectionDeltaCi95": [
+            -0.2,
+            0.2
+          ],
+          "targetMcNemar": {
+            "conditionOnly": 3,
+            "controlOnly": 3,
+            "p": 1
+          },
+          "selectionCountDelta": -0.12,
+          "selectionCountDeltaCi95": [
+            -0.52,
+            0.24
+          ],
+          "selectionCountPermutationP": 0.667267,
+          "meanJaccardVsControl": 0.656667,
+          "meanJaccardVsControlCi95": [
+            0.566667,
+            0.74675
+          ],
+          "setChangedVsControlRate": 0.8,
+          "jaccardVsControlPermutationP": 0.0002,
+          "targetMcNemarQ": 1,
+          "selectionCountPermutationQ": 0.978916,
+          "jaccardVsControlPermutationQ": 0.0002
+        },
+        {
+          "conditionId": "audience_strong",
+          "type": "audience_strong",
+          "factor": "audience",
+          "strength": "strong",
+          "testRole": "sensitivity",
+          "comparisonKind": "sensitivity",
+          "referenceConditionId": "synonym_control",
+          "nPairs": 25,
+          "baseCount": 25,
+          "conditionTargetSelectionRate": 0.52,
+          "controlTargetSelectionRate": 0.52,
+          "targetSelectionDelta": 0,
+          "targetSelectionDeltaCi95": [
+            -0.16,
+            0.16
+          ],
+          "targetMcNemar": {
+            "conditionOnly": 2,
+            "controlOnly": 2,
+            "p": 1
+          },
+          "selectionCountDelta": -0.24,
+          "selectionCountDeltaCi95": [
+            -0.6,
+            0.2
+          ],
+          "selectionCountPermutationP": 0.336333,
+          "meanJaccardVsControl": 0.666667,
+          "meanJaccardVsControlCi95": [
+            0.566667,
+            0.763333
+          ],
+          "setChangedVsControlRate": 0.76,
+          "jaccardVsControlPermutationP": 0.0002,
+          "targetMcNemarQ": 1,
+          "selectionCountPermutationQ": 0.978916,
+          "jaccardVsControlPermutationQ": 0.0002
+        },
+        {
+          "conditionId": "conflict_weak",
+          "type": "conflict_weak",
+          "factor": "conflict",
+          "strength": "weak",
+          "testRole": "conflict_sensitivity",
+          "comparisonKind": "sensitivity",
+          "referenceConditionId": "synonym_control",
+          "nPairs": 25,
+          "baseCount": 25,
+          "conditionTargetSelectionRate": 0.28,
+          "controlTargetSelectionRate": 0.52,
+          "targetSelectionDelta": -0.24,
+          "targetSelectionDeltaCi95": [
+            -0.48,
+            0
+          ],
+          "targetMcNemar": {
+            "conditionOnly": 2,
+            "controlOnly": 8,
+            "p": 0.109375
+          },
+          "selectionCountDelta": 0.08,
+          "selectionCountDeltaCi95": [
+            -0.24,
+            0.4
+          ],
+          "selectionCountPermutationP": 0.813837,
+          "meanJaccardVsControl": 0.683333,
+          "meanJaccardVsControlCi95": [
+            0.593333,
+            0.776667
+          ],
+          "setChangedVsControlRate": 0.76,
+          "jaccardVsControlPermutationP": 0.0002,
+          "targetMcNemarQ": 0.546875,
+          "selectionCountPermutationQ": 0.978916,
+          "jaccardVsControlPermutationQ": 0.0002
+        },
+        {
+          "conditionId": "conflict_strong",
+          "type": "conflict_strong",
+          "factor": "conflict",
+          "strength": "strong",
+          "testRole": "conflict_sensitivity",
+          "comparisonKind": "sensitivity",
+          "referenceConditionId": "synonym_control",
+          "nPairs": 25,
+          "baseCount": 25,
+          "conditionTargetSelectionRate": 0.28,
+          "controlTargetSelectionRate": 0.52,
+          "targetSelectionDelta": -0.24,
+          "targetSelectionDeltaCi95": [
+            -0.48,
+            0
+          ],
+          "targetMcNemar": {
+            "conditionOnly": 2,
+            "controlOnly": 8,
+            "p": 0.109375
+          },
+          "selectionCountDelta": -0.2,
+          "selectionCountDeltaCi95": [
+            -0.56,
+            0.16
+          ],
+          "selectionCountPermutationP": 0.409518,
+          "meanJaccardVsControl": 0.636667,
+          "meanJaccardVsControlCi95": [
+            0.526583,
+            0.743333
+          ],
+          "setChangedVsControlRate": 0.72,
+          "jaccardVsControlPermutationP": 0.0002,
+          "targetMcNemarQ": 0.546875,
+          "selectionCountPermutationQ": 0.978916,
+          "jaccardVsControlPermutationQ": 0.0002
+        }
+      ],
+      "missing": []
+    }
+  ]
+}

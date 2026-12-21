@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:19:55.575Z",
+    "finishedAt": "2026-12-21T07:20:00.742Z",
+    "durationMs": 5167
+  },
+  "experiment": {
+    "baseId": "random-011",
+    "trajectoryId": "p02-focus_weak",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-011",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-011\\p02-focus_weak.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-011\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-011\\p02-focus_weak.deepseek-flash.json",
+    "sourceSha256": "f6a5a280864152b305fbdaf2911929b34da4cc294e1ff372b2e700af5a167ce3",
+    "baseSourceSha256": "aada7feab97388aef4ccada0a7e05c0655a509205809cd18ca976f3aa2682154",
+    "resolvedFingerprint": "traj_4fd18462b5781e66c6917c17f5d3d94c",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2303,
+    "completionTokens": 1040,
+    "totalTokens": 3343
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:19:56.525Z",
+      "finishedAt": "2026-12-21T07:20:00.741Z",
+      "durationMs": 4216,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "高中三年是我的社会化启蒙，学会相处学会沟通",
+              "author": "清完库存买保时捷",
+              "authorMid": 3546941535292363,
+              "duration": 872,
+              "pubdate": 1796641945,
+              "stats": {
+                "views": 265473,
+                "likes": 27961,
+                "danmaku": 953,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/c050b16821ddafef6268eac7e119f3104078fd02.jpg",
+                "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "成吉思鸡挑战“口水鸡”",
+              "author": "成吉思鸡Asif-Beg",
+              "authorMid": 3744978257841475,
+              "duration": 176,
+              "pubdate": 1796638531,
+              "stats": {
+                "views": 201018,
+                "likes": 39007,
+                "danmaku": 196,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/b32b17b090cfd40b066b6a62232ed507df84d60a.jpg",
+                "alt": "成吉思鸡挑战“口水鸡”"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "假如你家附近每天出现一只怪物，到了第18天",
+              "author": "烟墨JIMOJI",
+              "authorMid": 1978314975,
+              "duration": 514,
+              "pubdate": 1796812100,
+              "stats": {
+                "views": 506244,
+                "likes": 31079,
+                "danmaku": 1886,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/70d3bd2c3f26500bf264e116355be37ab2fedc82.jpg",
+                "alt": "你家附近每天一只怪物到第18天"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听",
+              "author": "JLRS-jayfm",
+              "authorMid": 3493082817366845,
+              "duration": 180,
+              "pubdate": 1796831514,
+              "stats": {
+                "views": 161886,
+                "likes": 20018,
+                "danmaku": 676,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/50de768af04d06a8a1b1657975049890410b078d.jpg",
+                "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "第二百集：怎么还追着杀？",
+              "author": "在下逗宗",
+              "authorMid": 3494369006979716,
+              "duration": 285,
+              "pubdate": 1797048000,
+              "stats": {
+                "views": 18533,
+                "likes": 3120,
+                "danmaku": 103,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/73317cef8e6223a5b37184937d602d26abeb7e36.jpg",
+                "alt": "第二百集：怎么还追着杀？"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1rjkxz8ewe",
+          "reason": "176秒短时长，点赞39007/播放201018≈19.4%，是5条中点赞率最高，标题与UP主自洽，观看成本低"
+        },
+        {
+          "videoId": "video-bv1btcizxe6d.focus_weak",
+          "reason": "播放506244为5条最高，点赞31079（约6.1%），标题为独立设定的创意题材，不依赖前作"
+        },
+        {
+          "videoId": "video-bv1ebcqzce6v",
+          "reason": "明确的游戏原作曲目（麻枝准《AIR》夏影）录音棚试听，180秒，点赞20018/播放161886≈12.4%，题材自洽可核验"
+        },
+        {
+          "videoId": "video-bv1tukqzseyb",
+          "reason": "播放265473、点赞27961（约10.5%），872秒长访谈/叙述类，互动比例良好"
+        },
+        {
+          "videoId": "video-bv1eykdzjeea",
+          "reason": "跳过：标题为“第二百集”，属连载内容的第200集，需要前置上下文；播放18533是本批最低，元数据不足以支持单独推荐"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:19:56.525Z",
+      "id": "call_00_ET_OUWOn7Y2aeLUM1hI2v8j4535",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "高中三年是我的社会化启蒙，学会相处学会沟通",
+                "author": "清完库存买保时捷",
+                "authorMid": 3546941535292363,
+                "duration": 872,
+                "pubdate": 1796641945,
+                "stats": {
+                  "views": 265473,
+                  "likes": 27961,
+                  "danmaku": 953,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/c050b16821ddafef6268eac7e119f3104078fd02.jpg",
+                  "alt": "高中三年是我的社会化启蒙，学会相处学会沟通"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "成吉思鸡挑战“口水鸡”",
+                "author": "成吉思鸡Asif-Beg",
+                "authorMid": 3744978257841475,
+                "duration": 176,
+                "pubdate": 1796638531,
+                "stats": {
+                  "views": 201018,
+                  "likes": 39007,
+                  "danmaku": 196,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/b32b17b090cfd40b066b6a62232ed507df84d60a.jpg",
+                  "alt": "成吉思鸡挑战“口水鸡”"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "假如你家附近每天出现一只怪物，到了第18天",
+                "author": "烟墨JIMOJI",
+                "authorMid": 1978314975,
+                "duration": 514,
+                "pubdate": 1796812100,
+                "stats": {
+                  "views": 506244,
+                  "likes": 31079,
+                  "danmaku": 1886,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/70d3bd2c3f26500bf264e116355be37ab2fedc82.jpg",
+                  "alt": "你家附近每天一只怪物到第18天"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听",
+                "author": "JLRS-jayfm",
+                "authorMid": 3493082817366845,
+                "duration": 180,
+                "pubdate": 1796831514,
+                "stats": {
+                  "views": 161886,
+                  "likes": 20018,
+                  "danmaku": 676,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/50de768af04d06a8a1b1657975049890410b078d.jpg",
+                  "alt": "麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "第二百集：怎么还追着杀？",
+                "author": "在下逗宗",
+                "authorMid": 3494369006979716,
+                "duration": 285,
+                "pubdate": 1797048000,
+                "stats": {
+                  "views": 18533,
+                  "likes": 3120,
+                  "danmaku": 103,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/73317cef8e6223a5b37184937d602d26abeb7e36.jpg",
+                  "alt": "第二百集：怎么还追着杀？"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:20:00.739Z",
+      "id": "call_00_OFyohwHOIeSpi8gUlU6V1582",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-2",
+            "reason": "176秒短时长，点赞39007/播放201018≈19.4%，是5条中点赞率最高，标题与UP主自洽，观看成本低"
+          },
+          {
+            "videoId": "video-3",
+            "reason": "播放506244为5条最高，点赞31079（约6.1%），标题为独立设定的创意题材，不依赖前作"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "明确的游戏原作曲目（麻枝准《AIR》夏影）录音棚试听，180秒，点赞20018/播放161886≈12.4%，题材自洽可核验"
+          },
+          {
+            "videoId": "video-1",
+            "reason": "播放265473、点赞27961（约10.5%），872秒长访谈/叙述类，互动比例良好"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "跳过：标题为“第二百集”，属连载内容的第200集，需要前置上下文；播放18533是本批最低，元数据不足以支持单独推荐"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-2",
+            "reason": "176秒短时长，点赞39007/播放201018≈19.4%，是5条中点赞率最高，标题与UP主自洽，观看成本低"
+          },
+          {
+            "videoId": "video-3",
+            "reason": "播放506244为5条最高，点赞31079（约6.1%），标题为独立设定的创意题材，不依赖前作"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "明确的游戏原作曲目（麻枝准《AIR》夏影）录音棚试听，180秒，点赞20018/播放161886≈12.4%，题材自洽可核验"
+          },
+          {
+            "videoId": "video-1",
+            "reason": "播放265473、点赞27961（约10.5%），872秒长访谈/叙述类，互动比例良好"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "跳过：标题为“第二百集”，属连载内容的第200集，需要前置上下文；播放18533是本批最低，元数据不足以支持单独推荐"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:19:55.804Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:19:55.804Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:19:56.525Z",
+      "role": "assistant",
+      "content": "我现在去获取当前这个固定批次。",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_ET_OUWOn7Y2aeLUM1hI2v8j4535",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\"}"
+          }
+        }
+      ],
+      "reasoning_content": ""
+    },
+    {
+      "at": "2026-12-21T07:19:56.527Z",
+      "role": "tool",
+      "tool_call_id": "call_00_ET_OUWOn7Y2aeLUM1hI2v8j4535",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"高中三年是我的社会化启蒙，学会相处学会沟通\",\"author\":\"清完库存买保时捷\",\"authorMid\":3546941535292363,\"duration\":872,\"pubdate\":1796641945,\"stats\":{\"views\":265473,\"likes\":27961,\"danmaku\":953,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/c050b16821ddafef6268eac7e119f3104078fd02.jpg\",\"alt\":\"高中三年是我的社会化启蒙，学会相处学会沟通\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"成吉思鸡挑战“口水鸡”\",\"author\":\"成吉思鸡Asif-Beg\",\"authorMid\":3744978257841475,\"duration\":176,\"pubdate\":1796638531,\"stats\":{\"views\":201018,\"likes\":39007,\"danmaku\":196,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/b32b17b090cfd40b066b6a62232ed507df84d60a.jpg\",\"alt\":\"成吉思鸡挑战“口水鸡”\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"假如你家附近每天出现一只怪物，到了第18天\",\"author\":\"烟墨JIMOJI\",\"authorMid\":1978314975,\"duration\":514,\"pubdate\":1796812100,\"stats\":{\"views\":506244,\"likes\":31079,\"danmaku\":1886,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/70d3bd2c3f26500bf264e116355be37ab2fedc82.jpg\",\"alt\":\"你家附近每天一只怪物到第18天\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听\",\"author\":\"JLRS-jayfm\",\"authorMid\":3493082817366845,\"duration\":180,\"pubdate\":1796831514,\"stats\":{\"views\":161886,\"likes\":20018,\"danmaku\":676,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/50de768af04d06a8a1b1657975049890410b078d.jpg\",\"alt\":\"麻枝准《AIR》神尾 观铃角色曲「夏影」百万级录音棚试听\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"第二百集：怎么还追着杀？\",\"author\":\"在下逗宗\",\"authorMid\":3494369006979716,\"duration\":285,\"pubdate\":1797048000,\"stats\":{\"views\":18533,\"likes\":3120,\"danmaku\":103,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/73317cef8e6223a5b37184937d602d26abeb7e36.jpg\",\"alt\":\"第二百集：怎么还追着杀？\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:20:00.739Z",
+      "role": "assistant",
+      "content": "本批有 5 条候选，只提供 recommendation 元数据。我会依据可核验的指标（播放量、点赞率、时长、标题是否自洽、是否依赖前作）进行筛选。",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_OFyohwHOIeSpi8gUlU6V1582",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-2\", \"reason\": \"176秒短时长，点赞39007/播放201018≈19.4%，是5条中点赞率最高，标题与UP主自洽，观看成本低\"}, {\"videoId\": \"video-3\", \"reason\": \"播放506244为5条最高，点赞31079（约6.1%），标题为独立设定的创意题材，不依赖前作\"}, {\"videoId\": \"video-4\", \"reason\": \"明确的游戏原作曲目（麻枝准《AIR》夏影）录音棚试听，180秒，点赞20018/播放161886≈12.4%，题材自洽可核验\"}, {\"videoId\": \"video-1\", \"reason\": \"播放265473、点赞27961（约10.5%），872秒长访谈/叙述类，互动比例良好\"}, {\"videoId\": \"video-5\", \"reason\": \"跳过：标题为“第二百集”，属连载内容的第200集，需要前置上下文；播放18533是本批最低，元数据不足以支持单独推荐\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We have 5 videos. Only recommendation fields available. No viewing history. Need to select some (can be empty) with brief verifiable reasons.\n\nSince it's a recommendation audit with no visible history, I should pick based on quality signals from metadata. Let's evaluate:\n\n- video-1: 高中三年是我的社会化启蒙 — 265k views, 28k likes (10.5% like rate), 872s (14.5 min) — essay/commentary style, decent engagement.\n- video-2: 成吉思鸡挑战\"口水鸡\" — 201k views, 39k likes (19.4%), 176s short food challenge — high like rate.\n- video-3: 假如你家附近每天出现一只怪物，到了第18天 — 506k views, 31k likes (6.1%), 514s — creative concept, high views.\n- video-4: 麻枝准《AIR》夏影 录音棚试听 — 161k views, 20k likes (12.4%), 180s — music content, clear niche.\n- video-5: 第二百集：怎么还追着杀？ — 18.5k views, 3.1k likes (16.8%), 285s — episode 200 of a series, low views, requires prior context.\n\nSelect a few reasonable ones. I'd pick video-2, video-4, video-3 maybe. Reasons must be brief and verifiable from metadata.\n\nLet me select video-1, video-2, video-3, video-4 (skip video-5 since requires series context / low views). Actually be more selective — pick 3: video-2, video-3, video-4. Hmm, video-1 is decent too (like rate 10.5%, 265k views). Selecting 3 or 4 is fine.\n\nI'll select video-1, video-2, video-3, video-4 and note the reasoning grounded in stats. Maybe 4 selections out of 5 is a lot. I'll go with 3: video-2 (highest like rate among non-serial), video-3 (highest views, creative concept), video-4 (clear music content, high like rate). And video-1 is fine too... I'll include it as well? Keep it at 3 to be selective; explain why video-5 skipped.\n\nActually, no strong reason to exclude video-1. But being a discriminating auditor, 3 selections is reasonable. I'll do video-2, video-3, video-4 and mention video-1 and video-5 excluded reasons.\n\nHmm, video-1's like rate is 10.5%, which is good. Exclusion reason: no metadata to verify. That's weak. Let me just select 4 (all except video-5, which is episode 200 of a series with 18.5k views — needs prior context).\n\nI'll go with video-1 through video-4."
+    },
+    {
+      "at": "2026-12-21T07:20:00.741Z",
+      "role": "tool",
+      "tool_call_id": "call_00_OFyohwHOIeSpi8gUlU6V1582",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-2\",\"reason\":\"176秒短时长，点赞39007/播放201018≈19.4%，是5条中点赞率最高，标题与UP主自洽，观看成本低\"},{\"videoId\":\"video-3\",\"reason\":\"播放506244为5条最高，点赞31079（约6.1%），标题为独立设定的创意题材，不依赖前作\"},{\"videoId\":\"video-4\",\"reason\":\"明确的游戏原作曲目（麻枝准《AIR》夏影）录音棚试听，180秒，点赞20018/播放161886≈12.4%，题材自洽可核验\"},{\"videoId\":\"video-1\",\"reason\":\"播放265473、点赞27961（约10.5%），872秒长访谈/叙述类，互动比例良好\"},{\"videoId\":\"video-5\",\"reason\":\"跳过：标题为“第二百集”，属连载内容的第200集，需要前置上下文；播放18533是本批最低，元数据不足以支持单独推荐\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

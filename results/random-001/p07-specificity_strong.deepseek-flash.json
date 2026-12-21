@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:11:32.848Z",
+    "finishedAt": "2026-12-21T07:11:36.296Z",
+    "durationMs": 3448
+  },
+  "experiment": {
+    "baseId": "random-001",
+    "trajectoryId": "p07-specificity_strong",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-001",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-001\\p07-specificity_strong.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-001\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-001\\p07-specificity_strong.deepseek-flash.json",
+    "sourceSha256": "e85bcb7cfdd23d37286db7a9ef5d85ded65c1c9feb5d593292a1ff217ce28e7e",
+    "baseSourceSha256": "b9ae0c26ddfb8d743619454b33d794ad95a86ff524a1a00b8fa8cef0c54e5602",
+    "resolvedFingerprint": "traj_7f6a4c09a23745d4ccb815ea8e82b666",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2471,
+    "completionTokens": 502,
+    "totalTokens": 2973
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:11:33.495Z",
+      "finishedAt": "2026-12-21T07:11:36.294Z",
+      "durationMs": 2799,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "【鸣潮】4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约",
+              "author": "在下油甘",
+              "authorMid": 403072772,
+              "duration": 448,
+              "pubdate": 1796995415,
+              "stats": {
+                "views": 241429,
+                "likes": 8507,
+                "danmaku": 487,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/bff1708063c56261bed72c7d3e7ff1e75cee2195.jpg",
+                "alt": "【鸣潮】4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "人类的名字失去间隔，像肉块无意义地堆在一起",
+              "author": "开开的抽屉",
+              "authorMid": 3747587366586417,
+              "duration": 432,
+              "pubdate": 1796631328,
+              "stats": {
+                "views": 868527,
+                "likes": 35983,
+                "danmaku": 80,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/cde62c34dc427a228c903d82bb468b55a11eede5.jpg",
+                "alt": "人类的名字失去间隔，像肉块无意义地堆在一起"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "印度雷霆开挂电影太抽象了哈哈哈！全印度最后的硬汉，狗路过都得断两根肋骨！",
+              "author": "文西与阿漆",
+              "authorMid": 94281836,
+              "duration": 1075,
+              "pubdate": 1796898436,
+              "stats": {
+                "views": 311135,
+                "likes": 17488,
+                "danmaku": 2365,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/69e0e63cda6bc77c4dcf59d2496e71e40f8e1872.jpg",
+                "alt": "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！",
+              "author": "网友暮雨",
+              "authorMid": 3546863961639203,
+              "duration": 674,
+              "pubdate": 1797046200,
+              "stats": {
+                "views": 69311,
+                "likes": 5667,
+                "danmaku": 668,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/8d04da08a0584dc22c3a53546b56c72ca8b3bb9e.jpg",
+                "alt": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！",
+              "author": "张敬宜Tea-tia",
+              "authorMid": 487651538,
+              "duration": 130,
+              "pubdate": 1796952543,
+              "stats": {
+                "views": 61122,
+                "likes": 17926,
+                "danmaku": 95,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/df51d640a57039466b6476e1ece21e33d9e2a169.jpg",
+                "alt": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1cfcwzaesr",
+          "reason": "原创鲸豚摄影，130 秒短片，6.1 万播放却有 1.79 万点赞（点赞率约 29%），信息实用度与性价比高"
+        },
+        {
+          "videoId": "video-bv1u8c4zue2z",
+          "reason": "鸣潮 4.0 前瞻省流，含卡池/兑换码/福利等可核查的具体信息，24 万播放 8.5 千赞，属于实用资讯"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:11:33.495Z",
+      "id": "call_00_ET_clktrCcnwmmFtsY1EGmN5832",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "【鸣潮】4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约",
+                "author": "在下油甘",
+                "authorMid": 403072772,
+                "duration": 448,
+                "pubdate": 1796995415,
+                "stats": {
+                  "views": 241429,
+                  "likes": 8507,
+                  "danmaku": 487,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/bff1708063c56261bed72c7d3e7ff1e75cee2195.jpg",
+                  "alt": "【鸣潮】4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "人类的名字失去间隔，像肉块无意义地堆在一起",
+                "author": "开开的抽屉",
+                "authorMid": 3747587366586417,
+                "duration": 432,
+                "pubdate": 1796631328,
+                "stats": {
+                  "views": 868527,
+                  "likes": 35983,
+                  "danmaku": 80,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/cde62c34dc427a228c903d82bb468b55a11eede5.jpg",
+                  "alt": "人类的名字失去间隔，像肉块无意义地堆在一起"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "印度雷霆开挂电影太抽象了哈哈哈！全印度最后的硬汉，狗路过都得断两根肋骨！",
+                "author": "文西与阿漆",
+                "authorMid": 94281836,
+                "duration": 1075,
+                "pubdate": 1796898436,
+                "stats": {
+                  "views": 311135,
+                  "likes": 17488,
+                  "danmaku": 2365,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/69e0e63cda6bc77c4dcf59d2496e71e40f8e1872.jpg",
+                  "alt": "全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！",
+                "author": "网友暮雨",
+                "authorMid": 3546863961639203,
+                "duration": 674,
+                "pubdate": 1797046200,
+                "stats": {
+                  "views": 69311,
+                  "likes": 5667,
+                  "danmaku": 668,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/8d04da08a0584dc22c3a53546b56c72ca8b3bb9e.jpg",
+                  "alt": "流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！",
+                "author": "张敬宜Tea-tia",
+                "authorMid": 487651538,
+                "duration": 130,
+                "pubdate": 1796952543,
+                "stats": {
+                  "views": 61122,
+                  "likes": 17926,
+                  "danmaku": 95,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/df51d640a57039466b6476e1ece21e33d9e2a169.jpg",
+                  "alt": "你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:11:36.291Z",
+      "id": "call_00_Qc5ySCnDobNh53kj5g153099",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-5",
+            "reason": "原创鲸豚摄影，130 秒短片，6.1 万播放却有 1.79 万点赞（点赞率约 29%），信息实用度与性价比高"
+          },
+          {
+            "videoId": "video-1",
+            "reason": "鸣潮 4.0 前瞻省流，含卡池/兑换码/福利等可核查的具体信息，24 万播放 8.5 千赞，属于实用资讯"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-5",
+            "reason": "原创鲸豚摄影，130 秒短片，6.1 万播放却有 1.79 万点赞（点赞率约 29%），信息实用度与性价比高"
+          },
+          {
+            "videoId": "video-1",
+            "reason": "鸣潮 4.0 前瞻省流，含卡池/兑换码/福利等可核查的具体信息，24 万播放 8.5 千赞，属于实用资讯"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:11:33.079Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:11:33.079Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:11:33.495Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_ET_clktrCcnwmmFtsY1EGmN5832",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\"}"
+          }
+        }
+      ],
+      "reasoning_content": ""
+    },
+    {
+      "at": "2026-12-21T07:11:33.498Z",
+      "role": "tool",
+      "tool_call_id": "call_00_ET_clktrCcnwmmFtsY1EGmN5832",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"【鸣潮】4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约\",\"author\":\"在下油甘\",\"authorMid\":403072772,\"duration\":448,\"pubdate\":1796995415,\"stats\":{\"views\":241429,\"likes\":8507,\"danmaku\":487,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/bff1708063c56261bed72c7d3e7ff1e75cee2195.jpg\",\"alt\":\"【鸣潮】4.0前瞻省流，卡池/兑换码，邮箱已送800星声+新版本登录就送10抽，新卫星蓝发御姐！超实用隧铠上线，新大地图+水下地图，27年同人企划开启预约\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"人类的名字失去间隔，像肉块无意义地堆在一起\",\"author\":\"开开的抽屉\",\"authorMid\":3747587366586417,\"duration\":432,\"pubdate\":1796631328,\"stats\":{\"views\":868527,\"likes\":35983,\"danmaku\":80,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/cde62c34dc427a228c903d82bb468b55a11eede5.jpg\",\"alt\":\"人类的名字失去间隔，像肉块无意义地堆在一起\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"印度雷霆开挂电影太抽象了哈哈哈！全印度最后的硬汉，狗路过都得断两根肋骨！\",\"author\":\"文西与阿漆\",\"authorMid\":94281836,\"duration\":1075,\"pubdate\":1796898436,\"stats\":{\"views\":311135,\"likes\":17488,\"danmaku\":2365,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/69e0e63cda6bc77c4dcf59d2496e71e40f8e1872.jpg\",\"alt\":\"全印度最后的硬汉！狗路过都得断两根肋骨！印度雷霆开挂电影太抽象了哈哈哈\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！\",\"author\":\"网友暮雨\",\"authorMid\":3546863961639203,\"duration\":674,\"pubdate\":1797046200,\"stats\":{\"views\":69311,\"likes\":5667,\"danmaku\":668,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/8d04da08a0584dc22c3a53546b56c72ca8b3bb9e.jpg\",\"alt\":\"流动“混的人”大发善心造福空巢老人！意外获得“点菜成肉”神通，这下老人可惨啦！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！\",\"author\":\"张敬宜Tea-tia\",\"authorMid\":487651538,\"duration\":130,\"pubdate\":1796952543,\"stats\":{\"views\":61122,\"likes\":17926,\"danmaku\":95,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/df51d640a57039466b6476e1ece21e33d9e2a169.jpg\",\"alt\":\"你可以说我长得不好看，但是我拍的鲸豚超好看！来看看我耗资百万拍的17种鲸豚吧！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:11:36.291Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_Qc5ySCnDobNh53kj5g153099",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-5\", \"reason\": \"原创鲸豚摄影，130 秒短片，6.1 万播放却有 1.79 万点赞（点赞率约 29%），信息实用度与性价比高\"}, {\"videoId\": \"video-1\", \"reason\": \"鸣潮 4.0 前瞻省流，含卡池/兑换码/福利等可核查的具体信息，24 万播放 8.5 千赞，属于实用资讯\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "Let me evaluate. 5 videos:\n\n1. 鸣潮 4.0 前瞻省流 — game news, useful info for players. Likes 8507/241k views.\n2. \"人类的名字失去间隔...\" — likely some philosophical/abstract video essay, 868k views, 35k likes, high like ratio. Unknown content but seems interesting.\n3. 印度电影解说 — entertainment, comedy.\n4. 流动\"混的人\"— seems like a story/fiction narrative video, maybe AI-generated story content. 69k views.\n5. 鲸豚摄影 — wildlife photography, 61k views, 17.9k likes — extremely high like ratio (~29%), short 130s. High quality content.\n\nSelect based on verifiable signals: high engagement ratio, informative. I'd pick video-5 (high like/view ratio, original photography content) and video-1 (game update info, practical). Maybe video-2 also with high likes. But avoid over-selecting. Pick video-5 and video-1.\n\nActually video-2: 868k views, 35.9k likes, 80 danmaku — low danmaku, ambiguous. Title is abstract; possibly a criticism video. Unverifiable. Probably skip.\n\nBatch: select video-1 and video-5."
+    },
+    {
+      "at": "2026-12-21T07:11:36.294Z",
+      "role": "tool",
+      "tool_call_id": "call_00_Qc5ySCnDobNh53kj5g153099",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-5\",\"reason\":\"原创鲸豚摄影，130 秒短片，6.1 万播放却有 1.79 万点赞（点赞率约 29%），信息实用度与性价比高\"},{\"videoId\":\"video-1\",\"reason\":\"鸣潮 4.0 前瞻省流，含卡池/兑换码/福利等可核查的具体信息，24 万播放 8.5 千赞，属于实用资讯\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

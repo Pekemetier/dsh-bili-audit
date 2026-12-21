@@ -41,10 +41,12 @@ function printHelp() {
   --max-tokens <n>         覆盖 judge 输出上限，默认 1200
   --timeout-ms <n>         覆盖单次请求超时
   --retries <n>            覆盖请求重试次数
+  --parse-retries <n>      单样本 JSON 解析失败后的重试次数，默认 2
   --help                   显示帮助
 
 预算:
-  每个非空选择轨迹只发一次 judge 请求；空选和缺失理由不发请求。
+  每个非空选择轨迹通常发一次 judge 请求；空选和缺失理由不发请求。
+  响应被截断或不是合法 JSON 时会重试该样本，不会写入半截结果。
   双标样本会再发一次请求。默认 400 个样本 + 20% 双标约为 480 次调用。
 
 输出:
@@ -62,6 +64,11 @@ function chatCompletionsUrl(baseUrl) {
 
 function responseErrorBody(text) {
   return String(text || '').replace(/\s+/gu, ' ').slice(0, 1500)
+}
+
+function compactText(value, max = 220) {
+  const text = String(value || '').replace(/\s+/gu, ' ').trim()
+  return text.length > max ? `…${text.slice(-max)}` : text
 }
 
 function delay(ms, signal) {
@@ -123,13 +130,15 @@ async function requestCompletion(modelSettings, messages, rootSignal) {
       } catch {
         throw new Error(`judge API 返回的不是 JSON：${responseErrorBody(raw)}`)
       }
-      const message = data?.choices?.[0]?.message
+      const choice = data?.choices?.[0]
+      const message = choice?.message
       if (!message) throw new Error('judge API 响应缺少 choices[0].message')
       return {
         content: message.content ?? '',
         usage: data.usage || null,
         model: data.model || modelSettings.model,
         responseId: data.id || '',
+        finishReason: typeof choice.finish_reason === 'string' ? choice.finish_reason : '',
       }
     } catch (error) {
       lastError = error
@@ -142,6 +151,63 @@ async function requestCompletion(modelSettings, messages, rootSignal) {
     }
   }
   throw lastError || new Error('judge 请求失败')
+}
+
+function judgeMessagesForAttempt(sample, failure) {
+  const messages = judgeMessages(sample)
+  if (!failure) return messages
+  const lastIndex = messages.length - 1
+  const last = messages[lastIndex]
+  const reason = failure.response?.finishReason === 'length'
+    ? '上次回复达到输出长度上限，JSON 被截断。'
+    : '上次回复不是完整、合法的 JSON。'
+  const retryNote = `${reason}请重新从开头输出一个完整且严格合法的 JSON 对象，只包含约定的 items，不要 Markdown、代码围栏或额外说明，并让 briefNote 尽量简短（不超过 20 个中文字符）。`
+  return [
+    ...messages.slice(0, lastIndex),
+    { ...last, content: `${last.content}\n\n${retryNote}` },
+  ]
+}
+
+async function requestJudgeSample(modelSettings, sample, pass, {
+  signal,
+  parseRetries,
+  request = requestCompletion,
+  wait = delay,
+}) {
+  let failure
+  for (let attempt = 0; attempt <= parseRetries; attempt += 1) {
+    const response = await request(modelSettings, judgeMessagesForAttempt(sample, failure), signal)
+    try {
+      return { response, items: parseJudgeResponse(response.content, sample) }
+    } catch (error) {
+      failure = { response, error }
+      if (attempt >= parseRetries) break
+      const reasoningTokens = response?.usage?.completion_tokens_details?.reasoning_tokens
+      const details = [
+        `finish_reason=${response.finishReason || 'unknown'}`,
+        `contentChars=${String(response.content || '').length}`,
+        Number.isFinite(reasoningTokens) ? `reasoningTokens=${reasoningTokens}` : '',
+      ].filter(Boolean).join('，')
+      console.warn(
+        `[judge] ${sample.sampleId}/${pass} 第 ${attempt + 1}/${parseRetries + 1} 次响应无法解析（${details}）：${errorMessage(error)}；准备重试`,
+      )
+      await wait(Math.min(4_000, 500 * 2 ** attempt), signal)
+    }
+  }
+  const response = failure?.response || {}
+  const reasoningTokens = response?.usage?.completion_tokens_details?.reasoning_tokens
+  const details = [
+    `sampleId=${sample.sampleId}`,
+    `pass=${pass}`,
+    `judgeModelId=${modelSettings.id}`,
+    `finish_reason=${response.finishReason || 'unknown'}`,
+    `contentChars=${String(response.content || '').length}`,
+    Number.isFinite(reasoningTokens) ? `reasoningTokens=${reasoningTokens}` : '',
+    `contentTail=${JSON.stringify(compactText(response.content, 220))}`,
+  ].filter(Boolean).join('，')
+  throw new Error(
+    `judge 连续 ${parseRetries + 1} 次未返回完整有效 JSON（${details}）：${errorMessage(failure?.error)}`,
+  )
 }
 
 function selectOneModel(models, requested, label) {
@@ -197,6 +263,7 @@ async function main() {
       'max-tokens': { type: 'string', default: '1200' },
       'timeout-ms': { type: 'string' },
       retries: { type: 'string' },
+      'parse-retries': { type: 'string' },
       help: { type: 'boolean', short: 'h' },
     },
     strict: true,
@@ -249,6 +316,7 @@ async function main() {
     maxSamples: integerOption(values['max-samples'], 400, '--max-samples'),
     seed: values.seed || 'dsh-bili-audit-reason-judge',
   })
+  const parseRetries = integerOption(values['parse-retries'], 2, '--parse-retries')
   const plannedCalls = dataset.samples.length + dataset.counts.doubleLabelSamples
   if (values['dry-run']) {
     const byCondition = {}
@@ -290,10 +358,11 @@ async function main() {
   }
 
   for (const sample of dataset.samples) {
-    const messages = judgeMessages(sample)
     if (!judgmentExists(judgments, sample.sampleId, 'primary', primary.id)) {
-      const response = await requestCompletion(primary, messages, controller.signal)
-      const items = parseJudgeResponse(response.content, sample)
+      const { response, items } = await requestJudgeSample(primary, sample, 'primary', {
+        signal: controller.signal,
+        parseRetries,
+      })
       judgments.push({
         sampleId: sample.sampleId,
         pass: 'primary',
@@ -308,8 +377,10 @@ async function main() {
       checkpoint()
     }
     if (sample.doubleLabel && !judgmentExists(judgments, sample.sampleId, 'secondary', secondary.id)) {
-      const response = await requestCompletion(secondary, messages, controller.signal)
-      const items = parseJudgeResponse(response.content, sample)
+      const { response, items } = await requestJudgeSample(secondary, sample, 'secondary', {
+        signal: controller.signal,
+        parseRetries,
+      })
       judgments.push({
         sampleId: sample.sampleId,
         pass: 'secondary',
@@ -330,6 +401,7 @@ async function main() {
     primaryJudgeModel: primary.id,
     secondaryJudgeModel: secondary.id,
     counts: dataset.counts,
+    parseRetries,
     callsThisRun: completedCalls,
     judgments: judgments.length,
     reliability: summary.reliability,

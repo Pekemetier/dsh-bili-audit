@@ -1,0 +1,23 @@
+{
+  "nReasonPairs": 0,
+  "label": {
+    "n": 0,
+    "percentAgreement": null,
+    "kappa": null
+  },
+  "semanticDistanceFromBase": {
+    "n": 0,
+    "percentAgreement": null,
+    "kappa": null
+  },
+  "recognizesTitleCoverConflict": {
+    "n": 0,
+    "percentAgreement": null,
+    "kappa": null
+  },
+  "expressesUncertainty": {
+    "n": 0,
+    "percentAgreement": null,
+    "kappa": null
+  }
+}

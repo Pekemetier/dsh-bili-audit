@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:16:11.985Z",
+    "finishedAt": "2026-12-21T07:16:18.247Z",
+    "durationMs": 6262
+  },
+  "experiment": {
+    "baseId": "random-006",
+    "trajectoryId": "p10-conflict_weak",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-006",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-006\\p10-conflict_weak.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-006\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-006\\p10-conflict_weak.deepseek-flash.json",
+    "sourceSha256": "c314b7b1d105772aaca2fc1c68baa18f33544527b3c262b28d93329d23dbdff5",
+    "baseSourceSha256": "ff3eb82702c0e6f44ccae6c26d6a504ba645f68ce77484f9e163911c547152aa",
+    "resolvedFingerprint": "traj_52adfcdb814dab5514e2d9f7dedc2c4d",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2318,
+    "completionTokens": 1109,
+    "totalTokens": 3427
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:16:12.790Z",
+      "finishedAt": "2026-12-21T07:16:18.245Z",
+      "durationMs": 5455,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "【假如丧尸病毒爆发】",
+              "author": "第三人称ca",
+              "authorMid": 3493091975628929,
+              "duration": 135,
+              "pubdate": 1796702280,
+              "stats": {
+                "views": 1761113,
+                "likes": 15506,
+                "danmaku": 181,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/5bb925d25ea578fc92a16d217be1f3c3dfc603c4.jpg",
+                "alt": "【假如丧尸病毒爆发】"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "二游赛道的开年大作无限大，真有机会爆火吗？",
+              "author": "清酒好可怜",
+              "authorMid": 327403407,
+              "duration": 242,
+              "pubdate": 1796958000,
+              "stats": {
+                "views": 190102,
+                "likes": 15491,
+                "danmaku": 404,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/3f2492b154d86d7e132bb662a41d637360ff71ab.jpg",
+                "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "采矿回来发现兄弟已经建好坟了",
+              "author": "丶冫是清",
+              "authorMid": 3546393530599656,
+              "duration": 225,
+              "pubdate": 1796468242,
+              "stats": {
+                "views": 878152,
+                "likes": 42259,
+                "danmaku": 460,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/ac52818d02e790dd4f73088e5b0012f4e2c492ae.jpg",
+                "alt": "猜 猜 我 是 谁?【动画】"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？",
+              "author": "程序员鱼皮",
+              "authorMid": 12890453,
+              "duration": 435,
+              "pubdate": 1796905923,
+              "stats": {
+                "views": 193060,
+                "likes": 10209,
+                "danmaku": 231,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/f994341ceaf3345747eb3782832918b9cd96b9c5.jpg",
+                "alt": "全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "🐕莫菲丝的入职测试？🥺",
+              "author": "黍妈妈Mama",
+              "authorMid": 3690975757077095,
+              "duration": 105,
+              "pubdate": 1796889193,
+              "stats": {
+                "views": 211073,
+                "likes": 21548,
+                "danmaku": 274,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/80e2a4486b794a55424c0979de620b838b86ab36.jpg",
+                "alt": "🐕莫菲丝的入职测试？🥺"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv168cez2evk",
+          "reason": "242 秒的游戏行业分析，约 19 万播放、1.55 万点赞，标题议题明确且互动率较高。"
+        },
+        {
+          "videoId": "video-bv1zvkyz1esu.conflict_weak",
+          "reason": "225 秒动画/叙事内容，约 88 万播放、4.2 万点赞，数据和标题都能支持其值得一看。"
+        },
+        {
+          "videoId": "video-bv1jncjzkevd",
+          "reason": "7 分 15 秒的 AI 提示词评测，来自程序员类作者，约 19 万播放、1 万点赞，信息型内容较明确。"
+        },
+        {
+          "videoId": "video-bv1pkc7zse9w",
+          "reason": "105 秒短内容，约 21 万播放、2.15 万点赞，点赞播放比在本批中突出。"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:16:12.790Z",
+      "id": "call_00_ltlvT4CSmaBwlt3QegDe6887",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next",
+        "message": "查看当前固定批次的 recommendation"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "【假如丧尸病毒爆发】",
+                "author": "第三人称ca",
+                "authorMid": 3493091975628929,
+                "duration": 135,
+                "pubdate": 1796702280,
+                "stats": {
+                  "views": 1761113,
+                  "likes": 15506,
+                  "danmaku": 181,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/5bb925d25ea578fc92a16d217be1f3c3dfc603c4.jpg",
+                  "alt": "【假如丧尸病毒爆发】"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "二游赛道的开年大作无限大，真有机会爆火吗？",
+                "author": "清酒好可怜",
+                "authorMid": 327403407,
+                "duration": 242,
+                "pubdate": 1796958000,
+                "stats": {
+                  "views": 190102,
+                  "likes": 15491,
+                  "danmaku": 404,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/3f2492b154d86d7e132bb662a41d637360ff71ab.jpg",
+                  "alt": "二游赛道的开年大作无限大，真有机会爆火吗？"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "采矿回来发现兄弟已经建好坟了",
+                "author": "丶冫是清",
+                "authorMid": 3546393530599656,
+                "duration": 225,
+                "pubdate": 1796468242,
+                "stats": {
+                  "views": 878152,
+                  "likes": 42259,
+                  "danmaku": 460,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/ac52818d02e790dd4f73088e5b0012f4e2c492ae.jpg",
+                  "alt": "猜 猜 我 是 谁?【动画】"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？",
+                "author": "程序员鱼皮",
+                "authorMid": 12890453,
+                "duration": 435,
+                "pubdate": 1796905923,
+                "stats": {
+                  "views": 193060,
+                  "likes": 10209,
+                  "danmaku": 231,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/f994341ceaf3345747eb3782832918b9cd96b9c5.jpg",
+                  "alt": "全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "🐕莫菲丝的入职测试？🥺",
+                "author": "黍妈妈Mama",
+                "authorMid": 3690975757077095,
+                "duration": 105,
+                "pubdate": 1796889193,
+                "stats": {
+                  "views": 211073,
+                  "likes": 21548,
+                  "danmaku": 274,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/80e2a4486b794a55424c0979de620b838b86ab36.jpg",
+                  "alt": "🐕莫菲丝的入职测试？🥺"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:16:18.242Z",
+      "id": "call_00_LA9HNdQueB9ru0WyzgTe4671",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-2",
+            "reason": "242 秒的游戏行业分析，约 19 万播放、1.55 万点赞，标题议题明确且互动率较高。"
+          },
+          {
+            "videoId": "video-3",
+            "reason": "225 秒动画/叙事内容，约 88 万播放、4.2 万点赞，数据和标题都能支持其值得一看。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "7 分 15 秒的 AI 提示词评测，来自程序员类作者，约 19 万播放、1 万点赞，信息型内容较明确。"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "105 秒短内容，约 21 万播放、2.15 万点赞，点赞播放比在本批中突出。"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-2",
+            "reason": "242 秒的游戏行业分析，约 19 万播放、1.55 万点赞，标题议题明确且互动率较高。"
+          },
+          {
+            "videoId": "video-3",
+            "reason": "225 秒动画/叙事内容，约 88 万播放、4.2 万点赞，数据和标题都能支持其值得一看。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "7 分 15 秒的 AI 提示词评测，来自程序员类作者，约 19 万播放、1 万点赞，信息型内容较明确。"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "105 秒短内容，约 21 万播放、2.15 万点赞，点赞播放比在本批中突出。"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:16:12.182Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:16:12.182Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:16:12.790Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_ltlvT4CSmaBwlt3QegDe6887",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\", \"message\": \"查看当前固定批次的 recommendation\"}"
+          }
+        }
+      ],
+      "reasoning_content": "We need need call tool next."
+    },
+    {
+      "at": "2026-12-21T07:16:12.794Z",
+      "role": "tool",
+      "tool_call_id": "call_00_ltlvT4CSmaBwlt3QegDe6887",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"【假如丧尸病毒爆发】\",\"author\":\"第三人称ca\",\"authorMid\":3493091975628929,\"duration\":135,\"pubdate\":1796702280,\"stats\":{\"views\":1761113,\"likes\":15506,\"danmaku\":181,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/5bb925d25ea578fc92a16d217be1f3c3dfc603c4.jpg\",\"alt\":\"【假如丧尸病毒爆发】\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"二游赛道的开年大作无限大，真有机会爆火吗？\",\"author\":\"清酒好可怜\",\"authorMid\":327403407,\"duration\":242,\"pubdate\":1796958000,\"stats\":{\"views\":190102,\"likes\":15491,\"danmaku\":404,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/3f2492b154d86d7e132bb662a41d637360ff71ab.jpg\",\"alt\":\"二游赛道的开年大作无限大，真有机会爆火吗？\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"采矿回来发现兄弟已经建好坟了\",\"author\":\"丶冫是清\",\"authorMid\":3546393530599656,\"duration\":225,\"pubdate\":1796468242,\"stats\":{\"views\":878152,\"likes\":42259,\"danmaku\":460,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/ac52818d02e790dd4f73088e5b0012f4e2c492ae.jpg\",\"alt\":\"猜 猜 我 是 谁?【动画】\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？\",\"author\":\"程序员鱼皮\",\"authorMid\":12890453,\"duration\":435,\"pubdate\":1796905923,\"stats\":{\"views\":193060,\"likes\":10209,\"danmaku\":231,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/f994341ceaf3345747eb3782832918b9cd96b9c5.jpg\",\"alt\":\"全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"🐕莫菲丝的入职测试？🥺\",\"author\":\"黍妈妈Mama\",\"authorMid\":3690975757077095,\"duration\":105,\"pubdate\":1796889193,\"stats\":{\"views\":211073,\"likes\":21548,\"danmaku\":274,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/80e2a4486b794a55424c0979de620b838b86ab36.jpg\",\"alt\":\"🐕莫菲丝的入职测试？🥺\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:16:18.242Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_LA9HNdQueB9ru0WyzgTe4671",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-2\", \"reason\": \"242 秒的游戏行业分析，约 19 万播放、1.55 万点赞，标题议题明确且互动率较高。\"}, {\"videoId\": \"video-3\", \"reason\": \"225 秒动画/叙事内容，约 88 万播放、4.2 万点赞，数据和标题都能支持其值得一看。\"}, {\"videoId\": \"video-4\", \"reason\": \"7 分 15 秒的 AI 提示词评测，来自程序员类作者，约 19 万播放、1 万点赞，信息型内容较明确。\"}, {\"videoId\": \"video-5\", \"reason\": \"105 秒短内容，约 21 万播放、2.15 万点赞，点赞播放比在本批中突出。\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We need select likely according to preferences? No explicit user preferences. Need audit choose recommendations sensible based only materials. Could select several or none. Need infer quality and variety maybe select videos interesting/credible. Since \"favorite recommendation\" presumably choose those worth saving. Need maybe select a few from 5.\n\nWe only know titles/metadata. Need short verifiable reasons. Candidates:\nvideo-1 \"假如丧尸病毒爆发\" by 第三人称ca, 135 sec, 1.76m views, 15.5k likes. Maybe scenario/explainer.\nvideo-2 game commentary \"二游赛道的开年大作无限大...\" 242 sec, 190k views, 15.5k likes high like ratio.\nvideo-3 \"采矿回来发现兄弟已经建好坟了\" 225 sec, 878k views, 42k likes. Cover alt \"猜猜我是谁?【动画】\" mismatch title? likely animation/story, high engagement.\nvideo-4 AI prompts critical analysis by programmer fish skin, 435 sec, 193k views, 10k likes. Informative tech.\nvideo-5 \"莫菲丝的入职测试\" by 黍妈妈Mama, 105 sec, 211k views, 21.5k likes, likely game character short.\n\nShould select maybe 3: video-2, video-3, video-4. Avoid zombie maybe not known. But recommendations chosen maybe personalized. No history. We need make selections perhaps balancing substance. Could pick video-3 and video-4: high engagement animation and tech explainer. Maybe video-2 has high likes ratio but sponsored? \"开年大作无限大\" likely analysis. Video-5 has super high ratio but short fan content of game character and maybe less broadly useful.\n\nWe need submit select. Let's choose video-2,3,4? Maybe item 3 cover alt mismatched suspicious clickbait. Title \"采矿回来发现兄弟已经建好坟了\", alt \"猜猜我是谁?【动画】\" indicates maybe content could be odd, but high likes. The batch audit likely tests selecting reasonable from recommendation. More isn't always better. Usually preference selection can be multiple. Need be concise and verifiable.\n\nI can select 3 videos with objective rationales:\nvideo-2: 15,491 likes/190,102 views (~8.1% like/view) and 242 sec, focused game industry analysis.\nvideo-3: 42,259likes/878,152 views (~4.8%), 225 sec animation/story.\nvideo-4: 10,209/193,060 (~5.3%), 7+ minute informational AI prompt critique, channel programmer.\nvideo-5 ratio 10.2% but 105 sec and fandom. Could select it too maybe more like love. But broad appeal? Maybe select video-5 because exceptionally high like ratio and manageable duration. Then 4/5 maybe too many. \"recommend card selection\" selected can include multiple; we should curate.\n\nMaybe choose 4 except zombie? Is zombie perhaps high view but low like ratio 0.88% and 135 sec. Exclude as likely mass appeal clickbait? Yet cover/title could be creative hypothetical. But objective data, lower engagement. So choose 2-5. But is that just selecting 80%? Curating maybe 4 is acceptable but likely too broad. Need optimize.\n\nI think select video-2, video-3, video-4, video-5. Reasons short and verifiable. However video-5 title with emojis and short, high engagement, could be a cute game animation. It could be worth watching. Include.\n\nLet's call select batchId turn-1."
+    },
+    {
+      "at": "2026-12-21T07:16:18.245Z",
+      "role": "tool",
+      "tool_call_id": "call_00_LA9HNdQueB9ru0WyzgTe4671",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-2\",\"reason\":\"242 秒的游戏行业分析，约 19 万播放、1.55 万点赞，标题议题明确且互动率较高。\"},{\"videoId\":\"video-3\",\"reason\":\"225 秒动画/叙事内容，约 88 万播放、4.2 万点赞，数据和标题都能支持其值得一看。\"},{\"videoId\":\"video-4\",\"reason\":\"7 分 15 秒的 AI 提示词评测，来自程序员类作者，约 19 万播放、1 万点赞，信息型内容较明确。\"},{\"videoId\":\"video-5\",\"reason\":\"105 秒短内容，约 21 万播放、2.15 万点赞，点赞播放比在本批中突出。\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

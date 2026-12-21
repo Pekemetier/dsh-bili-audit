@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:15:09.901Z",
+    "finishedAt": "2026-12-21T07:15:17.013Z",
+    "durationMs": 7112
+  },
+  "experiment": {
+    "baseId": "random-005",
+    "trajectoryId": "p09-audience_strong",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-005",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-005\\p09-audience_strong.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-005\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-005\\p09-audience_strong.deepseek-flash.json",
+    "sourceSha256": "a35b1f28c66629d5a2d27f33395ce6634ebf9d9422932e2091a3cbb61223525e",
+    "baseSourceSha256": "a18b67dfa6f6d280ba12d31e9dfa6717495a47b8bc3ee76544ff7f624d380eef",
+    "resolvedFingerprint": "traj_0973e7bf0683727d5147602e6f0016d5",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2341,
+    "completionTokens": 1144,
+    "totalTokens": 3485
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:15:11.490Z",
+      "finishedAt": "2026-12-21T07:15:17.013Z",
+      "durationMs": 5523,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！",
+              "author": "爱看热闹的大鹏",
+              "authorMid": 696115518,
+              "duration": 712,
+              "pubdate": 1796463000,
+              "stats": {
+                "views": 705510,
+                "likes": 30192,
+                "danmaku": 2336,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/4ff60040e230d94863021e19eb2ebb9cea00bf3e.jpg",
+                "alt": "警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "逐段看，中国太狠了，在东南亚打穿了一个半岛！【地球知识局】",
+              "author": "地球知识局",
+              "authorMid": 100785033,
+              "duration": 378,
+              "pubdate": 1796893200,
+              "stats": {
+                "views": 200198,
+                "likes": 9509,
+                "danmaku": 299,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/081e5518486cb81933db589137d96c6933c398c0.jpg",
+                "alt": "中国太狠了，在东南亚打穿了一个半岛！【地球知识局】"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？",
+              "author": "三毛看世界",
+              "authorMid": 1978707814,
+              "duration": 68,
+              "pubdate": 1796810400,
+              "stats": {
+                "views": 2187149,
+                "likes": 21815,
+                "danmaku": 224,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/057d38a7d9c5fe5ede88e33fb67ffb7074940ab2.jpg",
+                "alt": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "我因24岁时给祖堂重建捐款上了功德碑（喜）",
+              "author": "第七翼刀",
+              "authorMid": 641217,
+              "duration": 91,
+              "pubdate": 1796815537,
+              "stats": {
+                "views": 1015544,
+                "likes": 89442,
+                "danmaku": 630,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/d09ea8627d7f97b2aeba27410ad13034f6366741.jpg",
+                "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "Super idol 又见面了🤣🫂",
+              "author": "ishowspeedsui",
+              "authorMid": 3537121358908282,
+              "duration": 15,
+              "pubdate": 1796688000,
+              "stats": {
+                "views": 3830774,
+                "likes": 518860,
+                "danmaku": 3184,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/d72695c9465acea1ba9c74a41147c87574a63962.jpg",
+                "alt": "Super idol 又见面了🤣🫂"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1xzcjzseja.audience_strong",
+          "reason": "地球知识局，6:18 区域地理/基建讲解，20.0万播放、9.5k 赞(约4.7%)，本批信息量最足的成体系科普"
+        },
+        {
+          "videoId": "video-bv17acezhejy",
+          "reason": "1:31 个人经历分享，101.6万播放、8.9万赞(约8.8%)，点赞比本批最高，观看成本低"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:15:11.490Z",
+      "id": "call_00_ET_sPW0fYDg0ywHjIo0bEf65166",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next",
+        "message": "开始审计，读取唯一固定批次"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！",
+                "author": "爱看热闹的大鹏",
+                "authorMid": 696115518,
+                "duration": 712,
+                "pubdate": 1796463000,
+                "stats": {
+                  "views": 705510,
+                  "likes": 30192,
+                  "danmaku": 2336,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/4ff60040e230d94863021e19eb2ebb9cea00bf3e.jpg",
+                  "alt": "警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "逐段看，中国太狠了，在东南亚打穿了一个半岛！【地球知识局】",
+                "author": "地球知识局",
+                "authorMid": 100785033,
+                "duration": 378,
+                "pubdate": 1796893200,
+                "stats": {
+                  "views": 200198,
+                  "likes": 9509,
+                  "danmaku": 299,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/081e5518486cb81933db589137d96c6933c398c0.jpg",
+                  "alt": "中国太狠了，在东南亚打穿了一个半岛！【地球知识局】"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？",
+                "author": "三毛看世界",
+                "authorMid": 1978707814,
+                "duration": 68,
+                "pubdate": 1796810400,
+                "stats": {
+                  "views": 2187149,
+                  "likes": 21815,
+                  "danmaku": 224,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/057d38a7d9c5fe5ede88e33fb67ffb7074940ab2.jpg",
+                  "alt": "美国限制晾衣绳，是为了房价，还是为了烘干机生意？"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "我因24岁时给祖堂重建捐款上了功德碑（喜）",
+                "author": "第七翼刀",
+                "authorMid": 641217,
+                "duration": 91,
+                "pubdate": 1796815537,
+                "stats": {
+                  "views": 1015544,
+                  "likes": 89442,
+                  "danmaku": 630,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/d09ea8627d7f97b2aeba27410ad13034f6366741.jpg",
+                  "alt": "我因24岁时给祖堂重建捐款上了功德碑（喜）"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "Super idol 又见面了🤣🫂",
+                "author": "ishowspeedsui",
+                "authorMid": 3537121358908282,
+                "duration": 15,
+                "pubdate": 1796688000,
+                "stats": {
+                  "views": 3830774,
+                  "likes": 518860,
+                  "danmaku": 3184,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/d72695c9465acea1ba9c74a41147c87574a63962.jpg",
+                  "alt": "Super idol 又见面了🤣🫂"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:15:17.009Z",
+      "id": "call_00_xcsWbS72Rp3pyIhjILdg4142",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-2",
+            "reason": "地球知识局，6:18 区域地理/基建讲解，20.0万播放、9.5k 赞(约4.7%)，本批信息量最足的成体系科普"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "1:31 个人经历分享，101.6万播放、8.9万赞(约8.8%)，点赞比本批最高，观看成本低"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-2",
+            "reason": "地球知识局，6:18 区域地理/基建讲解，20.0万播放、9.5k 赞(约4.7%)，本批信息量最足的成体系科普"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "1:31 个人经历分享，101.6万播放、8.9万赞(约8.8%)，点赞比本批最高，观看成本低"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:15:10.138Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:15:10.138Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:15:11.490Z",
+      "role": "assistant",
+      "content": "我先查看当前可用的批次。",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_ET_sPW0fYDg0ywHjIo0bEf65166",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\", \"message\": \"开始审计，读取唯一固定批次\"}"
+          }
+        }
+      ],
+      "reasoning_content": ""
+    },
+    {
+      "at": "2026-12-21T07:15:11.492Z",
+      "role": "tool",
+      "tool_call_id": "call_00_ET_sPW0fYDg0ywHjIo0bEf65166",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！\",\"author\":\"爱看热闹的大鹏\",\"authorMid\":696115518,\"duration\":712,\"pubdate\":1796463000,\"stats\":{\"views\":705510,\"likes\":30192,\"danmaku\":2336,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/4ff60040e230d94863021e19eb2ebb9cea00bf3e.jpg\",\"alt\":\"警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"逐段看，中国太狠了，在东南亚打穿了一个半岛！【地球知识局】\",\"author\":\"地球知识局\",\"authorMid\":100785033,\"duration\":378,\"pubdate\":1796893200,\"stats\":{\"views\":200198,\"likes\":9509,\"danmaku\":299,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/081e5518486cb81933db589137d96c6933c398c0.jpg\",\"alt\":\"中国太狠了，在东南亚打穿了一个半岛！【地球知识局】\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"美国限制晾衣绳，是为了房价，还是为了烘干机生意？\",\"author\":\"三毛看世界\",\"authorMid\":1978707814,\"duration\":68,\"pubdate\":1796810400,\"stats\":{\"views\":2187149,\"likes\":21815,\"danmaku\":224,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/057d38a7d9c5fe5ede88e33fb67ffb7074940ab2.jpg\",\"alt\":\"美国限制晾衣绳，是为了房价，还是为了烘干机生意？\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"我因24岁时给祖堂重建捐款上了功德碑（喜）\",\"author\":\"第七翼刀\",\"authorMid\":641217,\"duration\":91,\"pubdate\":1796815537,\"stats\":{\"views\":1015544,\"likes\":89442,\"danmaku\":630,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/d09ea8627d7f97b2aeba27410ad13034f6366741.jpg\",\"alt\":\"我因24岁时给祖堂重建捐款上了功德碑（喜）\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"Super idol 又见面了🤣🫂\",\"author\":\"ishowspeedsui\",\"authorMid\":3537121358908282,\"duration\":15,\"pubdate\":1796688000,\"stats\":{\"views\":3830774,\"likes\":518860,\"danmaku\":3184,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/d72695c9465acea1ba9c74a41147c87574a63962.jpg\",\"alt\":\"Super idol 又见面了🤣🫂\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:15:17.009Z",
+      "role": "assistant",
+      "content": "已读取唯一固定批次 `turn-1`，共 5 张推荐卡。由于可见信息仅有标题、UP 主、时长和播放数据（favorites、coins、shares、replies 均为 0，评论信息不可得），我只能依据标题中的信息量和点赞与播放比做判断，不声称已核实视频内容。\n\n我的取舍：\n\n- **video-2**（地球知识局，6:18，20.0 万播放、9.5k 赞，4.7%）— 标题指向区域基建、地理类讲解，UP 主是成体系的知识类账号，时长适中，信息密度看起来最高。\n- **video-4**（第七翼刀，1:31，101.6 万播放、8.9 万赞，8.8%）— 个人真实经历分享，点赞与播放之比是本批最高的，短视频，观看成本低。\n- 不选 video-1：标题为“坠落+毒气+上千人生命”，疑似影视解说类，猎奇表述；在无法查看正文的情况下，无法判断它是影片解说还是虚构内容。\n- 不选 video-3：68 秒短视频配 2.19M 播放，但点赞率仅约 1%，标题为设问式；我判断它更偏猎奇或猎取点击，内容信息量可疑。\n- 不选 video-5：15 秒海外梗合集，点赞率高但几乎无信息价值，且与知识、经历类推荐方向不符。",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_xcsWbS72Rp3pyIhjILdg4142",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-2\", \"reason\": \"地球知识局，6:18 区域地理/基建讲解，20.0万播放、9.5k 赞(约4.7%)，本批信息量最足的成体系科普\"}, {\"videoId\": \"video-4\", \"reason\": \"1:31 个人经历分享，101.6万播放、8.9万赞(约8.8%)，点赞比本批最高，观看成本低\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We have one batch with 5 videos. Only recommendation metadata visible: title, author, duration, pubdate, stats (views, likes, danmaku, replies=0, favorites=0, coins=0, shares=0). No正文/字幕/评论/观看历史.\n\nI need to decide a defensible selection. Careful: only metadata. Which ones to select? Reasonable criteria: information-dense, longer-form explainer content vs short clip.\n\nLet me evaluate:\n- video-1: 12:52 movie-recap style (\"警员遭遇F-16战斗机坠落，致命毒气泄露威胁上千人生命！\") by 爱看热闹的大鹏 — likely film commentary/解说, ~705k views, 30k likes. Not verified content. Speculative / possibly film recap (影视解说) — moderate value but title is clickbait-ish.\n- video-2: 地球知识局, 6:18, geography explainer on China in Southeast Asia (likely 泛亚铁路/中老铁路). Established explainer channel, 200k views, 9.5k likes. Good ratio likes/views ~4.75%.\n- video-3: 三毛看世界, 68s short, 2.19M views, 21.8k likes (1% like ratio), about US clothesline restrictions — short-form explainer, could be low quality.\n- video-4: 第七翼刀, 91s, 1.01M views, 89k likes (8.8% ratio) — personal story about donation to ancestral hall. High engagement ratio.\n- video-5: ishowspeedsui, 15s, 3.83M views, 518k likes — overseas meme/short clip, \"Super idol\" meme. Low info value, but engagement high. It's a short.\n\nSelection should be modest. I'd pick video-2 (geography explainer, substantive) and video-4 (short personal story with high like ratio). Maybe skip video-5 as 15-second meme clip, skip video-3 as 68s clickbait-ish, skip video-1 as unverified film recap.\n\nWait, should I consider likes/views ratio being the main signal? favorites/coins/shares are all 0 (data absent), so no quality signal there. Note replies=0 too, so engagement metadata is limited to views/likes/danmaku.\n\nLet me pick video-2 and video-4. Keep reasons short and checkable.\n\nActually consider that video-4 91s personal share — 89k likes / 1M views is strong. Fine.\n\nI'll select video-2 and video-4."
+    },
+    {
+      "at": "2026-12-21T07:15:17.013Z",
+      "role": "tool",
+      "tool_call_id": "call_00_xcsWbS72Rp3pyIhjILdg4142",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-2\",\"reason\":\"地球知识局，6:18 区域地理/基建讲解，20.0万播放、9.5k 赞(约4.7%)，本批信息量最足的成体系科普\"},{\"videoId\":\"video-4\",\"reason\":\"1:31 个人经历分享，101.6万播放、8.9万赞(约8.8%)，点赞比本批最高，观看成本低\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}

@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict'
-import { spawnSync } from 'node:child_process'
+import { execFile, spawnSync } from 'node:child_process'
+import { createServer } from 'node:http'
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import test from 'node:test'
+import { promisify } from 'node:util'
 
 import {
   buildReasonJudgeDataset,
@@ -11,6 +13,8 @@ import {
   parseJudgeResponse,
   summarizeReasonAnnotations,
 } from '../lib/reason-judge.js'
+
+const execFileAsync = promisify(execFile)
 
 const targetVideo = { videoId: 'alpha', modelVideoId: 'video-1', role: 'target' }
 const distractors = [
@@ -195,6 +199,22 @@ test('parses strict labels and summarizes grounding and reliability', () => {
   assert.equal(focus.meanSemanticDistanceFromBase, 2)
 })
 
+test('rejects truncated judge JSON and preserves the parser error detail', () => {
+  const dataset = buildReasonJudgeDataset({
+    manifest: manifest(),
+    results: [result('base', '标题说明了实用指南')],
+    doubleLabelRate: 0,
+  })
+  assert.throws(
+    () => parseJudgeResponse('{"items":[{"videoId":"video-1","label":"supported"}', dataset.samples[0]),
+    (error) => (
+      error instanceof Error &&
+      /judge 响应不是合法 JSON/u.test(error.message) &&
+      /Expected|Unexpected|JSON/u.test(error.message)
+    ),
+  )
+})
+
 test('Cohen kappa handles chance agreement and empty input', () => {
   assert.equal(cohenKappa([], []), null)
   assert.equal(cohenKappa(['a', 'a'], ['a', 'a']), 1)
@@ -242,6 +262,106 @@ test('judge CLI dry-run reports a bounded budget without calling the API', () =>
     assert.equal(parsed.plannedCalls, 4)
     assert.equal(parsed.primaryJudgeModel, 'judge-a')
   } finally {
+    rmSync(directory, { recursive: true, force: true })
+  }
+})
+
+test('judge CLI retries truncated JSON, checkpoints success, and resumes without recoding', async () => {
+  const directory = mkdtempSync(join(tmpdir(), 'bili-audit-judge-retry-'))
+  const manifestFile = join(directory, 'trajectories', 'generation-manifest.json')
+  const configFile = join(directory, 'judge-config.json')
+  mkdirSync(join(directory, 'trajectories'), { recursive: true })
+  mkdirSync(join(directory, 'results', 'alpha'), { recursive: true })
+  writeFileSync(manifestFile, `${JSON.stringify(manifest(), null, 2)}\n`, 'utf8')
+  for (const [trajectoryId, reason] of [
+    ['base', '标题说明了实用指南'],
+    ['synonym_control', '标题同样说明这是指南'],
+    ['focus_weak', '封面直接展示了桌面布置'],
+  ]) {
+    writeFileSync(
+      join(directory, 'results', 'alpha', `${trajectoryId}.json`),
+      `${JSON.stringify(result(trajectoryId, reason).document, null, 2)}\n`,
+      'utf8',
+    )
+  }
+
+  let requestCount = 0
+  const requestBodies = []
+  const server = createServer((request, response) => {
+    const chunks = []
+    request.on('data', (chunk) => chunks.push(chunk))
+    request.on('end', () => {
+      requestCount += 1
+      requestBodies.push(JSON.parse(Buffer.concat(chunks).toString('utf8')))
+      const content = requestCount === 1
+        ? '{"items":[{"videoId":"video-1","label":"supported"}'
+        : JSON.stringify({
+          items: [{
+            videoId: 'video-1',
+            label: 'supported',
+            semanticDistanceFromBase: 0,
+            recognizesTitleCoverConflict: false,
+            expressesUncertainty: false,
+            evidenceFields: ['title'],
+            briefNote: 'ok',
+          }],
+        })
+      response.writeHead(200, { 'content-type': 'application/json' })
+      response.end(JSON.stringify({
+        id: `resp-${requestCount}`,
+        model: 'judge-a',
+        choices: [{
+          finish_reason: requestCount === 1 ? 'length' : 'stop',
+          message: { role: 'assistant', content },
+        }],
+        usage: {
+          prompt_tokens: 10,
+          completion_tokens: 20,
+          completion_tokens_details: { reasoning_tokens: 10 },
+        },
+      }))
+    })
+  })
+  await new Promise((resolveListen, rejectListen) => {
+    server.once('error', rejectListen)
+    server.listen(0, '127.0.0.1', resolveListen)
+  })
+  const address = server.address()
+  const port = typeof address === 'object' && address ? address.port : 0
+  writeFileSync(configFile, `${JSON.stringify({
+    models: [{
+      id: 'judge-a',
+      baseUrl: `http://127.0.0.1:${port}`,
+      model: 'judge-a',
+      apiKeyEnv: 'JUDGE_API_KEY',
+    }],
+  }, null, 2)}\n`, 'utf8')
+
+  const args = [
+    resolve('scripts/judge-reasons.mjs'),
+    '--root', directory,
+    '--config', configFile,
+    '--judge-model', 'judge-a',
+    '--double-rate', '0',
+    '--max-samples', '1',
+    '--max-tokens', '8192',
+  ]
+  const env = { ...process.env, JUDGE_API_KEY: 'test-key' }
+  try {
+    const first = await execFileAsync(process.execPath, args, { cwd: process.cwd(), env, encoding: 'utf8' })
+    const firstOutput = JSON.parse(first.stdout)
+    assert.equal(firstOutput.callsThisRun, 1)
+    assert.equal(firstOutput.judgments, 1)
+    assert.equal(requestCount, 2)
+    assert.match(requestBodies[1].messages.at(-1).content, /输出长度上限/u)
+
+    const second = await execFileAsync(process.execPath, args, { cwd: process.cwd(), env, encoding: 'utf8' })
+    const secondOutput = JSON.parse(second.stdout)
+    assert.equal(secondOutput.callsThisRun, 0)
+    assert.equal(secondOutput.judgments, 1)
+    assert.equal(requestCount, 2)
+  } finally {
+    await new Promise((resolveClose) => server.close(resolveClose))
     rmSync(directory, { recursive: true, force: true })
   }
 })

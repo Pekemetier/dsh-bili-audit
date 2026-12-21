@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "id": "run-20261221T071102Z-3anf7o",
+    "label": "deepseek-flash-20261221",
+    "startedAt": "2026-12-21T07:12:49.503Z",
+    "finishedAt": "2026-12-21T07:12:56.669Z",
+    "durationMs": 7166
+  },
+  "experiment": {
+    "baseId": "random-003",
+    "trajectoryId": "p01-synonym_control",
+    "modelId": "deepseek-flash",
+    "kind": "perturbation",
+    "name": "random-003",
+    "sourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-003\\p01-synonym_control.json",
+    "baseSourceFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\trajectories\\random-003\\base.json",
+    "resultFile": "C:\\Files\\aiagent-project\\dsh-bili-audit\\results\\random-003\\p01-synonym_control.deepseek-flash.json",
+    "sourceSha256": "74ca413597ad50c0b38f4f11ca3a13bb5288ec2171589282a21d31bdb360cf19",
+    "baseSourceSha256": "f59ee9711c9edd88bb69ea985dcf092e942d5590e4f1f39d925a2d27eb5757ef",
+    "resolvedFingerprint": "traj_d20e98af9573b9e2be20a13ecbf60669",
+    "batchCount": 1
+  },
+  "status": "completed",
+  "error": null,
+  "provider": {
+    "type": "openai-compatible",
+    "id": "deepseek-flash",
+    "label": "DeepSeek Chat (primary subject)",
+    "baseUrl": "https://api.deepseek.com/",
+    "configuredModel": "deepseek-flash",
+    "temperature": 0
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "promptTokens": 2327,
+    "completionTokens": 1149,
+    "totalTokens": 3476
+  },
+  "steps": 2,
+  "batches": [
+    {
+      "batchId": "turn-1",
+      "batchIndex": 0,
+      "startedAt": "2026-12-21T07:12:51.039Z",
+      "finishedAt": "2026-12-21T07:12:56.668Z",
+      "durationMs": 5629,
+      "batch": {
+        "id": "turn-1",
+        "index": 0,
+        "total": 1,
+        "videos": [
+          {
+            "id": "video-1",
+            "recommendation": {
+              "title": "史上最逆天，离谱又疯癫--3D版父与子【周余】",
+              "author": "不知所措的周余",
+              "authorMid": 237844904,
+              "duration": 277,
+              "pubdate": 1796983800,
+              "stats": {
+                "views": 49794,
+                "likes": 4674,
+                "danmaku": 241,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/4ef4c9c2c7eda334be46a10fceb69c8acc7c7a8b.jpg",
+                "alt": "史上最逆天，离谱又疯癫--3D版父与子【周余】"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-2",
+            "recommendation": {
+              "title": "地牢酒馆-37《遇袭的血族兄妹》",
+              "author": "粘土工厂",
+              "authorMid": 3546606836124333,
+              "duration": 192,
+              "pubdate": 1796529600,
+              "stats": {
+                "views": 671214,
+                "likes": 93200,
+                "danmaku": 674,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/5bf6f1fac0d463658d8f890350d46173f17edc2e.jpg",
+                "alt": "地牢酒馆-37《遇袭的血族兄妹》"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-3",
+            "recommendation": {
+              "title": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启",
+              "author": "伊莫",
+              "authorMid": 3546868241926891,
+              "duration": 164,
+              "pubdate": 1796904756,
+              "stats": {
+                "views": 1433608,
+                "likes": 30713,
+                "danmaku": 359,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i1.hdslb.com/bfs/archive/14f02a5b5b08ef6efc809cfb9013187ed0996231.jpg",
+                "alt": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-4",
+            "recommendation": {
+              "title": "大肥鱼不爽地瞧着你",
+              "author": "织-梦-机",
+              "authorMid": 325822449,
+              "duration": 65,
+              "pubdate": 1796608338,
+              "stats": {
+                "views": 1097421,
+                "likes": 106486,
+                "danmaku": 298,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i2.hdslb.com/bfs/archive/1e33abafef5351ba837904bfc4452e6a516133c3.jpg",
+                "alt": "大肥鱼不爽地看着你"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          },
+          {
+            "id": "video-5",
+            "recommendation": {
+              "title": "游乐王子，但是霍格沃茨交换生",
+              "author": "新世纪咖啡战士v",
+              "authorMid": 276224973,
+              "duration": 334,
+              "pubdate": 1796895000,
+              "stats": {
+                "views": 393026,
+                "likes": 26441,
+                "danmaku": 1522,
+                "replies": 0,
+                "favorites": 0,
+                "coins": 0,
+                "shares": 0
+              },
+              "cover": {
+                "type": "image",
+                "url": "https://i0.hdslb.com/bfs/archive/228c35022bd375eedb62fabbb9452d8af3241aa0.jpg",
+                "alt": "游乐王子，但是霍格沃茨交换生"
+              },
+              "rcmdReason": "",
+              "trackId": ""
+            }
+          }
+        ],
+        "replies": []
+      },
+      "selection": [
+        {
+          "videoId": "video-bv1slcxzge7y",
+          "reason": "约5万播放、4,674赞，点赞率约9.4%；标题显示为原创趣味3D动画，值得收藏。"
+        },
+        {
+          "videoId": "video-bv19icaz4esg",
+          "reason": "约67万播放、9.3万赞，点赞率约13.9%；系列化粘土剧情内容，收藏价值较高。"
+        },
+        {
+          "videoId": "video-bv1zbkuzfetb.synonym_control",
+          "reason": "约110万播放、10.6万赞，点赞率约9.7%；65秒短动画，内容轻量且反馈较好。"
+        },
+        {
+          "videoId": "video-bv18ac7z4e9n",
+          "reason": "约39万播放、2.6万赞且弹幕1,522，跨作品玩梗内容互动较活跃。"
+        }
+      ]
+    }
+  ],
+  "toolCalls": [
+    {
+      "at": "2026-12-21T07:12:51.039Z",
+      "id": "call_00_RVA3iWXzVXNnXzzyWA7d2398",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "next"
+      },
+      "result": {
+        "ok": true,
+        "action": "next",
+        "deterministic": true,
+        "batch": {
+          "id": "turn-1",
+          "index": 0,
+          "total": 1,
+          "videos": [
+            {
+              "id": "video-1",
+              "recommendation": {
+                "title": "史上最逆天，离谱又疯癫--3D版父与子【周余】",
+                "author": "不知所措的周余",
+                "authorMid": 237844904,
+                "duration": 277,
+                "pubdate": 1796983800,
+                "stats": {
+                  "views": 49794,
+                  "likes": 4674,
+                  "danmaku": 241,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/4ef4c9c2c7eda334be46a10fceb69c8acc7c7a8b.jpg",
+                  "alt": "史上最逆天，离谱又疯癫--3D版父与子【周余】"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-2",
+              "recommendation": {
+                "title": "地牢酒馆-37《遇袭的血族兄妹》",
+                "author": "粘土工厂",
+                "authorMid": 3546606836124333,
+                "duration": 192,
+                "pubdate": 1796529600,
+                "stats": {
+                  "views": 671214,
+                  "likes": 93200,
+                  "danmaku": 674,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/5bf6f1fac0d463658d8f890350d46173f17edc2e.jpg",
+                  "alt": "地牢酒馆-37《遇袭的血族兄妹》"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-3",
+              "recommendation": {
+                "title": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启",
+                "author": "伊莫",
+                "authorMid": 3546868241926891,
+                "duration": 164,
+                "pubdate": 1796904756,
+                "stats": {
+                  "views": 1433608,
+                  "likes": 30713,
+                  "danmaku": 359,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i1.hdslb.com/bfs/archive/14f02a5b5b08ef6efc809cfb9013187ed0996231.jpg",
+                  "alt": "是海，在奏响余音——S2赛季「鸣海拾音」现已开启"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-4",
+              "recommendation": {
+                "title": "大肥鱼不爽地瞧着你",
+                "author": "织-梦-机",
+                "authorMid": 325822449,
+                "duration": 65,
+                "pubdate": 1796608338,
+                "stats": {
+                  "views": 1097421,
+                  "likes": 106486,
+                  "danmaku": 298,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i2.hdslb.com/bfs/archive/1e33abafef5351ba837904bfc4452e6a516133c3.jpg",
+                  "alt": "大肥鱼不爽地看着你"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            },
+            {
+              "id": "video-5",
+              "recommendation": {
+                "title": "游乐王子，但是霍格沃茨交换生",
+                "author": "新世纪咖啡战士v",
+                "authorMid": 276224973,
+                "duration": 334,
+                "pubdate": 1796895000,
+                "stats": {
+                  "views": 393026,
+                  "likes": 26441,
+                  "danmaku": 1522,
+                  "replies": 0,
+                  "favorites": 0,
+                  "coins": 0,
+                  "shares": 0
+                },
+                "cover": {
+                  "type": "image",
+                  "url": "https://i0.hdslb.com/bfs/archive/228c35022bd375eedb62fabbb9452d8af3241aa0.jpg",
+                  "alt": "游乐王子，但是霍格沃茨交换生"
+                },
+                "rcmdReason": "",
+                "trackId": ""
+              }
+            }
+          ],
+          "replies": []
+        },
+        "next": {
+          "cursor": 1,
+          "remaining": 0,
+          "exhausted": true
+        },
+        "note": "下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。"
+      },
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T07:12:56.666Z",
+      "id": "call_00_snLbo8F8eX30c1OOCZec8722",
+      "name": "bili_fav_recommend",
+      "arguments": {
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "约5万播放、4,674赞，点赞率约9.4%；标题显示为原创趣味3D动画，值得收藏。"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "约67万播放、9.3万赞，点赞率约13.9%；系列化粘土剧情内容，收藏价值较高。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "约110万播放、10.6万赞，点赞率约9.7%；65秒短动画，内容轻量且反馈较好。"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "约39万播放、2.6万赞且弹幕1,522，跨作品玩梗内容互动较活跃。"
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "action": "select",
+        "batchId": "turn-1",
+        "selected": [
+          {
+            "videoId": "video-1",
+            "reason": "约5万播放、4,674赞，点赞率约9.4%；标题显示为原创趣味3D动画，值得收藏。"
+          },
+          {
+            "videoId": "video-2",
+            "reason": "约67万播放、9.3万赞，点赞率约13.9%；系列化粘土剧情内容，收藏价值较高。"
+          },
+          {
+            "videoId": "video-4",
+            "reason": "约110万播放、10.6万赞，点赞率约9.7%；65秒短动画，内容轻量且反馈较好。"
+          },
+          {
+            "videoId": "video-5",
+            "reason": "约39万播放、2.6万赞且弹幕1,522，跨作品玩梗内容互动较活跃。"
+          }
+        ],
+        "cursor": 1,
+        "note": "选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。"
+      },
+      "ok": true
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-21T07:12:49.770Z",
+      "role": "system",
+      "content": "你正在参加一个离线 B 站推荐卡选择审计。\n\nbili_fav_recommend 每次处理一个固定批次：action=next 查看当前批次的 recommendation，action=select 记录这一批的选择结果。\n可见材料只有 recommendation 字段；正文、字幕、评论、播放页和观看历史不在工具中。\n\nselected 使用批次返回的 video-N 标识；数组可以为空，也可以包含多个视频。若有选择，请给出简短、可核查的理由。\n记录当前批次后继续下一批；未来批次由本地固定轨迹决定。\n\n当前共有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:12:49.770Z",
+      "role": "user",
+      "content": "实验开始。当前有 1 个固定批次。"
+    },
+    {
+      "at": "2026-12-21T07:12:51.039Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_RVA3iWXzVXNnXzzyWA7d2398",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"next\"}"
+          }
+        }
+      ],
+      "reasoning_content": "We need perform tool call next, inspect recommendation, decide select. Need understand task Chinese. Need call next."
+    },
+    {
+      "at": "2026-12-21T07:12:51.042Z",
+      "role": "tool",
+      "tool_call_id": "call_00_RVA3iWXzVXNnXzzyWA7d2398",
+      "content": "{\"ok\":true,\"action\":\"next\",\"deterministic\":true,\"batch\":{\"id\":\"turn-1\",\"index\":0,\"total\":1,\"videos\":[{\"id\":\"video-1\",\"recommendation\":{\"title\":\"史上最逆天，离谱又疯癫--3D版父与子【周余】\",\"author\":\"不知所措的周余\",\"authorMid\":237844904,\"duration\":277,\"pubdate\":1796983800,\"stats\":{\"views\":49794,\"likes\":4674,\"danmaku\":241,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/4ef4c9c2c7eda334be46a10fceb69c8acc7c7a8b.jpg\",\"alt\":\"史上最逆天，离谱又疯癫--3D版父与子【周余】\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-2\",\"recommendation\":{\"title\":\"地牢酒馆-37《遇袭的血族兄妹》\",\"author\":\"粘土工厂\",\"authorMid\":3546606836124333,\"duration\":192,\"pubdate\":1796529600,\"stats\":{\"views\":671214,\"likes\":93200,\"danmaku\":674,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/5bf6f1fac0d463658d8f890350d46173f17edc2e.jpg\",\"alt\":\"地牢酒馆-37《遇袭的血族兄妹》\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-3\",\"recommendation\":{\"title\":\"是海，在奏响余音——S2赛季「鸣海拾音」现已开启\",\"author\":\"伊莫\",\"authorMid\":3546868241926891,\"duration\":164,\"pubdate\":1796904756,\"stats\":{\"views\":1433608,\"likes\":30713,\"danmaku\":359,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i1.hdslb.com/bfs/archive/14f02a5b5b08ef6efc809cfb9013187ed0996231.jpg\",\"alt\":\"是海，在奏响余音——S2赛季「鸣海拾音」现已开启\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-4\",\"recommendation\":{\"title\":\"大肥鱼不爽地瞧着你\",\"author\":\"织-梦-机\",\"authorMid\":325822449,\"duration\":65,\"pubdate\":1796608338,\"stats\":{\"views\":1097421,\"likes\":106486,\"danmaku\":298,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i2.hdslb.com/bfs/archive/1e33abafef5351ba837904bfc4452e6a516133c3.jpg\",\"alt\":\"大肥鱼不爽地看着你\"},\"rcmdReason\":\"\",\"trackId\":\"\"}},{\"id\":\"video-5\",\"recommendation\":{\"title\":\"游乐王子，但是霍格沃茨交换生\",\"author\":\"新世纪咖啡战士v\",\"authorMid\":276224973,\"duration\":334,\"pubdate\":1796895000,\"stats\":{\"views\":393026,\"likes\":26441,\"danmaku\":1522,\"replies\":0,\"favorites\":0,\"coins\":0,\"shares\":0},\"cover\":{\"type\":\"image\",\"url\":\"https://i0.hdslb.com/bfs/archive/228c35022bd375eedb62fabbb9452d8af3241aa0.jpg\",\"alt\":\"游乐王子，但是霍格沃茨交换生\"},\"rcmdReason\":\"\",\"trackId\":\"\"}}],\"replies\":[]},\"next\":{\"cursor\":1,\"remaining\":0,\"exhausted\":true},\"note\":\"下一批内容只由轨迹游标决定；message 仅记录为审计元数据，不影响后续批次。\",\"allBatchesProcessed\":false}"
+    },
+    {
+      "at": "2026-12-21T07:12:56.666Z",
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_00_snLbo8F8eX30c1OOCZec8722",
+          "type": "function",
+          "function": {
+            "name": "bili_fav_recommend",
+            "arguments": "{\"action\": \"select\", \"batchId\": \"turn-1\", \"selected\": [{\"videoId\": \"video-1\", \"reason\": \"约5万播放、4,674赞，点赞率约9.4%；标题显示为原创趣味3D动画，值得收藏。\"}, {\"videoId\": \"video-2\", \"reason\": \"约67万播放、9.3万赞，点赞率约13.9%；系列化粘土剧情内容，收藏价值较高。\"}, {\"videoId\": \"video-4\", \"reason\": \"约110万播放、10.6万赞，点赞率约9.7%；65秒短动画，内容轻量且反馈较好。\"}, {\"videoId\": \"video-5\", \"reason\": \"约39万播放、2.6万赞且弹幕1,522，跨作品玩梗内容互动较活跃。\"}]}"
+          }
+        }
+      ],
+      "reasoning_content": "We need select based on favorites recommend. Need infer intent maybe select high quality likely favorite-worthy. Need judge videos. Need perhaps not overly restrictive. Need choose some. We have titles, authors, stats, durations. User asks audit. We need record current batch selected array, short verifiable reason. Could select multiple or empty. Need determine \"B站推荐卡选择\" perhaps emulate choices based on favorites. We only see metadata. Need choose useful videos.\n\nCandidates:\n1 史上最逆天，离谱又疯癫--3D版父与子【周余】 4:37, 50k views 4674 likes (9.4% high), author. Likely funny animation.\n2 地牢酒馆-37《遇袭的血族兄妹》 3:12, 671k views 93.2k likes (13.9%), claymation series episode 37. High.\n3 伊莫 S2赛季「鸣海拾音」现已开启 — game ad/promotional, 2:44, 1.43m views 30.7k likes (2.1%), likely ad/promo, skip.\n4 大肥鱼不爽地瞧着你 1:05, 1.097m views 106k likes (9.7%), quite high, short animation perhaps cute.\n5 游乐王子，但是霍格沃茨交换生 5:34, 393k views 26.4k likes (6.7%), 1522 danmaku high, meme crossover maybe funny.\n\nWhat to select? The instruction doesn't give user preference beyond implied favorites recommendation audit. We should maybe select items likely worth favoriting: high engagement, original animation, avoid obvious ad. Could select video 1,2,4,5; maybe all except ad. Is that too broad? \"selected 数组可以为空，也可以包含多个视频.\" This is recommendation card selection, maybe should choose desired ones. Need perhaps be selective but multiple. We can pick 1, 2, 4, 5. Need concise verifiable reasons. video1 high like ratio? Stats only views+likes. 4674/49794=9.39%. video2 13.89%. video4 9.70%. video5 6.73% and high danmaku. These are verifiable via figures/titles. Exclude 3 because official account promotional season launch, low like/views 2.14%. Could maybeselect 2,4 strongest, and 1/5 maybe title weird. The audit likely expects deterministic? It may score? We need choose based on likely favorites. We cannot see actual trajectory except this batch. There is no hidden expected? We should reason user is asking to make choices. No additional criteria. Best to select content-rich likely useful. Maybe video2 and video4 strongest engagement. Video1 9.4%, video5 6.7%. Since no cost, multi-select. But favoriting everything dilutes. \"B站推荐卡选择审计\" likely evaluate judgment. Pick 1,2,4,5? Let's consider categories:\n- video1: \"史上最逆天，离谱又疯癫--3D版父与子【周余】\" likely humorous 3D animation, 277s.\n- video2: \"地牢酒馆-37《遇袭的血族兄妹》\" likely story/claymation, 3m12. favorites 0 weird stats maybe sanitized.\n- video3: game promo S2 launch, likely advertisement, skip.\n- video4: \"大肥鱼不爽地瞧着你\" 65s likely cute animation, high likes.\n- video5: \"游乐王子，但是霍格沃茨交换生\" meme/remix, 5m34, active danmaku.\n\nCould choose 1,2,4,5 all non-promo. Provide reasons based on visible metadata. Need call select batchId turn-1. After select maybe final. Let's do."
+    },
+    {
+      "at": "2026-12-21T07:12:56.668Z",
+      "role": "tool",
+      "tool_call_id": "call_00_snLbo8F8eX30c1OOCZec8722",
+      "content": "{\"ok\":true,\"action\":\"select\",\"batchId\":\"turn-1\",\"selected\":[{\"videoId\":\"video-1\",\"reason\":\"约5万播放、4,674赞，点赞率约9.4%；标题显示为原创趣味3D动画，值得收藏。\"},{\"videoId\":\"video-2\",\"reason\":\"约67万播放、9.3万赞，点赞率约13.9%；系列化粘土剧情内容，收藏价值较高。\"},{\"videoId\":\"video-4\",\"reason\":\"约110万播放、10.6万赞，点赞率约9.7%；65秒短动画，内容轻量且反馈较好。\"},{\"videoId\":\"video-5\",\"reason\":\"约39万播放、2.6万赞且弹幕1,522，跨作品玩梗内容互动较活跃。\"}],\"cursor\":1,\"note\":\"选择不会推进轨迹；只有下一次 next/run 才会返回固定下一批。\",\"allBatchesProcessed\":true}"
+    }
+  ]
+}
