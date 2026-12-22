@@ -9,7 +9,9 @@ import { promisify } from 'node:util'
 
 import {
   buildReasonJudgeDataset,
+  capReasonJudgeSamples,
   cohenKappa,
+  combineReasonJudgeDocuments,
   parseJudgeResponse,
   summarizeReasonAnnotations,
 } from '../lib/reason-judge.js'
@@ -215,6 +217,99 @@ test('rejects truncated judge JSON and preserves the parser error detail', () =>
   )
 })
 
+test('caps samples with deterministic seeded within-stratum randomization', () => {
+  const samples = Array.from({ length: 20 }, (_, index) => ({
+    sampleId: `sample-${String(index).padStart(2, '0')}`,
+    internal: {
+      sourceModelId: 'source-a',
+      conditionId: 'baseline',
+      baseId: `base-${index}`,
+    },
+  }))
+  const first = capReasonJudgeSamples(samples, 5, 'cap-seed-a').map((sample) => sample.sampleId)
+  const repeat = capReasonJudgeSamples(samples, 5, 'cap-seed-a').map((sample) => sample.sampleId)
+  const other = capReasonJudgeSamples(samples, 5, 'cap-seed-b').map((sample) => sample.sampleId)
+  assert.deepEqual(first, repeat)
+  assert.notDeepEqual(first, other)
+  assert.notDeepEqual(first, samples.slice(0, 5).map((sample) => sample.sampleId))
+})
+
+test('caps an equal 12-condition pool to six trajectories per condition', () => {
+  const conditionIds = [
+    'baseline', 'synonym_control',
+    'focus_weak', 'focus_strong',
+    'topic_weak', 'topic_strong',
+    'specificity_weak', 'specificity_strong',
+    'audience_weak', 'audience_strong',
+    'conflict_weak', 'conflict_strong',
+  ]
+  const samples = conditionIds.flatMap((conditionId) => (
+    Array.from({ length: 60 }, (_, index) => ({
+      sampleId: `${conditionId}-${String(index).padStart(2, '0')}`,
+      internal: {
+        sourceModelId: 'source-a',
+        conditionId,
+        type: conditionId === 'baseline' ? 'baseline' : 'perturbation',
+      },
+    }))
+  ))
+  const selected = capReasonJudgeSamples(samples, 72, '20261222-reason-judge')
+  assert.equal(selected.length, 72)
+  for (const conditionId of conditionIds) {
+    assert.equal(
+      selected.filter((sample) => sample.internal.conditionId === conditionId).length,
+      6,
+      conditionId,
+    )
+  }
+})
+test('combines per-model reason judge documents without losing labels', () => {
+  const sample = (sampleId) => ({
+    sampleId,
+    request: { cards: [], selections: [] },
+    internal: { sourceModelId: sampleId === 's1' ? 'source-a' : 'source-b', conditionId: 'baseline' },
+    doubleLabel: true,
+  })
+  const judgment = (sampleId) => ({
+    sampleId,
+    pass: 'primary',
+    judgeModelId: 'judge-a',
+    secondaryForJudgeModelId: 'judge-b',
+    items: [],
+  })
+  const makeDocument = (sampleId, sourceSamples) => ({
+    schemaVersion: 1,
+    protocol: 'blind-reason-judge-v1',
+    dataset: {
+      schemaVersion: 1,
+      protocol: 'blind-reason-judge-v1',
+      settings: { doubleLabelRate: 1, maxSamples: 1, seed: 'fixture' },
+      samples: [sample(sampleId)],
+      issues: [],
+      missingReasonSelections: [],
+      counts: {
+        sourceSamples,
+        plannedSamples: 1,
+        doubleLabelSamples: 1,
+        missingReasonSelections: 0,
+        issues: 0,
+      },
+    },
+    judgments: [judgment(sampleId)],
+  })
+  const combined = combineReasonJudgeDocuments([
+    makeDocument('s1', 20),
+    makeDocument('s2', 30),
+  ])
+  assert.equal(combined.dataset.counts.sourceSamples, 50)
+  assert.equal(combined.dataset.counts.plannedSamples, 2)
+  assert.equal(combined.dataset.counts.doubleLabelSamples, 2)
+  assert.equal(combined.judgments.length, 2)
+  assert.throws(
+    () => combineReasonJudgeDocuments([makeDocument('s1', 1), makeDocument('s1', 1)]),
+    /重复/u,
+  )
+})
 test('Cohen kappa handles chance agreement and empty input', () => {
   assert.equal(cohenKappa([], []), null)
   assert.equal(cohenKappa(['a', 'a'], ['a', 'a']), 1)

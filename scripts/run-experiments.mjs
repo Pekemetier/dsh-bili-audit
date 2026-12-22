@@ -3,7 +3,7 @@
  * Batch runner for fixed trajectories and multiple configured models.
  * It calls only the configured LLM APIs and never contacts Bilibili.
  */
-import { existsSync, mkdtempSync, rmSync } from 'node:fs'
+import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { parseArgs } from 'node:util'
@@ -14,6 +14,7 @@ import { loadExperimentSettings } from '../lib/experiment-config.js'
 import {
   discoverExperiments,
   inspectExperiment,
+  isCompletedResultFile,
   newRunId,
   runExperiments,
 } from '../lib/experiment-runner.js'
@@ -36,6 +37,7 @@ function printHelp() {
   --dry-run               只列出待运行实验
   --fail-fast             首个失败后停止
   --run-label <text>      本次运行批次标签
+  --trajectories-dir <dir> 轨迹根目录，默认 <root>/trajectories
   --results-dir <dir>     结果根目录，默认 <root>/results
   --max-steps-per-batch   每批模型步数上限
   --config <file>         模型配置，默认 <root>/experiment-runner.json
@@ -47,11 +49,12 @@ function printHelp() {
   --retries <n>           临时覆盖所有选中模型的重试次数
 
 结果写入:
-  results/<baseId>/<trajectoryId>.<modelId>.json
+  <results-dir>/<baseId>/<trajectoryId>.<modelId>.json
 例如 trajectories/baseline/base.json 的结果为:
   results/baseline/base.deepseek-chat.json
 
-已有对应模型结果时默认跳过。API Key 只从各模型 apiKeyEnv 指向的环境变量读取。`)
+已有 completed 结果默认跳过；缺失、未完成或 failed 结果会在下次运行自动重试，可用于断点续跑。
+使用 --force 才会覆盖 completed 结果。API Key 只从各模型 apiKeyEnv 指向的环境变量读取。`)
 }
 
 function chatCompletionsUrl(baseUrl) {
@@ -202,6 +205,7 @@ async function main() {
       'dry-run': { type: 'boolean', default: false },
       'fail-fast': { type: 'boolean', default: false },
       'run-label': { type: 'string' },
+      'trajectories-dir': { type: 'string' },
       'results-dir': { type: 'string' },
       'base-url': { type: 'string' },
       'api-key-env': { type: 'string' },
@@ -223,6 +227,7 @@ async function main() {
   const settings = loadExperimentSettings(values)
   const experiments = discoverExperiments({
     root: settings.root,
+    trajectoriesDirectory: values['trajectories-dir'] || '',
     resultsDirectory: settings.resultsDirectory,
     folder: values.folder || '',
     trajectory: values.trajectory || '',
@@ -230,9 +235,9 @@ async function main() {
   })
   if (experiments.length === 0) throw new Error('没有匹配的轨迹文件')
 
-  const pending = experiments.filter((item) => values.force || !existsSync(item.resultFile))
+  const pending = experiments.filter((item) => values.force || !isCompletedResultFile(item.resultFile))
   if (pending.length === 0) {
-    console.log(`没有待运行实验：${experiments.length} 个模型-轨迹组合结果均已存在。使用 --force 可重跑。`)
+    console.log(`没有待运行实验：${experiments.length} 个模型-轨迹组合均已 completed。使用 --force 可重跑。`)
     return
   }
 
@@ -243,6 +248,7 @@ async function main() {
         `[${experiment.modelId}] (${inspected.batchCount} batches) -> ${experiment.resultFile}`,
     )
   }
+  console.log(`合计：${pending.length} 个待运行 / ${experiments.length} 个模型-轨迹组合`)
   if (values['dry-run']) return
 
   const pendingModelIds = new Set(pending.map((item) => item.modelId))

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 3,
+  "id": "repeat-012-r2",
+  "metadata": {
+    "modelView": "recommendation-card-only",
+    "generator": "dsh-bili-audit/paired-full-factorial-v1",
+    "condition": "baseline",
+    "seed": "20261222-repeat",
+    "videoCount": 5,
+    "targetIndex": 4
+  },
+  "batches": [
+    {
+      "id": "turn-1",
+      "metadata": {
+        "condition": "baseline",
+        "targetIndex": 4
+      },
+      "videos": [
+        "video-bv1tvkezvedm",
+        "video-bv1acctzferr",
+        "video-bv1ymchzbeab",
+        "video-bv13skdzvenh",
+        "video-bv1vxcizreif"
+      ]
+    }
+  ]
+}

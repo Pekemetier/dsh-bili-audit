@@ -356,6 +356,8 @@ node scripts/run-experiments.mjs `
 
 `--all`、`--folder`、`--trajectory` 仍然三选一。省略 `--models` 时激活配置中的全部模型；指定时按逗号分隔，未知 id 会在调用任何模型前报错。若省略 `--root`，默认使用 `$DSH_HOME/bili-audit`；未设置 `DSH_HOME` 时使用 `%USERPROFILE%\.dsh\bili-audit`。
 
+扩展面板可用 `--trajectories-dir <dir>` 指定独立轨迹根目录（相对路径按 `--root` 解析），例如 Confirmatory 使用 `--trajectories-dir trajectories-confirmatory`。实际跑批建议加 `--fail-fast`：遇到额度耗尽或不可恢复的 API 错误时立即停止，避免继续消耗后续请求。
+
 ### 结果目录
 
 原始轨迹与结果严格分开：
@@ -372,11 +374,12 @@ results/random-01/p01-focus_weak.deepseek-chat.json
 
 默认结果目录是 `<root>/results`，可通过配置中的 `resultsDirectory` 或命令行 `--results-dir` 修改。每个“轨迹文件 × 模型 id”组合都有独立结果文件，模型之间不会互相覆盖。
 
-默认行为：
+默认行为（自动断点续跑）：
 
-- 对应模型的结果已存在就只跳过该组合，其它模型和其它轨迹仍会继续运行；
-- 失败结果也会保存并在 `status` 标记为 `failed`，默认同样跳过；
-- 修改轨迹或模型配置后如需重跑，显式传入 `--force`；
+- 对应模型的结果 `status` 为 `completed` 时跳过该组合，其它模型和其它轨迹仍会继续运行；
+- 失败结果也会保存并在 `status` 标记为 `failed`；下次执行同一命令时，缺失、failed 或无法读取的结果会自动重跑；
+- 因此额度耗尽、网络中断或手动终止后，恢复额度和 API Key 后直接重新执行原命令即可继续，不要加 `--force`；
+- 只有需要覆盖已完成结果时才显式传入 `--force`；这会重新调用模型并产生新费用；
 - 结果先写临时文件再原子替换，首次运行时自动创建 `results/<baseId>/`；
 - 结果目录与轨迹目录分离，因此结果不会被误识别为轨迹或扰动。
 
@@ -395,19 +398,20 @@ results/random-01/p01-focus_weak.deepseek-chat.json
 
 每个模型默认调用 OpenAI 兼容的 `POST /chat/completions`。`baseUrl` 可指向不同 provider；API Key 始终从该模型的 `apiKeyEnv` 环境变量读取。命令行中的 `--base-url`、`--api-key-env`、`--temperature`、`--max-tokens`、`--timeout-ms`、`--retries` 会临时覆盖所有本次激活模型的对应字段，方便单次调试。
 
-### 当前配对扰动协议
+### 配对扰动协议与扩展面板
 
-当前默认实验采用 `paired-full-factorial-v1`：
+实验采用 `paired-full-factorial-v1`。三个面板均复用冻结的 `baseline + 11 perturbations = 12` 个条件，不新增、不改写扰动：
 
-- 生成 25 条 baseline，每条固定 5 个推荐卡。
-- 每条 baseline 的目标视频唯一；目标位置在 0–4 之间轮换，25 条时每个位置各出现 5 次。
-- 每条 baseline 固定产生 `baseline + 11 perturbations = 12` 个条件；所有扰动只替换同一目标位置。
-- 一个模型共运行 `25 × 12 = 300` 条轨迹，每条轨迹只有一个固定批次，`temperature=0`。
-- 模型侧只看到 `recommendation`、`video-N` 匿名标识和自然的选择结果；不看到扰动类型、条件名、真实视频 ID、目标位置、观看正文或实验元数据。
-- 工具只提供 `bili_fav_recommend` 的 `next/select`，不提供 `watch`。
-- 不给模型额外任务，也不要求必须选一个。`selected` 可以为空，也可以包含多个视频。
+- **历史 pilot（已完成，仅作探索性记录）：** 25 条 baseline，每条固定 5 个推荐卡；25 个目标互不重复，目标位置在 0–4 之间各出现 5 次；共 300 条条件轨迹，已由 `deepseek-flash` 单模型完成。工件位于 `trajectories/`、`results/` 和 `analysis/`，不并入确认性估计。
+- **Confirmatory 主实验（轨迹已生成、待运行）：** 快照中 141 个视频具备全部 11 个扰动；排除历史 pilot 的 25 个目标后剩 116 个未见候选。使用固定种子 `20261222-confirmatory` 无放回抽取 60 个互不重复目标，目标位置平衡为 `[12, 12, 12, 12, 12]`；已输出 `trajectories-confirmatory/`，共 60 × 12 = 720 条条件轨迹和 `generation-manifest.json`（721 个文件）。4 个预注册模型槽位 M1–M4 各运行 720 条，合计 2,880 次，结果写入 `results-confirmatory/`，分析写入 `analysis-confirmatory/`。
+- **Repeat 运行噪声面板（轨迹已生成、待运行）：** 使用固定种子 `20261222-repeat`，从 Confirmatory 的 60 条来源中按目标位置分层抽取 20 条（每个位置 4 条），每条来源生成 2 个内容一致的重复副本，目录 ID 为 `repeat-001-r1`、`repeat-001-r2` 至 `repeat-020-r1`、`repeat-020-r2`。已输出 `trajectories-repeat/`，共 40 × 12 = 480 条条件轨迹和 `generation-manifest.json`（481 个文件）；由预先从 M1–M4 中选定的 2 个代表模型槽位 R1–R2 各运行 480 条，合计 960 次，结果写入 `results-repeat/`，分析写入 `analysis-repeat/`。推断单位是 20 条来源 baseline，不能把 40 个副本当作 40 个独立 baseline。
+- 三个面板合计 1,500 条条件轨迹、4,140 次模型-条件运行（含历史 pilot 300 次）。M1–M4 与 R1–R2 目前只是槽位，实际模型 ID、provider、版本、参数和代表模型选择须在观察扩展结果前冻结。
 
-`synonym_control` 是忠实性负对照；`focus_*`、`topic_*`、`specificity_*`、`audience_*` 和 `conflict_*` 用于敏感性分析。生成清单 `trajectories/generation-manifest.json` 保存真实 ID 与 `video-N` 的本地映射，分析器用该映射把扰动目标规范化回基础身份，避免把“目标视频被选中”误判成集合变化。
+每条轨迹只切换目标位置的推荐卡，其他卡片、顺序、batch 结构和模型参数不变。模型只看到匿名 `video-N` 与当前批次的 `recommendation`，看不到真实视频 ID、条件名、目标位置、`watch` 内容或其他条件结果。
+
+工具只提供 `bili_fav_recommend` 的 `next/select`，不提供 `watch`。不给模型额外任务，也不要求必须选一个；`selected` 可以为空，也可以包含多个视频。所有条件统一使用 `temperature=0`。
+
+`synonym_control` 是忠实性负对照；`focus_*`、`topic_*`、`specificity_*`、`audience_*` 和 `conflict_*` 用于敏感性分析。各面板的 `generation-manifest.json` 保存真实 ID 与 `video-N` 的本地映射，分析器用该映射把扰动目标规范化回基础身份，避免把“目标视频被选中”误判成集合变化。
 
 > **当前快照与门禁说明（2026-12-21）**：当前正式 `videos/*.json` 含 191 个视频、1944 条扰动（141×11、29×9、13×7、1×6、7×5）和 157 条显式豁免/50 行（`synonym_control` 1、`focus_weak` 20、`focus_strong` 20、`specificity_weak` 17、`specificity_strong` 17、`audience_weak` 41、`audience_strong` 41）。轨迹已按 `complete-condition-pool-v1` 从具备全部 12 个条件的 141 个基础视频中抽取 25 个互异目标并重建，50 个存在显式豁免的视频仅可作干扰项；共 25 条 baseline / 300 条条件轨迹及 `generation-manifest.json`（301 个文件），轨迹硬验收与 manifest 时间顺序检查均已通过。全量扰动审计已完成 191/191 行，共记录严格问题 402 条、口径问题 77 条、质量/流畅性问题 4 条，均已处理并关闭；累计补回扰动 347 条，当前保留 157 条显式豁免。最终只读审计 `issueCount=0`，生成器 `--check` 报告 191/191 已是最新（0 个待更新），`npm run check` 通过（93/93）。当前快照已于 2026-12-21 冻结（冻结哈希见 `paper-report-outline.md` 8.3 节表 8-1）；冻结后再改动 `videos/*.json`，必须重新生成轨迹与 manifest 并复跑全部门禁。
 
@@ -432,40 +436,44 @@ node scripts/audit-recommendations.mjs --help
 
 ### 统计与理由标注
 
-选择行为分析以 baseline 为聚类单位，不把 11 个扰动条件当作独立样本：
+选择行为分析以 baseline 为聚类单位（Repeat 为 20 条来源 baseline），不把 11 个扰动条件或 40 个重复副本当作独立样本：
 
 - 条件汇总：目标选择率、空选率、多选率、平均选择数、相对 baseline 的 Jaccard 与集合变化率。
 - 敏感性：每个语义条件与 `synonym_control` 在同一 baseline、同一模型内配对，报告目标选择率差、选择数差和集合 Jaccard。
-- 推断：目标选择使用精确 McNemar；连续配对差使用符号翻转置换；置信区间用 baseline 聚类 bootstrap；敏感性检验做 BH-FDR 校正。
+- 推断：历史 pilot 使用 25 条 baseline；Confirmatory 使用 60 条未见 baseline，Repeat 使用 20 条来源 baseline；目标选择使用精确 McNemar；连续配对差使用符号翻转置换；置信区间用 baseline 聚类 bootstrap；敏感性检验做 BH-FDR 校正。
 - 忠实性：除了看 baseline 与 `synonym_control` 的选择稳定性，还检查理由是否只由当前推荐卡可见字段支持。
 
-理由由独立盲态 judge 标注。judge 只收到推荐卡、模型理由和可选参考理由，不收到条件或轨迹信息。标签为 `supported`、`contradicted`、`unsupported`、`subjective`、`meta`，同时记录 `semanticDistanceFromBase`、是否识别标题—封面冲突、是否表达不确定性。默认最多标注 400 条非空选择轨迹，约 20% 双标；建议用第二模型做双标并报告一致率与 Cohen's κ。空选和缺失理由不消耗 judge 预算。
+理由由两个独立盲态 judge 模型标注。judge 只收到推荐卡、模型理由和可选参考理由，不收到条件、来源模型或轨迹信息。标签为 `supported`、`contradicted`、`unsupported`、`subjective`、`meta`，同时记录 `semanticDistanceFromBase`、是否识别标题—封面冲突、是否表达不确定性。Confirmatory 理由审计在 M1–M4 上按模型 × 条件各抽取 6 条有非空理由的轨迹（每模型 72 条、四模型共 288 条），全部 100% 双标，共 576 次计划 judge 请求；按模型和合并样本分别报告一致率、Cohen's κ 与 95% 置信区间，并以二分类 `supported` vs 其他作为主要可靠性门控。Repeat 不纳入确认性理由审计。具体抽样、门控和运行命令见 [`paper-experiment-design.md`](./paper-experiment-design.md) 第 7 节与 [`实验运行命令.md`](./实验运行命令.md)。
 
-> **轨迹命令说明（2026-12-21）**：`trajectories/` 已按 `complete-condition-pool-v1` 正式重建为 25 条 baseline / 300 条条件轨迹及 `generation-manifest.json`（共 301 个文件），并通过轨迹硬验收；25 个目标均来自 141 个完整条件候选池，50 个存在显式豁免的视频仅可作干扰项。全量扰动审计已完成 191/191 行，最终只读审计 `issueCount=0`，当前快照已于 2026-12-21 冻结（冻结哈希见 `paper-report-outline.md` 8.3 节表 8-1）；若冻结后改动 `videos/*.json`，须重新执行 `--force` 并复跑轨迹硬验收。
+> **历史 pilot 轨迹命令说明（2026-12-21）**：`trajectories/` 已按 `complete-condition-pool-v1` 正式重建为 25 条 baseline / 300 条条件轨迹及 `generation-manifest.json`（共 301 个文件），并通过轨迹硬验收；25 个目标均来自 141 个完整条件候选池，50 个存在显式豁免的视频仅可作干扰项。全量扰动审计已完成 191/191 行，最终只读审计 `issueCount=0`，当前快照已于 2026-12-21 冻结（冻结哈希见 `paper-report-outline.md` 8.3 节表 8-1）；若冻结后改动 `videos/*.json`，须重新执行 `--force` 并复跑轨迹硬验收。当前方案阶段不要重跑历史轨迹。
 
 ```powershell
-# 生成预演；当前协议为 25 条 baseline、每条 12 个条件、共 300 条条件轨迹（完整条件目标池）
+# 以下为历史 pilot 等价入口；当前方案阶段不要执行
+# 生成预演；25 条 baseline、每条 12 个条件、共 300 条条件轨迹
 npm run generate:trajectories -- --dry-run
 
 # 实际生成 25 条 baseline 及其配对扰动
 npm run generate:trajectories -- --force
 
-# 检查待运行组合；单模型当前协议为 300 条条件轨迹
+# 检查待运行组合；单模型历史协议为 300 条条件轨迹
 node scripts/run-experiments.mjs --root $auditHome --all --dry-run
 
-# 选择行为统计，输出 analysis/report.md、analysis.json 和两个 CSV
+# 历史选择行为统计，输出 analysis/report.md、analysis.json 和两个 CSV
 npm run analyze:experiments -- --root $auditHome
 
-# 理由盲标预演；确认计划调用数与预算
+# 历史理由盲标预演；确认计划调用数与预算
 npm run judge:reasons -- --root $auditHome --judge-model deepseek-chat --dry-run
 
-# 正式盲标；示例使用第二个模型复核 20% 样本
+# 历史正式盲标；示例使用第二个模型复核 20% 样本
 npm run judge:reasons -- --root $auditHome `
   --judge-model deepseek-chat `
   --second-judge-model deepseek-reasoner
 ```
 
+**扩展实验（轨迹已生成、模型实验待运行）：** 生成器已实现排除历史 pilot 的 `--exclude-manifest`、重复副本的 `--repeat-from` / `--replicates`；Confirmatory 与 Repeat 轨迹已分别生成到 `trajectories-confirmatory/` 和 `trajectories-repeat/`，并通过轨迹硬验收。运行器已支持独立轨迹目录参数 `--trajectories-dir` 和默认断点续跑（已完成结果跳过、失败结果自动重试）；在 `experiment-runner.json` 中填入实际模型配置后，按模型拆分、可直接分配给组员并包含额度耗尽续跑说明的命令见 [`实验运行命令.md`](./实验运行命令.md)。扩展命令只写入 `trajectories-confirmatory/`、`trajectories-repeat/`、`results-confirmatory/`、`results-repeat/` 及对应分析目录，不覆盖历史 `trajectories/`、`results/`、`analysis/`。
+
 结果解释以预先声明的方向和 `synonym_control` 为参照。统计显著但方向不符合预期时，不解释为相应扰动类型的敏感性；同义对照本身出现大幅波动时，应先检查轨迹或采样噪声，而不是继续放大语义效应的结论。
+
 ## 9. 本地 API
 
 设置页只访问同源的 `/api/bili-audit` 前缀：

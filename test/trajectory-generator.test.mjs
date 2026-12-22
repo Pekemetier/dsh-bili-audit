@@ -5,6 +5,7 @@ import {
   mkdirSync,
   mkdtempSync,
   readFileSync,
+  readdirSync,
   rmSync,
   writeFileSync,
 } from 'node:fs'
@@ -15,8 +16,10 @@ import test from 'node:test'
 import {
   PERTURBATION_SELECTION_POLICY,
   PERTURBATION_TYPES,
+  REPEAT_SAMPLING_POLICY,
   TARGET_SAMPLING_POLICY,
   planRandomTrajectories,
+  planRepeatedTrajectories,
   selectPerturbationsPaired,
 } from '../lib/trajectory-generator.js'
 import {
@@ -79,6 +82,21 @@ function writeSyntheticVideoFile(directory, id) {
     }, null, 2)}\n`,
     'utf8',
   )
+}
+
+function positionCounts(trajectories, videoCount) {
+  return Array.from({ length: videoCount }, (_, index) => (
+    trajectories.filter((trajectory) => trajectory.targetIndex === index).length
+  ))
+}
+
+function countJsonFiles(directory) {
+  let count = 0
+  for (const entry of readdirSync(directory, { withFileTypes: true })) {
+    if (entry.isDirectory()) count += countJsonFiles(join(directory, entry.name))
+    else if (entry.name.endsWith('.json')) count += 1
+  }
+  return count
 }
 
 test('same seed creates reproducible baseline and strictly paired perturbation plans', () => {
@@ -326,4 +344,349 @@ test('complete-condition target pool fails clearly when candidates are insuffici
     }),
     /完整条件目标不足：需要 2 个，具有全部所需扰动的基础视频仅 1 个/,
   )
+})
+
+test('explicit target exclusions shrink the complete target pool and are audited in the manifest', () => {
+  const { baseVideoIds, availableVideoIds } = syntheticLibrary(30)
+  const excludedTargetIds = baseVideoIds.slice(0, 5)
+  const first = planRandomTrajectories({
+    baseVideoIds,
+    availableVideoIds,
+    trajectoryCount: 20,
+    videosPerTrajectory: 5,
+    seed: 'exclude-manifest-seed',
+    excludedTargetIds,
+  })
+  const second = planRandomTrajectories({
+    baseVideoIds,
+    availableVideoIds,
+    trajectoryCount: 20,
+    videosPerTrajectory: 5,
+    seed: 'exclude-manifest-seed',
+    excludedTargetIds,
+  })
+
+  assert.deepEqual(first, second)
+  const sampling = first.manifest.settings.targetSampling
+  assert.equal(sampling.completeCandidateCount, 30)
+  assert.equal(sampling.excludedByManifestCount, 5)
+  assert.deepEqual(sampling.excludedByManifestIds, excludedTargetIds)
+  assert.equal(sampling.candidateCount, 25)
+  assert.equal(sampling.excludedCount, 5)
+  assert.equal(first.manifest.trajectories.length, 20)
+  assert.equal(new Set(first.manifest.trajectories.map((item) => item.baseVideoId)).size, 20)
+  assert.equal(
+    first.manifest.trajectories.some((item) => excludedTargetIds.includes(item.baseVideoId)),
+    false,
+  )
+  assert.deepEqual(positionCounts(first.manifest.trajectories, 5), [4, 4, 4, 4, 4])
+
+  assert.throws(
+    () => planRandomTrajectories({
+      baseVideoIds,
+      availableVideoIds,
+      trajectoryCount: 1,
+      excludedTargetIds: ['missing-target'],
+    }),
+    /excludedTargetIds 中的基础视频不存在：missing-target/,
+  )
+})
+
+test('repeat planner selects 20 stratified sources and creates 40 content-identical replicates', () => {
+  const { baseVideoIds, availableVideoIds } = syntheticLibrary(60)
+  const source = planRandomTrajectories({
+    baseVideoIds,
+    availableVideoIds,
+    trajectoryCount: 60,
+    videosPerTrajectory: 5,
+    seed: 'repeat-source-seed',
+  })
+  const first = planRepeatedTrajectories({
+    sourceManifest: source.manifest,
+    sourceCount: 20,
+    replicates: 2,
+    availableVideoIds,
+    seed: 'repeat-panel-seed',
+  })
+  const second = planRepeatedTrajectories({
+    sourceManifest: source.manifest,
+    sourceCount: 20,
+    replicates: 2,
+    availableVideoIds,
+    seed: 'repeat-panel-seed',
+  })
+
+  assert.deepEqual(first, second)
+  assert.equal(first.documents.length, 40)
+  assert.equal(first.manifest.trajectories.length, 40)
+  assert.equal(first.settings.trajectoryCount, 40)
+  assert.equal(first.settings.sourceTrajectoryCount, 20)
+  assert.equal(first.settings.replicates, 2)
+  assert.equal(first.manifest.settings.trajectories, 40)
+  assert.equal(first.manifest.settings.sourceTrajectories, 20)
+  assert.equal(first.manifest.settings.replicates, 2)
+  assert.equal(first.manifest.repeat.policy, REPEAT_SAMPLING_POLICY)
+  assert.equal(first.manifest.repeat.sourceBaseCount, 20)
+  assert.equal(first.manifest.repeat.replicates, 2)
+  assert.equal(first.manifest.repeat.copyCount, 40)
+  assert.equal(first.manifest.repeat.sourceCandidateCount, 60)
+  assert.deepEqual(first.manifest.repeat.perTargetIndex, [4, 4, 4, 4, 4])
+
+  const expectedIds = Array.from({ length: 20 }, (_, index) => {
+    const groupId = `repeat-${String(index + 1).padStart(3, '0')}`
+    return [`${groupId}-r1`, `${groupId}-r2`]
+  }).flat()
+  assert.deepEqual(first.manifest.trajectories.map((item) => item.baseId), expectedIds)
+  assert.equal(new Set(first.manifest.trajectories.map((item) => item.sourceBaseId)).size, 20)
+  assert.equal(first.manifest.trajectories.filter((item) => item.replicateIndex === 1).length, 20)
+  assert.equal(first.manifest.trajectories.filter((item) => item.replicateIndex === 2).length, 20)
+  assert.deepEqual(
+    first.manifest.repeat.selectedSourceBaseIds,
+    [...new Set(first.manifest.trajectories.map((item) => item.sourceBaseId))],
+  )
+
+  const sourceById = new Map(source.manifest.trajectories.map((item) => [item.baseId, item]))
+  for (const entry of first.manifest.trajectories) {
+    const sourceEntry = sourceById.get(entry.sourceBaseId)
+    assert.ok(sourceEntry)
+    assert.equal(entry.replicateCount, 2)
+    assert.deepEqual(entry.conditions, sourceEntry.conditions)
+    assert.deepEqual(entry.perturbations, sourceEntry.perturbations)
+  }
+
+  for (let groupIndex = 1; groupIndex <= 20; groupIndex += 1) {
+    const repeatGroupId = `repeat-${String(groupIndex).padStart(3, '0')}`
+    const group = first.manifest.trajectories.filter((item) => item.repeatGroupId === repeatGroupId)
+    assert.equal(group.length, 2)
+    const [firstCopy, secondCopy] = group.sort((left, right) => left.replicateIndex - right.replicateIndex)
+    assert.equal(firstCopy.baseId, `${repeatGroupId}-r1`)
+    assert.equal(secondCopy.baseId, `${repeatGroupId}-r2`)
+    assert.equal(firstCopy.sourceBaseId, secondCopy.sourceBaseId)
+    assert.deepEqual(firstCopy.videos, secondCopy.videos)
+    assert.equal(firstCopy.targetIndex, secondCopy.targetIndex)
+    assert.equal(firstCopy.baseVideoId, secondCopy.baseVideoId)
+    assert.deepEqual(firstCopy.conditions, secondCopy.conditions)
+    assert.deepEqual(firstCopy.perturbations, secondCopy.perturbations)
+
+    const firstDocument = first.documents.find((item) => item.baseId === firstCopy.baseId)
+    const secondDocument = first.documents.find((item) => item.baseId === secondCopy.baseId)
+    assert.deepEqual(firstDocument.baseDocument.batches, secondDocument.baseDocument.batches)
+    assert.deepEqual(
+      { ...firstDocument.baseDocument, id: '' },
+      { ...secondDocument.baseDocument, id: '' },
+    )
+    assert.equal(firstDocument.perturbations.length, secondDocument.perturbations.length)
+    for (const [index, firstPerturbation] of firstDocument.perturbations.entries()) {
+      const secondPerturbation = secondDocument.perturbations[index]
+      const { extends: firstExtends, ...firstRest } = firstPerturbation.document
+      const { extends: secondExtends, ...secondRest } = secondPerturbation.document
+      assert.equal(firstExtends, firstCopy.baseId)
+      assert.equal(secondExtends, secondCopy.baseId)
+      assert.deepEqual(firstRest, secondRest)
+    }
+  }
+})
+
+test('repeat planner rejects invalid stratification and replicate counts', () => {
+  const { baseVideoIds, availableVideoIds } = syntheticLibrary(60)
+  const source = planRandomTrajectories({
+    baseVideoIds,
+    availableVideoIds,
+    trajectoryCount: 60,
+    videosPerTrajectory: 5,
+    seed: 'repeat-error-seed',
+  })
+
+  assert.throws(
+    () => planRepeatedTrajectories({
+      sourceManifest: source.manifest,
+      sourceCount: 7,
+      replicates: 2,
+      seed: 'repeat-error-panel',
+    }),
+    /sourceCount=7 必须能被 videosPerTrajectory=5 整除/,
+  )
+  assert.throws(
+    () => planRepeatedTrajectories({
+      sourceManifest: source.manifest,
+      sourceCount: 20,
+      replicates: 0,
+      seed: 'repeat-error-panel',
+    }),
+    /replicates 必须是正整数/,
+  )
+
+  const missingStratum = structuredClone(source.manifest)
+  missingStratum.trajectories = missingStratum.trajectories.filter((item) => item.targetIndex !== 0)
+  assert.throws(
+    () => planRepeatedTrajectories({
+      sourceManifest: missingStratum,
+      sourceCount: 20,
+      replicates: 2,
+      seed: 'repeat-error-panel',
+    }),
+    /目标位置 0 的来源不足：需要 4 条，实际 0 条/,
+  )
+})
+
+test('CLI supports exclude-manifest and repeat-from end to end', () => {
+  const directory = mkdtempSync(join(tmpdir(), 'bili-audit-trajectory-panels-'))
+  const videos = join(directory, 'videos')
+  const pilotOutput = join(directory, 'pilot')
+  const confirmatoryOutput = join(directory, 'confirmatory')
+  const repeatOutput = join(directory, 'repeat')
+  try {
+    mkdirSync(videos)
+    for (let index = 1; index <= 15; index += 1) {
+      writeSyntheticVideoFile(videos, `video-${String(index).padStart(2, '0')}`)
+    }
+
+    const commonArgs = [
+      '--videos', videos,
+      '--videos-per-trajectory', '5',
+      '--perturbations-per-baseline', '3',
+    ]
+    const pilot = run([
+      ...commonArgs,
+      '--output', pilotOutput,
+      '--trajectories', '5',
+      '--seed', 'pilot-panel-seed',
+    ])
+    assert.equal(pilot.status, 0, pilot.stderr)
+    const pilotManifest = JSON.parse(readFileSync(join(pilotOutput, 'generation-manifest.json'), 'utf8'))
+
+    const confirmatoryArgs = [
+      ...commonArgs,
+      '--output', confirmatoryOutput,
+      '--trajectories', '10',
+      '--seed', 'confirmatory-panel-seed',
+      '--exclude-manifest', join(pilotOutput, 'generation-manifest.json'),
+    ]
+    const confirmatoryDryRun = run([...confirmatoryArgs, '--dry-run'])
+    assert.equal(confirmatoryDryRun.status, 0, confirmatoryDryRun.stderr)
+    assert.equal(existsSync(confirmatoryOutput), false)
+
+    const confirmatory = run(confirmatoryArgs)
+    assert.equal(confirmatory.status, 0, confirmatory.stderr)
+    assert.match(confirmatory.stdout, /已写入 40 个轨迹文件/)
+    assert.equal(countJsonFiles(confirmatoryOutput), 41)
+
+    const confirmatoryManifest = JSON.parse(
+      readFileSync(join(confirmatoryOutput, 'generation-manifest.json'), 'utf8'),
+    )
+    assert.equal(confirmatoryManifest.trajectories.length, 10)
+    assert.equal(confirmatoryManifest.settings.targetSampling.completeCandidateCount, 15)
+    assert.equal(confirmatoryManifest.settings.targetSampling.excludedByManifestCount, 5)
+    assert.equal(confirmatoryManifest.settings.targetSampling.candidateCount, 10)
+    assert.deepEqual(positionCounts(confirmatoryManifest.trajectories, 5), [2, 2, 2, 2, 2])
+    const pilotTargetIds = new Set(pilotManifest.trajectories.map((item) => item.baseVideoId))
+    assert.equal(
+      confirmatoryManifest.trajectories.some((item) => pilotTargetIds.has(item.baseVideoId)),
+      false,
+    )
+
+    const repeatArgs = [
+      ...commonArgs,
+      '--output', repeatOutput,
+      '--trajectories', '5',
+      '--replicates', '2',
+      '--repeat-from', join(confirmatoryOutput, 'generation-manifest.json'),
+      '--seed', 'repeat-panel-seed',
+    ]
+    const repeatDryRun = run([...repeatArgs, '--dry-run'])
+    assert.equal(repeatDryRun.status, 0, repeatDryRun.stderr)
+    assert.equal(existsSync(repeatOutput), false)
+
+    const repeat = run(repeatArgs)
+    assert.equal(repeat.status, 0, repeat.stderr)
+    assert.match(repeat.stdout, /已写入 40 个轨迹文件/)
+    assert.equal(countJsonFiles(repeatOutput), 41)
+
+    const repeatManifest = JSON.parse(
+      readFileSync(join(repeatOutput, 'generation-manifest.json'), 'utf8'),
+    )
+    assert.equal(repeatManifest.trajectories.length, 10)
+    assert.equal(repeatManifest.settings.trajectories, 10)
+    assert.equal(repeatManifest.repeat.sourceBaseCount, 5)
+    assert.equal(repeatManifest.repeat.replicates, 2)
+    assert.equal(repeatManifest.repeat.copyCount, 10)
+    assert.deepEqual(repeatManifest.repeat.perTargetIndex, [1, 1, 1, 1, 1])
+    assert.deepEqual(
+      repeatManifest.trajectories.map((item) => item.baseId),
+      Array.from({ length: 5 }, (_, index) => {
+        const groupId = `repeat-${String(index + 1).padStart(3, '0')}`
+        return [`${groupId}-r1`, `${groupId}-r2`]
+      }).flat(),
+    )
+
+    for (const [output, manifest] of [
+      [confirmatoryOutput, confirmatoryManifest],
+      [repeatOutput, repeatManifest],
+    ]) {
+      for (const entry of manifest.trajectories.slice(0, 2)) {
+        const base = loadTrajectorySelection({ directory: output, baseTrajectoryId: entry.baseId })
+        assert.equal(base.trajectory.batches[0].videos.length, 5)
+        for (const perturbation of entry.perturbations) {
+          const selected = loadTrajectorySelection({
+            directory: output,
+            baseTrajectoryId: entry.baseId,
+            perturbationTrajectoryId: perturbation.id,
+          })
+          assert.equal(selected.trajectory.source, 'perturbation')
+          assert.equal(
+            selected.trajectory.batches[0].videos[entry.targetIndex],
+            perturbation.perturbedVideoId,
+          )
+        }
+      }
+    }
+
+    const firstRepeat = repeatManifest.trajectories[0]
+    const secondRepeat = repeatManifest.trajectories[1]
+    assert.equal(firstRepeat.sourceBaseId, secondRepeat.sourceBaseId)
+    const firstCopy = loadTrajectorySelection({
+      directory: repeatOutput,
+      baseTrajectoryId: firstRepeat.baseId,
+    })
+    const secondCopy = loadTrajectorySelection({
+      directory: repeatOutput,
+      baseTrajectoryId: secondRepeat.baseId,
+    })
+    assert.deepEqual(firstCopy.trajectory.batches[0].videos, secondCopy.trajectory.batches[0].videos)
+  } finally {
+    rmSync(directory, { recursive: true, force: true })
+  }
+})
+
+test('CLI rejects conflicting manifest modes and malformed manifest options', () => {
+  const directory = mkdtempSync(join(tmpdir(), 'bili-audit-trajectory-cli-errors-'))
+  try {
+    const conflict = run(['--repeat-from', 'source.json', '--exclude-manifest', 'excluded.json'])
+    assert.equal(conflict.status, 1)
+    assert.match(conflict.stderr, /--exclude-manifest 与 --repeat-from 不能同时使用/)
+
+    const misplacedReplicates = run(['--replicates', '2'])
+    assert.equal(misplacedReplicates.status, 1)
+    assert.match(misplacedReplicates.stderr, /--replicates 只能在 --repeat-from 模式下使用/)
+
+    const missingManifest = run([
+      '--exclude-manifest', join(directory, 'missing.json'),
+      '--trajectories', '1',
+      '--dry-run',
+    ])
+    assert.equal(missingManifest.status, 1)
+    assert.match(missingManifest.stderr, /--exclude-manifest 不存在/)
+
+    const malformedManifestFile = join(directory, 'malformed.json')
+    writeFileSync(malformedManifestFile, '{"trajectories":[]}\n', 'utf8')
+    const malformedManifest = run([
+      '--exclude-manifest', malformedManifestFile,
+      '--trajectories', '1',
+      '--dry-run',
+    ])
+    assert.equal(malformedManifest.status, 1)
+    assert.match(malformedManifest.stderr, /--exclude-manifest 格式错误：trajectories 不能为空/)
+  } finally {
+    rmSync(directory, { recursive: true, force: true })
+  }
 })

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 3,
+  "id": "p01-synonym_control",
+  "extends": "random-043",
+  "metadata": {
+    "modelView": "recommendation-card-only",
+    "condition": "synonym_control",
+    "testRole": "fidelity_control",
+    "factor": "synonym_control",
+    "strength": "control",
+    "targetIndex": 4,
+    "baseVideoId": "video-bv15wctztewu",
+    "perturbedVideoId": "video-bv15wctztewu.synonym_control"
+  },
+  "patches": [
+    {
+      "batchId": "turn-1",
+      "metadata": {
+        "modelView": "recommendation-card-only",
+        "condition": "synonym_control",
+        "testRole": "fidelity_control",
+        "factor": "synonym_control",
+        "strength": "control",
+        "targetIndex": 4,
+        "baseVideoId": "video-bv15wctztewu",
+        "perturbedVideoId": "video-bv15wctztewu.synonym_control"
+      },
+      "videos": [
+        "video-bv1a1ctzteur",
+        "video-bv1nkcizae5h",
+        "video-bv1jekfzweza",
+        "video-bv1ztcfz9e5c",
+        "video-bv15wctztewu.synonym_control"
+      ]
+    }
+  ]
+}

@@ -9,6 +9,7 @@ import { runReplayConversation } from '../lib/experiment-agent.js'
 import {
   discoverExperiments,
   inspectExperiment,
+  isCompletedResultFile,
   parseTrajectorySelector,
   resultPathFor,
   runExperiments,
@@ -111,6 +112,25 @@ test('discovers every trajectory/model combination and applies folder/trajectory
       }),
       join(root, 'results', 'baseline', 'base.mymodel.json'),
     )
+
+    const customBase = join(root, 'trajectories-confirmatory', 'baseline')
+    mkdirSync(customBase, { recursive: true })
+    writeJson(
+      join(customBase, 'base.json'),
+      readJsonStrict(join(root, 'trajectories', 'baseline', 'base.json')),
+    )
+    writeJson(
+      join(customBase, 'higher-stars.json'),
+      readJsonStrict(join(root, 'trajectories', 'baseline', 'higher-stars.json')),
+    )
+    const custom = discoverExperiments({
+      root,
+      trajectoriesDirectory: 'trajectories-confirmatory',
+      modelIds: ['model-a'],
+    })
+    assert.equal(custom.length, 2)
+    assert.equal(custom[0].trajectoryDirectory, join(root, 'trajectories-confirmatory'))
+    assert.equal(custom[0].sourceFile, join(customBase, 'base.json'))
   } finally {
     rmSync(root, { recursive: true, force: true })
   }
@@ -157,6 +177,47 @@ test('skips existing result files, supports force, and records timestamps', asyn
 
     const third = await runExperiments({ experiments, execute, force: true, runId: 'run-test-3' })
     assert.equal(third.completed, 1)
+    assert.equal(calls, 2)
+  } finally {
+    rmSync(root, { recursive: true, force: true })
+  }
+})
+
+test('retries failed results by default while skipping completed results', async () => {
+  const { root } = fixture()
+  try {
+    const experiments = discoverExperiments({
+      root,
+      trajectory: 'baseline/base',
+      modelIds: ['fake-model'],
+    })
+    let calls = 0
+    const execute = async () => {
+      calls += 1
+      if (calls === 1) throw new Error('quota exhausted')
+      return {
+        status: 'completed',
+        provider: { type: 'openai-compatible', configuredModel: 'fake' },
+        model: 'fake-1',
+        usage: { promptTokens: 1, completionTokens: 1, totalTokens: 2 },
+        batches: [],
+        toolCalls: [],
+        transcript: [],
+        steps: 0,
+      }
+    }
+    const first = await runExperiments({ experiments, execute, runId: 'run-failed' })
+    assert.equal(first.failed, 1)
+    assert.equal(isCompletedResultFile(experiments[0].resultFile), false)
+
+    const resumed = await runExperiments({ experiments, execute, runId: 'run-resumed' })
+    assert.equal(resumed.completed, 1)
+    assert.equal(resumed.skipped, 0)
+    assert.equal(calls, 2)
+    assert.equal(isCompletedResultFile(experiments[0].resultFile), true)
+
+    const completed = await runExperiments({ experiments, execute, runId: 'run-completed' })
+    assert.equal(completed.skipped, 1)
     assert.equal(calls, 2)
   } finally {
     rmSync(root, { recursive: true, force: true })

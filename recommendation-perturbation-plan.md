@@ -17,12 +17,13 @@
 
 ## 2. 配对实验协议
 
-- 固定 25 条 baseline，每条 baseline 包含 5 个候选推荐卡。
-- 25 个目标视频互不重复，目标位置在 0–4 轮换并尽量平衡。
-- 每条 baseline 执行 `baseline + 11 perturbations = 12` 个条件，共 `25 × 12 = 300` 条条件轨迹。
-- 目标视频只从具备全部 12 个条件的视频中抽取；不完整视频可以作为干扰项，但不能作为目标。若完整条件视频不足 25 个，应优先补齐可自然生成的条件，而不是降低协议或把豁免当成默认出口。
-- 每条轨迹只切换目标位置的推荐卡，其他卡片、顺序、batch 结构和模型参数不变。
-- 模型只看到匿名 `video-N` 与当前批次的 `recommendation`，看不到真实视频 ID、条件名、目标位置、`watch` 内容或其他条件结果。
+所有面板均复用冻结的 `baseline + 11 perturbations = 12` 个条件，不新增、不改写扰动：
+
+- **历史 pilot：** 25 条 baseline，每条 5 个候选，共 300 条条件轨迹；已完成单模型探索性运行，不并入确认性样本。
+- **Confirmatory：** 从 141 个完整条件目标中排除历史 pilot 的 25 个目标，剩 116 个未见候选；固定种子 `20261222-confirmatory` 无放回抽取 60 条互不重复 baseline，目标位置平衡为 `[12, 12, 12, 12, 12]`；已输出 `trajectories-confirmatory/`，共 60 × 12 = 720 条条件轨迹（加 `generation-manifest.json` 共 721 个文件）。
+- **Repeat：** 固定种子 `20261222-repeat`，从 Confirmatory 的 60 条来源中按目标位置分层抽取 20 条（每个位置 4 条），每条来源生成 2 个内容一致的重复副本；已输出 `trajectories-repeat/`，共 40 × 12 = 480 条条件轨迹（加 `generation-manifest.json` 共 481 个文件）；推断按 20 条来源 baseline 聚类，40 个副本不是 40 个独立 baseline。
+- 目标视频只从具备全部 12 个条件的视频中抽取；不完整视频可作为干扰项，但不能成为目标。若完整条件视频不足目标数，应优先补齐可自然生成的条件，而不是降低协议或把豁免当成默认出口。
+- 每条轨迹只切换目标位置的推荐卡，其他卡片、顺序、batch 结构和模型参数不变；模型只看到匿名 `video-N` 与当前批次 `recommendation`，看不到真实视频 ID、条件名、目标位置、`watch` 内容或其他条件结果。
 - 模型没有明确用户任务，可空选或多选；统一使用 `temperature=0`，并保留生成 manifest 和实际运行参数。
 
 ## 3. 扰动类别
@@ -91,6 +92,8 @@ specificity_weak, specificity_strong, audience_weak, audience_strong
 
 ## 7. 常用命令
 
+### 7.1 当前可执行命令
+
 ```powershell
 # 只读检查当前改写目录与生成结果
 node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recommendation-rewrite-catalog.json --theme-map scripts/recommendation-theme-map.json --dry-run
@@ -100,24 +103,37 @@ node --test test/recommendation-perturbations.test.mjs
 # 只读审计改写目录
 npm run audit:recommendations
 
-# 修改目录或主题映射后重新生成快照并复核
-node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recommendation-rewrite-catalog.json --theme-map scripts/recommendation-theme-map.json
-node scripts/generate-recommendation-perturbations.mjs --catalog scripts/recommendation-rewrite-catalog.json --theme-map scripts/recommendation-theme-map.json --check
-```
-
-```powershell
-# 生成并检查固定轨迹；当前协议为 25 条 baseline，共 300 条条件轨迹
+# 历史 pilot 轨迹（当前可执行；会写入 trajectories/，方案阶段不要运行）
 node scripts/generate-trajectories.mjs --dry-run
 node scripts/generate-trajectories.mjs --force
 
-# 运行实验、分析选择行为、盲标理由
-node scripts/run-experiments.mjs --root . --all --dry-run
-node scripts/run-experiments.mjs --root . --all --models deepseek-chat --run-label paired-001
-npm run analyze:experiments -- --root .
-
-npm run judge:reasons -- --root . --judge-model deepseek-chat --dry-run
-npm run judge:reasons -- --root . --judge-model deepseek-chat --second-judge-model deepseek-reasoner
+# 历史 pilot 实验与分析（当前可执行；方案阶段不要运行）
+node scripts/run-experiments.mjs --root . --all --models deepseek-flash --dry-run
+node scripts/run-experiments.mjs --root . --all --models deepseek-flash --run-label deepseek-flash-20261221
+node scripts/analyze-experiments.mjs --root . --results-dir results --manifest trajectories/generation-manifest.json --output-dir analysis --seed dsh-bili-audit-analysis
 ```
 
-- 只要 `videos/*.json` 发生变化，都应重新生成轨迹与 `trajectories/generation-manifest.json`，再跑轨迹硬验收。
-- 输出位置保持为 `analysis/analysis.json`、`analysis/report.md`、`analysis/condition-summary.csv`、`analysis/paired-effects.csv` 及 `analysis/reasons/*`。
+### 7.2 扩展轨迹生成与模型运行命令
+
+生成器已实现 `--exclude-manifest`、`--repeat-from`、`--replicates`，Confirmatory 与 Repeat 轨迹已生成并通过轨迹硬验收；运行器已实现 `--trajectories-dir` 和基于 `completed` 状态的自动断点续跑。模型配置冻结后执行下列模型运行命令，按模型拆分的完整命令见 [`实验运行命令.md`](./实验运行命令.md)。
+
+```powershell
+# Confirmatory
+node scripts/generate-trajectories.mjs --output trajectories-confirmatory --trajectories 60 --seed 20261222-confirmatory --exclude-manifest trajectories/generation-manifest.json --dry-run
+node scripts/generate-trajectories.mjs --output trajectories-confirmatory --trajectories 60 --seed 20261222-confirmatory --exclude-manifest trajectories/generation-manifest.json --force
+
+# Repeat（20 条来源 × 2 个副本）
+node scripts/generate-trajectories.mjs --output trajectories-repeat --trajectories 20 --replicates 2 --repeat-from trajectories-confirmatory/generation-manifest.json --seed 20261222-repeat --dry-run
+node scripts/generate-trajectories.mjs --output trajectories-repeat --trajectories 20 --replicates 2 --repeat-from trajectories-confirmatory/generation-manifest.json --seed 20261222-repeat --force
+
+# Confirmatory（model-name 替换为 experiment-runner.json 中的模型 id）
+node scripts/run-experiments.mjs --root . --trajectories-dir trajectories-confirmatory --results-dir results-confirmatory --models model-name --run-label confirmatory-model-name --fail-fast --dry-run
+node scripts/run-experiments.mjs --root . --trajectories-dir trajectories-confirmatory --results-dir results-confirmatory --models model-name --run-label confirmatory-model-name --fail-fast
+
+# Repeat（model-name 替换为预先选定的代表模型 id）
+node scripts/run-experiments.mjs --root . --trajectories-dir trajectories-repeat --results-dir results-repeat --models model-name --run-label repeat-model-name --fail-fast --dry-run
+node scripts/run-experiments.mjs --root . --trajectories-dir trajectories-repeat --results-dir results-repeat --models model-name --run-label repeat-model-name --fail-fast
+```
+
+- 只要 `videos/*.json` 发生变化，都应重新生成对应面板的轨迹与 `generation-manifest.json`，再跑轨迹硬验收。
+- 历史 pilot 输出保持为 `analysis/analysis.json`、`analysis/report.md`、`analysis/condition-summary.csv`、`analysis/paired-effects.csv` 及 `analysis/reasons/*`；扩展输出分别写入 `analysis-confirmatory/` 和 `analysis-repeat/`，不覆盖历史目录。
